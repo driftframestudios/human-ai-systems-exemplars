@@ -14,76 +14,23 @@ GitHub work establish behavior and active decisions.
 
 The entries below preserve links to the dated record.
 
-## Desired state
-
-[Read desired state](baseline-record.md#desired-state).
-
-### Writing and evidence posture
-
-[Read writing and evidence posture](baseline-record.md#writing-and-evidence-posture).
-
-## Practitioner Registry orientation
-
-[Read practitioner registry orientation](baseline-record.md#practitioner-registry-orientation).
-
-## Current repository truth
-
-[Read current repository truth](baseline-record.md#current-repository-truth).
-
-### Branches, environments, and Actions
-
-[Read branches, environments, and actions](baseline-record.md#branches-environments-and-actions).
-
-### Current strengthening route
-
-[Read current strengthening route](baseline-record.md#current-strengthening-route).
-
-### Existing executable evidence
-
-[Read existing executable evidence](baseline-record.md#existing-executable-evidence).
-
-### Decision-changing findings and settled interventions
-
-[Read decision-changing findings and settled interventions](baseline-record.md#decision-changing-findings-and-settled-interventions).
-
-## Evidence-grounded testing decisions
-
-[Read evidence-grounded testing decisions](baseline-record.md#evidence-grounded-testing-decisions).
-
-## Selected implementation shape
-
-[Read selected implementation shape](baseline-record.md#selected-implementation-shape).
-
-### Implemented Core cases
-
-[Read implemented core cases](baseline-record.md#implemented-core-cases).
-
-### Implemented Narrative cases
-
-[Read implemented narrative cases](baseline-record.md#implemented-narrative-cases).
-
-### Focused browser tranche
-
-[Read focused browser tranche](baseline-record.md#focused-browser-tranche).
-
-## Milestones and issue route
-
-[Read milestones and issue route](baseline-record.md#milestones-and-issue-route).
-
-## Principal-level standing
-
-[Read principal-level standing](baseline-record.md#principal-level-standing).
-
-### Adjacent legibility alignments
-
-[Read adjacent legibility alignments](baseline-record.md#adjacent-legibility-alignments).
-
-## Purposeful holds
-
-[Read purposeful holds](baseline-record.md#purposeful-holds).
-
-## Next collaboration move
-
-[Read next collaboration move](baseline-record.md#next-collaboration-move).
+- <a id="desired-state"></a>[Desired state](baseline-record.md#desired-state)
+- <a id="writing-and-evidence-posture"></a>[Writing and evidence posture](baseline-record.md#writing-and-evidence-posture)
+- <a id="practitioner-registry-orientation"></a>[Practitioner Registry orientation](baseline-record.md#practitioner-registry-orientation)
+- <a id="current-repository-truth"></a>[Current repository truth](baseline-record.md#current-repository-truth)
+- <a id="branches-environments-and-actions"></a>[Branches, environments, and Actions](baseline-record.md#branches-environments-and-actions)
+- <a id="current-strengthening-route"></a>[Current strengthening route](baseline-record.md#current-strengthening-route)
+- <a id="existing-executable-evidence"></a>[Existing executable evidence](baseline-record.md#existing-executable-evidence)
+- <a id="decision-changing-findings-and-settled-interventions"></a>[Decision-changing findings and settled interventions](baseline-record.md#decision-changing-findings-and-settled-interventions)
+- <a id="evidence-grounded-testing-decisions"></a>[Evidence-grounded testing decisions](baseline-record.md#evidence-grounded-testing-decisions)
+- <a id="selected-implementation-shape"></a>[Selected implementation shape](baseline-record.md#selected-implementation-shape)
+- <a id="implemented-core-cases"></a>[Implemented Core cases](baseline-record.md#implemented-core-cases)
+- <a id="implemented-narrative-cases"></a>[Implemented Narrative cases](baseline-record.md#implemented-narrative-cases)
+- <a id="focused-browser-tranche"></a>[Focused browser tranche](baseline-record.md#focused-browser-tranche)
+- <a id="milestones-and-issue-route"></a>[Milestones and issue route](baseline-record.md#milestones-and-issue-route)
+- <a id="principal-level-standing"></a>[Principal-level standing](baseline-record.md#principal-level-standing)
+- <a id="adjacent-legibility-alignments"></a>[Adjacent legibility alignments](baseline-record.md#adjacent-legibility-alignments)
+- <a id="purposeful-holds"></a>[Purposeful holds](baseline-record.md#purposeful-holds)
+- <a id="next-collaboration-move"></a>[Next collaboration move](baseline-record.md#next-collaboration-move)
 
 [Return to Planning](../README.md).

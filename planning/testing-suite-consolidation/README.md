@@ -14,48 +14,16 @@ issue or PR own current behavior and acceptance.
 
 The entries below preserve links to the dated record.
 
-## Contract and current receiver
-
-[Read contract and current receiver](architecture-record.md#contract-and-current-receiver).
-
-## Existing source terrain
-
-[Read existing source terrain](architecture-record.md#existing-source-terrain).
-
-### Command discoverability
-
-[Read command discoverability](architecture-record.md#command-discoverability).
-
-### Shared browser mechanics
-
-[Read shared browser mechanics](architecture-record.md#shared-browser-mechanics).
-
-### Preserve the strongest existing boundaries
-
-[Read preserve the strongest existing boundaries](architecture-record.md#preserve-the-strongest-existing-boundaries).
-
-## Four plans and their useful contributions
-
-[Read four plans and their useful contributions](architecture-record.md#four-plans-and-their-useful-contributions).
-
-## Proposed organization and execution route
-
-[Read proposed organization and execution route](architecture-record.md#proposed-organization-and-execution-route).
-
-## Skill collection disposition
-
-[Read skill collection disposition](architecture-record.md#skill-collection-disposition).
-
-### Exercise the smallest meaningful branch
-
-[Read exercise the smallest meaningful branch](architecture-record.md#exercise-the-smallest-meaningful-branch).
-
-## Research and evidence boundaries
-
-[Read research and evidence boundaries](architecture-record.md#research-and-evidence-boundaries).
-
-## Repeat-use and expansion
-
-[Read repeat-use and expansion](architecture-record.md#repeat-use-and-expansion).
+- <a id="contract-and-current-receiver"></a>[Contract and current receiver](architecture-record.md#contract-and-current-receiver)
+- <a id="existing-source-terrain"></a>[Existing source terrain](architecture-record.md#existing-source-terrain)
+- <a id="command-discoverability"></a>[Command discoverability](architecture-record.md#command-discoverability)
+- <a id="shared-browser-mechanics"></a>[Shared browser mechanics](architecture-record.md#shared-browser-mechanics)
+- <a id="preserve-the-strongest-existing-boundaries"></a>[Preserve the strongest existing boundaries](architecture-record.md#preserve-the-strongest-existing-boundaries)
+- <a id="four-plans-and-their-useful-contributions"></a>[Four plans and their useful contributions](architecture-record.md#four-plans-and-their-useful-contributions)
+- <a id="proposed-organization-and-execution-route"></a>[Proposed organization and execution route](architecture-record.md#proposed-organization-and-execution-route)
+- <a id="skill-collection-disposition"></a>[Skill collection disposition](architecture-record.md#skill-collection-disposition)
+- <a id="exercise-the-smallest-meaningful-branch"></a>[Exercise the smallest meaningful branch](architecture-record.md#exercise-the-smallest-meaningful-branch)
+- <a id="research-and-evidence-boundaries"></a>[Research and evidence boundaries](architecture-record.md#research-and-evidence-boundaries)
+- <a id="repeat-use-and-expansion"></a>[Repeat-use and expansion](architecture-record.md#repeat-use-and-expansion)
 
 [Return to Planning](../README.md).
