@@ -28,82 +28,82 @@ The following entries preserve direct links to the dated record.
 
 ## Result and current route
 
-[Read the audit record](audit-record.md#result-and-current-route).
+[Read result and current route](audit-record.md#result-and-current-route).
 
 ### Current assembly and receiving review
 
-[Read the audit record](audit-record.md#current-assembly-and-receiving-review).
+[Read current assembly and receiving review](audit-record.md#current-assembly-and-receiving-review).
 
 ## Current browser and PDF evidence
 
-[Read the audit record](audit-record.md#current-browser-and-pdf-evidence).
+[Read current browser and pdf evidence](audit-record.md#current-browser-and-pdf-evidence).
 
 ### Shared focus evidence generations
 
-[Read the audit record](audit-record.md#shared-focus-evidence-generations).
+[Read shared focus evidence generations](audit-record.md#shared-focus-evidence-generations).
 
 ## Retained discovery evidence
 
-[Read the audit record](audit-record.md#retained-discovery-evidence).
+[Read retained discovery evidence](audit-record.md#retained-discovery-evidence).
 
 ## Initial confirmed focal observations
 
-[Read the audit record](audit-record.md#initial-confirmed-focal-observations).
+[Read initial confirmed focal observations](audit-record.md#initial-confirmed-focal-observations).
 
 ## Source completion map: 2026-10-03
 
-[Read the audit record](audit-record.md#source-completion-map-2026-10-03).
+[Read source completion map: 2026-10-03](audit-record.md#source-completion-map-2026-10-03).
 
 ### Population and source authority
 
-[Read the audit record](audit-record.md#population-and-source-authority).
+[Read population and source authority](audit-record.md#population-and-source-authority).
 
 ### Native, supplemental and extractor acceptance
 
-[Read the audit record](audit-record.md#native-supplemental-and-extractor-acceptance).
+[Read native, supplemental and extractor acceptance](audit-record.md#native-supplemental-and-extractor-acceptance).
 
 ### Exact selected Core and Narrative owners
 
-[Read the audit record](audit-record.md#exact-selected-core-and-narrative-owners).
+[Read exact selected core and narrative owners](audit-record.md#exact-selected-core-and-narrative-owners).
 
 ### Fifteen Canvas routes: closed inventory, separate acceptance
 
-[Read the audit record](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance).
+[Read fifteen canvas routes: closed inventory, separate acceptance](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance).
 
 ### Resolved source dispositions and other discovered families
 
-[Read the audit record](audit-record.md#resolved-source-dispositions-and-other-discovered-families).
+[Read resolved source dispositions and other discovered families](audit-record.md#resolved-source-dispositions-and-other-discovered-families).
 
 ### Fragmentation, interrupted routes and hidden states
 
-[Read the audit record](audit-record.md#fragmentation-interrupted-routes-and-hidden-states).
+[Read fragmentation, interrupted routes and hidden states](audit-record.md#fragmentation-interrupted-routes-and-hidden-states).
 
 ### Markdown publication-owner dispositions
 
-[Read the audit record](audit-record.md#markdown-publication-owner-dispositions).
+[Read markdown publication-owner dispositions](audit-record.md#markdown-publication-owner-dispositions).
 
 ### Issue acceptance and next receiving decisions
 
-[Read the audit record](audit-record.md#issue-acceptance-and-next-receiving-decisions).
+[Read issue acceptance and next receiving decisions](audit-record.md#issue-acceptance-and-next-receiving-decisions).
 
 ### Source-gap follow-up and exact hidden-state bindings
 
-[Read the audit record](audit-record.md#source-gap-follow-up-and-exact-hidden-state-bindings).
+[Read source-gap follow-up and exact hidden-state bindings](audit-record.md#source-gap-follow-up-and-exact-hidden-state-bindings).
 
 ## Research synthesis
 
-[Read the audit record](audit-record.md#research-synthesis).
+[Read research synthesis](audit-record.md#research-synthesis).
 
 ## Initial options and recommended chain
 
-[Read the audit record](audit-record.md#initial-options-and-recommended-chain).
+[Read initial options and recommended chain](audit-record.md#initial-options-and-recommended-chain).
 
 ## Skills and protective study
 
-[Read the audit record](audit-record.md#skills-and-protective-study).
+[Read skills and protective study](audit-record.md#skills-and-protective-study).
 
 ## Continuation
 
-[Read the audit record](audit-record.md#continuation).
+[Read continuation](audit-record.md#continuation).
 
 [Return to Context Canvas planning](../README.md).
