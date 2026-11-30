@@ -26,84 +26,25 @@ change receives a fitting source and browser check.
 
 The following entries preserve direct links to the dated record.
 
-## Result and current route
-
-[Read result and current route](audit-record.md#result-and-current-route).
-
-### Current assembly and receiving review
-
-[Read current assembly and receiving review](audit-record.md#current-assembly-and-receiving-review).
-
-## Current browser and PDF evidence
-
-[Read current browser and pdf evidence](audit-record.md#current-browser-and-pdf-evidence).
-
-### Shared focus evidence generations
-
-[Read shared focus evidence generations](audit-record.md#shared-focus-evidence-generations).
-
-## Retained discovery evidence
-
-[Read retained discovery evidence](audit-record.md#retained-discovery-evidence).
-
-## Initial confirmed focal observations
-
-[Read initial confirmed focal observations](audit-record.md#initial-confirmed-focal-observations).
-
-## Source completion map: 2026-10-03
-
-[Read source completion map: 2026-10-03](audit-record.md#source-completion-map-2026-10-03).
-
-### Population and source authority
-
-[Read population and source authority](audit-record.md#population-and-source-authority).
-
-### Native, supplemental and extractor acceptance
-
-[Read native, supplemental and extractor acceptance](audit-record.md#native-supplemental-and-extractor-acceptance).
-
-### Exact selected Core and Narrative owners
-
-[Read exact selected core and narrative owners](audit-record.md#exact-selected-core-and-narrative-owners).
-
-### Fifteen Canvas routes: closed inventory, separate acceptance
-
-[Read fifteen canvas routes: closed inventory, separate acceptance](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance).
-
-### Resolved source dispositions and other discovered families
-
-[Read resolved source dispositions and other discovered families](audit-record.md#resolved-source-dispositions-and-other-discovered-families).
-
-### Fragmentation, interrupted routes and hidden states
-
-[Read fragmentation, interrupted routes and hidden states](audit-record.md#fragmentation-interrupted-routes-and-hidden-states).
-
-### Markdown publication-owner dispositions
-
-[Read markdown publication-owner dispositions](audit-record.md#markdown-publication-owner-dispositions).
-
-### Issue acceptance and next receiving decisions
-
-[Read issue acceptance and next receiving decisions](audit-record.md#issue-acceptance-and-next-receiving-decisions).
-
-### Source-gap follow-up and exact hidden-state bindings
-
-[Read source-gap follow-up and exact hidden-state bindings](audit-record.md#source-gap-follow-up-and-exact-hidden-state-bindings).
-
-## Research synthesis
-
-[Read research synthesis](audit-record.md#research-synthesis).
-
-## Initial options and recommended chain
-
-[Read initial options and recommended chain](audit-record.md#initial-options-and-recommended-chain).
-
-## Skills and protective study
-
-[Read skills and protective study](audit-record.md#skills-and-protective-study).
-
-## Continuation
-
-[Read continuation](audit-record.md#continuation).
+- <a id="result-and-current-route"></a>[Result and current route](audit-record.md#result-and-current-route)
+- <a id="current-assembly-and-receiving-review"></a>[Current assembly and receiving review](audit-record.md#current-assembly-and-receiving-review)
+- <a id="current-browser-and-pdf-evidence"></a>[Current browser and PDF evidence](audit-record.md#current-browser-and-pdf-evidence)
+- <a id="shared-focus-evidence-generations"></a>[Shared focus evidence generations](audit-record.md#shared-focus-evidence-generations)
+- <a id="retained-discovery-evidence"></a>[Retained discovery evidence](audit-record.md#retained-discovery-evidence)
+- <a id="initial-confirmed-focal-observations"></a>[Initial confirmed focal observations](audit-record.md#initial-confirmed-focal-observations)
+- <a id="source-completion-map-2026-10-03"></a>[Source completion map: 2026-10-03](audit-record.md#source-completion-map-2026-10-03)
+- <a id="population-and-source-authority"></a>[Population and source authority](audit-record.md#population-and-source-authority)
+- <a id="native-supplemental-and-extractor-acceptance"></a>[Native, supplemental and extractor acceptance](audit-record.md#native-supplemental-and-extractor-acceptance)
+- <a id="exact-selected-core-and-narrative-owners"></a>[Exact selected Core and Narrative owners](audit-record.md#exact-selected-core-and-narrative-owners)
+- <a id="fifteen-canvas-routes-closed-inventory-separate-acceptance"></a>[Fifteen Canvas routes: closed inventory, separate acceptance](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance)
+- <a id="resolved-source-dispositions-and-other-discovered-families"></a>[Resolved source dispositions and other discovered families](audit-record.md#resolved-source-dispositions-and-other-discovered-families)
+- <a id="fragmentation-interrupted-routes-and-hidden-states"></a>[Fragmentation, interrupted routes and hidden states](audit-record.md#fragmentation-interrupted-routes-and-hidden-states)
+- <a id="markdown-publication-owner-dispositions"></a>[Markdown publication-owner dispositions](audit-record.md#markdown-publication-owner-dispositions)
+- <a id="issue-acceptance-and-next-receiving-decisions"></a>[Issue acceptance and next receiving decisions](audit-record.md#issue-acceptance-and-next-receiving-decisions)
+- <a id="source-gap-follow-up-and-exact-hidden-state-bindings"></a>[Source-gap follow-up and exact hidden-state bindings](audit-record.md#source-gap-follow-up-and-exact-hidden-state-bindings)
+- <a id="research-synthesis"></a>[Research synthesis](audit-record.md#research-synthesis)
+- <a id="initial-options-and-recommended-chain"></a>[Initial options and recommended chain](audit-record.md#initial-options-and-recommended-chain)
+- <a id="skills-and-protective-study"></a>[Skills and protective study](audit-record.md#skills-and-protective-study)
+- <a id="continuation"></a>[Continuation](audit-record.md#continuation)
 
 [Return to Context Canvas planning](../README.md).
