@@ -23,3 +23,9 @@ consumer dependency. The Program and Enterprise draft guides now label the
 0.4.0 example as historical and route to the 0.6.1 consumer coordinate. The
 dependency and release-binding files established those version roles at the
 reviewed revisions. [Program draft](https://github.com/driftframestudios/lims-eln-program-specification/pull/102) · [Enterprise draft](https://github.com/driftframestudios/lims-eln-enterprise-implementation/pull/95)
+
+The Context Canvas planning entry described an earlier hosted-check posture as
+current. Its [draft correction](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1034)
+routes readers to the maintained automation guide and collaboration ground.
+This case reinforces routing mutable operational state to its owner; it does
+not establish hosted workflow behavior.
