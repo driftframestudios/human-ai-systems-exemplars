@@ -25,6 +25,10 @@ description: Selects the detail and form a reader needs to act, decide, understa
 
 Identify the audience, task, starting knowledge, and consequence of a mistaken interpretation. A terse state change fits familiar, narrow context. Concise writing carries all information needed for its receiving job. Preserve a longer explanation when the reader needs the mechanism or tradeoff.
 
+### Rule: Declared scope stays complete
+
+When the task names a complete set or asks for comprehensive coverage, account for every item in that set. Fit the depth and order to its reader, consequence, source standing, and uncertainty. A concise treatment can complete an item; an unreviewed item remains visibly open. An inventory, link check, or progress count supports navigation without substituting for the requested editorial or behavioral work.
+
 ### Rule: Form follows the information
 
 Use a sentence for one change, steps for a task, a table for comparison, an example for behavior, and explanation for mechanisms and tradeoffs. Combine forms when the reader needs them. Apply a word count or fixed template when the receiving task explicitly requires it.
@@ -47,7 +51,7 @@ Inspect source and authoritative records before compressing a claim. Exercise li
 2. Locate source authority, existing routes, and current status.
 3. Select the smallest complete form and lead with the first useful action.
 4. Place supporting detail with its owner and make the route back legible.
-5. Review for accurate agency, negation-aware language, claim strength, and repetition.
+5. Review for accurate agency, negation-aware language, claim strength, and repetition; preserve useful work and repair the smallest mismatched layer.
 6. Exercise the receiving path and record the observation and its scope.
 
 ## Representative scenarios
@@ -80,4 +84,4 @@ Use [Writing for the Reader](../../../proportionate-writing-exemplars-bundle-v0.
 
 ## Completion
 
-The reader can find the next action, understand its consequence, and reach supporting sources. Reader feedback, a missed boundary, or changed source can reopen the choice.
+The reader can find the next action, understand its consequence, and reach supporting sources. Each item in a declared comprehensive scope has its requested treatment or an explicit open status; open items remain unfinished work. Reader feedback, a missed boundary, or changed source can reopen the choice.

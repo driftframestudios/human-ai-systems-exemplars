@@ -29,3 +29,5 @@ current. Its [draft correction](https://github.com/driftframestudios/human-ai-sy
 routes readers to the maintained automation guide and collaboration ground.
 This case reinforces routing mutable operational state to its owner; it does
 not establish hosted workflow behavior.
+
+The Registry's [Goal Fidelity Under Partial Context](https://kindlight.systems/human-ai-collaboration-field-guide/goal-fidelity-under-partial-context-proportionate-structure-material-evidence-calm-recovery) distinguishes complete requested scope from the depth, form, and evidence each item needs. [Proportionate Response Under Uneven Goal Fidelity](https://kindlight.systems/field-watch/field-watch-signal-room/proportionate-response-under-uneven-goal-fidelity-restore-the-intended-effect) recommends preserving useful work, locating the mismatch, and checking the receiving effect. These are practitioner guidance consulted in the Notion workspace; their transfer to this skill is a local design judgment, and comparative reader effectiveness remains open.

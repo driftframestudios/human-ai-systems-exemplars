@@ -20,6 +20,8 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Handoff.** “The import preview failed. The accepted plan and unfinished draft remain available. Choose a new file, then review the preview.” The receiver can identify the state and next action without reconstructing the prior session.
 
+**Comprehensive review.** When a reader asks for every route to be reviewed, inspect the declared set and record which items were addressed, intentionally held, or remain open. Apply deeper source and behavior checks where a consequential claim needs them. A link-check total establishes navigation rather than completing the editorial review.
+
 **Moved detail.** Keep an existing README section anchor as a descriptive link to its new guide. Verify the old entry and the guide’s return path, so a reader following an established reference reaches the same topic.
 
 **Current and historical coordinates.** When an older installation example remains useful, label it as a historical handoff and link the current consumer binding. Check the dependency and release record before naming either version.
