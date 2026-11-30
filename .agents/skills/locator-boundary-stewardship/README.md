@@ -25,8 +25,8 @@ gated coordinates remain recoverable through an authorized resolver.
 rationale materially affects future re-entry.
 
 **Use:** Preserve the page’s public-safe title, role, contribution, evidence
-standing, and re-entry condition in the pull request. Assign a stable public
-operator-blind public source key, and place the exact coordinate, access boundary, observation date, and mapping state in the authorized resolver.
+standing, and re-entry condition in the pull request. Assign a stable operator-blind public source key. Place the exact coordinate,
+access boundary, observation date, and mapping state in the authorized resolver.
 
 **Observable return:** A public collaborator can understand and continue the
 work from the pull request, while an authorized collaborator can recover the
