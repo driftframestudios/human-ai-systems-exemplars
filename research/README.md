@@ -126,7 +126,7 @@ reviewable improvement to current behavior can target `main` directly.
 
 ## Start or re-enter from current truth
 
-Begin with read-only branch evidence:
+Refresh the remote-tracking refs, then inspect the branch evidence:
 
 ```sh
 git fetch --prune origin
