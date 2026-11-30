@@ -49,29 +49,14 @@ The [Context Canvas schema v1](../../schemas/context-canvas/1.0.0/README.md) sup
 
 [Read the retained chapter package route](about-instruments.md#retained-studio-chapter-package).
 
-## Primary navigation
+## Reading and navigation
 
-[Understand the shared navigation and its local owners.](reading-layout.md#primary-navigation)
-
-## Debrief hero color
-
-[Inspect the Debrief hero color contract.](reading-layout.md#debrief-hero-color)
-
-## Debrief hero word containment
-
-[Review heading fit and its verification.](reading-layout.md#debrief-hero-word-containment)
-
-## Debrief captions on mixed fields
-
-[Follow caption contrast and placement.](reading-layout.md#debrief-captions-on-mixed-fields)
-
-## Links to other reading contexts
-
-[Understand links between reading contexts.](reading-layout.md#links-to-other-reading-contexts)
-
-## Movement headers and reading regions
-
-[Inspect movement headings and their reading regions.](reading-layout.md#movement-headers-and-reading-regions)
+- <a id="primary-navigation"></a>[Primary navigation](reading-layout.md#primary-navigation)
+- <a id="debrief-hero-color"></a>[Debrief hero color](reading-layout.md#debrief-hero-color)
+- <a id="debrief-hero-word-containment"></a>[Debrief hero word containment](reading-layout.md#debrief-hero-word-containment)
+- <a id="debrief-captions-on-mixed-fields"></a>[Debrief captions on mixed fields](reading-layout.md#debrief-captions-on-mixed-fields)
+- <a id="links-to-other-reading-contexts"></a>[Links to other reading contexts](reading-layout.md#links-to-other-reading-contexts)
+- <a id="movement-headers-and-reading-regions"></a>[Movement headers and reading regions](reading-layout.md#movement-headers-and-reading-regions)
 
 ## Source and public route map
 
