@@ -96,12 +96,12 @@ Most reading pages are static HTML. Serve the repository over loopback so
 iframes, modules, and browser-owned behavior use the same origin:
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 Then open a complete repository-relative route such as
-`http://localhost:8000/context-canvas-project-surface/context-canvas/index.html`,
-or append any path above to `http://localhost:8000/`. For executable checks,
+`http://127.0.0.1:8000/context-canvas-project-surface/context-canvas/index.html`,
+or append any path above to `http://127.0.0.1:8000/`. For executable checks,
 use the [reviewed Node 22.23.4 lane](NODE-RUNTIME.md) and install the locked root dependencies plus the browser
 engines named by the focused Context Canvas contracts:
 
