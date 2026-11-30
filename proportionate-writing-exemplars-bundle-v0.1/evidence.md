@@ -37,3 +37,11 @@ selection entry. Registering the skill as `public_possible` and
 `repository_only` passed that check while retaining the human-cued public
 release. This is a repository-specific inventory requirement; a receiving
 repository supplies its own publication contract. [Skill draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1022)
+
+A Governance schema-projection guide supplied hash-locked dependencies but left
+the Python version and installation environment implicit. Its revised commands
+name an isolated Python 3.12 environment and preserve the hash check. In one
+prepared environment, the documented projection validation and 20 focused tests
+passed. This observation supports making environment ownership visible when a
+setup command changes it; it does not establish that every README needs a
+dedicated environment. [Governance draft](https://github.com/driftframestudios/site-reading-governance/pull/74)
