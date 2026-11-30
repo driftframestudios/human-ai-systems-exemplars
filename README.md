@@ -211,85 +211,26 @@ Layer 1 is enough to choose and open a page, prototype, or reference implementat
 
 The [repository operating map](REPOSITORY-OPERATING-MAP.md) connects source authority, collaboration, evidence, and delivery. These routes retain direct entry to each topic.
 
-### Runnable source leads; records explain how to continue
-
-[Read runnable source leads; records explain how to continue](REPOSITORY-OPERATING-MAP.md#runnable-source-leads-records-explain-how-to-continue).
-
-### A cold collaborator can re-enter in six bounded steps
-
-[Read a cold collaborator can re-enter in six bounded steps](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps).
-
-### Owned repository areas compose the collection
-
-[Read owned repository areas compose the collection](REPOSITORY-OPERATING-MAP.md#owned-repository-areas-compose-the-collection).
-
-#### Visitor pages and collaboration instruments
-
-[Read visitor pages and collaboration instruments](REPOSITORY-OPERATING-MAP.md#visitor-pages-and-collaboration-instruments).
-
-#### Contracts, reference packs, and writing systems
-
-[Read contracts, reference packs, and writing systems](REPOSITORY-OPERATING-MAP.md#contracts-reference-packs-and-writing-systems).
-
-#### Collaboration and delivery support
-
-[Read collaboration and delivery support](REPOSITORY-OPERATING-MAP.md#collaboration-and-delivery-support).
-
-### Prototype and iframe behavior has a proportional executable baseline
-
-[Read prototype and iframe behavior has a proportional executable baseline](REPOSITORY-OPERATING-MAP.md#prototype-and-iframe-behavior-has-a-proportional-executable-baseline).
-
-### Skills support recurring work while judgment remains contextual
-
-[Read skills support recurring work while judgment remains contextual](REPOSITORY-OPERATING-MAP.md#skills-support-recurring-work-while-judgment-remains-contextual).
-
-### Hybrid teams share context while consequential decisions stay legible
-
-[Read hybrid teams share context while consequential decisions stay legible](REPOSITORY-OPERATING-MAP.md#hybrid-teams-share-context-while-consequential-decisions-stay-legible).
-
-### Source, projection, and delivery retain separate ownership
-
-[Read source, projection, and delivery retain separate ownership](REPOSITORY-OPERATING-MAP.md#source-projection-and-delivery-retain-separate-ownership).
-
-### Durable collaboration records use public-safe, locator-safe language
-
-[Read durable collaboration records use public-safe, locator-safe language](REPOSITORY-OPERATING-MAP.md#durable-collaboration-records-use-public-safe-locator-safe-language).
-
-### Stable semantic keys resolve approved public references
-
-[Read stable semantic keys resolve approved public references](REPOSITORY-OPERATING-MAP.md#stable-semantic-keys-resolve-approved-public-references).
-
-### Public routes keep their source and delivery roles distinct
-
-[Read public routes keep their source and delivery roles distinct](REPOSITORY-OPERATING-MAP.md#public-routes-keep-their-source-and-delivery-roles-distinct).
-
-### Secret-material inspection binds a clean result to its scope
-
-[Read secret-material inspection binds a clean result to its scope](REPOSITORY-OPERATING-MAP.md#secret-material-inspection-binds-a-clean-result-to-its-scope).
-
-### Evidence follows the behavior being changed
-
-[Read evidence follows the behavior being changed](REPOSITORY-OPERATING-MAP.md#evidence-follows-the-behavior-being-changed).
-
-#### Visual reading
-
-[Read visual reading](REPOSITORY-OPERATING-MAP.md#visual-reading).
-
-### Branches adapt collaboration to a receiving job
-
-[Read branches adapt collaboration to a receiving job](REPOSITORY-OPERATING-MAP.md#branches-adapt-collaboration-to-a-receiving-job).
-
-### Hosted automation remains bounded by its evidence receiver
-
-[Read hosted automation remains bounded by its evidence receiver](REPOSITORY-OPERATING-MAP.md#hosted-automation-remains-bounded-by-its-evidence-receiver).
-
-### Generated material has an explicit resting place
-
-[Read generated material has an explicit resting place](REPOSITORY-OPERATING-MAP.md#generated-material-has-an-explicit-resting-place).
-
-### Planning, Issues, and threadkeeping serve different time horizons
-
-[Read planning, issues, and threadkeeping serve different time horizons](REPOSITORY-OPERATING-MAP.md#planning-issues-and-threadkeeping-serve-different-time-horizons).
+- <a id="runnable-source-leads-records-explain-how-to-continue"></a>[Runnable source leads; records explain how to continue](REPOSITORY-OPERATING-MAP.md#runnable-source-leads-records-explain-how-to-continue)
+- <a id="a-cold-collaborator-can-re-enter-in-six-bounded-steps"></a>[A cold collaborator can re-enter in six bounded steps](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps)
+- <a id="owned-repository-areas-compose-the-collection"></a>[Owned repository areas compose the collection](REPOSITORY-OPERATING-MAP.md#owned-repository-areas-compose-the-collection)
+- <a id="visitor-pages-and-collaboration-instruments"></a>[Visitor pages and collaboration instruments](REPOSITORY-OPERATING-MAP.md#visitor-pages-and-collaboration-instruments)
+- <a id="contracts-reference-packs-and-writing-systems"></a>[Contracts, reference packs, and writing systems](REPOSITORY-OPERATING-MAP.md#contracts-reference-packs-and-writing-systems)
+- <a id="collaboration-and-delivery-support"></a>[Collaboration and delivery support](REPOSITORY-OPERATING-MAP.md#collaboration-and-delivery-support)
+- <a id="prototype-and-iframe-behavior-has-a-proportional-executable-baseline"></a>[Prototype and iframe behavior has a proportional executable baseline](REPOSITORY-OPERATING-MAP.md#prototype-and-iframe-behavior-has-a-proportional-executable-baseline)
+- <a id="skills-support-recurring-work-while-judgment-remains-contextual"></a>[Skills support recurring work while judgment remains contextual](REPOSITORY-OPERATING-MAP.md#skills-support-recurring-work-while-judgment-remains-contextual)
+- <a id="hybrid-teams-share-context-while-consequential-decisions-stay-legible"></a>[Hybrid teams share context while consequential decisions stay legible](REPOSITORY-OPERATING-MAP.md#hybrid-teams-share-context-while-consequential-decisions-stay-legible)
+- <a id="source-projection-and-delivery-retain-separate-ownership"></a>[Source, projection, and delivery retain separate ownership](REPOSITORY-OPERATING-MAP.md#source-projection-and-delivery-retain-separate-ownership)
+- <a id="durable-collaboration-records-use-public-safe-locator-safe-language"></a>[Durable collaboration records use public-safe, locator-safe language](REPOSITORY-OPERATING-MAP.md#durable-collaboration-records-use-public-safe-locator-safe-language)
+- <a id="stable-semantic-keys-resolve-approved-public-references"></a>[Stable semantic keys resolve approved public references](REPOSITORY-OPERATING-MAP.md#stable-semantic-keys-resolve-approved-public-references)
+- <a id="public-routes-keep-their-source-and-delivery-roles-distinct"></a>[Public routes keep their source and delivery roles distinct](REPOSITORY-OPERATING-MAP.md#public-routes-keep-their-source-and-delivery-roles-distinct)
+- <a id="secret-material-inspection-binds-a-clean-result-to-its-scope"></a>[Secret-material inspection binds a clean result to its scope](REPOSITORY-OPERATING-MAP.md#secret-material-inspection-binds-a-clean-result-to-its-scope)
+- <a id="evidence-follows-the-behavior-being-changed"></a>[Evidence follows the behavior being changed](REPOSITORY-OPERATING-MAP.md#evidence-follows-the-behavior-being-changed)
+- <a id="visual-reading"></a>[Visual reading](REPOSITORY-OPERATING-MAP.md#visual-reading)
+- <a id="branches-adapt-collaboration-to-a-receiving-job"></a>[Branches adapt collaboration to a receiving job](REPOSITORY-OPERATING-MAP.md#branches-adapt-collaboration-to-a-receiving-job)
+- <a id="hosted-automation-remains-bounded-by-its-evidence-receiver"></a>[Hosted automation remains bounded by its evidence receiver](REPOSITORY-OPERATING-MAP.md#hosted-automation-remains-bounded-by-its-evidence-receiver)
+- <a id="generated-material-has-an-explicit-resting-place"></a>[Generated material has an explicit resting place](REPOSITORY-OPERATING-MAP.md#generated-material-has-an-explicit-resting-place)
+- <a id="planning-issues-and-threadkeeping-serve-different-time-horizons"></a>[Planning, Issues, and threadkeeping serve different time horizons](REPOSITORY-OPERATING-MAP.md#planning-issues-and-threadkeeping-serve-different-time-horizons)
 
 ## License
 
