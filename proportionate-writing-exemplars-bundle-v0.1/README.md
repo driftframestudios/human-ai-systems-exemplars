@@ -20,6 +20,8 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Handoff.** “The import preview failed. The accepted plan and unfinished draft remain available. Choose a new file, then review the preview.” The receiver can identify the state and next action without reconstructing the prior session.
 
+**Pull request.** A template can ask every author for the result, the evidence actually run, its coverage, and the review decision. Conditional prompts retain material domain, security, compatibility, and recovery questions while letting a documentation-only change name its narrower scope. A checklist records an observation only when the author has made it.
+
 **Change history.** “Version 2.1 adds a scoped approval record. Existing 2.0 documents retain their schema identifier.” A reader choosing an upgrade learns the change and compatibility. The current schema reference supplies the complete field contract.
 
 **Reader route.** “Run the focused validator from the repository root. It checks the example against the schema. The configured service and accountable reviewer establish the environment-specific result.” The command, observed claim, and next authority stay together.

@@ -59,6 +59,14 @@ Inspect source and authoritative records before compressing a claim. Exercise li
 - Then the reader can find the command, working directory, and resulting URL near the start
 - And the release history remains reachable through its authoritative owner.
 
+### Scenario: A pull-request template serves different changes
+
+- Given a template supports both small documentation changes and material contract changes
+- When its prompts are revised
+- Then shared prompts request the outcome, fitting evidence, its limit, and the reviewer’s next decision
+- And domain-specific prompts remain explicit when their triggering conditions apply
+- And a contributor can explain an inapplicable field without inventing evidence.
+
 ### Scenario: A short status hides a recovery boundary
 
 - Given a handoff describes a failed import and retains an unfinished draft
