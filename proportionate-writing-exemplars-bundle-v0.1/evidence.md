@@ -17,3 +17,9 @@ revised command served the intended page over loopback in one local observation.
 These cases motivate anchor compatibility and checking command effects in the
 receiving environment; they do not establish a general reader-comprehension effect.
 [Root README draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1024)
+
+A separate package-guide review found an older handoff next to the current
+consumer dependency. The Program and Enterprise draft guides now label the
+0.4.0 example as historical and route to the 0.6.1 consumer coordinate. The
+dependency and release-binding files established those version roles at the
+reviewed revisions. [Program draft](https://github.com/driftframestudios/lims-eln-program-specification/pull/102) · [Enterprise draft](https://github.com/driftframestudios/lims-eln-enterprise-implementation/pull/95)

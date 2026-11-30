@@ -22,6 +22,8 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Moved detail.** Keep an existing README section anchor as a descriptive link to its new guide. Verify the old entry and the guide’s return path, so a reader following an established reference reaches the same topic.
 
+**Current and historical coordinates.** When an older installation example remains useful, label it as a historical handoff and link the current consumer binding. Check the dependency and release record before naming either version.
+
 **Command boundary.** When a guide promises a loopback-only preview, use a command that binds to loopback and exercise the resulting local route. The HTTP response establishes that preview; broader browser behavior remains with its own checks.
 
 **Pull request.** A template can ask every author for the result, the evidence actually run, its coverage, and the review decision. Conditional prompts retain material domain, security, compatibility, and recovery questions while letting a documentation-only change name its narrower scope. A checklist records an observation only when the author has made it.
