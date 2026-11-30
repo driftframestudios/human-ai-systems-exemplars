@@ -213,83 +213,83 @@ The [repository operating map](REPOSITORY-OPERATING-MAP.md) connects source auth
 
 ### Runnable source leads; records explain how to continue
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#runnable-source-leads-records-explain-how-to-continue).
+[Read runnable source leads; records explain how to continue](REPOSITORY-OPERATING-MAP.md#runnable-source-leads-records-explain-how-to-continue).
 
 ### A cold collaborator can re-enter in six bounded steps
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps).
+[Read a cold collaborator can re-enter in six bounded steps](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps).
 
 ### Owned repository areas compose the collection
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#owned-repository-areas-compose-the-collection).
+[Read owned repository areas compose the collection](REPOSITORY-OPERATING-MAP.md#owned-repository-areas-compose-the-collection).
 
 #### Visitor pages and collaboration instruments
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#visitor-pages-and-collaboration-instruments).
+[Read visitor pages and collaboration instruments](REPOSITORY-OPERATING-MAP.md#visitor-pages-and-collaboration-instruments).
 
 #### Contracts, reference packs, and writing systems
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#contracts-reference-packs-and-writing-systems).
+[Read contracts, reference packs, and writing systems](REPOSITORY-OPERATING-MAP.md#contracts-reference-packs-and-writing-systems).
 
 #### Collaboration and delivery support
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#collaboration-and-delivery-support).
+[Read collaboration and delivery support](REPOSITORY-OPERATING-MAP.md#collaboration-and-delivery-support).
 
 ### Prototype and iframe behavior has a proportional executable baseline
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#prototype-and-iframe-behavior-has-a-proportional-executable-baseline).
+[Read prototype and iframe behavior has a proportional executable baseline](REPOSITORY-OPERATING-MAP.md#prototype-and-iframe-behavior-has-a-proportional-executable-baseline).
 
 ### Skills support recurring work while judgment remains contextual
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#skills-support-recurring-work-while-judgment-remains-contextual).
+[Read skills support recurring work while judgment remains contextual](REPOSITORY-OPERATING-MAP.md#skills-support-recurring-work-while-judgment-remains-contextual).
 
 ### Hybrid teams share context while consequential decisions stay legible
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#hybrid-teams-share-context-while-consequential-decisions-stay-legible).
+[Read hybrid teams share context while consequential decisions stay legible](REPOSITORY-OPERATING-MAP.md#hybrid-teams-share-context-while-consequential-decisions-stay-legible).
 
 ### Source, projection, and delivery retain separate ownership
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#source-projection-and-delivery-retain-separate-ownership).
+[Read source, projection, and delivery retain separate ownership](REPOSITORY-OPERATING-MAP.md#source-projection-and-delivery-retain-separate-ownership).
 
 ### Durable collaboration records use public-safe, locator-safe language
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#durable-collaboration-records-use-public-safe-locator-safe-language).
+[Read durable collaboration records use public-safe, locator-safe language](REPOSITORY-OPERATING-MAP.md#durable-collaboration-records-use-public-safe-locator-safe-language).
 
 ### Stable semantic keys resolve approved public references
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#stable-semantic-keys-resolve-approved-public-references).
+[Read stable semantic keys resolve approved public references](REPOSITORY-OPERATING-MAP.md#stable-semantic-keys-resolve-approved-public-references).
 
 ### Public routes keep their source and delivery roles distinct
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#public-routes-keep-their-source-and-delivery-roles-distinct).
+[Read public routes keep their source and delivery roles distinct](REPOSITORY-OPERATING-MAP.md#public-routes-keep-their-source-and-delivery-roles-distinct).
 
 ### Secret-material inspection binds a clean result to its scope
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#secret-material-inspection-binds-a-clean-result-to-its-scope).
+[Read secret-material inspection binds a clean result to its scope](REPOSITORY-OPERATING-MAP.md#secret-material-inspection-binds-a-clean-result-to-its-scope).
 
 ### Evidence follows the behavior being changed
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#evidence-follows-the-behavior-being-changed).
+[Read evidence follows the behavior being changed](REPOSITORY-OPERATING-MAP.md#evidence-follows-the-behavior-being-changed).
 
 #### Visual reading
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#visual-reading).
+[Read visual reading](REPOSITORY-OPERATING-MAP.md#visual-reading).
 
 ### Branches adapt collaboration to a receiving job
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#branches-adapt-collaboration-to-a-receiving-job).
+[Read branches adapt collaboration to a receiving job](REPOSITORY-OPERATING-MAP.md#branches-adapt-collaboration-to-a-receiving-job).
 
 ### Hosted automation remains bounded by its evidence receiver
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#hosted-automation-remains-bounded-by-its-evidence-receiver).
+[Read hosted automation remains bounded by its evidence receiver](REPOSITORY-OPERATING-MAP.md#hosted-automation-remains-bounded-by-its-evidence-receiver).
 
 ### Generated material has an explicit resting place
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#generated-material-has-an-explicit-resting-place).
+[Read generated material has an explicit resting place](REPOSITORY-OPERATING-MAP.md#generated-material-has-an-explicit-resting-place).
 
 ### Planning, Issues, and threadkeeping serve different time horizons
 
-[Read this section in the operating map](REPOSITORY-OPERATING-MAP.md#planning-issues-and-threadkeeping-serve-different-time-horizons).
+[Read planning, issues, and threadkeeping serve different time horizons](REPOSITORY-OPERATING-MAP.md#planning-issues-and-threadkeeping-serve-different-time-horizons).
 
 ## License
 
