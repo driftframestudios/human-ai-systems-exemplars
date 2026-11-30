@@ -18,7 +18,9 @@ collaboration. Visitor and runtime assemblers include only their declared
 inputs. Repository visibility governs who can read tracked collaboration
 source, so a future repository-visibility review includes these records.
 
-The files in this directory keep their existing paths. Collaboration notes, source pages, and prior pull requests already reference them, so path stability preserves continuity. This README supplies the stable route now. Subdirectories can emerge later when the corpus itself demonstrates a durable grouping.
+Existing record paths preserve references from collaboration notes, source pages,
+and pull requests. This README routes to the ledgers and to grouped
+[collaboration accounts](collaboration-accounts/README.md).
 
 ## Current ledgers
 
