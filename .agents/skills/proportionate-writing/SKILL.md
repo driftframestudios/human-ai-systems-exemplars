@@ -72,4 +72,4 @@ Use [Writing for the Reader](../../../proportionate-writing-exemplars-bundle-v0.
 
 ## Completion
 
-The reader can find the next action, understand its consequence, and reach supporting sources. Reader feedback, a missed boundary, or changed source can reopen the choice. A future public projection requires its own reviewed release and human cue.
+The reader can find the next action, understand its consequence, and reach supporting sources. Reader feedback, a missed boundary, or changed source can reopen the choice.

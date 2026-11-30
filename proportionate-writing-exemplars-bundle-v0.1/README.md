@@ -20,6 +20,12 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Handoff.** “The import preview failed. The accepted plan and unfinished draft remain available. Choose a new file, then review the preview.” The receiver can identify the state and next action without reconstructing the prior session.
 
+**Change history.** “Version 2.1 adds a scoped approval record. Existing 2.0 documents retain their schema identifier.” A reader choosing an upgrade learns the change and compatibility. The current schema reference supplies the complete field contract.
+
+**Reader route.** “Run the focused validator from the repository root. It checks the example against the schema. The configured service and accountable reviewer establish the environment-specific result.” The command, observed claim, and next authority stay together.
+
+**Architecture decision.** A service with multiple writers may need a version check, transaction, and retry receipt. Explain the competing choices, the chosen boundary, and a concrete concurrent-write observation. Those details let the receiver evaluate the proposal and its recovery behavior.
+
 ## Review the result
 
 Read as the intended recipient. Identify the desired action, its necessary context, and the source for deeper questions. Keep decision-changing uncertainty and boundaries beside the relevant action. A link check establishes navigation; a reader's completed task can establish whether the wording and order helped.
