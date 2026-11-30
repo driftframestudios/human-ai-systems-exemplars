@@ -43,7 +43,7 @@ flowchart LR
     I -->|local simulated observation| C
 ```
 
-| Directory | Role | Current component release | Practical entry point |
+| Directory | Role | Captured component release | Practical entry point |
 | --- | --- | --- | --- |
 | [`site-reading-governance`](site-reading-governance) | Shared evidence, authority, decision, and comparison grammar | Governance schema `2.0.1` | `tools/validate_governance.py` |
 | [`lims-eln-program-specification`](lims-eln-program-specification) | Requirements, acceptance semantics, operation catalog, shared Python contracts, and the golden-specimen scenario | `0.3.1` | `src/lims_eln_contracts` |
@@ -159,7 +159,7 @@ python3 -m pip install -e './lims-eln-comparative-evidence[validation]'
 (cd lims-eln-comparative-evidence && PYTHONPATH=src python3 tools/validate_repository.py && PYTHONPATH=src python3 -m unittest discover -s tests -v && PYTHONPATH=src python3 tools/check_contract_conformance.py --contract-source ../lims-eln-program-specification/src)
 ```
 
-The enterprise validator runs 197 local tests. Seventeen live PostgreSQL, RLS,
+The captured enterprise validator runs 197 local tests. Seventeen live PostgreSQL, RLS,
 and upgrade receipts activate when configured DSNs, a synthetic HMAC key, and
 `psql` are available; static SQL, Flyway, tenancy, and workbench proofs remain
 part of every local run.
@@ -185,8 +185,9 @@ repository's runnable set. The enclosing repository carries two manual-gated
 LIMS/ELN workflow definitions, including a bounded functional-nucleus proof.
 Dependabot scheduling rests in `.github/dependabot.manual.yml`, a reviewed
 activation template for npm, GitHub Actions, and the selected Python packages.
-The resting repository setting keeps Actions disabled at a `$0` spend posture,
-and local proof is the standing path.
+The [automation guide](../.github/AUTOMATION.md) and [repository collaboration ground](../AGENTS.md#keep-evidence-useful)
+own the current hosted-check and budget posture; local proof remains the standing
+path for the captured application behavior.
 
 Across the five source repositories, the active **Control Plane Protected
 Delivery** rulesets retain deletion and non-fast-forward protection, one
