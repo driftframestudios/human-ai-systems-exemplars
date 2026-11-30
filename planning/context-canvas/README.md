@@ -43,7 +43,10 @@ compares four ways to help readers run the example and find the code that owns a
 
 - The repository's established topology is the baseline. This planning pass adds a memory and coordination layer while visitor and prototype source stays in place.
 - `main` is the broadest cross-platform receipt because some collaborators can inspect only the default branch. Focused branches remain useful for isolation and review when the receiving collaborator can access them.
-- GitHub Actions is enabled with GitHub-owned actions and immutable revisions. `main` is the sole active metered evidence receiver through one bounded public-boundary receipt; `research`, `res/*`, `dev`, `docs`, `stg`, `release`, and `prod` rest with receiver budgets set to `false`. GitHub Pages remains the standing free publication path, manual reference proofs retain their separate human-dispatch gate, paid overage remains **$0**, and the deployment receiver list begins empty.
+- The [automation guide](../../.github/AUTOMATION.md) and
+  [repository collaboration ground](../../AGENTS.md#keep-evidence-useful) own
+  the current hosted evidence receivers, dispatch gates, and budget posture.
+  GitHub Pages remains the standing hosted publication path.
 - GitHub Issues should receive bounded implementation, repair, documentation, or investigation packets. Planning retains multi-horizon terrain and unresolved design; threadkeeping retains rationale and re-entry; pull requests retain the exact reviewed change.
 - The [CSS modularization and visual-reference plan](css-modularization-and-visual-reference-plan.md) carries the complete 42-route visual-reference utility, its historical 39-page cutoff, readable modular source, contract discoverability, and core-plus-route bundle sequence.
 - The [contrast and visual-consistency plan](contrast-convergence-and-visual-consistency-plan.md) records the approved painted-owner link roles, role/state/mode/geometry regression contract, 42-route reference, milestone 22, and human/AI semantic-visual evidence boundary.
