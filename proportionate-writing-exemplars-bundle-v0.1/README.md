@@ -20,6 +20,10 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Handoff.** “The import preview failed. The accepted plan and unfinished draft remain available. Choose a new file, then review the preview.” The receiver can identify the state and next action without reconstructing the prior session.
 
+**Moved detail.** Keep an existing README section anchor as a descriptive link to its new guide. Verify the old entry and the guide’s return path, so a reader following an established reference reaches the same topic.
+
+**Command boundary.** When a guide promises a loopback-only preview, use a command that binds to loopback and exercise the resulting local route. The HTTP response establishes that preview; broader browser behavior remains with its own checks.
+
 **Pull request.** A template can ask every author for the result, the evidence actually run, its coverage, and the review decision. Conditional prompts retain material domain, security, compatibility, and recovery questions while letting a documentation-only change name its narrower scope. A checklist records an observation only when the author has made it.
 
 **Change history.** “Version 2.1 adds a scoped approval record. Existing 2.0 documents retain their schema identifier.” A reader choosing an upgrade learns the change and compatibility. The current schema reference supplies the complete field contract.

@@ -9,3 +9,11 @@ Google's technical-writing guidance asks authors to identify their audience and 
 The UK Office for National Statistics recommends informative headings and placing important information where readers look for it. Applying that web guidance to repository navigation is an inference to check through reader tasks. [Structuring content](https://service-manual.ons.gov.uk/content/writing-for-users/structuring-content)
 
 Repository use can establish whether these instructions support a particular reader task. The illustrative examples express intended behavior and invite independent use; they do not establish general effectiveness.
+
+A repository README audit moved operating detail behind a linked guide while
+retaining the prior entry anchors. It also found that a preview command's default
+bind address was broader than the loopback boundary described beside it. The
+revised command served the intended page over loopback in one local observation.
+These cases motivate anchor compatibility and checking command effects in the
+receiving environment; they do not establish a general reader-comprehension effect.
+[Root README draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1024)

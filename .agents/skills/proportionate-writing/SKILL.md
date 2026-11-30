@@ -31,7 +31,7 @@ Use a sentence for one change, steps for a task, a table for comparison, an exam
 
 ### Rule: Routes carry their own meaning
 
-An entry states purpose, a useful starting action, and descriptive links to deeper owners. A linked guide names its task, prerequisites, evidence boundary, and return. Keep the next action reachable without requiring the reader to reconstruct the document's history.
+An entry states purpose, a useful starting action, and descriptive links to deeper owners. A linked guide names its task, prerequisites, evidence boundary, and return. Preserve established entry anchors or supply an intentional compatibility route when detail moves. Keep the next action reachable without requiring the reader to reconstruct the document's history.
 
 ### Rule: Consequential context stays reachable
 
@@ -39,7 +39,7 @@ Keep prerequisites, units, authority, recovery, uncertainty, and compatibility b
 
 ### Rule: Evidence follows the receiving task
 
-Inspect source and authoritative records before compressing a claim. Exercise links, commands, examples, and recovery as appropriate. A link check establishes navigation; a reader's completed task can establish whether the route and wording support use. Name the remaining evidence boundary.
+Inspect source and authoritative records before compressing a claim. Exercise links, commands, examples, and recovery as appropriate, including whether a command produces its stated boundary and result. A link check establishes navigation; a reader's completed task can establish whether the route and wording support use. Name the remaining evidence boundary.
 
 ## Operating sequence
 
