@@ -1,9 +1,18 @@
 # Context Canvas
 
-Edit the Showcase catalog in [debriefs.html](debriefs.html). The cPanel build publishes that file at `/showcase/` and also serves the existing `/debriefs` links. [Production URL mapping](../../deployment/cpanel/ROUTES-AND-FORMATTING.md)
-
-
 Context Canvas is a static, progressively enhanced enterprise reading system. HTML, CSS, SVG, and semantic state carry the complete reading; small JavaScript modules add shared navigation and bounded instruments. The pages themselves are the primary design inputs: preserve their evidence boundaries, visual contracts, reading order, and role-specific agency as the system develops.
+
+## Preview a page
+
+From the repository root, start a local server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Open [About on localhost](http://127.0.0.1:8000/context-canvas-project-surface/context-canvas/). Serve the repository root so pages can load their shared images, instruments, and scripts. The [local development guide](#work-locally) covers dependencies, browser checks, and the schema check.
+
+Edit the Showcase catalog in [debriefs.html](debriefs.html). The cPanel build publishes that file at `/showcase/` and also serves existing `/debriefs` links. [Production URL mapping](../../deployment/cpanel/ROUTES-AND-FORMATTING.md)
 
 ## Start with the visitor pages
 
