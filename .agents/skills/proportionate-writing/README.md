@@ -8,4 +8,4 @@ For example, a local preview needs a working directory, command, and resulting U
 
 [Writing for the Reader](../../../proportionate-writing-exemplars-bundle-v0.1/README.md) provides profiles, examples, and evidence. [Return to the skill catalog](../README.md).
 
-The repository's future public Pages projection is a separate release on a human cue. This source is available for review and local use.
+The [repository publication selection](../publication-selection.json) records this skill as `public_possible` and `repository_only`. Its future public Pages projection is a separate release on a human cue. This source is available for review and local use.

@@ -31,3 +31,9 @@ This case reinforces routing mutable operational state to its owner; it does
 not establish hosted workflow behavior.
 
 The Registry's [Goal Fidelity Under Partial Context](https://kindlight.systems/human-ai-collaboration-field-guide/goal-fidelity-under-partial-context-proportionate-structure-material-evidence-calm-recovery) distinguishes complete requested scope from the depth, form, and evidence each item needs. [Proportionate Response Under Uneven Goal Fidelity](https://kindlight.systems/field-watch/field-watch-signal-room/proportionate-response-under-uneven-goal-fidelity-restore-the-intended-effect) recommends preserving useful work, locating the mismatch, and checking the receiving effect. These are practitioner guidance consulted in the Notion workspace; their transfer to this skill is a local design judgment, and comparative reader effectiveness remains open.
+
+The first hosted skill-closure check exposed a missing repository publication
+selection entry. Registering the skill as `public_possible` and
+`repository_only` passed that check while retaining the human-cued public
+release. This is a repository-specific inventory requirement; a receiving
+repository supplies its own publication contract. [Skill draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1022)
