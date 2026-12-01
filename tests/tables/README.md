@@ -77,7 +77,7 @@ literal carriers. This exclusion keeps exact prompt/code formatting with its
 source owner. The verdict also includes keyboard reach, clipped controls,
 unobserved table states, page overflow and runtime errors. Declared table counts
 and an authored document heading protect each family from empty observations.
-Shared Surface's scriptless case observes its authored Prompt Capsule; its two
+Shared Surface's scriptless case observes its authored Prompt Capsule; its
 runtime tables remain explicitly outside that static view.
 The existing planning-instrument contract accepts one `--artifact` and optional
 `--resume`; its full inventory remains the default. Completed material-behavior
