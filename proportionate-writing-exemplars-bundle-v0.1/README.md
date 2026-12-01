@@ -14,7 +14,7 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Change title.** “Preserve drafts when a session closes” gives an informed reviewer the action and consequence. The diff supplies the implementation details.
 
-**First run.** “From the repository root, run `python3 -m http.server 8000`. Open the About page at `http://localhost:8000/` followed by its repository path.” The working directory, command, and receiving URL form one usable instruction.
+**First run.** “From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1`. Open the About page at `http://127.0.0.1:8000/` followed by its repository path.” The working directory, command, and receiving URL form one usable instruction.
 
 **Technical decision.** Explain how an accepted snapshot differs from a draft, then include a small example and recovery route. Those details matter when a developer decides whether an earlier edit can still apply.
 
