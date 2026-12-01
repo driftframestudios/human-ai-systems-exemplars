@@ -175,6 +175,8 @@ script. The visible label, neighboring explanation, and key keep local source
 useful before a public build; materialization supplies each reviewed
 destination. Workspace lineage stays with the authorized resolver.
 
+### Binding owners
+
 The tracked
 [`context-canvas-registry-bindings.v1.json`](../../deployment/public-references/context-canvas-registry-bindings.v1.json)
 selects one exact current Registry Atlas record and normalized public route for
@@ -212,6 +214,8 @@ repository URL. The professional profile takes its destination from ignored
 `.env.public` or the delivery environment. Open the materialized build to
 follow these footer links locally.
 
+### Iframe destinations
+
 Activated visible iframe carriers use their public route manifests directly. Their
 `src` values point to stable aliases in either the `/v1/core/` or
 `/v1/canvas/` family. Adjacent full-view links name the standalone destination:
@@ -238,6 +242,8 @@ The dependency-free materializer retains a tested hosted-iframe twin seam for
 an explicitly late-bound future receiver. Current manifest-owned iframe
 carriers use literal `src` values, so their routes remain inspectable and
 testable in tracked HTML before publication.
+
+### Build the public-reference subtree
 
 The accepted Notion boundary is concise: the Enterprise Human-AI Practitioner
 Registry root and its descendants form the eligible source family for public
@@ -289,6 +295,8 @@ iframe outputs described in [`deployment/cpanel/`](../../deployment/cpanel/READM
 The Field Inspection pilot retains historical authored-byte parity until Issue
 #428 removes that superseded proof. The production assembler and exact iframe
 families own current publication.
+
+### Inspect the generated artifact
 
 Before a generated subtree enters that publication-assembler handoff, give the
 exact ignored artifact its named secret-material observation:
