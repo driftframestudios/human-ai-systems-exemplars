@@ -16,6 +16,11 @@ these choices can be revisited independently as the reader or task changes.
 4. Scan the headings alone, then read through the section: the outline should
    predict its contents and the continuous argument should still make sense.
 
+Check heading names against the whole document: duplicate generated fragments
+can change suffixes for an existing inbound link even when its heading remains
+in place. Keep a command with its prerequisites and evidence boundary, and
+place new headings outside fenced examples and continuous numbered procedures.
+
 Length and paragraph count can prompt inspection; neither dictates a split.
 A short warning with a required decision can earn a heading, while a long
 continuous proof can remain one section. Add a route to a separate guide when
