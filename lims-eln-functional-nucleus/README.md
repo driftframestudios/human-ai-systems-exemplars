@@ -7,8 +7,8 @@ custody. An electronic laboratory notebook records experimental work and its
 interpretation so teams can review and reproduce it.
 
 This directory lets a reader follow one synthetic specimen through both kinds
-of responsibility. It then brings five independently governed repositories
-into one integrated encounter: shared contracts, a simulated selected future,
+of responsibility. It then brings independently governed repositories
+into an integrated encounter: shared contracts, a simulated selected future,
 a working implementation, an independent comparison engine, and the governance
 rules that connect their evidence and authority.
 
@@ -58,7 +58,7 @@ repository retains its own release authority.
 
 ### Read captured member documentation as snapshot evidence
 
-The five linked member READMEs describe the exact source revisions recorded in
+The linked member READMEs describe the exact source revisions recorded in
 the manifest and copy receipt. They are useful for reproducing this integrated
 encounter; the corresponding standalone repository README and live GitHub work
 remain the collaboration truth after the capture date. Scan aids belong in
@@ -170,7 +170,7 @@ fixtures, and evidence boundaries.
 ## Snapshot and authority posture
 
 This encounter captures the exact committed HEAD from each sibling
-source repositories after integration with its `develop` foundation. Every
+source repository after integration with its `develop` foundation. Every
 source status was empty at capture. The manifest and copy receipt name each
 branch, base branch, and commit, so a future collaborator can reproduce the
 source state before applying the declared generated-output exclusions.
@@ -181,7 +181,7 @@ and dormant `.github` references. Nested Git databases, local environments,
 package/build products, bytecode, test caches, and editor metadata stay outside
 the encounter. Nested `.github` directories remain source-repository context;
 workflows rooted at `human-ai-systems-exemplars/.github/workflows` form this
-repository's runnable set. The enclosing repository carries two manual-gated
+repository's runnable set. The enclosing repository carries manual-gated
 LIMS/ELN workflow definitions, including a bounded functional-nucleus proof.
 Dependabot scheduling rests in `.github/dependabot.manual.yml`, a reviewed
 activation template for npm, GitHub Actions, and the selected Python packages.
@@ -189,17 +189,13 @@ The [automation guide](../.github/AUTOMATION.md) and [repository collaboration g
 own the current hosted-check and budget posture; local proof remains the standing
 path for the captured application behavior.
 
-Across the five source repositories, the active **Control Plane Protected
-Delivery** rulesets retain deletion and non-fast-forward protection, one
-approval, CODEOWNER review, stale-review dismissal, last-push approval,
-review-thread resolution, unattributed-change approval, and the reviewed merge
-methods. Their hosted required-check set is empty. The manifest records the
-approved settings change; administrative-setting verification remains a
-separate repository-settings receipt.
+The manifest records the approved **Control Plane Protected Delivery**
+settings change. GitHub’s aggregate ruleset view shows active rules; the separate
+administrative receipt records its observation.
 
 Changes made here should name the owning role and a bounded reconciliation
 route. This keeps the integrated encounter useful for cross-repository design
-while the five standalone repositories continue to carry source history,
+while the standalone repositories continue to carry source history,
 release promotion, and issue ownership. See [`CONTRIBUTING.md`](CONTRIBUTING.md)
 for the compact working agreement.
 
