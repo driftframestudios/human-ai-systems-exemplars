@@ -52,8 +52,7 @@ The same sequence in text:
 4. A receiver inspects the capsule and completes the named return.
 5. The source owner accepts, revises, or recovers the result.
 
-The diagram expresses sequence and authority. Separate assessments carry
-quantity, rank, and maturity. The ordered text remains the semantic companion.
+The ordered text remains the diagram’s semantic companion.
 
 ## What every capsule carries
 
@@ -70,7 +69,7 @@ quantity, rank, and maturity. The ordered text remains the semantic companion.
 | --- | --- |
 | Core Architecture | [Core Architecture pack manifest](../core-architectures-chimeric-prototype-current-pack-v0.1/core-architectures-chimeric-prototype-manifest-v0.1.json) |
 | Narrative Architecture | [Narrative collection manifest](../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/manifest.json) |
-| Standalone instruments | [Classified inventory](prompt-capsule-inventory.v0.1.0.md#current-source-artifacts--29) |
+| Standalone instruments | [Classified inventory](prompt-capsule-inventory.v0.1.0.md) |
 
 The Core Architecture Family Index v0.1.6 joins the current Core
 instruments. The collection implements `prompt-capsule/0.1.0`.
@@ -83,7 +82,7 @@ The standalone sources remain directly discoverable:
 | Source | Collaboration job |
 | --- | --- |
 | Open Lesson Field | Carry an accepted lesson state into a reviewed handoff. |
-| Cross-Functional Investment Model Studio | Compare an accepted five-domain investment state. |
+| Cross-Functional Investment Model Studio | Compare an accepted investment state. |
 | Initiative Costing Calculator | Carry accepted analysis and explicitly captured staffing references. |
 | Visualization Fidelity Atlas | Carry a selected visual form, recommendation, and machine-readable companions. |
 
