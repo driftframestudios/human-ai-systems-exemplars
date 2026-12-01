@@ -93,8 +93,8 @@ npm run test:tables:python
 npm run test:tables:python:entry
 ```
 
-The first command runs the existing components. The second runs only the
-new entry's independent fixtures. Discovery imports selected modules, while
+`test:tables:python` runs the existing components. `test:tables:python:entry`
+runs the entry's independent fixtures. Discovery imports selected modules, while
 this catalog's plan-only command continues to read metadata alone. Native
 unittest skips remain visible; exit zero describes the runner's success
 semantics rather than proof that every selected assertion executed.
@@ -103,7 +103,7 @@ retain their separate commands and permissions.
 
 ## Browser-helper pilot
 
-The investment capsule browser entry reuses Core serving and four-channel
+The investment capsule browser entry reuses Core serving and
 telemetry through a family-local lifecycle adapter. Its native case keeps the
 existing scripted/scriptless, keyboard/focus, viewport and download assertions.
 
@@ -112,8 +112,8 @@ node --test tests/investment-analysis/browser-helper.test.mjs
 node --test tests/investment-analysis/capsule.browser.test.mjs
 ```
 
-The first command exercises lifecycle faults with doubles; the second uses real
-Chromium. [Browser ownership](browser-ownership.md) describes the retained
+`browser-helper.test.mjs` exercises lifecycle faults with doubles;
+`capsule.browser.test.mjs` uses real Chromium. [Browser ownership](browser-ownership.md) describes the retained
 server/consumer dispositions and the Worker root-toolchain prerequisite.
 Other browser families keep their established routes and evidence contracts.
 
