@@ -7,7 +7,7 @@ commands. The [test guide](../../tests/README.md) helps select a focused check.
 The [architecture record](architecture-record.md) preserves the source audit,
 options, selected organization, skill decisions, and evidence boundaries.
 [Issue #975](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/975)
-tracks the cost-spike implementation route. Runnable source and the receiving
+records the cost-spike implementation and its evidence. Runnable source and the receiving
 issue or PR own current behavior and acceptance.
 
 ## Read the planning record
