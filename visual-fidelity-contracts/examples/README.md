@@ -18,7 +18,9 @@ implementation meaning.
 | Component and recovery | A panel, drawer, or commerce flow needs accepted state, local intent, authority, and recovery | [Component Lab](../labs/component-lab/README.md) |
 | Data view and evidence | A data view needs a visible decision purpose, value standing, lineage, and an exact-value twin | [Data-View Lab](../labs/data-view-lab/README.md) |
 
-## See the four visual families
+<a id="see-the-four-visual-families"></a>
+
+## See the visual families
 
 Each preview below is a repository-generated documentation image. Its linked
 source and semantic companion carry the state, behavior, and reading meaning
