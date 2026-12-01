@@ -26,11 +26,11 @@ and hosted delivery retain the separate checks in the reference.
 - `core.js`: pure formulas, input validation, state migration, canonical serialization, and the validation-input schema generator.
 - `studio.js`: local progressive-enhancement controls, semantic tables, recovery, and a plain-text comparison capsule.
 - `studio.css`: scoped shared component, projected after each host's existing skin.
-- `../../tools/project-investment-analysis.mjs`: deterministic readable inline projection into both HTML hosts. The three files above remain editable authority; marker comments identify each generated copy. Styles and core load in the head, and UI initializes after the host script. The Model Studio retains its inline-only CSP.
+- `../../tools/project-investment-analysis.mjs`: deterministic readable inline projection into both HTML hosts. The files above remain editable authority; marker comments identify each generated copy. Styles and core load in the head, and UI initializes after the host script. The Model Studio retains its inline-only CSP.
 - `state.schema.json`: generated, self-contained JSON Schema 2020-12 projection of `core.schema()`, version 0.2.0. Its canonical identifier describes identity; hosted retrieval follows an explicit publication step.
 - `example.json`: synthetic material instance with hand-checkable numbers for calculation and exchange review. Company economics and service-outcome findings require their own source evidence.
 
-The historical source-reading baseline for this work is the accepted main tree at `a2b6f4355b87115e078f9f94760fedcfa3734ad0`. The calculator offered six change frameworks, a distinct eight-part attention lens, six editable presets, inline calculations, and a generated leave-behind. Discovery & Alignment supplied the three-quarter default. The Model Studio supplied eight method descriptions, fixed illustrative context, selected-method state, and a Prompt Capsule. About supplied a prose equivalent. The shared layer adds the analysis and an About table while preserving those roles.
+The historical source-reading baseline for this work is the accepted main tree at `a2b6f4355b87115e078f9f94760fedcfa3734ad0`. The calculator offered change frameworks, an attention lens, editable presets, inline calculations, and a generated leave-behind. Discovery & Alignment supplied the three-quarter default. The Model Studio supplied method descriptions, fixed illustrative context, selected-method state, and a Prompt Capsule. About supplied a prose equivalent. The shared layer adds the analysis and an About table while preserving those roles.
 
 ## Two axes
 
