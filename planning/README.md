@@ -1,7 +1,7 @@
 # Planning
 
 This directory holds options, open questions, research, and implementation
-plans that have yet to become source changes. Use it to compare consequential
+plans, including guidance that informs accepted source and later work. Use it to compare consequential
 choices, prepare design sprints, and give unfinished work a clear next receiver.
 Runnable source, GitHub work, and release records continue to own current
 behavior and delivery state.

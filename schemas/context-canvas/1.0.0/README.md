@@ -80,12 +80,6 @@ product choice; signed-out parity also supports Vik Guru retrieval. Branch and
 environment describe publication and discovery projections; instance data and
 schema meaning remain invariant.
 
-The schema and examples are active repository source and published contracts.
-The selected pages use the released relationship; completed Issue #406
-preserves the v0.3 lineage, and completed Issue #531 retains the accepted
-v0.3.1 signed-out comparison for the Vik Guru routes within Issue #18's
-delivery family.
-
 ## Alternate projections
 
 JSON remains the authored v1 contract and example format. A YAML authoring example becomes useful after repeated manual JSON work produces concrete friction; it would remain an alternate syntax or generated projection of this contract. GraphQL follows a receiving query or API whose selection, resolver, and nullability behavior can shape an honest SDL boundary.
