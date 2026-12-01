@@ -40,7 +40,7 @@ The following entries preserve direct links to the dated record.
 - <a id="population-and-source-authority"></a>[Population and source authority](audit-record.md#population-and-source-authority)
 - <a id="native-supplemental-and-extractor-acceptance"></a>[Native, supplemental and extractor acceptance](audit-record.md#native-supplemental-and-extractor-acceptance)
 - <a id="exact-selected-core-and-narrative-owners"></a>[Exact selected Core and Narrative owners](audit-record.md#exact-selected-core-and-narrative-owners)
-- <a id="fifteen-canvas-routes-closed-inventory-separate-acceptance"></a>[Fifteen Canvas routes: closed inventory, separate acceptance](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance)
+- <a id="fifteen-canvas-routes-closed-inventory-separate-acceptance"></a>[Canvas routes: closed inventory, separate acceptance](audit-record.md#fifteen-canvas-routes-closed-inventory-separate-acceptance)
 - <a id="resolved-source-dispositions-and-other-discovered-families"></a>[Resolved source dispositions and other discovered families](audit-record.md#resolved-source-dispositions-and-other-discovered-families)
 - <a id="fragmentation-interrupted-routes-and-hidden-states"></a>[Fragmentation, interrupted routes and hidden states](audit-record.md#fragmentation-interrupted-routes-and-hidden-states)
 - <a id="markdown-publication-owner-dispositions"></a>[Markdown publication-owner dispositions](audit-record.md#markdown-publication-owner-dispositions)
