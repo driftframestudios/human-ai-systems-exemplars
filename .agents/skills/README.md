@@ -86,7 +86,7 @@ completes the job.
 
 ## Visualization skill ladder
 
-These four portable contracts share one data-and-evidence foundation. Select the
+These portable contracts share a data-and-evidence foundation. Select the
 destination owner for the receiving artifact; the foundation supplies meaning
 and form-selection decisions. The ladder describes progressive disclosure and
 composition. Select each skill independently and combine the subset fitted to
