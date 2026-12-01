@@ -26,6 +26,8 @@ change receives a fitting source and browser check.
 
 The following entries preserve direct links to the dated record.
 
+### Current findings and evidence
+
 - <a id="result-and-current-route"></a>[Result and current route](audit-record.md#result-and-current-route)
 - <a id="current-assembly-and-receiving-review"></a>[Current assembly and receiving review](audit-record.md#current-assembly-and-receiving-review)
 - <a id="current-browser-and-pdf-evidence"></a>[Current browser and PDF evidence](audit-record.md#current-browser-and-pdf-evidence)
@@ -33,6 +35,8 @@ The following entries preserve direct links to the dated record.
 - <a id="retained-discovery-evidence"></a>[Retained discovery evidence](audit-record.md#retained-discovery-evidence)
 - <a id="initial-confirmed-focal-observations"></a>[Initial confirmed focal observations](audit-record.md#initial-confirmed-focal-observations)
 - <a id="source-completion-map-2026-10-03"></a>[Source completion map: 2026-10-03](audit-record.md#source-completion-map-2026-10-03)
+### Source and route dispositions
+
 - <a id="population-and-source-authority"></a>[Population and source authority](audit-record.md#population-and-source-authority)
 - <a id="native-supplemental-and-extractor-acceptance"></a>[Native, supplemental and extractor acceptance](audit-record.md#native-supplemental-and-extractor-acceptance)
 - <a id="exact-selected-core-and-narrative-owners"></a>[Exact selected Core and Narrative owners](audit-record.md#exact-selected-core-and-narrative-owners)
@@ -42,6 +46,8 @@ The following entries preserve direct links to the dated record.
 - <a id="markdown-publication-owner-dispositions"></a>[Markdown publication-owner dispositions](audit-record.md#markdown-publication-owner-dispositions)
 - <a id="issue-acceptance-and-next-receiving-decisions"></a>[Issue acceptance and next receiving decisions](audit-record.md#issue-acceptance-and-next-receiving-decisions)
 - <a id="source-gap-follow-up-and-exact-hidden-state-bindings"></a>[Source-gap follow-up and exact hidden-state bindings](audit-record.md#source-gap-follow-up-and-exact-hidden-state-bindings)
+### Research and continuation
+
 - <a id="research-synthesis"></a>[Research synthesis](audit-record.md#research-synthesis)
 - <a id="initial-options-and-recommended-chain"></a>[Initial options and recommended chain](audit-record.md#initial-options-and-recommended-chain)
 - <a id="skills-and-protective-study"></a>[Skills and protective study](audit-record.md#skills-and-protective-study)
