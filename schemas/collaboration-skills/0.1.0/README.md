@@ -32,7 +32,7 @@ The schemas describe structure. Tool authority, publication rights, and executio
 
 ## Version posture
 
-`0.1.0` is the first receiving-use version. This pre-publication settlement changes branch-bound repository locators into repository-local references while preserving the represented contracts. Exact-version schema bytes become immutable after publication. A structural change receives another exact-version directory. Example revisions that change the represented contract also move with a reviewed family version so a cross-platform receiver can rely on the published shape.
+`0.1.0` is the initial receiving-use version. Repository-local references keep source locators portable across working environments. Published exact-version schema bytes remain immutable. A structural change receives another exact-version directory. Example revisions that change the represented contract also move with a reviewed family version so a cross-platform receiver can rely on the published shape.
 
 This version concentrates on typed exchange contracts and collaboration accounts. JSON-LD, a registry, a routing service, a composition graph, a hosted workflow, and compatibility automation remain available as later forms when a material receiver calls for them.
 
