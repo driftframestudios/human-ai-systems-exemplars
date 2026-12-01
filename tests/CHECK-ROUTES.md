@@ -128,6 +128,8 @@ receiver. The focused
 `test:public-reference-materializer` compatibility route remains available for
 the materializer module alone.
 
+### Context Canvas head routes
+
 `test:context-canvas-head-routes` is the repository-state gate. It derives the
 40 indexed top-level pages from the primary manifest, preserves the explicit
 404 and retained-exemplar standing, parses canonical and social metadata plus
@@ -137,6 +139,8 @@ sort before the command returns. Maintainers can inspect the same result as
 structured JSON with `node tools/check-context-canvas-head-routes.mjs --json`.
 The explicit `--write-matrix` mode prepares a deterministic reviewed update;
 the ordinary gate keeps that tracked matrix current.
+
+### Registry and route bindings
 
 The Registry contract cases enforce the tracked binding's exact shape,
 accepted Atlas identity, normalized public host, current lifecycle,
@@ -152,6 +156,8 @@ unknown URL-bearing properties, sitemap divergence, retained-route standing,
 and carrier-policy mismatches. The schema Worker companion selection tests keep
 the upcoming Collaboration Skills README and portable example visible while
 their live activation waits for the next accepted Worker publication.
+
+### Citation Atlas selection
 
 The Python route exercises the portable Citation Atlas helper through its
 public CLI. Synthetic Atlas records cover strict UTF-8 JSON, lifecycle and
@@ -186,6 +192,8 @@ delivery unchanged. The static carrier inventory accounts for all 28 iframe
 occurrences and 23 distinct hosted aliases while preserving adjacent local
 full-view links.
 
+### Carrier and browser contracts
+
 The Core carrier contract exercises its cross-origin route inside the declared
 sandbox. The Canvas route contract exercises all 15 generated documents inside
 their exact sandbox and Permissions Policy profiles, including package media,
@@ -209,6 +217,8 @@ npm run verify:iframe-routes:live
 npm run verify:iframe-routes:policy
 npm run verify:iframe-ancestry:live
 ```
+
+### Live iframe observations
 
 For cPanel, pass `-- --tag "$PRODUCTION_TAG"` to the first two commands to
 verify the indexed iframe package in the reviewed carrier. Without that option
@@ -365,6 +375,8 @@ npm run media:video:verify -- --source <master.mp4>
 npm run test:context-canvas
 ```
 
+### Local preparation and Worker checks
+
 The local tests exercise CI cache identity and APT-plan parsing alongside
 preparation routing, strict decode, Fast Start,
 copy-remux packet identity, selected scaling geometry, sanitized metadata
@@ -381,6 +393,8 @@ dry run establishes that the selected source bundles against the declared R2
 binding and route. Its proof boundary ends at local compilation; bucket
 creation, byte upload, route attachment, and edge observation retain their
 deployment owners.
+
+### Live transport verification
 
 After human-owned R2 upload and route activation, begin with the transport-only
 live check:
