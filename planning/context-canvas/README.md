@@ -60,10 +60,10 @@ compares ways to help readers run the example and find the code that owns a chan
 ## Settled foundation
 
 - `field-inspection.css` is the first physically separated route family and retains its authored position immediately after `expanded.css`.
-- Every top-level Context Canvas page follows one narrow, desktop, and wide capture path. The current 42-route inventory has exact family assignments; historical cutoffs stay bound to their source revisions.
+- Every top-level Context Canvas page follows one narrow, desktop, and wide capture path. The current route inventory has exact family assignments; historical cutoffs stay bound to their source revisions.
 - Readable `core/`, `components/`, `contracts/`, and `routes/` owners are active, while `expanded.css` remains the named legacy remainder. About is the first complete first-paint path to leave that remainder.
 - The Context Canvas now has a section `README.md`, an authored `404.html`, repaired manifest and browser metadata, explicit stewardship text, and an updated root metadata surface. The historical `404.shtml` and server error log have left the public source path.
-- `cloudflare/context-canvas-field-pilot/` retains the historical 14-file proof until Issue #428 removes the superseded delivery source as one bounded undertaking.
+- `cloudflare/context-canvas-field-pilot/` retains the historical proof until Issue #428 removes the superseded delivery source as one bounded undertaking.
 - Cross-origin iframe delivery has separate manifest-owned Core and Canvas families beneath `https://iframes.vik.guru/v1/`; accepted bytes, response policy, and deployed-parent behavior retain independent package and live-verification receipts.
 
 ## Planning influences
