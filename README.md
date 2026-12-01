@@ -67,6 +67,7 @@ to learn the repository around it.
 | [Field Inspection Harness Re-platform](context-canvas-project-surface/context-canvas/field-inspection-harness-replatform.html) | Trace offline field capture through solution architecture, synchronization and conflict contracts, staged capital, validation gates, and affected populations. | Design, engineering, quality, operations, and investment leads can inspect one conditional proposal while their decision rights remain distinct. |
 | [Strategy Canvas collaboration workbench](context-canvas-project-surface/context-canvas/prototypes/core-architectures/chimeric-pack-v0.1/strategy-canvas-chimeric-prototype-v0.2.3.html) | Gather independent human readings; reveal count, median, range, and missingness; shape a reversible scenario; keep AI-attributed proposals separate; authorize a reviewed export. | A senior room can move from disagreement to a provenance-bearing handoff while private ballots remain local. |
 | [Cross-Functional Investment Studio](collaboration/initiative-costing-calculator/index.html) | Edit roles, allocations, loaded rates, activities, disruption and recovery, quality attention, named unknowns, and the human receiver for each AI contribution. | Coordination load becomes visible beside the planning band; budget and staffing authority remain with named people. |
+| [Native Investment Studio](context-canvas-project-surface/context-canvas/index.html#native-studio-coordination) | Schedule sessions, assign people, compare investment, and recover a change. | The [Studio guide](collaboration/native-investment-studio/README.md) connects the example to its developer documentation and state model. |
 | [Evidence-Guided Capability Transfer Model](a3-stacked-cube-visual-system-bundle-v0.1/a3-stacked-cube-visual-system-chimeric-prototype-v0.1.html) | Trace the frames from current authority to a validated capability transfer, with boundaries, evidence gates, `UNKNOWN`, retained legacy, and rollback visible. | Architecture migration becomes a reviewable transfer of authority rather than only a future-state picture. |
 | [LIMS/ELN Functional Nucleus](lims-eln-functional-nucleus/README.md) | Run the Golden Specimen thread through shared contracts, simulation, implementation, comparison, and governance across independently governed repository roles. | Scientific, engineering, quality, regulatory, security, and operations collaborators can distinguish synthetic engineering evidence from accountable acceptance. |
 
@@ -177,9 +178,8 @@ flowchart LR
 ```
 
 *Source, evidence, and acceptance relationship map.* Arrows show working
-handoffs and returns; separate assessments carry quantity, rank, and maturity.
-Unheaded
-dotted lines keep schemas, planning, and re-entry records visible as context.
+handoffs and returns. Dotted lines keep schemas, planning, and re-entry records
+visible as context.
 Written labels and distinct shapes preserve every role, and the ordered source
 table in Layer 2 supplies the compact semantic companion.
 
