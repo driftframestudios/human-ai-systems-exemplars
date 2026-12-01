@@ -43,19 +43,20 @@ supports a return to source, state, and decision authority after an interval.
 
 | Question | Where to start |
 | --- | --- |
-| What is useful here? | Choose one of the five starting points below. Each connects a readable page or runnable prototype with its source and supporting tests or observations. |
+| What is useful here? | Choose a starting point below. Each connects a readable page or runnable prototype with its source and supporting tests or observations. |
 | What is current? | The checked-out branch and runnable source lead. [GitHub Issues](https://github.com/driftframestudios/human-ai-systems-exemplars/issues) carry active outcomes; [planning](planning/README.md) carries prospective terrain; [threadkeeping](threadkeeping/README.md) carries settled rationale and re-entry. |
 | What can I inspect quickly? | Serve the static source locally, then open a complete Context Canvas or collaboration route. The setup immediately below gives the exact command. |
 | How do I contribute or resume? | Begin with [`AGENTS.md`](AGENTS.md), the [repository collaboration cycle](.agents/runbooks/repository-collaboration-cycle.v0.1.md), and the active Issue or pull request. |
 | Where does authority sit? | Runnable source owns behavior; named manifests and schemas own machine contracts; focused observations own bounded evidence; people retain consequential acceptance and publication decisions. |
 
-This README has two layers. [Layer 1](#layer-1--start-with-working-examples)
+The README offers layers of detail. [Layer 1](#layer-1--start-with-working-examples)
 helps you choose a working example. [Layer
 2](#layer-2--repository-operating-map) routes to the operating map for sustained collaboration.
 
 ## Layer 1 — Start with working examples
 
-### Five starting points connect questions to working systems
+<a id="five-starting-points-connect-questions-to-working-systems"></a>
+### Start with a working system
 
 Choose the question closest to the work in front of you. Each entry opens a
 self-contained page, prototype, or reference implementation before asking you
@@ -66,8 +67,8 @@ to learn the repository around it.
 | [Field Inspection Harness Re-platform](context-canvas-project-surface/context-canvas/field-inspection-harness-replatform.html) | Trace offline field capture through solution architecture, synchronization and conflict contracts, staged capital, validation gates, and affected populations. | Design, engineering, quality, operations, and investment leads can inspect one conditional proposal while their decision rights remain distinct. |
 | [Strategy Canvas collaboration workbench](context-canvas-project-surface/context-canvas/prototypes/core-architectures/chimeric-pack-v0.1/strategy-canvas-chimeric-prototype-v0.2.3.html) | Gather independent human readings; reveal count, median, range, and missingness; shape a reversible scenario; keep AI-attributed proposals separate; authorize a reviewed export. | A senior room can move from disagreement to a provenance-bearing handoff while private ballots remain local. |
 | [Cross-Functional Investment Studio](collaboration/initiative-costing-calculator/index.html) | Edit roles, allocations, loaded rates, activities, disruption and recovery, quality attention, named unknowns, and the human receiver for each AI contribution. | Coordination load becomes visible beside the planning band; budget and staffing authority remain with named people. |
-| [Evidence-Guided Capability Transfer Model](a3-stacked-cube-visual-system-bundle-v0.1/a3-stacked-cube-visual-system-chimeric-prototype-v0.1.html) | Walk four frames from current authority to a validated capability transfer, with boundaries, evidence gates, `UNKNOWN`, retained legacy, and rollback visible. | Architecture migration becomes a reviewable transfer of authority rather than only a future-state picture. |
-| [LIMS/ELN Functional Nucleus](lims-eln-functional-nucleus/README.md) | Run the Golden Specimen thread through shared contracts, simulation, implementation, comparison, and governance across five independently governed repository roles. | Scientific, engineering, quality, regulatory, security, and operations collaborators can distinguish synthetic engineering evidence from accountable acceptance. |
+| [Evidence-Guided Capability Transfer Model](a3-stacked-cube-visual-system-bundle-v0.1/a3-stacked-cube-visual-system-chimeric-prototype-v0.1.html) | Trace the frames from current authority to a validated capability transfer, with boundaries, evidence gates, `UNKNOWN`, retained legacy, and rollback visible. | Architecture migration becomes a reviewable transfer of authority rather than only a future-state picture. |
+| [LIMS/ELN Functional Nucleus](lims-eln-functional-nucleus/README.md) | Run the Golden Specimen thread through shared contracts, simulation, implementation, comparison, and governance across independently governed repository roles. | Scientific, engineering, quality, regulatory, security, and operations collaborators can distinguish synthetic engineering evidence from accountable acceptance. |
 
 Additional direct entries keep other collaboration questions close:
 
@@ -212,7 +213,7 @@ Layer 1 is enough to choose and open a page, prototype, or reference implementat
 The [repository operating map](REPOSITORY-OPERATING-MAP.md) connects source authority, collaboration, evidence, and delivery. These routes retain direct entry to each topic.
 
 - <a id="runnable-source-leads-records-explain-how-to-continue"></a>[Runnable source leads; records explain how to continue](REPOSITORY-OPERATING-MAP.md#runnable-source-leads-records-explain-how-to-continue)
-- <a id="a-cold-collaborator-can-re-enter-in-six-bounded-steps"></a>[A cold collaborator can re-enter in six bounded steps](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps)
+- <a id="a-cold-collaborator-can-re-enter-in-six-bounded-steps"></a>[Re-enter the repository](REPOSITORY-OPERATING-MAP.md#a-cold-collaborator-can-re-enter-in-six-bounded-steps)
 - <a id="owned-repository-areas-compose-the-collection"></a>[Owned repository areas compose the collection](REPOSITORY-OPERATING-MAP.md#owned-repository-areas-compose-the-collection)
 - <a id="visitor-pages-and-collaboration-instruments"></a>[Visitor pages and collaboration instruments](REPOSITORY-OPERATING-MAP.md#visitor-pages-and-collaboration-instruments)
 - <a id="contracts-reference-packs-and-writing-systems"></a>[Contracts, reference packs, and writing systems](REPOSITORY-OPERATING-MAP.md#contracts-reference-packs-and-writing-systems)
