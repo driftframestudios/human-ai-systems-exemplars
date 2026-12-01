@@ -91,6 +91,6 @@ The settled foundation hands forward small, separately reviewable continuations:
 - Locator-free Notion Registry handoff, family route ledger, Registry-scoped semantic keys, dependency-free build-time materialization, and private source-to-public-target resolution
 - Explicit cross-origin Cloudflare/Caddy header contracts for each active receiver; the historical direct-view pilot stays outside current authority while Issue #428 coordinates retirement
 - Performance budgets based on measured routes
-- A lightweight GitHub Issue form and label vocabulary for bounded Context Canvas work, introduced once two or three real issues demonstrate the fields that matter
+- A lightweight GitHub Issue form and label vocabulary for bounded Context Canvas work, introduced when actual Issues reveal the fields that matter
 
 Each receiving artifact should preserve the readable source and make its evidence reproducible.
