@@ -27,7 +27,7 @@ verifiable target state where the meaning survives:
 - Validate consequential rewrites with the model, retrieval system, training
   process, interface, or runtime that receives them.
 
-The three-rung ladder in the source guidance is a fitted authoring heuristic
+The ladder in the source guidance is a fitted authoring heuristic
 for generative instructions. Training-time, prompt-level, lexical,
 multilingual, embedding, and mechanistic studies measure different behavior;
 the receiving task decides whether a rewrite improves fit.
