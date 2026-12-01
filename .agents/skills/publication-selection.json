@@ -322,6 +322,14 @@
       ]
     },
     {
+      "name": "selected-work-slide-art-direction",
+      "sourcePath": ".agents/skills/selected-work-slide-art-direction/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+    },
+    {
       "name": "semantic-table-design",
       "sourcePath": ".agents/skills/semantic-table-design/SKILL.md",
       "publicationStanding": "public_ready",

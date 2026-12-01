@@ -106,6 +106,8 @@ method. The publication selection and release records own inclusion and release
 state; collaboration accounts own observed exercise state. This catalog stays
 focused on selection and navigation.
 
+- [Selected-work slide art direction](selected-work-slide-art-direction/README.md) · [contract](selected-work-slide-art-direction/SKILL.md) — Compare a restrained baseline and a ruled editorial deck using the same content and evidence.
+
 ### Continue into a scientific or database example
 
 Choose these optional public Registry packages when the receiving question
