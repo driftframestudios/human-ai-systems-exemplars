@@ -8,6 +8,8 @@ example; both Studio sources retain their independent routes. The shorter About
 page routes readers to AI Systems for the complete public collaboration system.
 The Prompt Conditions Explorer retains its standalone and hosted routes.
 
+## Native Studio ownership
+
 The [native coordination package](../../collaboration/native-investment-studio/README.md)
 owns About's hours/minutes/session draft, live preview, explicit Apply controller,
 and accepted investment model.
@@ -50,6 +52,8 @@ and recover their own saved work. `styles/routes/about.css` supplies their palet
 the Studio chapter styles own current rack geometry. The retained Studio chapter
 package keeps its source and independent iframe route.
 
+## Retained heatmap comparison
+
 `collaboration/about-heatmap-comparison/index.html` retains the standalone
 heatmap comparison. The concise About revision retired its embedded exhibit;
 this supersedes the earlier native-projection route. The retained adapter,
@@ -62,6 +66,8 @@ duplicated or reversed marker pair remains an error.
 After and Side-by-side treatment. The browser route mounts the adapter in an
 explicit local fixture to exercise that retained behavior; it establishes fixture
 behavior, while the current About page keeps its shorter composition.
+
+## Fit embedded instruments
 
 `about-content-fit.js` admits layout reports for About's Gallery
 `iframe[data-about-content-fit]` consumer. Each admitted document receives its own
@@ -92,6 +98,8 @@ semantic tables, horizontal comparison regions, and onward destinations retain
 their instrument owners. Existing sandbox permissions, hosted route identities,
 and full-view links remain intact. Ordinary reserved sizing supplies the fallback
 while the height channel is unavailable.
+## Disclosure and print
+
 Career, Quality, and the Studio’s static counterpart table keep their native
 disclosure summaries available with scripting disabled. All three summaries pair a closed-state “Show” action with
 an open-state “Hide” action; the folios name the additional record count.
@@ -104,6 +112,8 @@ records directly. The focused browser checks observe native visibility and text
 fragments because the current Playwright WebKit visibility helper treats closed
 disclosure ancestry as hidden even when print CSS exposes the content. Restored
 hiding faults must fail those same observations.
+
+## Focused checks and evidence
 
 Focused checks:
 
@@ -138,7 +148,7 @@ native applications, and older engines with different disclosure rendering keep
 their separate receiving observations. The human has set on-screen scroll
 preservation as the current priority; #623 is closed as unplanned for this undertaking.
 
-### Retained Studio chapter package
+## Retained Studio chapter package
 
 Issue #625 derived the earlier About presentation from the original full Studio through
 `tools/materialize-about-studio-chapters.mjs`. The

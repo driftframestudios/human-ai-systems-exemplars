@@ -11,6 +11,8 @@ and a restored 32ch fault across three browser engines. The repair gives
 these short orientation headings the room their cards already provide;
 font choice and title wording continue to determine individual line breaks.
 
+## Choose a reading mode
+
 The [Showcase](debriefs.html) collects case studies and articles at the existing
 `debriefs.html` address. Full Detail shows all catalog cards. Summary opens
 six-field accounts with related media and two independently expandable quick
@@ -21,7 +23,9 @@ choose a format or topic to filter the catalog. Point to a card or focus one of
 its links to preview the reading. The image and reading button open the same
 destination. The return arrow restores the collection view with its filters intact.
 
-**Editing shared summaries.** In `debriefs.html`, find the
+## Edit shared summaries
+
+In `debriefs.html`, find the
 `template[data-case-brief-projection]` for the case-study filename. Edit the
 orientation, six fields, or basis and limits there. Run
 `npm run build:debrief-case-briefs` to carry your edit into the same case
@@ -39,7 +43,9 @@ it names the route and the edited files before writing. Combine the wording you
 want in those copies and rerun the build. A second build on synchronized files
 preserves their formatting.
 
-**Editing compact HTML.** Open the page with Prettier in your IDE, edit it,
+## Edit compact HTML
+
+Open the page with Prettier in your IDE, edit it,
 then run the pinned minifier from the repository root. This command returns
 the About page to compact form.
 
@@ -54,6 +60,8 @@ attribute quotes for the Prettier editing workflow. Leave
 conservative whitespace collapse, redundant attributes, default type
 attributes, the short doctype, and inline CSS and SVG minification.
 
+## Verify reading modes
+
 The focused browser contract checks all sixteen compact accounts, thirty-two
 independent disclosure controls, closed initial state, state-aware labels,
 related media, grouped EHR behavior, accurate status counts, repeated mode
@@ -62,6 +70,8 @@ desktop widths. Forced-colors and print checks preserve the controls and their
 complete reading. Chromium and WebKit also open the page directly from the
 local filesystem so this bounded projection stays independent of sibling-page
 requests.
+
+## Maintain responsive images
 
 The five Debrief project-reference families retain their accepted, unsuffixed
 WebPs as full-size inspection targets. The Boolean Building Blocks and Queue
@@ -95,6 +105,8 @@ projection. The extracted table component
 and remaining legacy rules keep dense landscape interfaces on a
 keyboard-scrollable `56rem` inspection canvas with a `78rem` wide cap, while
 portrait views use the narrower `42rem` cap.
+
+## Read video and visual sources
 
 The first native Debrief video appears in
 [`choose-your-player-humatics.html`](choose-your-player-humatics.html) after
