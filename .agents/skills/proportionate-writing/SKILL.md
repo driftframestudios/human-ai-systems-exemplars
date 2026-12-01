@@ -33,6 +33,14 @@ When the task names a complete set or asks for comprehensive coverage, account f
 
 Use a sentence for one change, steps for a task, a table for comparison, an example for behavior, and explanation for mechanisms and tradeoffs. Combine forms when the reader needs them. Apply a word count or fixed template when the receiving task explicitly requires it.
 
+### Rule: Structure follows reader questions
+
+Introduce a descriptive subheading when a reader can usefully enter, locate, or return to a distinct task, topic, decision, or evidence boundary. Group related material under it and nest headings in order. Keep an uninterrupted explanation together when splitting would hide its argument. A table supports parallel lookup or comparison; a diagram supports relationships or flow when its labels and a text route retain the same essential meaning. Preserve existing links and anchors when reorganizing.
+
+### Rule: Anticipated utility remains a judgment
+
+Consider the reader's likely next question, consequence of omission, navigation and maintenance costs, and uncertainty when choosing detail or a new section. Preserve required scope and consequential boundaries regardless of expected frequency. Treat likelihood as qualitative unless a defined event, relevant observations, assumptions, and a fitting model warrant a numerical forecast. A predicted benefit remains a hypothesis until observed in the receiving task.
+
 ### Rule: Routes carry their own meaning
 
 An entry states purpose, a useful starting action, and descriptive links to deeper owners. A linked guide names its task, prerequisites, evidence boundary, and return. Preserve established entry anchors or supply an intentional compatibility route when detail moves. Keep the next action reachable without requiring the reader to reconstruct the document's history.
@@ -80,7 +88,7 @@ Inspect source and authoritative records before compressing a claim. Exercise li
 
 ## Conditional context
 
-Use [Writing for the Reader](../../../proportionate-writing-exemplars-bundle-v0.1/README.md) to select a profile and review worked examples. The [evidence notes](../../../proportionate-writing-exemplars-bundle-v0.1/evidence.md) distinguish platform guidance, practitioner advice, and local observations.
+Use [Writing for the Reader](../../../proportionate-writing-exemplars-bundle-v0.1/README.md) to select a profile and review worked examples. Load [Structure and collaboration routes](references/structure-and-collaboration.md) when selecting headings, tables, diagrams, PR discussion, or linked Issues. The [evidence notes](../../../proportionate-writing-exemplars-bundle-v0.1/evidence.md) distinguish platform guidance, practitioner advice, and local observations.
 
 ## Completion
 

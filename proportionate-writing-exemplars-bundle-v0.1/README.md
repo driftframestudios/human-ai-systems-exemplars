@@ -24,6 +24,8 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 **Moved detail.** Keep an existing README section anchor as a descriptive link to its new guide. Verify the old entry and the guide’s return path, so a reader following an established reference reaches the same topic.
 
+**Related checks.** Give a long check guide subheadings for distinct evidence questions, such as reading layout, image delivery, and graph behavior. Keep the commands and their coverage boundaries with the same overall route. A reader can scan the headings to find the relevant proof without losing the surrounding context.
+
 **Current and historical coordinates.** When an older installation example remains useful, label it as a historical handoff and link the current consumer binding. Check the dependency and release record before naming either version.
 
 **Command boundary.** When a guide promises a loopback-only preview, use a command that binds to loopback and exercise the resulting local route. The HTTP response establishes that preview; broader browser behavior remains with its own checks.
@@ -40,4 +42,4 @@ Choose a profile by the reader's task. Profiles can combine within one artifact:
 
 Read as the intended recipient. Identify the desired action, its necessary context, and the source for deeper questions. Keep decision-changing uncertainty and boundaries beside the relevant action. A link check establishes navigation; a reader's completed task can establish whether the wording and order helped.
 
-The [skill contract](../.agents/skills/proportionate-writing/SKILL.md) owns the reusable method. [Evidence and transfer](evidence.md) records the external guidance. [Supportive change writing](../supportive-change-writing-exemplars-bundle-v0.1/tone-goals/README.md) supplies the related tone goals.
+The [skill contract](../.agents/skills/proportionate-writing/SKILL.md) owns the reusable method. [Structure and collaboration routes](../.agents/skills/proportionate-writing/references/structure-and-collaboration.md) helps select headings, tables, diagrams, and collaboration carriers. [Evidence and transfer](evidence.md) records the external guidance. [Supportive change writing](../supportive-change-writing-exemplars-bundle-v0.1/tone-goals/README.md) supplies the related tone goals.

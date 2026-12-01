@@ -45,3 +45,39 @@ prepared environment, the documented projection validation and 20 focused tests
 passed. This observation supports making environment ownership visible when a
 setup command changes it; it does not establish that every README needs a
 dedicated environment. [Governance draft](https://github.com/driftframestudios/site-reading-governance/pull/74)
+
+## Structure, information seeking, and decision carriers
+
+- [W3C's heading guidance](https://www.w3.org/WAI/tutorials/page-structure/headings/)
+  describes semantic heading hierarchy and in-page navigation; its
+  [writing guidance](https://www.w3.org/WAI/tips/writing/) recommends short,
+  descriptive headings. This is accessibility guidance, not a fixed section-length rule.
+- [Google's large-document guidance](https://developers.google.com/tech-writing/two/large-docs)
+  recommends grouping topics and introducing headings, lists, tables, or
+  diagrams where useful. Its [table guidance](https://developers.google.com/tech-writing/one/lists-and-tables)
+  supports meaningful column headers and concise cells.
+- A [2001 expository-text experiment](https://pubmed.ncbi.nlm.nih.gov/11414729/)
+  found better recall of topics and their organization with headings and/or
+  outline training among college students reading a twelve-topic text. It does
+  not establish an optimal README length, neuroscience mechanism, or effect
+  for every population and task.
+- [Information foraging theory](https://doi.org/10.1037/0033-295X.106.4.643)
+  models information seeking through value, cost, and cues. Treat informative
+  headings and links as a design hypothesis for findability, not measured
+  utility or a universal model of reader behavior. Repository research on
+  [reading patterns](../planning/context-canvas/contrast-convergence-and-visual-consistency-plan.md)
+  likewise treats scanning patterns as observations, not a mandated layout.
+- GitHub documents [review comments and resolvable conversations](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/commenting-on-a-pull-request),
+  [sub-issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues),
+  and [Mermaid diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+  The decision about which carrier earns its coordination cost is local guidance.
+
+The `research` branch's [protective verification study](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/research/research/table-verification-threshold/README.md)
+separates defined events, prospective opportunities, missing observations,
+assumptions, and mandatory checks. Its models concern verification campaigns,
+not README utility. The transfer here is a qualitative decision lens and an
+explicit threshold for considering numerical forecasting; calibration and
+reader-comprehension benefits remain open. A separate technical-writing skill
+in Gist Registry could earn a place after an independently exercised artifact
+reveals a distinct job; the existing portable writing contract and repository
+ownership routes suffice for this first use.
