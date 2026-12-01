@@ -1,6 +1,6 @@
 # Repository handoff reference
 
-### Receive the executable with its runtime owner
+## Receive the executable with its runtime owner
 
 The data bundle remains source-neutral. To run its checker from a separate
 checkout, copy the bundle directory and these three files together, preserving
@@ -41,7 +41,7 @@ for review. The deterministic receipt lives at
 filesystem paths; Git, GitHub, network, Issue, account, and publication state
 remain with their existing owners.
 
-### Classify adoption fit before apply
+## Classify adoption fit before apply
 
 The local and GitHub plans report what their bounded mechanisms can create,
 preserve, bind, or hold. The receiving owner decides which planned addition
