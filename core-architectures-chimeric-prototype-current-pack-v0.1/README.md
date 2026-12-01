@@ -42,11 +42,11 @@ artifacts own current versions and behavior.
 
 ## Visitor-visible authorship and license
 
-The pack hub and each of the 21 current prototype documents carry their own
+The pack hub and current prototype documents carry their own
 authorship and licensing context: one `author` metadata value, one Apache-2.0
 license relation, and one semantic `footer.artifact-attribution` with the full
 visitor-visible notice. The same contract is present in each Context Canvas
-projection, including its four intentional adaptations. The notice therefore
+projection, including its intentional adaptations. The notice therefore
 travels directly with each self-contained HTML carrier across projections and
 publication.
 
@@ -68,16 +68,16 @@ contract and its attribution tests.
 
 ## Public iframe route projection
 
-`public-iframe-route-manifest-v1.json` binds the pack hub, 21 current Core
-prototypes, and one supplemental Context Canvas instrument to 23 exact aliases
+`public-iframe-route-manifest-v1.json` binds the pack hub, current Core
+prototypes, and a supplemental Context Canvas instrument to exact aliases
 beneath `https://iframes.vik.guru/v1/core/`.
-It keeps five relations separate: authored source identity, transferable route
+It keeps these relations separate: authored source identity, transferable route
 projection, receiving-expression standing, package-publication eligibility,
 and live delivery. `receiver_standing` records whether a receiving Context
 Canvas expression is byte-identical, context-adapted, or held in reserve;
 package membership comes from the declared route population instead.
 `activation_standing` is the package-publication gate. Every route in the
-current 23-route population is `eligible` and is emitted. Package validation
+current route population is `eligible` and is emitted. Package validation
 rejects a declared route with any other standing. A future hold therefore
 requires an explicit contract revision that removes the route from the emitted
 population until its blocking owner resolves the hold. Actionable copy, parity,
@@ -86,7 +86,7 @@ rather than becoming alternate publication states. Forming the package
 establishes upload-ready bytes; live delivery begins with the human-controlled
 upload and its direct-route and real-parent verification.
 Supplemental delivery membership identifies the source owner explicitly; it
-does not add the Conditioning Field to the 21-member Core Architecture source
+does not add the Conditioning Field to the Core Architecture source
 manifest.
 
 ### Carrier policy
@@ -120,7 +120,7 @@ receipt. Each Core prototype becomes a route-local `index.html`; the generated
 projection gives eligible onward links secure separate-tab behavior while the
 canonical source keeps ordinary navigation. Fragment links, downloads, and
 page controls retain their local behavior. The hub receives projection-local
-links to its 21 sibling routes and `manifest.json`. The Conditioning Field
+links to its sibling routes and `manifest.json`. The Conditioning Field
 receives a deterministic embedded single-file projection that leaves its
 standalone Context Canvas page authoritative while omitting shared navigation
 and runtime subresources. A deterministic `route-manifest.json` records source and
@@ -203,6 +203,6 @@ compatible exchange, retained-state recovery, and clear browser telemetry. The
 reference tranche covers Context Tree, Jobs-to-be-Done Treemap, Practitioner
 Judgment Probes, Pattern–Problem Surface Matrix, Unit-test-first Design,
 Recovery Routing Atlas, and the Core Architecture Family Index. It also
-confirms that the pack index directly routes to the twenty cards and root index
+confirms that the pack index directly routes to the cards and root index
 declared by the manifest. A change selects the smallest command that observes
 its behavior.
