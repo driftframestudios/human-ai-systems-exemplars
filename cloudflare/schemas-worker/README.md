@@ -32,7 +32,7 @@ release Issues, and live receiver checks establish later state.
 
 ## Publication boundary
 
-The accepted v0.4.0 source coordinate selects 33 schema contracts and 20
+The accepted v0.4.0 source coordinate selects schema contracts and
 examples, contexts, and guide companions. The checked-in route ledger names
 this successor cohort; a reviewed activation will establish its production
 membership. `tools/schema-publication-lock.json` binds every selected schema
@@ -40,28 +40,27 @@ contract to its accepted digest. The Worker publishes each accepted contract
 through its established route and its `/schemas/` asset route while preserving
 its canonical `$id`.
 
-The accepted skill boundary contains 102 shared files under `/skills/`:
+The accepted skill boundary contains the shared resources under `/skills/`:
 
 - `/skills/catalog.json` is the exact reviewed public-ready catalog.
-- `/skills/<name>/projection.json` carries each of the 31 machine-readable
+- `/skills/<name>/projection.json` carries each machine-readable
   projections at its declared `https://schemas.vik.guru/skills/<name>/projection.json`
   identity.
-- `/skills/source/` carries 70 unique source files: all 31 exact `SKILL.md`
+- `/skills/source/` carries the exact `SKILL.md`
   semantic authorities, their declared public dependencies, and the catalog's
   supporting source.
 
-GitHub Pages owns the 32 skill HTML discovery files: one Skills index and 31
-readable skill pages. This Worker carries the shared catalog, projections, and
+GitHub Pages owns the skill HTML discovery index and readable skill pages. This Worker carries the shared catalog, projections, and
 source closure, so `/skills/index.html` and `/skills/<name>/index.html` stay with
-the Pages receiver. The eight `public_possible` packages retain their
+the Pages receiver. The `public_possible` packages retain their
 repository-only standing and remain outside every Worker route and artifact
 manifest.
 
-The complete checked-in Worker publication contains 163 regular files:
+The checked-in Worker publication contains:
 
-- 33 schemas and 20 companions;
-- 102 skill catalog, projection, semantic-source, and dependency files;
-- five attribution and data-use carriers; and
+- schemas and companions;
+- the skill catalog, projections, semantic sources, and dependencies;
+- attribution and data-use carriers; and
 - the root registry, schema catalog, and publication manifest.
 
 ## Identity, retrieval, and exact bytes
@@ -100,9 +99,9 @@ successful responses use `public, max-age=0, must-revalidate`. The same policy
 applies to catalogs, examples, contexts, guides, orientation, attribution, and
 the publication manifest.
 
-Thirty-two exact-version schemas use `public, max-age=31536000, immutable`
-through both their established and `/schemas/` routes. One route is already
-its own `/schemas/` asset path, producing 63 unique immutable request paths. The
+Exact-version schemas use `public, max-age=31536000, immutable`
+through their established and `/schemas/` routes. A route already at its
+`/schemas/` asset path keeps that identity. The
 unversioned `prototype-local-manifest.schema.json` remains revalidatable.
 
 Missing resources, asset failures, redirects, preflight responses, and
@@ -137,7 +136,7 @@ The accepted-release check uses `accepted-publication-lock.json` to compare the
 entire checked-in Worker tree with the exact commit that formed the publication.
 It also validates the annotated Pages tag and complete closure digest, reads
 skill selection from the manifest's accepted source revision, and confirms the
-33-schema, 20-companion, and 102-file skill closure. The unit suite exercises the
+schema, companion, and skill closure. The unit suite exercises the
 same manifest through the production handler.
 
 `npm run check:publication` retains a distinct job: it compares the prepared
