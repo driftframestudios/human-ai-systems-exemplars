@@ -18,6 +18,8 @@ seams in the same three engines. The existing gallery contract owns full
 selection, recovery, and export behavior. Its companion article retains its
 independent Debrief composition and essay checks.
 
+## Native Studio styles
+
 The native Studio extends About with `studio-instrument.css` for shared reels
 and motion, followed by `studio-arrangements.css`, `studio-people.css`,
 `studio-change.css`, `studio-assurance.css` and `studio-investment.css` for their chapter racks.
@@ -34,6 +36,8 @@ The [Studio source map](../../collaboration/native-investment-studio/implementat
 names the rendering owners and the [experience journal](../../collaboration/native-investment-studio/experience-journal.md)
 records the interaction decisions. ASCII Zine Field and Cobalt Evidence Field
 guide the control and contrast grammar.
+
+## Ownership map
 
 Current high-signal ownership:
 
@@ -64,6 +68,8 @@ Current high-signal ownership:
 | [`field-inspection.css`](field-inspection.css) | [`field-inspection-harness-replatform.html`](field-inspection-harness-replatform.html) | Field Inspection route treatment, loaded after the shared foundation. |
 
 Existing companions such as `fmi-lims-eln-replatforming.css` remain focused on their named surfaces.
+
+## Link color and extension
 
 Shared visitor links use four immutable light/dark unvisited/visited palette
 roles in `styles/core/tokens.css` and consume their two inherited active roles

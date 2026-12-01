@@ -160,6 +160,8 @@ and verification of the actually deployed source remain separate receiving
 observations. [Issue #496](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/496)
 holds the family extension and deployment-status boundary.
 
+### Comparison grids and card rails
+
 Eight operating-field comparison grids across the five EHR readings, Spatial
 Capture, and Multilingual Clinical Vocabulary stand between continuous prose
 runs. Each comparison uses the ordinary reading width, preserving its authored
@@ -188,6 +190,8 @@ and touch states across three engines.
 records this restoration and the preserved WebKit repairs. The earlier
 [Issue #569](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/569)
 retains the lineage of the dev-only spacing experiment. Publication remains held.
+
+### Callouts and evidence cards
 
 Twelve direct-child orientation callouts participate in continuous prose as
 one atomic painted object. Their statement and footer remain together inside
@@ -219,6 +223,8 @@ padding remains intact; definitions embedded in an existing prose run retain
 their preceding space. The same contract exercises all four Debrief definition contexts
 and a prior-margin fault with fresh-source recovery for
 [Issue #594](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/594).
+
+### Linked reading regions
 
 AI Systems, Core Architectures Orientation Index, Grammar Family, Hiring
 Surfaces / Talent-Agent Intake, Metadata Blocks, and PODA use the same
@@ -266,6 +272,8 @@ records the inventory, paint-sensitive observations, and acceptance boundary;
 [Issue #499](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/499)
 receives the separate Technology Fit instrument header repair.
 
+### Reference figures
+
 The Debrief reading component also owns the dense reference-interface figure
 frames used by Genomic Viewer, FMI Clinical Trial Coordination, FMI LIMS/ELN,
 Humatics, and Who To Believe. Their 35 figures keep source-size links and
@@ -284,6 +292,8 @@ unchanged media width, alternate media, and restored cascade faults.
 The existing image-alternatives source contract retains semantic and image
 identity coverage. [Issue #51](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/51)
 receives the bounded extraction while keeping broader legacy ownership open.
+
+### FMI companion panels and navigation
 
 FMI LIMS/ELN's six companion panels keep their headings above the body.
 `fmi-lims-eln-replatforming.css` gives five longer bodies up to two continuous
@@ -315,6 +325,8 @@ input modalities, and scriptless behavior.
 Both include restored faults and Chromium, Firefox, and Playwright WebKit
 observations. [Issue #506](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/506)
 holds this receiving boundary and the related Debrief room audit.
+
+### Companion prose and code
 
 The shared Debrief reading component also offers opt-in companion bodies.
 `debrief-companion-reading` gives sustained prose at most two continuous
@@ -366,6 +378,8 @@ routes, including the selected rail marker's paint, source-adjacent widths,
 enlarged text, print, forced colors, onward-link focus, both disclosure states,
 and restored frame or gutter faults. The Field Inspection delivery check
 retains its source-to-pilot parity role.
+
+### Ordered companions
 
 Ordered companion bodies retain two distinct reading sequences. Six visual
 descriptions use `debrief-ordered-reading` for continuous chronological columns;
