@@ -53,7 +53,7 @@ Consider the reader's likely next question, consequence of omission, navigation 
 
 ### Rule: Routes carry their own meaning
 
-An entry states purpose, a useful starting action, and descriptive links to deeper owners. A linked guide names its task, prerequisites, evidence boundary, and return. Preserve established entry anchors or supply an intentional compatibility route when detail moves. Keep the next action reachable without requiring the reader to reconstruct the document's history.
+An entry states purpose, a useful starting action, and descriptive links to deeper owners. A linked guide names its task, prerequisites, evidence boundary, and return. Preserve established entry anchors or supply an intentional compatibility route when detail moves. Keep the next action reachable without requiring the reader to reconstruct the document's history. When separately reviewed edits share a publication or digest-bound manifest, exercise their composed receiving artifact as well as the individual routes; release authority remains with its named owner.
 
 ### Rule: Consequential context stays reachable
 
