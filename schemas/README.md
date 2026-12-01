@@ -44,7 +44,7 @@ Each contract keeps the `$id` declared inside its exact-version file. Most curre
 | `https://schemas.vik.guru/` | Canonical identity base for most current families and active author-controlled schema receiver | reviewed `main` Worker; manifest-pinned schema source |
 | Repository source | Authored review and local collaboration | accepted working branch |
 
-The [Worker publication guide](../cloudflare/schemas-worker/README.md)
+The [Worker publication guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/cloudflare/schemas-worker/README.md)
 and the release Issues preserve accepted delivery observations and successor
 review. The active Worker and the Pages projection retain their own source and
 release coordinates. Each receiver owns its cache policy and delivery evidence.
