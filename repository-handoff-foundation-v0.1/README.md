@@ -5,9 +5,9 @@ a future owner and authorized AI collaborator can orient, keep one current
 Issue visible, receive actual site source, and reconcile the next foundation
 move from repository-held context.
 
-The bundle stays intentionally small. It carries four modules—orientation,
-Concept Nursery, threadkeeping, and references—plus a source-awaiting profile
-and a two-Issue semantic route. A plan-confirmed, create-only installer can
+The bundle stays intentionally small. It carries modules for orientation,
+Concept Nursery, threadkeeping, and references, plus a source-awaiting profile
+and an Issue route. A plan-confirmed, create-only installer can
 place absent foundation files while receiving-owner content remains current.
 A separate plan-confirmed materializer can create the route's missing GitHub
 labels, milestones, and Issues, resolve their repository-local links, and
@@ -19,13 +19,14 @@ visual direction, and application behavior.
 Status: `working`. Evidence from the first live receiving exercise can guide a
 revision before a later version claims broader fit.
 
-## Start with the three authorities
+<a id="start-with-the-three-authorities"></a>
+## Start with the authorities
 
 | Authority | Path | Job |
 | --- | --- | --- |
 | Foundation manifest | [`foundation.manifest.json`](foundation.manifest.json) | Declares each schema authority, installable source, and Issue seed; binds their source bytes with SHA-256; and names every selected profile, destination, activation condition, owner, collision policy, and verification policy |
-| Source-awaiting profile | [`profiles/source-awaiting.profile.json`](profiles/source-awaiting.profile.json) | Selects the four modules and records the human-held decisions plus one next owner action |
-| Issue-route seed | [`issue-route/source-awaiting.seed.example.json`](issue-route/source-awaiting.seed.example.json) | Supplies semantic labels, milestones, current front, two Issues, typed relation closure, acceptance, authority, next receivers, and body-source digests |
+| Source-awaiting profile | [`profiles/source-awaiting.profile.json`](profiles/source-awaiting.profile.json) | Selects the modules and records the human-held decisions plus one next owner action |
+| Issue-route seed | [`issue-route/source-awaiting.seed.example.json`](issue-route/source-awaiting.seed.example.json) | Supplies semantic labels, milestones, current front, Issues, typed relation closure, acceptance, authority, next receivers, and body-source digests |
 
 The JSON documents above are the sole executable authorities. Their `.yaml`
 companions are deterministic readability projections whose bytes are exactly
@@ -270,7 +271,7 @@ detected drift and preserves ambiguous state for review.
 
 ## Source-awaiting profile
 
-The source-awaiting profile selects all seven entries across the four modules:
+The source-awaiting profile selects entries across these modules:
 
 - **Orientation** gives the repository a root README and collaboration ground.
 - **Concept Nursery** gives useful possibilities a resting place with a return
