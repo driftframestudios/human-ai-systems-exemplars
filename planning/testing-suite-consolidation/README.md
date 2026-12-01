@@ -23,7 +23,7 @@ The entries below preserve links to the dated record.
 - <a id="preserve-the-strongest-existing-boundaries"></a>[Preserve the strongest existing boundaries](architecture-record.md#preserve-the-strongest-existing-boundaries)
 ### Options and implementation
 
-- <a id="four-plans-and-their-useful-contributions"></a>[Four plans and their useful contributions](architecture-record.md#four-plans-and-their-useful-contributions)
+- <a id="four-plans-and-their-useful-contributions"></a>[Plans and their useful contributions](architecture-record.md#four-plans-and-their-useful-contributions)
 - <a id="proposed-organization-and-execution-route"></a>[Proposed organization and execution route](architecture-record.md#proposed-organization-and-execution-route)
 - <a id="skill-collection-disposition"></a>[Skill collection disposition](architecture-record.md#skill-collection-disposition)
 - <a id="exercise-the-smallest-meaningful-branch"></a>[Exercise the smallest meaningful branch](architecture-record.md#exercise-the-smallest-meaningful-branch)
