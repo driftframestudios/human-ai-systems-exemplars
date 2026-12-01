@@ -103,7 +103,7 @@ the shared contract and its tests.
 
 About owns the static portfolio footer. Edit the final footer in `index.html`
 and run `node tools/sync-context-canvas-footer.mjs` to copy it to the other
-top-level pages. All three primary links work before scripting. The shared
+top-level pages. The primary links work before scripting. The shared
 `canvas-shell.js` adds the section links and publication destinations, and
 `canvas-shell.css` owns the footer layout and typography. Production uses
 these checked-in files directly. Embedded instruments carry their own attribution.
