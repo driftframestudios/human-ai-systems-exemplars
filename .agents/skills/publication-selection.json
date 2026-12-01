@@ -322,6 +322,14 @@
       ]
     },
     {
+      "name": "semantic-attractor-design",
+      "sourcePath": ".agents/skills/semantic-attractor-design/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "The first repository exercise is in review. A separate source-package review and human publication decision establish any public projection."
+    },
+    {
       "name": "semantic-table-design",
       "sourcePath": ".agents/skills/semantic-table-design/SKILL.md",
       "publicationStanding": "public_ready",
