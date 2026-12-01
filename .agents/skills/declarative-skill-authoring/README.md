@@ -13,7 +13,7 @@ flexible working register remain visible.
 
 ## What this skill returns
 
-A completed authoring pass makes five things easy to find:
+A completed authoring pass makes these elements easy to find:
 
 1. the recurring job and trigger;
 2. the result the skill owns;

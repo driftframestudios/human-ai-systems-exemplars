@@ -34,7 +34,8 @@ runtime, prerequisites, execution effects, artifacts and timeout owner.
 `declared` describes a specified route. `held` preserves a named missing
 input or gate, even when the command itself is known. Both are plan-only states.
 
-## Seven distinct compositions
+<a id="seven-distinct-compositions"></a>
+## Suite compositions
 
 | Bundle | Receiving question |
 | --- | --- |
@@ -50,12 +51,12 @@ The bundles overlap intentionally. Their counts represent suite membership,
 rather than disjoint totals. Whole-file selection retains all cases inside the
 file: for example, the gallery browser module includes print and forced-color
 observations alongside its other journeys. This planner supplies neither
-case-name filtering nor an automatic sequence across all seven bundles.
+case-name filtering nor an automatic sequence across the bundles.
 
 ## Source ownership
 
 - [catalog.json](catalog.json) owns suite IDs, exact entry paths, runtime profiles, bundle membership, related aliases, held conditions and exclusions.
-- [baseline-e1f00de.json](baseline-e1f00de.json) preserves the independently enumerated 81 root Node-test modules and original package commands for this migration comparison.
+- [baseline-e1f00de.json](baseline-e1f00de.json) preserves the independently enumerated root Node-test modules and original package commands for this migration comparison.
 - [test-suite-plan.mjs](../../tools/test-suite-plan.mjs) owns metadata admission, deterministic selection and presentation.
 - [planner.test.mjs](planner.test.mjs) supplies independent fixtures for selection, gates, path/array admission, alias graphs, source membership and import inactivity.
 - Existing suite files and their nearest owners retain assertions, scenarios, dependencies, fixture preparation, artifact rules and recovery.
@@ -67,7 +68,7 @@ case-name filtering nor an automatic sequence across all seven bundles.
 The catalog lists the accepted baseline and the new planner test separately.
 Source-file counts describe organization; runtime test-case counts and results
 come from actual runner evidence. Held local research and generated copies
-retain their named exclusions. Five nested Python projects plus a separate
+retain their named exclusions. Nested Python projects and the separate
 governance owner keep their runtime and workflow gates.
 
 The carrier bundle includes the non-mutating Debrief derivative check as its
@@ -77,22 +78,22 @@ build mode uses `cwebp` after an accepted full-size source changes.
 The public-reference source suite includes the Registry binding, repository
 route binding, structured-head validator, occurrence matrix, materializer, and
 synthetic live-route verifier. Its `test:context-canvas-head-routes` alias is a
-repository-state gate over the current 40-page manifest and sitemap; the suite
+repository-state gate over the current manifest and sitemap; the suite
 planner continues to present the focused Node modules without dispatching that
 gate.
 
 ## Python table components
 
 The [table component entry](../tables/README.md#python-component-entry) keeps
-four native unittest owners separately selectable. A catalog selection names
-its exact component command; the convenience route explicitly selects all four:
+native unittest owners separately selectable. A catalog selection names
+its exact component command; the convenience route selects the complete component set:
 
 ```sh
 npm run test:tables:python
 npm run test:tables:python:entry
 ```
 
-The first command runs the four existing components. The second runs only the
+The first command runs the existing components. The second runs only the
 new entry's independent fixtures. Discovery imports selected modules, while
 this catalog's plan-only command continues to read metadata alone. Native
 unittest skips remain visible; exit zero describes the runner's success
