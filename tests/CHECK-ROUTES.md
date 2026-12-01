@@ -241,6 +241,8 @@ npm run test:context-canvas-narrow-rails
 npm run visual:context-canvas-reference -- --phase <name>
 ```
 
+### Debrief reading layout
+
 The Debrief reading-layout contract uses Chromium, Firefox, and Playwright
 WebKit. Prepare its engines with `npm run playwright:install:debrief-reading`.
 It checks complete movement headers, headings above prose, and wide evidence
@@ -269,6 +271,8 @@ boundary as a TODO after the fresh-context assertions pass. Every other
 mismatch remains a failing observation. Browser geometry supports the focused
 paint comparisons; native Safari and DuckDuckGo confirmation retains its own
 environment record.
+
+### Debrief catalog and responsive images
 
 The Debrief catalog browser contract uses Chromium and Playwright WebKit. The
 Case Brief carrier check is dependency-free and verifies that every generated
@@ -301,6 +305,8 @@ exercise the same disclosure contract over HTTP and direct-file viewing;
 forced-colors and print checks preserve focus, boundaries, and complete printed
 content.
 
+### Image delivery
+
 The image-delivery browser contract serves the complete repository tree over
 loopback HTTP. Chromium and Playwright WebKit each scroll every authored image
 on About, AI Systems, and Debriefs into range and require a same-origin 2xx
@@ -308,6 +314,8 @@ on About, AI Systems, and Debriefs into range and require a same-origin 2xx
 production-closure tests retain file identity, signature, manifest, and copied-
 tree ownership. Application-specific physical-browser observations remain a
 separate receiver when local sandbox policy is the question.
+
+### Who To Believe graph
 
 The Who To Believe graph source contract admits its finite node, edge, state,
 and concern vocabulary before rendering. Its focused unit route covers
@@ -324,12 +332,16 @@ recovery, and print at the four accepted viewports. Passing results describe
 the checked contract and Chromium behavior; receiving browsers and later graph
 data retain their own observation route.
 
+### Native-video receivers
+
 The native-video receiver browser contract uses passive local carrier fixtures
 to inspect every selected Debrief and AI Systems receiver at 390, 1024, and
 1440 CSS pixels. It covers poster-first requests, native controls, accessible
 relationships, visible visual sequences, and page containment. Live route
 verification and deployed playback retain their separate transport and release
 owners.
+
+### Complete visual reference
 
 The complete visual runner discovers every top-level route and requires each
 route to belong to exactly one family. Its standing three-viewport campaign is

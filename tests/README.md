@@ -51,14 +51,22 @@ The [focused check routes](CHECK-ROUTES.md) map source, build, deployment,
 browser, and recovery questions to their existing commands. Choose a route
 below for its prerequisites and evidence boundary.
 
+### Shared packages and contracts
+
 - <a id="production-projection"></a>[Production projection](CHECK-ROUTES.md#production-projection)
 - <a id="visual-fidelity-hub"></a>[Visual Fidelity hub](CHECK-ROUTES.md#visual-fidelity-hub)
 - <a id="repository-handoff-foundation"></a>[Repository handoff foundation](CHECK-ROUTES.md#repository-handoff-foundation)
 - <a id="public-reference-materialization-and-citation-atlas-selection"></a>[Public-reference materialization and Citation Atlas selection](CHECK-ROUTES.md#public-reference-materialization-and-citation-atlas-selection)
 - <a id="public-iframe-route-packaging"></a>[Public iframe route packaging](CHECK-ROUTES.md#public-iframe-route-packaging)
+
+### Context Canvas and delivery
+
 - <a id="context-canvas-source-media-and-visual-reference"></a>[Context Canvas source, media, and visual reference](CHECK-ROUTES.md#context-canvas-source-media-and-visual-reference)
 - <a id="media-preparation-and-r2-video-delivery"></a>[Media preparation and R2 video delivery](CHECK-ROUTES.md#media-preparation-and-r2-video-delivery)
 - <a id="production-assembly-and-cpanel-carrier"></a>[Production assembly and cPanel carrier](CHECK-ROUTES.md#production-assembly-and-cpanel-carrier)
+
+### Attribution, security, and behavior
+
 - <a id="visitor-attribution"></a>[Visitor attribution](CHECK-ROUTES.md#visitor-attribution)
 - <a id="secret-material-inspection"></a>[Secret-material inspection](CHECK-ROUTES.md#secret-material-inspection)
 - <a id="prototype-unit-baseline"></a>[Prototype unit baseline](CHECK-ROUTES.md#prototype-unit-baseline)
