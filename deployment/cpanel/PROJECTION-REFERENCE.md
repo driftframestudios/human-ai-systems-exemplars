@@ -42,6 +42,8 @@ selected source and its document-root destination explicitly.
 }
 ```
 
+### Stylesheet projection
+
 `css_projection` is one bounded production distribution profile. It discovers
 About's stylesheet order from its tracked head. Fifteen contiguous base
 stylesheets, including the nine native Studio stylesheets, become one file.
@@ -73,6 +75,8 @@ and 78,868 raw bytes to three requests and 56,740 raw bytes; gzip-9 moves from
 repository-side distribution observations. The final carrier manifest binds
 the generated filenames and digests; deployed transfer claims begin with the
 signed-out receiver observation.
+
+### Primary assets and iframe policy
 
 The primary manifest alone selects primary files and public paths.
 `asset-inventory.json` describes the images already selected by the primary and
@@ -126,6 +130,8 @@ The referenced manifest uses one explicit entry for every primary output:
 }
 ```
 
+### Blob admission and source ownership
+
 Each projection or tagged-carrier read opens one Git process for its selected
 repository. It requests full object IDs one at a time, checks each returned ID,
 blob type and byte length, and reads the binary payload and its terminator.
@@ -156,6 +162,8 @@ while adjacent routes consume them and provide immediate rollback: remove the
 `css_projection` property from tracked configuration and rebuild. Public source
 maps remain absent because repository source plus manifest lineage supplies the
 inspection path.
+
+### Public routes and publication boundaries
 
 Publication transforms then map the nested Context Canvas root to
 `https://vik.guru/`. Canonical, social, JSON-LD, and sitemap identities arrive
