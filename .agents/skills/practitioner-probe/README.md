@@ -5,7 +5,7 @@ can change an implementation decision.
 
 ## Start here
 
-- Read [`SKILL.md`](SKILL.md) for the authoritative five-part probe anatomy,
+- Read [`SKILL.md`](SKILL.md) for the authoritative probe anatomy,
   routing rules, scenarios, and completion boundary.
 - Return to the [repository skill catalog](../README.md) when the finding needs
   a domain-specific implementation or evidence owner.

@@ -29,7 +29,7 @@ actually own those jobs.
 latest feature.
 
 **Use:** Route the citation request to `CITATION.cff`. Route implementation
-credit to truthful Git metadata and the reviewed pull request. Preserve the two
+credit to truthful Git metadata and the reviewed pull request. Preserve the
 questions as distinct carrier jobs.
 
 **Observable return:** The reader receives a standard citation from the citation
