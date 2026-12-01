@@ -15,7 +15,7 @@ each artifact retains its own identity and evidence boundary.
 ## Useful material
 
 - [Narrative Architecture family README](../../../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/README.md)
-  names the four current artifact families and their local owners.
+  names the current artifact families and their local owners.
 - [Narrative manifest](../../../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/manifest.json)
   carries machine-readable membership.
 - [Narrative unit tests](../../../tests/narrative-architectures/) exercise the

@@ -66,20 +66,19 @@ quantity, rank, and maturity. The ordered text remains the semantic companion.
 
 ## Current adoption
 
-| Source family | Current sources | Population owner |
-| --- | ---: | --- |
-| Core Architecture | 21 | [Core Architecture pack manifest](../core-architectures-chimeric-prototype-current-pack-v0.1/core-architectures-chimeric-prototype-manifest-v0.1.json) |
-| Narrative Architecture | 4 | [Narrative collection manifest](../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/manifest.json) |
-| Standalone instruments | 4 | [Classified inventory](prompt-capsule-inventory.v0.1.0.md#current-source-artifacts--29) |
-| **Total** | **29** | [Prompt Capsule inventory](prompt-capsule-inventory.v0.1.0.md) |
+| Source family | Population owner |
+| --- | --- |
+| Core Architecture | [Core Architecture pack manifest](../core-architectures-chimeric-prototype-current-pack-v0.1/core-architectures-chimeric-prototype-manifest-v0.1.json) |
+| Narrative Architecture | [Narrative collection manifest](../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/manifest.json) |
+| Standalone instruments | [Classified inventory](prompt-capsule-inventory.v0.1.0.md#current-source-artifacts--29) |
 
-The Core Architecture Family Index v0.1.6 joins twenty current Core
-instruments. Across the collection, all 29 source artifacts implement `prompt-capsule/0.1.0`.
+The Core Architecture Family Index v0.1.6 joins the current Core
+instruments. The collection implements `prompt-capsule/0.1.0`.
 The inventory owns exact membership, versions, projection relations, and
 historical standing. This README keeps the family-level orientation compact so
 one manifest or source-version change has one named owner.
 
-The four standalone sources remain directly discoverable:
+The standalone sources remain directly discoverable:
 
 | Source | Collaboration job |
 | --- | --- |
