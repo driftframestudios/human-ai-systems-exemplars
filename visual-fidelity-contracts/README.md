@@ -83,11 +83,11 @@ The versioned [catalog](./catalog.v1.json) gives each contract a stable ID and
 maps its source, standing, public route, examples, tokens, and tests. Established
 flat paths stay available while the typed hub develops around them.
 
-The ASCII family guide, specimen, stylesheet, full Markdown source, and catalog
-are selected in the primary production manifest for the next reviewed release.
-The portable skill is selected separately for the next tagged GitHub Pages
-projection. These registrations prepare both receivers; the release record
-establishes their accepted source coordinates and actual publication.
+The [primary production manifest](../deployment/cpanel/primary-route-manifest.json)
+selects the ASCII family guide, specimen, stylesheet, full Markdown source, and
+catalog. The [skill publication selection](../.agents/skills/publication-selection.json)
+selects the portable skill separately. Release records establish the accepted
+source coordinates and actual publication for each receiver.
 
 ## Run a lab
 
