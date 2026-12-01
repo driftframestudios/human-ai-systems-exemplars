@@ -250,6 +250,22 @@
       ]
     },
     {
+      "name": "pdf-delivery-preflight",
+      "sourcePath": ".agents/skills/pdf-delivery-preflight/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+    },
+    {
+      "name": "pdf-upload-optimization",
+      "sourcePath": ".agents/skills/pdf-upload-optimization/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+    },
+    {
       "name": "practitioner-probe",
       "sourcePath": ".agents/skills/practitioner-probe/SKILL.md",
       "publicationStanding": "public_ready",
