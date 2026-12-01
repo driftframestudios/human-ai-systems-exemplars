@@ -7,8 +7,8 @@ bibliography, with coverage complete only for the explicitly listed subset.
 
 The source of record is [sources.v1.json](sources.v1.json). The deterministic
 [summary.v1.json](summary.v1.json) carries both aggregates and full admitted
-records. The selection date is 2026-10-04. The current request authorizes this
-bounded extract of already-public citations and public Registry guidance.
+records. The selection date is 2026-10-04. The extract contains public citations
+and public Registry guidance.
 
 ## Selection and source standing
 
@@ -23,7 +23,7 @@ distribution/missingness, accessibility, web delivery/state, and production.
 The source records supply the exact selection. The source's
 `selection.exclusions` and `selection.coverage` retain the selection boundary;
 this is not a systematic review or a census of literature, the Registry, or a
-workspace. Search retrieval counts play no part in the dataset.
+workspace.
 
 Inspection used primary/author documentation, public articles/PDFs, or the
 publisher/author abstract where the record says so. The Registry record was
@@ -171,5 +171,5 @@ rendered legibility, assistive-technology use, and organizational application
 remain distinct evidence questions.
 
 The asset inventory and production route manifest include the SVG and its
-source companions. Hosted publication remains held until a reviewed tag and
-complete public carrier are produced.
+source companions. The [deployment guide](../../../../deployment/cpanel/README.md)
+owns the hosted receiver and release route.

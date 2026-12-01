@@ -1,6 +1,6 @@
 # AI4I: product mix, overlapping flags, and label reconciliation
 
-This source supplies a second manufacturing comparison for the Visual Fidelity
+This source supplies a manufacturing comparison for the Visual Fidelity
 Atlas. Its published, generated operating records support product-type
 comparisons and a precise distinction between a failure label, a failure-mode
 membership, and a record carrying any mode flag. SECOM retains its separate
@@ -66,17 +66,16 @@ node --test tests/visualization-fidelity-atlas/atlas-maintenance-data.test.mjs
 
 ## Receiving views and release boundary
 
-Issue #358 owns the next gallery views. Product-type rate/count comparisons,
-a label-reconciliation matrix, and a speed-by-torque heatmap can reuse this
-source contract. A heatmap first declares its bin edges, denominator, common
-scale, empty-bin state, and exact-value companion. The labels support a
-descriptive reading of this published reference, rather than operational
-claims about a particular organization or causal risk estimates.
+The [coordinated manufacturing gallery](../../../context-canvas/visualization-fidelity-atlas.html#gallery-title)
+uses this source contract for product-type comparisons, label reconciliation,
+and an operating-condition heatmap. The heatmap declares bin edges,
+denominator, scale, empty-bin state, and an exact-value companion. These labels
+support a descriptive reading of the published reference; organizational
+operations and causal risk require their own evidence.
 
-The existing Atlas page owns styling: its figure links, flat comparison
-surface, semantic tables, native controls, and disclosure patterns remain the
-first choices. This admission slice adds data and focused checks only. The
-existing full Atlas instrument retains import, recovery, reset, and capsule
-ownership. Issue #360 records dataset/view admission and the distinct research
-coverage extract gate. Hosted publication waits for a new tag and complete
-public carrier.
+The Atlas page owns its visual presentation, native controls, semantic tables,
+and disclosure patterns. The full Atlas instrument retains import, recovery,
+reset, and capsule ownership. [Issue #358](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/358)
+records the accepted gallery and its evidence. The repository's
+[deployment guide](../../../../deployment/cpanel/README.md) owns the hosted
+receiver and release route.
