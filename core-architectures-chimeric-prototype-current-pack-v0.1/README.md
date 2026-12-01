@@ -89,6 +89,8 @@ Supplemental delivery membership identifies the source owner explicitly; it
 does not add the Conditioning Field to the 21-member Core Architecture source
 manifest.
 
+### Carrier policy
+
 The same manifest carries each route's minimal carrier policy. The scriptless
 pack hub uses an empty sandbox. A prototype with executable behavior grants
 `allow-scripts`; a route with an implemented file download grants
@@ -101,6 +103,8 @@ browser dialogs, so no route retains a held capability. An `eligible` route is
 invalid when any hold remains. The policy vocabulary stays intentionally
 narrow: a newly observed capability returns to source review and an explicit
 contract revision before publication eligibility is restored.
+
+### Build and verify the package
 
 Build the ignored, dependency-free projection:
 
@@ -132,6 +136,8 @@ Verify the complete package in a temporary directory without retaining output:
 npm run check:iframe-routes
 npm run test:iframe-routes
 ```
+
+### Runtime resource boundary
 
 Runtime resources remain inline unless a route declares an exact
 `package_files` source-to-target allowlist with an explicit content type. The
