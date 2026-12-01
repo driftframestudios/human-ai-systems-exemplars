@@ -98,6 +98,10 @@ the receiving result.
 | [web-data-visualization](web-data-visualization/README.md) · [contract](web-data-visualization/SKILL.md) | A web figure or coordinated view integrated with the receiving page's existing design and behavior. |
 | [pdf-data-visualization](pdf-data-visualization/README.md) · [contract](pdf-data-visualization/SKILL.md) | A reproducible figure that remains readable and interpretable in its final PDF placement. |
 
+- [PDF upload optimization](pdf-upload-optimization/README.md) · [contract](pdf-upload-optimization/SKILL.md) — Reduce a PDF to its receiving byte budget while preserving labels and navigation.
+
+- [PDF delivery preflight](pdf-delivery-preflight/README.md) · [contract](pdf-delivery-preflight/SKILL.md) — Check what a recipient can read, open, and follow in the final PDF.
+
 The foundation's [evidence map](data-visualization-foundations/references/evidence-and-source-map.md)
 preserves research, practitioner guidance, public Registry lineage, and their
 distinct warrants. [Atlas exercises](data-visualization-foundations/references/atlas-exercises.md)

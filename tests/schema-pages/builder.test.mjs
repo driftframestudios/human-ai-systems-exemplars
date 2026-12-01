@@ -742,6 +742,8 @@ test("the private selection ledger classifies the complete repository skill fami
     "agency-and-action-writing",
     "citation-atlas-selection",
     "design-token-pipeline-stewardship",
+    "pdf-delivery-preflight",
+    "pdf-upload-optimization",
     "relational-execution-review",
     "repository-collaboration-cycle",
     "repository-handoff-readiness",
