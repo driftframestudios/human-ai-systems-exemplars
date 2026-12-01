@@ -23,7 +23,8 @@ executable, versioned contract material listed here.
 | A Figma, DTCG, compiler, or component-token integration | [Design-token pipeline](./foundations/design-token-pipeline.md) | Source authority, compatibility, generated artifacts, runtime adapters, recovery, and receipts |
 | A need to inspect state, failure, or recovery | [Run a lab](#run-a-lab) | Public interactive references and their technical probes |
 
-### Compare the two art-direction systems
+<a id="compare-the-two-art-direction-systems"></a>
+### Compare art-direction systems
 
 | Question | Industrial Ink | Soft Color Blocking |
 | --- | --- | --- |
@@ -134,7 +135,7 @@ provide the common question → mechanism → observation → instruction route.
 
 ## Compare representative patterns
 
-The [Visual Fidelity Pattern Library](./examples/README.md) pairs four responsive
+The [Visual Fidelity Pattern Library](./examples/README.md) pairs responsive
 image families with concise descriptions, figure captions, semantic companions,
 runnable sources, contract identities, rights standing, checksums, and focused
 tests. Its [rendered gallery](./examples/index.html) supports quick visual

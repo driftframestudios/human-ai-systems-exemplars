@@ -160,7 +160,7 @@ catalog. Recovery keeps every promised schema route; after adding contracts,
 prefer a forward repair over an older artifact that omits those routes.
 
 The accepted author-host Worker uses the same selected contract payload.
-Issue #18 and PRs #311-#313 preserve the earlier 13-contract delivery lineage;
+Issue #18 and PRs #311-#313 preserve the earlier delivery lineage;
 completed Issue #406, PR #480, and workflow run `38411427064` preserve the
 v0.3.0 activation lineage. Completed Issue #531 records the active v0.3.1
 parity, cache/CORS, activation, and recovery receipt; PR #536 preserves its
