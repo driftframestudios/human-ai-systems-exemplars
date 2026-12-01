@@ -16,7 +16,7 @@ from the built document root. [Local carrier verification](../deployment/cpanel/
 
 Run `npm run test:prod-css-projection-browser` when changing the production
 CSS profile or the About page’s stylesheet graph. Chromium compares the
-readable and projected pages at three widths in five modes. The cPanel README
+readable and projected pages across the declared widths and viewing modes. The cPanel README
 describes the interaction and destination checks in the same run.
 [Production verification](../deployment/cpanel/README.md#commands)
 
@@ -131,7 +131,7 @@ the materializer module alone.
 ### Context Canvas head routes
 
 `test:context-canvas-head-routes` is the repository-state gate. It derives the
-40 indexed top-level pages from the primary manifest, preserves the explicit
+indexed top-level pages from the primary manifest, preserves the explicit
 404 and retained-exemplar standing, parses canonical and social metadata plus
 recursive JSON-LD URLs, compares sitemap membership, enforces token/carrier
 authority, and checks the tracked occurrence matrix. Diagnostics aggregate and
@@ -181,25 +181,25 @@ npm run test:iframe-ancestry-browser
 npm run test:iframe-browser
 ```
 
-The focused suite verifies exact agreement across the 23-route Core family,
-the 15-route Canvas family, and their aggregate `/v1/` receipt. It covers
+The focused suite verifies exact agreement across the Core and Canvas families
+and their aggregate `/v1/` receipt. It covers
 normalized and collision-free aliases, bounded regular-file inputs, explicit
 package-local media, static runtime-resource observation, byte-identical and
 generated projections, deterministic receipts, unresolved local navigation,
 observed carrier-capability agreement, and exclusion of undeclared routes. The
 check forms the complete package in a temporary directory and leaves live
-delivery unchanged. The static carrier inventory accounts for all 28 iframe
-occurrences and 23 distinct hosted aliases while preserving adjacent local
+delivery unchanged. The static carrier inventory accounts for iframe
+occurrences and hosted aliases while preserving adjacent local
 full-view links.
 
 ### Carrier and browser contracts
 
 The Core carrier contract exercises its cross-origin route inside the declared
-sandbox. The Canvas route contract exercises all 15 generated documents inside
+sandbox. The Canvas route contract exercises the generated documents inside
 their exact sandbox and Permissions Policy profiles, including package media,
 popup, clipboard, download, modal, print, scriptless, keyboard, request-closure,
 telemetry, and 320-pixel containment observations. The standalone
-visual-media contract forms a temporary 38-route package and reads each route
+visual-media contract forms a temporary package and reads each route
 under reduced motion, print, forced colors, and 200% fixed/sticky-focus stress.
 It also checks computed SVG names, view boxes, rendered bounds, instance IDs,
 and text equivalents; the source suite compares authored and projected SVG
@@ -220,8 +220,9 @@ npm run verify:iframe-ancestry:live
 
 ### Live iframe observations
 
-For cPanel, pass `-- --tag "$PRODUCTION_TAG"` to the first two commands to
-verify the indexed iframe package in the reviewed carrier. Without that option
+For cPanel, pass `-- --tag "$PRODUCTION_TAG"` to the `verify:iframe-routes:live`
+and `verify:iframe-routes:policy` commands to verify the indexed iframe package
+in the reviewed carrier. Without that option
 the verifier builds the standalone package in memory. The ancestry
 check uses the fixed PODA carrier for a representative HTTP 200 and exact-policy
 preflight, a loopback-parent refusal, and an approved-production-parent positive
@@ -256,9 +257,9 @@ npm run visual:context-canvas-reference -- --phase <name>
 The Debrief reading-layout contract uses Chromium, Firefox, and Playwright
 WebKit. Prepare its engines with `npm run playwright:install:debrief-reading`.
 It checks complete movement headers, headings above prose, and wide evidence
-between prose runs across seventeen `.reading-flow` consumers, with
-source-adjacent widths. Six independent catalog controls preserve their
-authored block and grid compositions. Eight named family routes receive
+between prose runs across `.reading-flow` consumers, with
+source-adjacent widths. Independent catalog controls preserve their
+authored block and grid compositions. Named family routes receive
 focused alternate-mode, long-label, enlarged-text, and scripting-disabled
 observations according to the route-owned mode plan. Controlled regressions
 exercise the same behavioral assertions. The costing-principle control keeps
@@ -271,8 +272,8 @@ and WebKit establish the live 32px-to-prior-size reverse transition. Firefox
 establishes that transition whenever its multicolumn state invalidates; the
 one exact stale reverse-invalidation signature observed on hosted Linux Firefox
 for the 1440-pixel Genomic Viewer route also requires the live enlargement and
-bidirectional viewport-seam contracts. The bounded signature identifies three
-known flow indices across two named reading owners at the 16-pixel root and
+bidirectional viewport-seam contracts. The bounded signature identifies affected
+flow indices and reading owners at the 16-pixel root and
 1280-pixel container threshold; all unaffected flows retain two columns. A
 fresh page then verifies the prior-size, two-column state with the same
 extended-label population. That exact
@@ -287,10 +288,10 @@ environment record.
 The Debrief catalog browser contract uses Chromium and Playwright WebKit. The
 Case Brief carrier check is dependency-free and verifies that every generated
 catalog scan and Full Debrief At-a-Glance remains current with the bounded
-compact-account source. Catalog checks cover the six-field story contract,
+compact-account source. Catalog checks cover the story contract,
 paired quick scans, related media, route-qualified source fragments, and the
 fragment-free Full Debrief action. Full Debrief checks cover the repeated
-orientation, six-field wording, and basis-and-limits statement while keeping
+orientation, story wording, and basis-and-limits statement while keeping
 the deeper quick scans and media index in the catalog.
 
 The derivative check requires no encoder and leaves bytes unchanged; it
@@ -306,10 +307,10 @@ catalog-preview browser contract proves that
 responsive WebP metadata, SVG fallback metadata, captions, alternatives, and
 intrinsic geometry replace one another without stale attributes or horizontal
 overflow. The same focused route selects Case Brief mode across narrow,
-responsive-seam, and desktop widths, then verifies all sixteen source-maintained
-scans, their stable six-field order, thirty-two independently operable track
+responsive-seam, and desktop widths, then verifies the source-maintained
+scans, their stable field order, independently operable track
 disclosures, collapsed initial states, state-aware labels, related media, one
-complete-reading action, the five-route EHR group's atomic replacement and
+complete-reading action, the EHR group's atomic replacement and
 recovery behavior, and accurate displayed-route counts. Chromium and WebKit
 exercise the same disclosure contract over HTTP and direct-file viewing;
 forced-colors and print checks preserve focus, boundaries, and complete printed
@@ -338,7 +339,7 @@ checks classic-script initialization through direct local-file inspection,
 mount-local identity, malformed-data fallback and repaired remount, native
 controls, node detail, direct node and neighbor selection, focus, live status,
 local horizontal containment, reduced motion, forced colors, scriptless
-recovery, and print at the four accepted viewports. Passing results describe
+recovery, and print at the accepted viewports. Passing results describe
 the checked contract and Chromium behavior; receiving browsers and later graph
 data retain their own observation route.
 
@@ -354,8 +355,8 @@ owners.
 ### Complete visual reference
 
 The complete visual runner discovers every top-level route and requires each
-route to belong to exactly one family. Its standing three-viewport campaign is
-42 routes and 126 captures. Exit success establishes capture completion only;
+route to belong to exactly one family. Its standing campaign captures each route at the declared viewports. Exit success
+establishes capture completion only;
 review `summary.json` for console, HTTP, page, request, and traversal
 observations before interpreting the run.
 
@@ -535,10 +536,10 @@ A durable public handback names the selected repository script, public revision
 when needed, normalized result, and scope boundary without copying runner output
 or local diagnostic coordinates.
 
-The Core aggregate opens both declared projections of twenty tranche-owned
+The Core aggregate opens the declared projections of tranche-owned
 artifacts in fresh browser contexts. Strategy Canvas keeps its dedicated
-browser contract. The three focused aggregate commands separate the four
-decision canvases, nine planning instruments, and seven hierarchy, matrix, and
+browser contract. The focused aggregate commands separate the
+decision canvases, planning instruments, and hierarchy, matrix, and
 reference instruments so a change can use the nearest meaningful observation.
 Each page demonstrates its owned relationship, one material edit, a derived
 and serialized twin, compatible exchange, retained-state recovery, and clear
@@ -551,8 +552,8 @@ also confirms that prior versioned artifacts retain their historical identity
 and that semantic-only successors preserve the established static request and
 runtime-capability closure.
 
-The Narrative route carries ten fresh-context journeys. Four keep one material
-exchange path available for every projection. Six additional decision and
+The Narrative route carries fresh-context journeys. Shared journeys keep a material
+exchange path available for every projection. Additional decision and
 lifecycle journeys protect active-run prompt semantics, exact exclusive
 normalization, minimum usable sets, variant lineage, rapid composition
 identity, decision synchronization, held-open readiness, reference closure,
