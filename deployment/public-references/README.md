@@ -1,6 +1,6 @@
 # Context Canvas public-reference bindings
 
-This directory carries three reviewed relationships from Context Canvas semantic
+This directory carries reviewed relationships from Context Canvas semantic
 tokens to public receivers:
 
 - Registry bindings select public Enterprise Human-AI Practitioner Registry
@@ -78,7 +78,7 @@ rules then keep page identities, images, iframe routes, schema routes, and skill
 routes in the HTML, JSON-LD, sitemap, or metadata roles selected for them.
 
 [`context-canvas-head-authority-matrix.v1.json`](context-canvas-head-authority-matrix.v1.json)
-records every structured-head and sitemap occurrence across the 40 indexed
+records every structured-head and sitemap occurrence across indexed
 Context Canvas pages. Its schema and check route make source path, carrier,
 JSON pointer, semantic token, authority class, and relationship role directly
 inspectable. Update the route binding first when a receiver changes; then use
@@ -86,7 +86,7 @@ the matrix writer to review the resulting occurrence change.
 
 The tracked
 [`schema-companion-selection.v1.json`](schema-companion-selection.v1.json)
-selects the Collaboration Skills README and three typed examples as schema
+selects the Collaboration Skills README and typed examples as schema
 Worker companion resources. Their receiver activation belongs to the next
 accepted Worker publication. The selection makes that handoff explicit while
 the currently accepted Worker manifest continues to describe its published
