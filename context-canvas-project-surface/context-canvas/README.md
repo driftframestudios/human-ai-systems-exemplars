@@ -24,7 +24,7 @@ practitioner, domain reviewer, executive evaluator, or maintainer.
 
 - [`index.html`](index.html) introduces the technology leadership portfolio and the Context Canvas method.
 - [`ai-systems.html`](ai-systems.html) gathers methods, contracts, and working software for accountable decisions, explicit human authority, and recoverable work.
-- [`shared-machinery.html`](shared-machinery.html) compares ten instruments for framing, shaping, staging, recovering, and handing off work across tools and teams.
+- [`shared-machinery.html`](shared-machinery.html) compares instruments for framing, shaping, staging, recovering, and handing off work across tools and teams.
 - [`benchmark-orientation.html`](benchmark-orientation.html) connects benchmark revision, model and harness conditions, scoring, aggregation, uncertainty, and receiving use in one result coordinate.
 - [`maps-evaluations.html`](maps-evaluations.html) begins with Alignment Research Center's canonical MAPS canary record and keeps adjacent public ARA evaluation work source-bounded.
 - [Showcase](debriefs.html) collects case studies and articles.
@@ -39,7 +39,7 @@ parent page, and JavaScript adds bounded enhancement.
 
 The repository's [Visual Fidelity Contracts](../../visual-fidelity-contracts/README.md) describe stable semantic and composition contracts with canonical examples. The contracts support orientation while each route retains authority over color, rhythm, density, layout, and source-earned experimentation. The [Context Canvas reading](../../.agents/skills/context-canvas-surface-reading/README.md), [CSS-ownership](../../.agents/skills/context-canvas-css-ownership/README.md), [visual-verification](../../.agents/skills/context-canvas-visual-verification/README.md), and [anthropomorphic-cue audit](../../.agents/skills/audit-anthropomorphic-cues/README.md) overviews provide compact collaboration entries and link to their authoritative skill contracts.
 
-The [Context Canvas schema v1](../../schemas/context-canvas/1.0.0/README.md) supplies collection, visitor-surface, prototype-surface, and reference-artifact profiles. [Collaboration Skills 0.1.0](../../schemas/collaboration-skills/0.1.0/README.md) carries one portable contract, one retired projection, and one route-changing account into a cross-platform adoption kit. Human-readable page, skill, and account sources remain semantic authorities for their meaning. The exact-version Worker projection is observed at `schemas.vik.guru`; completed [Issue #406](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/406) preserves the earlier v0.3 delivery lineage, while completed [Issue #531](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/531), under the [Issue #18](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/18) delivery family, records the accepted v0.3.1 Worker publication and signed-out receipt.
+The [Context Canvas schema v1](../../schemas/context-canvas/1.0.0/README.md) supplies collection, visitor-surface, prototype-surface, and reference-artifact profiles. [Collaboration Skills 0.1.0](../../schemas/collaboration-skills/0.1.0/README.md) carries a portable contract, a retired projection, and a route-changing account into a cross-platform adoption kit. Human-readable page, skill, and account sources remain semantic authorities for their meaning. The exact-version Worker projection is observed at `schemas.vik.guru`; completed [Issue #406](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/406) preserves the earlier v0.3 delivery lineage, while completed [Issue #531](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/531), under the [Issue #18](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/18) delivery family, records the accepted v0.3.1 Worker publication and signed-out receipt.
 
 ## About comparison and fitted instruments
 
@@ -88,7 +88,7 @@ The [Showcase reading guide](showcase-reading.md) explains catalog modes, case-b
 - CSS owns the visual contract, reflow, print behavior, forced-color behavior, and reduced-motion response.
 - `visitor-boundary-contract.js` carries the ordinary-language context and exact ordered canary definition used to verify each source-authored visitor boundary.
 - `canvas-shell.js` progressively installs the route shelf, section rail, and shared footer, then preserves the verified visitor boundary immediately before attribution. Ordinary links and authored page content remain the durable path.
-- `about-media.js` starts the About visual sequence on a local 1280×720 plate-view poster and leaves playback, pause, seeking, and replay with native video controls. The same-origin R2 route carries the high-quality 1280×720 H.264 sequence; the page retains a one-shot 960×540 GIF recovery link and a visible description of its silent visual changes. The script pauses playback for print, background tabs, and a newly selected reduced-motion preference, while the poster and description retain the baseline reading. Eleven digest-verified source frames and the versioned sequence manifest make both carriers rebuildable without recapturing live pages. `npm run capture:about-visual-sequence` intentionally refreshes the six repository-rendered problem-shaping frames and their digests; `npm run build:about-visual-sequence` rebuilds the local GIF and poster through a pinned Pillow runtime; the optional `--mp4-output <path>` argument adds the 25 fps progressive carrier through FFmpeg; `npm run refresh:about-visual-sequence` performs capture and local rebuild after an intentional source-page change. The plate-first sequence moves repeatedly among implementation, problem, and solution views. Its one-shot assembly-relay boundary adapts Codrops’ pixel-grid and slice-reveal studies to the existing cobalt, citron, and paper palette while every source view receives a stable hold.
+- `about-media.js` starts the About visual sequence on a local 1280×720 plate-view poster and leaves playback, pause, seeking, and replay with native video controls. The same-origin R2 route carries the high-quality 1280×720 H.264 sequence; the page retains a one-shot 960×540 GIF recovery link and a visible description of its silent visual changes. The script pauses playback for print, background tabs, and a newly selected reduced-motion preference, while the poster and description retain the baseline reading. Digest-verified source frames and the versioned sequence manifest make both carriers rebuildable without recapturing live pages. `npm run capture:about-visual-sequence` intentionally refreshes the repository-rendered problem-shaping frames and their digests; `npm run build:about-visual-sequence` rebuilds the local GIF and poster through a pinned Pillow runtime; the optional `--mp4-output <path>` argument adds the 25 fps progressive carrier through FFmpeg; `npm run refresh:about-visual-sequence` performs capture and local rebuild after an intentional source-page change. The plate-first sequence moves repeatedly among implementation, problem, and solution views. Its one-shot assembly-relay boundary adapts Codrops’ pixel-grid and slice-reveal studies to the existing cobalt, citron, and paper palette while every source view receives a stable hold.
 - `who-to-believe-system-graph.js` admits one finite, page-local graph contract, then coordinates architecture comparison, concern emphasis, direct node selection, and incoming or outgoing neighbor traversal. Its frozen classic-script/CommonJS API keeps the same controller available to direct local inspection and focused tests. Native controls own input semantics; the adjacent HTML reading carries every node and connection through scriptless, print, and recovery states.
 - Showcase movies use native playback controls, metadata preload, intrinsic geometry, and a reviewed poster. Each Visual description disclosure opens the written sequence beside its movie. The selected page owns the description and the same-origin R2 Worker delivers the media.
 - Prototype scripts own local interaction state. Sandboxed iframes declare the capabilities each instrument actually uses. Their Core and Canvas route families remain separate inside the aggregate `/v1/` delivery package.
@@ -204,7 +204,7 @@ selects the author-approved destinations for `PUBLIC_URL_EXTERNAL_*` keys.
 About uses these keys for external reading and source links, its license,
 and its hosted video and poster. The binding keeps those destinations separate
 from Registry Atlas selections and repository-owned route derivation while
-the materializer resolves all three families into the public build.
+the materializer resolves the families into the public build.
 
 The shared footer shows Registry, GitHub, and professional-profile labels
 when you open the authored HTML directly. GitHub Pages and the production
@@ -233,9 +233,9 @@ destinations from inheriting one shared iframe policy. The Conditioning Field
 is a supplemental Context Canvas instrument in the Core delivery family: its
 hosted projection uses scripts and projected popup exits, while its adjacent
 full view remains the ordinary `conditioning-field.html` link. The About
-cartography remains a recorded embedded-document exception with five labelled
+cartography remains a recorded embedded-document exception with labelled
 separate-tab links. The current Debriefs catalog now carries a dedicated
-recoverable-enterprise-forms route. Four historical example cards preserve
+recoverable-enterprise-forms route. Historical example cards preserve
 their recorded preparation state instead of acquiring a retrospective link.
 
 The dependency-free materializer retains a tested hosted-iframe twin seam for
@@ -359,8 +359,8 @@ npm run visual:context-canvas-reference -- --phase before
 npm run visual:context-canvas-reference -- --phase after-about --family entry-and-catalog
 ```
 
-Each run requires all 42 current routes to have exactly one family, then records
-126 narrow, desktop, and wide full-page images, the source revision, route
+Each run requires each current route to have exactly one family, then records
+narrow, desktop, and wide full-page images, the source revision, route
 standing, browser observations, and a local route-group index under ignored
 `.visual-runs/context-canvas-reference/`. When the loopback runner requests a
 declared `iframes.vik.guru/v1/` carrier, one exact Chromium
