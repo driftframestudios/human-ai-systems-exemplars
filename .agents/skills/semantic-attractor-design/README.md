@@ -2,7 +2,7 @@
 
 Use the [skill contract](SKILL.md) to write and review guidance that makes the
 intended state, exact boundaries, and next action easy to identify. The full
-three-rung ladder distinguishes direct constitutive states, familiar antonyms,
+ladder distinguishes direct constitutive states, familiar antonyms,
 and necessary explicit exclusions while preserving source and evidence meaning.
 
 ## Concrete example
