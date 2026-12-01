@@ -184,6 +184,8 @@ tag before any host activation.
      builder and verifier, stages both outputs privately, and follows the
      ordered cutover and recovery contract.
 
+### Recover from an advancing branch
+
 If `prod` advances before step 4, begin again from the new accepted source and
 regenerate the carrier. Updating the older carrier branch would weaken the
 `R^1 = S` relationship that makes the handoff inspectable.
@@ -201,6 +203,8 @@ deployments remain at their recorded coordinates. A separately authorized
 artifact contract starts any rebuild, tag, carrier staging, or activation.
 Production carrier staging begins after exact `S` acceptance and may update
 commit-bound metadata even when authored source stayed equal.
+
+### Select the receiving path
 
 The human-operated [pull-model enrollment and first cutover](FIRST-CUTOVER.md)
 owns a shell-capable managed clone. [Shell-free cPanel artifact
@@ -225,6 +229,8 @@ quarantine remains a separate human host action. The installer then accepts an
 empty receiving surface plus explicitly named host-owned paths, deploys from
 verified Git blobs, and records only bounded current/pending release state
 outside the clone.
+
+### Understand the deployment manifest
 
 Each generated deployment manifest binds the Git source SHA; the tracked
 configuration, primary manifest, and semantic asset inventory paths, Git blob
