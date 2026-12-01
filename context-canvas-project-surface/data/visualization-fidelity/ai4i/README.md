@@ -1,7 +1,7 @@
 # AI4I: product mix, overlapping flags, and label reconciliation
 
 This source supplies a second manufacturing comparison for the Visual Fidelity
-Atlas. Its 10,000 published, generated operating records support product-type
+Atlas. Its published, generated operating records support product-type
 comparisons and a precise distinction between a failure label, a failure-mode
 membership, and a record carrying any mode flag. SECOM retains its separate
 population, measure, and time basis.
@@ -24,37 +24,18 @@ license governs the surrounding implementation; dataset attribution and CC BY
 
 Source SHA-256: `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`.
 
-## Counts come from records
+## Source labels and reconciliation
 
-| Source Type | Records | Machine-failure label | Any mode flag | Label/flag disagreements |
-| --- | ---: | ---: | ---: | ---: |
-| L | 6,000 | 235 | 243 | 16 |
-| M | 2,997 | 83 | 81 | 6 |
-| H | 1,003 | 21 | 24 | 5 |
-| All types | 10,000 | 339 | 348 | 27 |
+The [derived summary](summary.v1.json) carries the product-type comparisons
+and the reconciliation of machine-failure labels with mode flags. Type denotes
+the source's product quality variant; UDI identifies each record. Time windows
+and independent physical-machine identity remain unspecified.
 
-Type denotes the source's product quality variant. It supplies a cohort
-dimension, rather than a site, business unit, or organization. The source
-page's prose percentages differ from the released row counts; the table above
-uses the records themselves. UDI provides record identity. It leaves elapsed
-time, calendar windows, and independent physical-machine identity unspecified.
-
-The five failure-mode fields are TWF (tool wear), HDF (heat dissipation), PWF
-(power), OSF (overstrain), and RNF (random). The source retains each field as a
-binary label. A row may carry several mode labels.
-
-| Published Machine failure label | At least one mode flag | Records |
-| --- | --- | ---: |
-| 0 | No | 9,643 |
-| 0 | Yes | 18 |
-| 1 | No | 9 |
-| 1 | Yes | 330 |
-
-Mode memberships sum to 373 across 348 distinct flagged records; 24 records
-carry several modes. The published target and the union of flags disagree on
-27 records. The derivation preserves both definitions and reports the
-disagreement. Repairing or relabeling the upstream records would constitute a
-different dataset and require its own question and source decision.
+The failure-mode fields are TWF (tool wear), HDF (heat dissipation), PWF
+(power), OSF (overstrain), and RNF (random). Each field is a binary label, and
+a record can carry multiple mode labels. The published target and the union of
+flags can disagree; the derivation retains both definitions. Relabeling the
+upstream records would require a separate dataset and source decision.
 
 ## Derivation and absence semantics
 

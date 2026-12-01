@@ -52,8 +52,7 @@ release receives a new independent inspection and a reviewed binding update.
 | Public root | `https://kindlight.systems/` |
 | License standing | Apache-2.0, confirmed for `kindlight.systems` by the source owner |
 
-Independent inspection found 648 records: 647 current records and one retained
-archive. The binding admits current, identity-verified records with normalized
+The binding admits current, identity-verified records with normalized
 HTTPS routes on the exact public host. It rejects ambiguous title matching,
 archived records, example and local hosts, provider-local routes, URL credentials,
 query strings, fragments, and malformed or incomplete token coverage.
