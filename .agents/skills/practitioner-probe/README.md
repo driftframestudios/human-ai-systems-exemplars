@@ -35,7 +35,7 @@ observation that can establish containment.
 
 ## Working path
 
-Select one to three questions in order of discriminating value. Read the owning
+Select the smallest decision-changing set of questions in order of discriminating value. Read the owning
 source and one downstream consumer, then stop when the answer changes or bounds
 an instruction, implementation route, observation, recovery move, or loop exit.
 
