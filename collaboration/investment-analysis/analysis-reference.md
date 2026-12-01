@@ -191,3 +191,7 @@ and `capsule.browser.test.mjs`, alongside existing state, presentation, and pack
 contracts. Hosted iframe upload remains human-controlled.
 
 Rejected file recovery keeps the original decoded string, including Unicode and CRLF, in the shared UI closure. The editable textarea follows native newline normalization. The local `investmentAnalysis.getRejectedFileText()` reader exposes that recovery text separately from accepted state, Prompt Capsules, reports, and diagnostics. A successful import or **Clear rejected file draft** releases it; ordinary field edits and stale file reads preserve the accepted-state boundary. Recognized legacy method aliases and canonical source keys must identify the same method before migration. IPv4-mapped IPv6 provenance uses the existing local-IPv4 policy after URL normalization; this syntax policy performs no network lookup or SSRF assessment.
+
+## Historical source baseline
+
+The historical source-reading baseline for this work is the accepted main tree at `a2b6f4355b87115e078f9f94760fedcfa3734ad0`. The calculator offered change frameworks, an attention lens, editable presets, inline calculations, and a generated leave-behind. Discovery & Alignment supplied the three-quarter default. The Model Studio supplied method descriptions, fixed illustrative context, selected-method state, and a Prompt Capsule. About supplied a prose equivalent. The shared layer adds the analysis and an About table while preserving those roles.

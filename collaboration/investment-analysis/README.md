@@ -30,48 +30,17 @@ and hosted delivery retain the separate checks in the reference.
 - `state.schema.json`: generated, self-contained JSON Schema 2020-12 projection of `core.schema()`, version 0.2.0. Its canonical identifier describes identity; hosted retrieval follows an explicit publication step.
 - `example.json`: synthetic material instance with hand-checkable numbers for calculation and exchange review. Company economics and service-outcome findings require their own source evidence.
 
-The historical source-reading baseline for this work is the accepted main tree at `a2b6f4355b87115e078f9f94760fedcfa3734ad0`. The calculator offered change frameworks, an attention lens, editable presets, inline calculations, and a generated leave-behind. Discovery & Alignment supplied the three-quarter default. The Model Studio supplied method descriptions, fixed illustrative context, selected-method state, and a Prompt Capsule. About supplied a prose equivalent. The shared layer adds the analysis and an About table while preserving those roles.
 
-## Two axes
+## Explore the reference
 
-[Read two axes](analysis-reference.md#two-axes).
-
-## Numeric and economic meaning
-
-[Read numeric and economic meaning](analysis-reference.md#numeric-and-economic-meaning).
-
-## Exchange and recovery
-
-[Read exchange and recovery](analysis-reference.md#exchange-and-recovery).
-
-## Semantic provenance
-
-[Read semantic provenance](analysis-reference.md#semantic-provenance).
-
-### Named public-provenance admission
-
-[Read named public-provenance admission](analysis-reference.md#named-public-provenance-admission).
-
-### Receipt time and heuristic standing
-
-[Read receipt time and heuristic standing](analysis-reference.md#receipt-time-and-heuristic-standing).
-
-## Decision structure and maintenance
-
-[Read decision structure and maintenance](analysis-reference.md#decision-structure-and-maintenance).
-
-## Local evidence and delivery
-
-[Read local evidence and delivery](analysis-reference.md#local-evidence-and-delivery).
-
-## Cost, ownership, and resource boundaries
-
-[Read cost, ownership, and resource boundaries](analysis-reference.md#cost-ownership-and-resource-boundaries).
-
-## Cohesive reading and captured reports
-
-[Read cohesive reading and captured reports](analysis-reference.md#cohesive-reading-and-captured-reports).
-
-## Portable investment Prompt Capsules
-
-[Read portable investment prompt capsules](analysis-reference.md#portable-investment-prompt-capsules).
+- <a id="two-axes"></a>[Analysis axes](analysis-reference.md#two-axes)
+- <a id="numeric-and-economic-meaning"></a>[Numeric and economic meaning](analysis-reference.md#numeric-and-economic-meaning)
+- <a id="exchange-and-recovery"></a>[Exchange and recovery](analysis-reference.md#exchange-and-recovery)
+- <a id="semantic-provenance"></a>[Semantic provenance](analysis-reference.md#semantic-provenance)
+- <a id="named-public-provenance-admission"></a>[Public-provenance admission](analysis-reference.md#named-public-provenance-admission)
+- <a id="receipt-time-and-heuristic-standing"></a>[Receipt time and heuristic standing](analysis-reference.md#receipt-time-and-heuristic-standing)
+- <a id="decision-structure-and-maintenance"></a>[Decision structure and maintenance](analysis-reference.md#decision-structure-and-maintenance)
+- <a id="local-evidence-and-delivery"></a>[Local evidence and delivery](analysis-reference.md#local-evidence-and-delivery)
+- <a id="cost-ownership-and-resource-boundaries"></a>[Cost, ownership, and resource boundaries](analysis-reference.md#cost-ownership-and-resource-boundaries)
+- <a id="cohesive-reading-and-captured-reports"></a>[Cohesive reading and captured reports](analysis-reference.md#cohesive-reading-and-captured-reports)
+- <a id="portable-investment-prompt-capsules"></a>[Portable investment Prompt Capsules](analysis-reference.md#portable-investment-prompt-capsules)
