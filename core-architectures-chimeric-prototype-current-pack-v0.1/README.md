@@ -183,7 +183,7 @@ npm run test:core-browser
 The direct suite establishes the named state, migration, store-observation,
 aggregation, and manifest-identity cases. The browser contract establishes its
 rendered interaction, recovery, accessibility, and collaboration-channel
-slices. `test:core-browser` exercises all three current Core tranches across
+slices. `test:core-browser` exercises the current Core tranches across
 the root and Context projections. The focused commands remain available during
 a named change:
 
