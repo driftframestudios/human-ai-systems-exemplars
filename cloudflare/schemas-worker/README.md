@@ -290,8 +290,8 @@ and [HTML handling](https://developers.cloudflare.com/workers/static-assets/rout
 
 ### Catalog source and edge observation
 
-The single root capture on 2026-10-04 UTC returned HTTP 200 HTML. All 8,116
-authored bytes remained in their original order, with one 938-byte script
+The single root capture on 2026-10-04 UTC returned HTTP 200 HTML. All
+authored bytes remained in their original order, with a script
 inserted immediately before the unique authored `</body>` boundary. The capture
 stays in ignored local evidence. Its observed script references the platform's
 challenge-detection route; that observation establishes a transformation shape
@@ -304,7 +304,7 @@ containing ten decimal digits. Every other added byte, the insertion position,
 and every authored byte remain exact. A changed edge shape receives another
 bounded observation and review.
 
-The 2026-10-18 production acceptance matched this recorded 938-byte addition at
+The 2026-10-18 production acceptance matched this recorded addition at
 both `/` and `/index.html`; every authored byte remained in order. That dated
 match records current delivery evidence, while subsequent deliveries receive
 fresh checks.
