@@ -742,10 +742,13 @@ test("the private selection ledger classifies the complete repository skill fami
     "agency-and-action-writing",
     "citation-atlas-selection",
     "design-token-pipeline-stewardship",
+    "pdf-delivery-preflight",
+    "pdf-upload-optimization",
     "relational-execution-review",
     "repository-collaboration-cycle",
     "repository-handoff-readiness",
     "repository-orientation-stewardship",
+    "selected-work-slide-art-direction",
     "supportive-change-writing",
   ]);
   for (const skillName of visualizationLadderNames) {
