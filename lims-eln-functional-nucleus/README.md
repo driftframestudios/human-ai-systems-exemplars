@@ -53,7 +53,7 @@ flowchart LR
 
 The governance schema and the constellation release carry different meanings.
 Schema `2.0.1` versions the shared governance grammar. Nucleus `0.3.1` aligns
-the four program repositories on Control Plane Profile `0.3.0` while each
+the program repositories on Control Plane Profile `0.3.0` while each
 repository retains its own release authority.
 
 ### Read captured member documentation as snapshot evidence
@@ -159,8 +159,8 @@ python3 -m pip install -e './lims-eln-comparative-evidence[validation]'
 (cd lims-eln-comparative-evidence && PYTHONPATH=src python3 tools/validate_repository.py && PYTHONPATH=src python3 -m unittest discover -s tests -v && PYTHONPATH=src python3 tools/check_contract_conformance.py --contract-source ../lims-eln-program-specification/src)
 ```
 
-The captured enterprise validator runs 197 local tests. Seventeen live PostgreSQL, RLS,
-and upgrade receipts activate when configured DSNs, a synthetic HMAC key, and
+The captured enterprise validator runs local checks. PostgreSQL, RLS, and upgrade
+checks activate when configured DSNs, a synthetic HMAC key, and
 `psql` are available; static SQL, Flyway, tenancy, and workbench proofs remain
 part of every local run.
 
@@ -169,7 +169,7 @@ fixtures, and evidence boundaries.
 
 ## Snapshot and authority posture
 
-This encounter captures the exact committed HEAD from each of the five sibling
+This encounter captures the exact committed HEAD from each sibling
 source repositories after integration with its `develop` foundation. Every
 source status was empty at capture. The manifest and copy receipt name each
 branch, base branch, and commit, so a future collaborator can reproduce the
