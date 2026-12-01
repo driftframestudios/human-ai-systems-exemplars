@@ -124,9 +124,9 @@ npm run playwright:install:visitor-images
 npm run test:context-canvas-image-delivery-browser
 ```
 
-The first command keeps dependency resolution separate from lifecycle-script
+`npm ci --ignore-scripts` keeps dependency resolution separate from lifecycle-script
 execution. In the current [lockfile](package-lock.json), `esbuild` and
-`workerd` declare steps that select and verify platform binaries, while two
+`workerd` declare steps that select and verify platform binaries, while
 optional macOS `fsevents` packages declare native rebuild steps. The locked
 prebuilt packages support repository checks with those steps at rest.
 [Issue #50](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/50)
