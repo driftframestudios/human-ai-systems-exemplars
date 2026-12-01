@@ -65,6 +65,10 @@ remain the collaboration truth after the capture date. Scan aids belong in
 this parent orientation unless a later snapshot regeneration explicitly
 updates captured bytes.
 
+The captured Governance introduction describes runtime code flowing from
+Program. The maintained constellation uses Program-owned shared contracts;
+each implementation owns its runtime code.
+
 For infrastructure questions, the captured Enterprise
 [`infra/README.md`](lims-eln-enterprise-implementation/infra/README.md) explains
 the local Compose production-shape and the Terraform evidence baseline. Use
