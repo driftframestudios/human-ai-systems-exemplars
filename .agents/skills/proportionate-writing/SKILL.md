@@ -33,6 +33,14 @@ When the task names a complete set or asks for comprehensive coverage, account f
 
 Use a sentence for one change, steps for a task, a table for comparison, an example for behavior, and explanation for mechanisms and tradeoffs. Combine forms when the reader needs them. Apply a word count or fixed template when the receiving task explicitly requires it.
 
+### Rule: Counts require the human's selection
+
+Counts are prohibited in README prose, Issue bodies, and pull-request descriptions unless the human explicitly selects a particular count for that use. This includes test totals, file inventories, link totals, route totals, and progress or coverage counts. Link to the owning test, report, or platform view when a reader needs the result. Preserve exact versions, identifiers, command arguments, measurements, limits, and other technical values that define behavior; these are not aggregate progress counts. Preserve immutable source artifacts and governed quotations in their owning form. When a count appears necessary to express a contract, keep the exact contract with its existing owner and ask the human to select the count before adding it to these prose surfaces.
+
+### Rule: Platform fields and current records own their facts
+
+An Issue's type, milestone, state, relationships, and a PR's review or check state belong to their existing platform fields. Let those fields carry facts visible there. The body states the outcome, current action, material boundary, and receiving route; Git history, linked PRs, checks, and release records preserve their own history. Remove superseded progress narration from the body. A bounded comment earns its place when a reviewer needs a distinct decision or discussion; a routine status update can remain in its existing owner.
+
 ### Rule: Structure follows reader questions
 
 Introduce a descriptive subheading when a reader can usefully enter, locate, or return to a distinct task, topic, decision, or evidence boundary. Group related material under it and nest headings in order. Keep an uninterrupted explanation together when splitting would hide its argument. A table supports parallel lookup or comparison; a diagram supports relationships or flow when its labels and a text route retain the same essential meaning. Preserve existing links and anchors when reorganizing.
