@@ -3,7 +3,7 @@
 ## Current standing
 
 This folder is a reader-entry route. Research methods and domain evidence stay
-with their named sources; the local atlases provide two inspectable
+with their named sources; the local atlases provide inspectable
 projections rather than one universal research protocol.
 
 ## Reader job
