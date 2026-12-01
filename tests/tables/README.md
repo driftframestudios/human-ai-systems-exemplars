@@ -12,7 +12,7 @@ From the repository root, select one existing component or explicitly select
 - `hiring-table-media`: [hiring table/media source fixtures](test_hiring_table_media.py).
 - `table-context`: [source-preserving projector fixtures](test_table_context.py).
 - `visitor-labels`: [visitor-label inventory fixtures](visitor-labels/test_visitor_labels.py).
-- `all`: those four components, once each, in the order above.
+- `all`: those components, once each, in the order above.
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 uv run --isolated --no-project --python 3.12 --managed-python -- python -m tests.tables.run_components table-context
@@ -36,7 +36,7 @@ native skip reporting:
 PYTHONDONTWRITEBYTECODE=1 uv run --isolated --no-project --python 3.12 --managed-python -- python -m unittest discover -s tests/tables -p test_component_entry.py -v
 ```
 
-These entry fixtures are separate from `all`, which preserves the four existing
+These entry fixtures are separate from `all`, which preserves the existing
 components. Their original direct unittest commands remain compatible. A single
 focused module remains a complete route when it answers the question; this
 entry adds explicit selection, not new domain expectations. Browser geometry,
@@ -129,11 +129,11 @@ uv run --no-cache --no-build --isolated --no-project \
   -- python -m tests.tables.parser_reference_comparison
 ```
 
-The #328 comparison retains the standard-library projector. Eight fixtures
-matched literal semantic expectations across all three parsers before and after
-projection; 197 outside-edit byte intervals, 189 edits and idempotence checks
-established the current patch route's preservation boundary. Both references
-recovered one omitted-end-tag fixture that the current route explicitly returns
+The #328 comparison retains the standard-library projector. The fixtures
+matched literal semantic expectations across the parsers before and after
+projection; preservation and idempotence checks established the current patch
+route's boundary. The reference parsers recovered an omitted-end-tag fixture
+that the current route explicitly returns
 to its source owner. That tolerance is a different capability from preserving
 authored serialization.
 
