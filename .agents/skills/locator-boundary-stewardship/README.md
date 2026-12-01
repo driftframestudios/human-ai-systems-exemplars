@@ -10,7 +10,8 @@ gated coordinates remain recoverable through an authorized resolver.
 - Return to the [repository skill catalog](../README.md) when source-authority
   mapping or issue-chain coordination owns the broader result.
 
-## Four receiving forms
+<a id="four-receiving-forms"></a>
+## Receiving forms
 
 | Reader need | Fitting form |
 | --- | --- |
