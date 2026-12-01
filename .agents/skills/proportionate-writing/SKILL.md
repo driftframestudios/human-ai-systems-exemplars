@@ -41,6 +41,8 @@ Counts are prohibited in README prose, Issue bodies, and pull-request descriptio
 
 An Issue's type, milestone, state, relationships, and a PR's review or check state belong to their existing platform fields. Let those fields carry facts visible there. The body states the outcome, current action, material boundary, and receiving route; Git history, linked PRs, checks, and release records preserve their own history. Remove superseded progress narration from the body. A bounded comment earns its place when a reviewer needs a distinct decision or discussion; a routine status update can remain in its existing owner.
 
+Repeating platform metadata or prohibited counts in these bodies is prohibited. Remove duplicate prose at its owner instead of creating recurring string searches, synchronization tasks, or validation gates to maintain the duplicate. An existing executable contract retains its own authority; a prose cleanup alone does not justify a new checker.
+
 ### Rule: Structure follows reader questions
 
 Introduce a descriptive subheading when a reader can usefully enter, locate, or return to a distinct task, topic, decision, or evidence boundary. Group related material under it and nest headings in order. Keep an uninterrupted explanation together when splitting would hide its argument. A table supports parallel lookup or comparison; a diagram supports relationships or flow when its labels and a text route retain the same essential meaning. Preserve existing links and anchors when reorganizing.
