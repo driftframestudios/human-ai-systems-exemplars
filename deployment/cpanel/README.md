@@ -2,8 +2,8 @@
 
 [Clean URLs, local ZIP builds, and IntelliJ minify/prettify instructions](ROUTES-AND-FORMATTING.md)
 
-The production projection gives one accepted repository coordinate two
-disjoint, reviewable, production-shaped document-root closures:
+The production projection turns an accepted repository coordinate into
+separate, reviewable, production-shaped document-root closures:
 
 - `primary-public/` carries the explicitly selected `vik.guru` visitor files,
   with the selected Context Canvas `index.html` at its root; and
@@ -261,7 +261,7 @@ the installed closure as successful and leaves transaction cleanup as a
 visible local follow-up.
 
 This repository contract establishes deterministic membership, carried bytes,
-and a fail-closed host installer for the two closures. Exact cPanel paths,
+and a fail-closed host installer for both delivery closures. Exact cPanel paths,
 credentials, the first legacy-site backup, activation, cache behavior, and live
 route observations remain with their separately authorized receiver.
 
