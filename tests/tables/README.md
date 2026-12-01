@@ -94,7 +94,7 @@ directory. Atomically published checkpoints reuse completed cases while the
 case parameters, harness, runtime identity and requested source/package bytes
 agree. Changed inputs and incomplete cases run again. `--case <exact-id>` selects
 one observation. Attempt summaries retain reuse, new cases and browser launches
-separately; a fully reusable campaign launches zero browsers. Temporary writes
+separately; a fully reusable campaign reuses its checkpoints without launching a browser. Temporary writes
 remain separate from accepted checkpoints. Parent checks
 fulfill public iframe requests with current local package bytes and keep the
 declared sandbox. External resources receive local empty responses, so font
