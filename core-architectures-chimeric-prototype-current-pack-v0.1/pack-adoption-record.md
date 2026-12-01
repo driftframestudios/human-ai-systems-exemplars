@@ -2,6 +2,8 @@
 
 This record describes the Prompt Capsule adoption represented in the source pack. The manifest and runnable artifacts own current identities and behavior.
 
+## Orientation and tracing
+
 PODA v0.1.5, Alignment Worksheet v0.1.4, Impact Map v0.1.5, and Context Tree
 v0.1.7 complete the current Orientation and Tracing family’s Prompt Capsule
 adoption. PODA carries the purpose-to-activity orientation and its accepted
@@ -13,6 +15,8 @@ remain presentation state. Each artifact supplies plain and skill-assisted
 Markdown, one view-independent represented-state fingerprint, fitting public
 collaboration loops, and a complete plain reading when JavaScript is absent.
 
+## Comparison and threshold
+
 Strategy Canvas v0.2.5 and First Responsible Version Matrix v0.1.4 complete
 the current Comparison and Threshold family’s Prompt Capsule adoption. Each
 derives complete plain and skill-assisted Markdown from its own accepted state,
@@ -21,6 +25,8 @@ collaboration loops, and leaves a complete plain reading available without
 JavaScript. The matrix retains its threshold cards, focus view, routes, and
 recovery semantics as authority; the Markdown is a portable handoff from that
 state.
+
+## Shared surfaces and topology
 
 Shared Surface Priority Map v0.1.4, Service-design Blueprint v0.2.6, AI
 Systems Service Blueprint v0.1.5, and Software Architecture Views v0.1.4
@@ -33,6 +39,8 @@ views carry every view and attachment for the modeled element. Their Markdown
 views retain the complete represented state while transient focus and
 selection stay with the interactive artifact.
 
+## Recovery routing and revision
+
 Upstream Revision Loop v0.1.5 and Recovery Routing Atlas v0.1.5 complete the
 current Recovery Routing and Revision family’s Prompt Capsule adoption. The
 loop carries downstream observations back to a named prior artifact and
@@ -42,6 +50,8 @@ strain cue, restored condition, fitting route, and evidence worth preserving.
 Both Markdown views retain that complete represented state while selection and
 other interface-only details stay local to the artifact.
 
+## Participatory elicitation and specification
+
 Participatory Design Kit v0.1.4 and Specification-by-Example v0.1.7 complete
 the current Participatory Elicitation and Specification family’s Prompt
 Capsule adoption. The kit carries the complete workflow arrangement, activity
@@ -49,6 +59,8 @@ materials, and example fragments that make participant knowledge actionable.
 The specification carries every rule and Given / When / Then scenario that
 turns shared understanding into observable behavior. Both handoffs retain the
 full represented state while interface focus stays with the working artifact.
+
+## Pattern fit and behavior protection
 
 Pattern–Problem Surface Matrix v0.1.5, Jobs-to-be-Done Treemap v0.1.4, and
 Unit-test-first Design v0.1.5 complete the current Pattern Fit and Behavior
@@ -58,6 +70,8 @@ weight, evidence, route, and review trigger. Unit-test-first Design carries
 each protected behavior from its source and preconditions through its expected
 results and platform-independent test target. Their Markdown views retain the
 complete represented state while selection remains with the working artifact.
+
+## Measurement, reflection, and judgment
 
 HEART Chart v0.1.6, Plus / Delta v0.1.5, and Practitioner Judgment Probes
 v0.1.5 complete the current Measurement, Reflection, and Judgment family’s
