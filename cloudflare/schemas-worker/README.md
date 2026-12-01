@@ -44,7 +44,7 @@ The accepted skill boundary contains the shared resources under `/skills/`:
 
 - `/skills/catalog.json` is the exact reviewed public-ready catalog.
 - `/skills/<name>/projection.json` carries each machine-readable
-  projections at its declared `https://schemas.vik.guru/skills/<name>/projection.json`
+  projection at its declared `https://schemas.vik.guru/skills/<name>/projection.json`
   identity.
 - `/skills/source/` carries the exact `SKILL.md`
   semantic authorities, their declared public dependencies, and the catalog's
