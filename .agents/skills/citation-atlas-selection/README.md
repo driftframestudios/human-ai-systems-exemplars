@@ -11,7 +11,7 @@ Use this skill to resolve a supplied citation Atlas to one exact public referenc
 
 ## Concrete example
 
-**Situation:** A public README needs guidance on population-aware explanation. Several Atlas records mention audiences, and two records have similar titles.
+**Situation:** A public README needs guidance on population-aware explanation. Several Atlas records mention audiences, and some records have similar titles.
 
 **Use:** Run [`scripts/lookup.py`](scripts/lookup.py) against the supplied Atlas with the relevant family and reader-job filters. Compare the returned stable keys, canonical relations, lifecycle states, selection guidance, and public routes. Repeat the lookup with the chosen exact key.
 
