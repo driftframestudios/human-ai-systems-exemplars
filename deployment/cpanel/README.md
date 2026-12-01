@@ -119,7 +119,7 @@ npm run verify:prod-carrier-transfer -- --tag "$PRODUCTION_TAG" --receipt ".cpan
 temporary storage; it does not attest an existing carried artifact.
 `test:prod-css-projection-browser` compares the tracked readable graph with the
 generated graph across narrow, desktop, and wide enhanced, scriptless, print,
-forced-color, and reduced-motion states. Each of the 15 pairs compares document
+forced-color, and reduced-motion states. Each comparison covers document
 structure, text, computed styles, pseudo-elements, and geometry. In desktop
 enhanced screen mode, the test also changes the onward link’s path and fragment
 independently. It reads the document structure after each change and restores
@@ -277,7 +277,7 @@ historical recovery identity. The active receiver establishes:
   Sync projection around the reviewed authored body;
 - `X-Content-Type-Options: nosniff` and `Referrer-Policy: no-referrer` on every
   manifest route;
-- manifest-declared types for seven Markdown files, the root web manifest, and
+- manifest-declared types for Markdown files, the root web manifest, and
   the exact Strategy Canvas schema route;
 - a permanent edge redirect from `www.vik.guru` to the apex with path and query
   preserved; and
@@ -289,19 +289,18 @@ source keeps the public collaboration address readable; the edge rewrite adds
 proportionate friction for mechanical harvesting while preserving the visible
 address for human visitors. Capable search agents can still recover this
 intentionally public contact route. The 2026-10-19 acceptance pass recovered
-the exact authored bytes from all 84 HTML responses after reversing only the
-declared Cloudflare transformations. All 351 remaining primary routes were
-inspected directly: 350 matched byte for byte, while `robots.txt` carried the
-intentional managed preamble. Chromium and WebKit exposed the public address as
+the exact authored bytes from the HTML responses after reversing only the
+declared Cloudflare transformations. The remaining primary routes matched
+byte for byte, with the intentional managed preamble on `robots.txt`. Chromium and WebKit exposed the public address as
 visible accessibility text on representative About, AI Systems, and Debrief
 routes. AI Labyrinth remains off after the v0.4.0 byte-preservation diagnostic.
 These are named receiver decisions rather than source-file transformations,
 and live byte receipts classify both managed edge projections explicitly.
 
-Email Address Obfuscation also recognizes 26 `artifact@version` coordinates as
-email-shaped text. Chromium exposed all 26 inspected coordinates in the
+Email Address Obfuscation also recognizes `artifact@version` coordinates as
+email-shaped text. Chromium exposed the inspected coordinates in the
 rendered document, while raw-HTML and script-free readers receive the
-edge-obfuscated form. Two self-contained prototypes retain content-security
+edge-obfuscated form. Self-contained prototypes retain content-security
 policies that decline the injected email decoder and JavaScript Detections
 scripts. Keep global public-address protection, then use Cloudflare's
 `email_off` boundary or a narrowly scoped configuration rule for technical
