@@ -18,23 +18,25 @@ collaboration. Visitor and runtime assemblers include only their declared
 inputs. Repository visibility governs who can read tracked collaboration
 source, so a future repository-visibility review includes these records.
 
-The files in this directory keep their existing paths. Collaboration notes, source pages, and prior pull requests already reference them, so path stability preserves continuity. This README supplies the stable route now. Subdirectories can emerge later when the corpus itself demonstrates a durable grouping.
+Existing record paths preserve references from collaboration notes, source pages,
+and pull requests. This README routes to the ledgers and to grouped
+[collaboration accounts](collaboration-accounts/README.md).
 
 ## Current ledgers
 
 - [Dependency security floors for fast-uri and Worker tooling](dependency-security-fast-uri.md): the root parser override, shared Wrangler/Miniflare/Undici/Sharp path, consumer checks, and retirement conditions.
-- [Strategy Canvas collaboration system](strategy-canvas-collaboration-system.md) — the shared schema v2 spine, canonical and Context expression boundary, human-first elicitation, three contribution channels, room-scale direct manipulation, Narrative adapter, embed capability contract, and review gates.
+- [Strategy Canvas collaboration system](strategy-canvas-collaboration-system.md) — the shared schema v2 spine, canonical and Context expression boundary, human-first elicitation, contribution channels, room-scale direct manipulation, Narrative adapter, embed capability contract, and review gates.
 - [Context Canvas — referent conditioning and open lesson field](context-canvas-referent-conditioning-iteration.md) — recoverable human references, register and social-proxy boundaries, bounded benchmark interpretation, test-drive-first visitor flow, class-size/grouping coordination tableau, full-distribution generated-candidate sampling kept distinct from optional authored-route event estimates, and the educator field’s synchronized prompt-capsule and reviewed-handoff contract.
 - [Context Canvas — instrument systems iteration](context-canvas-instrument-systems-iteration.md) — AI Systems, Shared Machinery, About integrations, prototype routing, rail navigation, and publication receipts.
 - [Context Canvas — cross-platform iteration](context-canvas-cross-platform-iteration.md) — program-wide source reconciliation, instruments, shell, Debriefs, visual contracts, and release verification.
 - [Context Canvas — CSS and visual-reference settlement](context-canvas-css-and-visual-reference-settlement.md) — all-page capture, modular source and route bundles, contract/creative authority, extraction order, and purposeful return points.
-- [Repository skills and Practitioner Probe settlement](repository-skill-and-probe-settlement.md) — standing collaboration ground, the seven-skill initial tranche, lean probe anatomy, deep-research boundary, and earned return points.
+- [Repository skills and Practitioner Probe settlement](repository-skill-and-probe-settlement.md) — standing collaboration ground, the initial skill tranche, lean probe anatomy, deep-research boundary, and earned return points.
 - [Context Canvas — Site Reading precipitation](context-canvas-site-reading-precipitation.md) — source-native Debrief precipitation and compact re-entry nodes.
-- [About Career + Quality treatment comparison](about-career-quality-treatment-comparison.md) — one semantic content ledger, five visual treatments, selected Twin Operating Folios, and retained alternatives.
+- [About Career + Quality treatment comparison](about-career-quality-treatment-comparison.md) — the semantic content ledger, visual treatments, selected Twin Operating Folios, and retained alternatives.
 - [Genomic Viewer repeatability research payload](genomic-viewer-repeatability-deep-research-payload.md) — research questions, claim classes, and consequences for the receiving page or system.
 - [Core and Narrative unit-test foundation](unit-testing-collaboration-foundation.md) — source-owned expectations, direct local tests, current contract findings, the lean issue route, and the next research-branch re-entry action.
 - [Context Canvas public-reference materialization](context-canvas-public-reference-materialization.md) — Registry-scoped semantic keys, ignored build configuration, recoverable staged materialization, successor reception, delivery re-entry, and the current skill observation.
-- [Core iframe route stability](core-iframe-route-stability.md) — the 23-route source/projection contract, dependency-free package closure, package-publication standing, adapted-navigation observations, and the current aggregate return route.
+- [Core iframe route stability](core-iframe-route-stability.md) — the source/projection contract, dependency-free package closure, package-publication standing, adapted-navigation observations, and the current aggregate return route.
 - [Repository secret-material boundary](repository-secret-material-boundary.md) — pinned Betterleaks installation, generated-canary proof, exact tree/index/history/artifact scopes, safe diagnostics, successor reception, and the formed `secret-boundary-inspection` contract.
 
 ## Situated collaboration accounts
