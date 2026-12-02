@@ -2,7 +2,7 @@
 
 ## Current standing
 
-This folder holds one source-extraction summary and routes to a runnable local
+This folder holds a source-extraction summary and routes to a runnable local
 recovery instrument. It is a working reader entrance rather than a complete
 Field Guide treatment.
 
@@ -22,7 +22,7 @@ would restore movement, and choose a recovery route with a visible receiver.
 
 Driftframe Constellation retains the package source through
 `urn:source-key:driftframe-constellation`. The repository artifact demonstrates
-one projection; it does not replace the package owner.
+a projection; the package remains with its owner.
 
 ## Next route
 

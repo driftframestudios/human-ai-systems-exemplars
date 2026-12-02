@@ -20,9 +20,9 @@ readable while optional branches and held decisions stay visible.
 
 ## Concrete example
 
-**Situation:** One Issue prepares a schema package, a second deploys its delivery
-worker, and a third activates a public route after human review. Documentation
-improvements can run alongside the deployment work.
+**Situation:** A schema preparation Issue enables delivery-worker deployment;
+a later activation Issue requires human review. Documentation improvements can
+run alongside the deployment work.
 
 **Use:** Name schema preparation as the Issue currently receiving work, record that it prepares
 worker deployment, describe the accepted package and verification record it

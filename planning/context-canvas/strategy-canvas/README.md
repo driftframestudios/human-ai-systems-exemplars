@@ -20,7 +20,8 @@ Machine examples:
 - [Published-schema negative suite](fixtures/schema-validator-negative-cases.v2.json) — the accepted v2 contract stays closed and bounded; companion rejection cases exercise closed-shape, required-field, constant, reference, lifecycle, and string-bound boundaries against the generated browser validator and shared core.
 - [Machine-readable evidence registry](../../../core-architectures-chimeric-prototype-current-pack-v0.1/strategy-canvas-system-v0.2/strategy-canvas-evidence.v0.1.json) — method provenance, the finite representation inventory, implementation decisions, counterevidence, transfer limits, and reciprocal routes into the planning documents below.
 
-## Two expressions, one semantic spine
+<a id="two-expressions-one-semantic-spine"></a>
+## Canonical and Context expressions
 
 - **Canonical worksheet:** a quiet, reference-derived HTML, CSS, SVG, and JavaScript artifact. It documents instruction implications, scale meaning, state identity, import/export behavior, and accessibility equivalents. Its styling remains intentionally straightforward to support downstream extension.
 - **Context Canvas workbench:** a facilitation instrument for turn-taking, shared readings, reversible proposals, notes, evidence, review, and handoff. Its interface speaks to the present collaboration. Architecture lineage and production history remain in this planning surface and in threadkeeping.

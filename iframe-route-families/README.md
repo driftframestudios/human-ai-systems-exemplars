@@ -55,10 +55,10 @@ selected under `iframe-public/v1/`. Its report identifies the release commit
 and summarizes delivery and header checks. The iframe root's `robots.txt`
 has its own check in the cPanel cutover.
 
-The first command fails on a missing route, redirect, byte mismatch, or media
-type mismatch while reporting the current response-policy standing. The second
-also requires the bounded hosted policy owned by Issue #102: UTF-8 HTML,
-nosniff, no-referrer, the approved `vik.guru` frame ancestor, no conflicting
+`verify:iframe-routes:live` fails on a missing route, redirect, byte mismatch,
+or media type mismatch while reporting the current response-policy standing.
+`verify:iframe-routes:policy` also requires the bounded hosted policy owned by
+Issue #102: UTF-8 HTML, nosniff, no-referrer, the approved `vik.guru` frame ancestor, no conflicting
 X-Frame-Options value, deliberate revalidation, and no CORS header without a
 named fetch reader. The verifier is fixed to `https://iframes.vik.guru/v1/`
 and returns one public-safe summary; it does not write a receipt or become an

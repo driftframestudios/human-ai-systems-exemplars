@@ -17,13 +17,14 @@ executable, versioned contract material listed here.
 | A relationship-heavy operating map | [Cobalt Operating Field](./cobalt-operating-field.md) | System boundaries, work, investment, direction, and recovery |
 | A consequential chronology | [Cobalt Temporal Field](./cobalt-temporal-field.md) | Source-supported intervals, returns, recurrence, and changed meaning |
 | A workshop or studio with print-shop character | [ASCII Zine Field](./ascii-zine-field.md) | Expressive mastheads, quiet texture, recognizable controls, and clear recovery |
-| A populated planning showcase with lanes, tracks, reels and pads | [Studio Rack Composition](./studio-rack/README.md) | Coherent Editorial and Instrument Rack modes, linked to five reusable operation contracts |
+| A populated planning showcase with lanes, tracks, reels and pads | [Studio Rack Composition](./studio-rack/README.md) | Coherent Editorial and Instrument Rack modes, linked to reusable operation contracts |
 | A source-led account followed by an implementation reading | [Dual-Track Debrief Composition](./dual-track-debrief-composition.md) | Selection guidance for paired, program, comparative, temporal, and single-field readings |
 | A question about state ownership, contrast, reflow, print, or publication | [Shared foundations](#use-the-shared-foundations) | Reusable implementation and verification rules |
 | A Figma, DTCG, compiler, or component-token integration | [Design-token pipeline](./foundations/design-token-pipeline.md) | Source authority, compatibility, generated artifacts, runtime adapters, recovery, and receipts |
 | A need to inspect state, failure, or recovery | [Run a lab](#run-a-lab) | Public interactive references and their technical probes |
 
-### Compare the two art-direction systems
+<a id="compare-the-two-art-direction-systems"></a>
+### Compare art-direction systems
 
 | Question | Industrial Ink | Soft Color Blocking |
 | --- | --- | --- |
@@ -82,11 +83,11 @@ The versioned [catalog](./catalog.v1.json) gives each contract a stable ID and
 maps its source, standing, public route, examples, tokens, and tests. Established
 flat paths stay available while the typed hub develops around them.
 
-The ASCII family guide, specimen, stylesheet, full Markdown source, and catalog
-are selected in the primary production manifest for the next reviewed release.
-The portable skill is selected separately for the next tagged GitHub Pages
-projection. These registrations prepare both receivers; the release record
-establishes their accepted source coordinates and actual publication.
+The [primary production manifest](../deployment/cpanel/primary-route-manifest.json)
+selects the ASCII family guide, specimen, stylesheet, full Markdown source, and
+catalog. The [skill publication selection](../.agents/skills/publication-selection.json)
+selects the portable skill separately. Release records establish the accepted
+source coordinates and actual publication for each receiver.
 
 ## Run a lab
 
@@ -134,7 +135,7 @@ provide the common question → mechanism → observation → instruction route.
 
 ## Compare representative patterns
 
-The [Visual Fidelity Pattern Library](./examples/README.md) pairs four responsive
+The [Visual Fidelity Pattern Library](./examples/README.md) pairs responsive
 image families with concise descriptions, figure captions, semantic companions,
 runnable sources, contract identities, rights standing, checksums, and focused
 tests. Its [rendered gallery](./examples/index.html) supports quick visual

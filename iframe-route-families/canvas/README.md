@@ -1,6 +1,6 @@
 # Canvas iframe route family
 
-`public-iframe-route-manifest-v1.json` declares the 16 non-Core documents that
+`public-iframe-route-manifest-v1.json` declares the non-Core documents that
 Context Canvas visitor surfaces embed beneath
 `https://iframes.vik.guru/v1/canvas/`. The `canvas` token describes the
 receiving delivery family. Each listed HTML file remains semantic authority

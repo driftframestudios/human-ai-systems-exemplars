@@ -38,7 +38,7 @@ tracks current work.
 ## Verify the behavior you changed
 
 Use the repository's [pinned Node version](../../../.node-version) and run
-commands from the repository root. Use `npm ci` to install the locked
+commands from the repository root. Use `npm ci --ignore-scripts` to install the locked
 development dependencies. Install Chromium once with `npm run playwright:install`
 for the browser checks.
 
