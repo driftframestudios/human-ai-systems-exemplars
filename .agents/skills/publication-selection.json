@@ -273,6 +273,14 @@
       "dependencies": []
     },
     {
+      "name": "proportionate-writing",
+      "sourcePath": ".agents/skills/proportionate-writing/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Repository use and review cultivate this skill. A future public Pages projection follows a separate human cue and publication review."
+    },
+    {
       "name": "relational-execution-review",
       "sourcePath": ".agents/skills/relational-execution-review/SKILL.md",
       "publicationStanding": "public_possible",
