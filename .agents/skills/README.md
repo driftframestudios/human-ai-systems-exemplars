@@ -56,6 +56,7 @@ completes the job.
 | [`relational-execution-review`](relational-execution-review/README.md) · [contract](relational-execution-review/SKILL.md) | SQL, relationships, roles, objects, query plans, or restart claims need source-bound review | Localized findings and independently reviewed repairs with exact execution and recovery evidence |
 | [`evidence-grounded-research-spike`](evidence-grounded-research-spike/README.md) · [contract](evidence-grounded-research-spike/SKILL.md) | Current expert evidence should change a repository decision | An evidence map, transfer limits, and a direct account of what the evidence changes |
 | [`citation-atlas-selection`](citation-atlas-selection/README.md) · [contract](citation-atlas-selection/SKILL.md) | A supplied citation Atlas should resolve to one exact public reference or a bounded candidate set | A deterministic lookup with exact coordinates and visible selection limits |
+| [`semantic-attractor-design`](semantic-attractor-design/README.md) · [contract](semantic-attractor-design/SKILL.md) | Guidance or collaboration records need a faithful desired state and local polarity boundaries | A fitted ladder pass with exact meaning and receiving-task evidence |
 | [`supportive-change-writing`](supportive-change-writing/README.md) · [contract](supportive-change-writing/SKILL.md) | Human-facing prose or instructions change materially | Desired-state, negation-aware, evidence-calibrated language |
 | [`proportionate-writing`](proportionate-writing/README.md) · [contract](proportionate-writing/SKILL.md) | A reader needs the right depth and form to act, decide, or understand | Complete, concise writing with useful onward routes |
 | [`agency-and-action-writing`](agency-and-action-writing/README.md) · [contract](agency-and-action-writing/SKILL.md) | Prose obscures who acted, what they did, what changed, or why it mattered | Direct, evidence-calibrated language with truthful agency and precise abstractions |
@@ -86,7 +87,7 @@ completes the job.
 
 ## Visualization skill ladder
 
-These four portable contracts share one data-and-evidence foundation. Select the
+These portable contracts share a data-and-evidence foundation. Select the
 destination owner for the receiving artifact; the foundation supplies meaning
 and form-selection decisions. The ladder describes progressive disclosure and
 composition. Select each skill independently and combine the subset fitted to
