@@ -9,9 +9,12 @@ compatibility_stub:
   refactor_pass: "DCP-043-practitioner-probes-namespace-and-narrative-refactor"
 ```
 
-The active Field Guide entry is
-`packages/field-guide/src/practitioner-probes-entry/`.
+The [active local Field Guide entry](../practitioner-probes-entry/README.md)
+links to the current practitioner-probe method and an example. The package
+coordinate above names the corresponding entry in Driftframe Constellation.
 
 This folder preserves the historical `propensity-probes-entry` path for local
 planning references and compatibility review. New reader-facing probe material
 belongs in the active `practitioner-probes-entry` folder.
+
+Return to the [Field Guide index](../../README.md) or the [repository root](../../../README.md).
