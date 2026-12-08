@@ -25,6 +25,11 @@ const rightsBearingCards = [
 export const derivativeProfiles = Object.freeze({
   families: Object.freeze([
     Object.freeze({
+      id: "studio-archive",
+      directories: Object.freeze(["making-the-work-visible/archive"]),
+      widths: Object.freeze([480, 960, 1920]),
+    }),
+    Object.freeze({
       id: "full-debrief",
       directories: Object.freeze([
         "boolean-building-blocks",

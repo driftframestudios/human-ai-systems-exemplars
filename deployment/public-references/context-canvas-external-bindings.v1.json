@@ -1792,6 +1792,132 @@
       "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/966",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_628",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/628",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_639",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/639",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_814",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/814",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_815",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/815",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_852",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/852",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_876",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/issues/876",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_877",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/issues/877",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PR_883",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/883",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_FROZEN_DATA",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/5156730e0a4716a5db8208854cc0e078c181894f/planning/context-canvas/studio-rack-article/data",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_CALCULATOR",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/collaboration/initiative-costing-calculator/index.html",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for costing calculator in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_READER",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/collaboration/native-investment-studio/investment-projection.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Investment calculations in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_TESTS",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/tests/native-investment-studio",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Tests and sample plans in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_RESEARCH",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/research",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Research in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PLANNING",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/planning",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Project plans in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_DECISIONS",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/threadkeeping",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Decision records in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_SKILLS",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/.agents/skills",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Agent skills in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_VERIFICATION",
+      "url": "https://kindlight.systems/practitioner-probes/cross-cutting-verification-under-ai-assistance",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Verification Under AI Assistance in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_LEAKAGE",
+      "url": "https://kindlight.systems/human-ai-collaboration-field-guide/leakage-modeling-shared-surfaces-genomics-passive-inference",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Leakage Modeling in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_ATTRACTOR",
+      "url": "https://kindlight.systems/human-ai-collaboration-field-guide/semantic-attractor-design-negation-aware-instructions",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Semantic Attractor Design in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_INTERACTION",
+      "url": "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for Guidelines for Human–AI Interaction in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_TEAMS",
+      "url": "https://www.nature.com/articles/s41562-024-02024-1",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for When combinations of humans and AI are useful in Making the Work Visible."
     }
   ]
 }
