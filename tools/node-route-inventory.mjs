@@ -131,7 +131,6 @@ const BROWSER_SHARED = new Set([
   'context-canvas-project-surface/context-canvas/fmi-reading-rail.js',
   'context-canvas-project-surface/context-canvas/prototypes/core-architectures/chimeric-pack-v0.1/strategy-canvas-context-workbench-v0.2.js',
   'context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/narrative-capsule-composer/strategy-canvas-v2-adapter.js',
-  'context-canvas-project-surface/context-canvas/studio-rack/bridge.js',
   'context-canvas-project-surface/context-canvas/studio-rack/lab.js',
   'context-canvas-project-surface/context-canvas/visitor-boundary-contract.js',
   'context-canvas-project-surface/context-canvas/who-to-believe-system-graph.js',

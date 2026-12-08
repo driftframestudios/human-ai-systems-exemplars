@@ -67,6 +67,9 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(decision).toHaveAttribute('href', '/adjustable-2x2/#solution-debrief-title');
   await decision.click();
   await expect(page.locator(':target')).toHaveAttribute('id', 'solution-debrief-title');
+  const timing = page.locator('#startup-times');
+  await expect(timing.locator('caption')).toHaveCSS('background-color', await timing.evaluate(el => getComputedStyle(el).backgroundColor));
+  await expect(timing.locator('caption')).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
   await page.goBack();
   await page.locator('#debrief-filter-catalog').check();
 
@@ -111,14 +114,16 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(page).toHaveURL(server.origin + '/making-the-work-visible/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Making the Work Visible');
   const lab = page.locator('.component-lab');
-  const toggle = lab.locator('button[aria-expanded]');
+  const frame = lab.locator('iframe');
   const rack = lab.frameLocator('iframe');
-  await expect(lab.locator('iframe')).not.toHaveAttribute('src', /.+/);
-  await toggle.click();
+  await frame.scrollIntoViewIfNeeded();
+  assert.ok(await frame.evaluate(el => el.clientWidth >= el.parentElement.clientWidth - 1),
+    'The Studio Rack fills the article width');
   const minutes = rack.locator('#session-minutes-exact');
   await minutes.fill('45');
-  await toggle.click();
-  await toggle.click();
+  await lab.getByRole('link', { name: 'Skip lab' }).click();
+  await expect(page.locator('#assistant-proposal')).toBeFocused();
+  await frame.scrollIntoViewIfNeeded();
   await expect(minutes).toHaveValue('45');
   await rack.locator('#session-form button[type=submit]').first().click();
   const reading = rack.locator('[data-session-readings]').first();
@@ -126,8 +131,15 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await rack.locator('[data-action=undo]').click();
   await expect(reading).toContainText('1h 30m');
 
+  const pair = page.locator('.debrief-track--implementation .reading-pairs').first();
+  assert.ok(await pair.evaluate(row => {
+    const [left, right] = [...row.children].map(section => section.getBoundingClientRect());
+    return left.top === right.top && left.right < right.left;
+  }), 'Related headings and paragraphs sit side by side at desktop width');
   const gallery = page.locator('.studio-gallery__images').first();
   await gallery.scrollIntoViewIfNeeded();
+  await expect(page.locator('.studio-gallery h4').first()).toHaveCSS('color',
+    await page.locator('#implementation-title').evaluate(el => getComputedStyle(el).color));
   assert.ok(await gallery.evaluate(grid => [...grid.querySelectorAll('figure')].every(figure => {
     const bounds = figure.getBoundingClientRect();
     return bounds.left >= 0 && bounds.right <= innerWidth + 1;
