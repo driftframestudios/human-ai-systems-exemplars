@@ -3,8 +3,8 @@
   "case": "adjustable-2x2",
   "evidenceThrough": "2026-12-08",
   "release": {
-    "version": "0.5.2",
-    "revision": "7aa90b1cf82a6d32fcebb5cba55587555113cc8047240c9187ac7549457ea609"
+    "version": "0.5.3",
+    "revision": "16a3ff627e64aa8c9f67fc5884ac03cefcbbe1e722d2a7a65bb830ce17329088"
   },
   "publicReceivers": {
     "application": "https://driftframestudios.com/",
@@ -343,6 +343,15 @@
       }
     },
     {
+      "id": "hosted-guide-comparison",
+      "caseSection": "guide-open-times",
+      "basis": "live-browser",
+      "observation": "Both addresses met the first-open, shared-link and cube budgets at the median. First content exceeded 550 ms. Every first choice survived startup and every demonstration restored the reading, disclosure and focus.",
+      "coverage": "Seven cold visits per journey and five first-open sessions per host per release, in separate release windows. Chrome phone emulation at one location. Desktop Chrome and phone-sized WebKit also exercised both guides and a reversible funding change.",
+      "samples": "adjustable-2x2-performance/performance.v1.json",
+      "series": "live"
+    },
+    {
       "id": "guide-request-timing",
       "caseSection": "guide-wait",
       "basis": "browser-experiment",
@@ -361,7 +370,7 @@
     },
     {
       "id": "guide-parallel-loading",
-      "caseSection": "guide-open-times",
+      "caseSection": "guide-wait",
       "basis": "local-browser-experiment",
       "observation": "Starting panel and renderer together cut the median first open from 561 to 365 ms with gzip. The first tap and demo return succeeded throughout the cold comparison.",
       "coverage": "Production builds of v0.5.2 and v0.5.3 on loopback. Chrome 148, 390 × 844 touch viewport, 4× CPU slowdown, 80 ms latency, 4/1 Mbps down/up. Seven cold pairs per route on Node. Five pairs per encoding from a ready Workspace. Each pair alternated build order. Open ends at the first frame when Show on cube accepts a center tap.",

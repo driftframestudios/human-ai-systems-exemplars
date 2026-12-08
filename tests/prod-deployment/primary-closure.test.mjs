@@ -291,7 +291,18 @@ test("the Adjustable 2×2 case carries locator-safe evidence with a reading dest
     "https://www.driftframestudios.com/release.json",
   ]);
   assert.deepEqual(new Set(Object.values(collection.publicReceivers)), approvedReceivers);
-  const normalized = JSON.stringify(collection);
+  const comparison = collection.records.find(record => record.id === "hosted-guide-comparison");
+  const samplePath = path.posix.join(path.posix.dirname(evidence.projected_path), comparison.samples);
+  const samples = manifest.files.find(file => file.projected_path === samplePath);
+  assert.equal(samples?.media_type, "application/json", "The published comparison includes the browser measurements");
+  assert.ok(html.includes(`href="../${samplePath}"`), "Readers can inspect the samples without running scripts");
+  const study = JSON.parse(await readFile(path.join(repositoryRoot, samples.source_path), "utf8"));
+  const release = study[comparison.series][collection.release.version];
+  for (const host of [release.main, release.www]) {
+    const times = host.open.toSorted((a, b) => a - b);
+    assert.equal(times[Math.floor(times.length / 2)], host.medianMs.open, "First-open median follows the recorded visits");
+  }
+  const normalized = JSON.stringify({collection, study});
   for (const reference of normalized.match(/https?:\/\/[^"\s]+/gu) ?? []) {
     assert.ok(approvedReceivers.has(reference), "Evidence routes only to the approved public product surfaces");
   }

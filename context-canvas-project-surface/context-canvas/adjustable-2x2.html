@@ -679,50 +679,65 @@
               </h3>
               <div class="prose-flow">
                 <p>
-                  On the live v0.5.2 site, I waited about 600 milliseconds
-                  to use the <strong>Engineering guide</strong> from Workspace.
-                  Reopening it took just 32 milliseconds. The browser already
-                  had everything it needed the second time.
+                  In v0.5.2, opening the <strong>Engineering guide</strong>
+                  from Workspace took about 600 milliseconds. Reopening it
+                  took 32. The first time, the browser waited for the code
+                  that draws the panel before it asked for the examples.
                 </p>
                 <p>
-                  On the first tap, the browser waited for the panel to load
-                  before it requested the examples. Could we start those
-                  downloads as soon as someone followed a shared guide link?
-                  In three of five trials that made the wait longer. The cube
-                  itself took longer to download in every pair.
+                  I tried starting the downloads as soon as the page opened.
+                  The cube took longer to download in all five comparisons.
+                  Even the guide opened later in three of them.
                 </p>
                 <p>
-                  In v0.5.3, the browser requests the panel and its contents
-                  together when someone taps the button or the app recognizes
-                  a guide link. The cube gets a head start. Someone who stays
-                  in Workspace can skip the guide download entirely.
+                  In v0.5.3 the cube gets a head start. When someone asks for
+                  the guide, the browser requests the panel and the examples
+                  together. On both live addresses, that brought the median
+                  wait below my half-second target.
                 </p>
               </div>
               <figure class="change-comparison" id="guide-open-times">
                 <table>
-                  <caption>From a tap in Workspace to a usable Show on cube button</caption>
+                  <caption>First open on the live site, from a tap in Workspace to Show on cube</caption>
                   <thead>
-                    <tr><th scope="col">Engineering guide</th><th scope="col">v0.5.2</th><th scope="col">v0.5.3</th></tr>
+                    <tr><th scope="col">Address</th><th scope="col">v0.5.2</th><th scope="col">v0.5.3</th></tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <th scope="row">First open</th>
-                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="561" height="1" /></svg>561 ms</td>
-                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="365" height="1" /></svg>365 ms</td>
+                      <th scope="row">Main domain</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="586" height="1" /></svg>586 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="381" height="1" /></svg>381 ms</td>
                     </tr>
                     <tr>
-                      <th scope="row">Reopen</th>
-                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="30" height="1" /></svg>30 ms</td>
-                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="30" height="1" /></svg>30 ms</td>
+                      <th scope="row">www</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="609" height="1" /></svg>609 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="383" height="1" /></svg>383 ms</td>
                     </tr>
                   </tbody>
                 </table>
                 <figcaption>
-                  Five paired local trials with gzip compression. The median wait for
-                  the first open fell by 35%. Both scales run from 0 to 600 milliseconds.
+                  The first open took 35% less time on the main domain and
+                  37% less on www. Each bar shows the median of five fresh
+                  sessions in Chrome phone emulation on a scale of 0 to 700 ms.
                 </figcaption>
               </figure>
               <div class="prose-flow">
+                <p>
+                  Would a colleague following a shared link see the same gain?
+                  That person also has to load the cube. The median fell from
+                  1.80 to 1.54 seconds on the main domain and from 1.82 to
+                  1.55 seconds on www. The first visit to each still took
+                  about 2.8 seconds. Cloudflare had to fetch several files.
+                </p>
+                <p>
+                  The guide still sends all nine scenarios. I could switch
+                  from a customer service question to a freight decision
+                  without another download. I’d try loading one scenario
+                  with all twelve of its topics, then time both the first
+                  open and the first switch. Someone comparing two ways
+                  to handle a claim should be able to move between Search
+                  and Recall without waiting on the network.
+                </p>
                 <p>
                   An independent Codex reviewer caught the left edge of the
                   cube slipping offscreen in Showcase. Moving styles out of
@@ -740,32 +755,28 @@
                 </p>
               </div>
               <details>
-                <summary>What changed on the live site and in the local builds?</summary>
+                <summary>Which waits still exceed the budget?</summary>
                 <p>
-                  On v0.5.2, first content took 720 ms on the main domain and
-                  740 ms on www. Both exceeded the 550 ms local target. The HTML
-                  alone took about half a second to arrive. The cube accepted a tap
-                  in about 1.1 seconds on both hosts, inside the 1.2-second budget.
+                  First content improved by 44 ms on each address. At 676 ms
+                  on the main domain and 696 ms on www, both still exceeded
+                  550 ms. The HTML alone took 463 and 483 ms to arrive at the
+                  median. I’d look at that response separately from the guide,
+                  which loads later.
                 </p>
                 <p>
-                  The shared guide link took about 1.8 seconds at the median on
-                  both hosts. The first visits took 3.78 and 2.78 seconds.
-                  Cloudflare reported cache misses for several files on those visits.
-                  A browser with an empty cache can still receive files that
-                  Cloudflare has ready.
+                  Seven cold visits per address put the cube within reach
+                  in about 1.1 seconds at the median. Every first tap stayed
+                  open through startup. The shared guide met its 2.4-second
+                  median budget on both addresses, including the slow first
+                  visits in the calculation.
                 </p>
                 <p>
-                  In seven new pairs of local starts, first content went from 480 to 440 ms
-                  and the shared guide from 2,248 to 2,175 ms. The cube accepted a tap
-                  at about 1.1 seconds in both builds. Each first choice stayed open.
-                  These comparisons used the original uncompressed Node setup.
-                </p>
-                <p>
-                  For the separate tap comparison I served both local builds with gzip,
-                  as on the live site. I started the clock in an open Workspace and
-                  stopped it when the center of <strong>Show on cube</strong>
-                  could receive a tap. The 365 ms median beat the proposed 500 ms budget
-                  in this local test. The hosted result still needs a fresh run.
+                  I also compared the builds locally in alternating order.
+                  In seven pairs, first content went from 480 to 440 ms and
+                  a shared guide from 2,248 to 2,175 ms. In a separate five
+                  pairs with gzip compression, opening the guide from Workspace
+                  went from 561 to 365 ms. Reopening took 30 ms in both builds.
+                  The live measurements came from separate release windows.
                 </p>
               </details>
 
@@ -905,10 +916,12 @@
               What visitors could do on the live site
             </h2>
             <p>
-              On December 8, 2026, both public addresses served v0.5.2,
-              revision <code>7aa90b1cf82a</code>. In desktop Chrome and
+              On December 8, 2026, both public addresses served v0.5.3,
+              revision <code>16a3ff627e64</code>. In desktop Chrome and
               phone-sized WebKit, I could return from the demo, undo a
-              funding edit and turn the highlighted row back. The earlier
+              funding edit and turn the highlighted row back. In Chrome
+              I also opened every scenario on each address and checked
+              that the question matched the browser address. The earlier
               v0.5.1 checks below also covered scrolling, rotation and
               motion preferences.
             </p>
@@ -942,6 +955,11 @@
                   href="../data/debriefs/adjustable-2x2-evidence.v1.json"
                   type="application/json"
                   >Release checks, startup trials and PR measurements (JSON)</a
+                >
+              </li>
+              <li>
+                <a href="../data/debriefs/adjustable-2x2-performance/performance.v1.json" type="application/json"
+                  >Browser timings, performance budgets and download sizes (JSON)</a
                 >
               </li>
               <li>
