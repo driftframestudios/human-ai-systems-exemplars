@@ -157,6 +157,20 @@
 }
 #assistant-proposal { scroll-margin-block-start: 5rem; }
 
+/* Reserve two source pixels per desktop pixel for the smaller captures.
+   Each link still opens the original at its full resolution. */
+#phone-guide .debrief-proxy-frame { max-inline-size: 390px; }
+#studio-inline-workspace-sketch .story-visual__open,
+#studio-inline-pull-request-sizes .story-visual__open,
+#studio-inline-dial-conversation .story-visual__open,
+#coordination-board .story-visual__open,
+#freight-approval .story-visual__open { margin-inline: auto; }
+#studio-inline-workspace-sketch .story-visual__open { max-inline-size: 960px; }
+#studio-inline-pull-request-sizes .story-visual__open { max-inline-size: 1150px; }
+#studio-inline-dial-conversation .story-visual__open { max-inline-size: 1476px; }
+#coordination-board .story-visual__open { max-inline-size: 1382px; }
+#freight-approval .story-visual__open { max-inline-size: 1440px; }
+
 /* The sketches use the shared image grid. Keep the two rack screens wide enough to compare. */
 .studio-gallery {
   container: studio-gallery / inline-size;

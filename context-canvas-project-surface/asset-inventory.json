@@ -32,7 +32,7 @@
       "source_relationship": {
         "standing": "accepted_generated_asset",
         "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-        "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image."
+        "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image."
       },
       "recovery_condition": "Restore the guide captures, cassette and full-size archive WebPs, then rebuild their responsive derivatives.",
       "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
@@ -61,7 +61,7 @@
       "source_relationship": {
         "standing": "accepted_generated_asset",
         "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-        "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation."
+        "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation."
       },
       "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
       "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
@@ -961,30 +961,33 @@
       "id": "investment-studio-coordination",
       "members": [
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-detail.webp",
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-480.webp",
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-960.webp"
       ],
-      "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates.",
+      "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view.",
       "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes."
     },
     {
       "id": "investment-studio-investment",
       "members": [
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-detail.webp",
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-480.webp",
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-960.webp"
       ],
-      "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates.",
+      "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view.",
       "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes."
     },
     {
       "id": "adjustable-2x2-freight-desktop",
       "members": [
         "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-detail.webp",
         "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
         "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp"
       ],
-      "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study.",
+      "profile_standing": "The catalog uses the original desktop capture and its derivatives. The article adds a 2880w capture of the same approval.",
       "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths."
     },
     {
