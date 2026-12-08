@@ -142,8 +142,8 @@
   gap: 2rem;
   margin-block: 1.5rem 3rem;
 }
-.studio-gallery__images .story-visual,
-.studio-stages .story-visual {
+.debrief-composition-page .reading-flow--grouped :is(.studio-gallery__images, .studio-stages, .debrief-image-grid) .story-visual {
+  inset-inline: auto;
   inline-size: 100%;
   min-inline-size: 0;
   margin: 0;
@@ -242,9 +242,11 @@
 .studio-questions table {
   inline-size: 100%;
   border-collapse: collapse;
-  color: inherit;
+  color: var(--canvas-ink);
+  background: var(--canvas-paper, #fffdf8);
 }
-.studio-questions :is(th,td) {
+.studio-questions caption { padding: .8rem; background: inherit; }
+.studio-questions :is(th, td) {
   border-block-end: 1px solid color-mix(in srgb, currentColor 40%, transparent);
   vertical-align: top;
   text-align: start;

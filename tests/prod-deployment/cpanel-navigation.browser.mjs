@@ -98,5 +98,28 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(
     page.locator('footer').getByRole('link', { name: "View the author's professional profile", exact: true }),
   ).toHaveAttribute('href', 'https://www.linkedin.com/in/vik-kudesia/');
+  await page.goto(server.origin + '/making-the-work-visible/#component-lab');
+  const lab = page.locator('.component-lab');
+  const toggle = lab.locator('button[aria-expanded]');
+  const rack = lab.frameLocator('iframe');
+  await expect(lab.locator('iframe')).not.toHaveAttribute('src', /.+/);
+  await toggle.click();
+  const minutes = rack.locator('#session-minutes-exact');
+  await minutes.fill('45');
+  await toggle.click();
+  await toggle.click();
+  await expect(minutes).toHaveValue('45');
+  await rack.locator('#session-form button[type=submit]').first().click();
+  const reading = rack.locator('[data-session-readings]').first();
+  await expect(reading).toContainText('1h 45m');
+  await rack.locator('[data-action=undo]').click();
+  await expect(reading).toContainText('1h 30m');
+
+  const gallery = page.locator('.studio-gallery__images').first();
+  await gallery.scrollIntoViewIfNeeded();
+  assert.ok(await gallery.evaluate(grid => [...grid.querySelectorAll('figure')].every(figure => {
+    const bounds = figure.getBoundingClientRect();
+    return bounds.left >= 0 && bounds.right <= innerWidth + 1;
+  })), 'The desktop navigation rail leaves the gallery inside the viewport');
   assert.deepEqual(errors, []);
 });
