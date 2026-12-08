@@ -57,10 +57,10 @@
     </div>
   </article>
   <article data-case-brief-source="adjustable-2x2.html">
-    <!-- case-brief-sync e6c5dbe9e857bec7f26cfaf20bcea4dac4d2aeb85ba7e27b60c35098b3011cfc 3175c03d79499e0927929db1c9fd86b5cb79607bf658f6d6ed6109e276c7eb87 -->
+    <!-- case-brief-sync f74f375fb930cf992d6bbbdac1dbda34d2b44b329cb9053bc07185915380d344 e4746a86e3d05eb82202b000c20102359ee8bb841b2af436a93c652977114ad7 -->
     <h2 data-case-brief-title>Building Adjustable 2×2</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>I gave two AI coding agents separate parts of the same application. I tested their work on my phone, asked other agents to check the release and measured how long people waited for the first tap to work.</p>
+    <p data-case-brief-orientation>One AI agent connected the cube to the planning tools. Another built the startup and deployment code. I tested the controls on my phone and measured when the first tap worked in Chrome’s phone emulator.</p>
     <dl data-case-brief-fields>
       <div><dt>Situation and stakes</dt><dd>A support team wants to route a missing order quickly and give the next representative the history they need to act.</dd></div>
       <div><dt>Scope and role</dt><dd>Product design, AI-assisted development, mobile testing and performance budgeting.</dd></div>
@@ -79,16 +79,16 @@
           <li><strong><a href="#solution-bottleneck-title">Decide when a person checks a match.</a></strong> Dispatch routes uncertain matches to a person. Releasing payment calls for a check on every match.</li>
           <li><strong><a href="#solution-intervention-title">Following a moving target.</a></strong> I asked the agents to keep the selection visible through a turn and an interruption.</li>
           <li><strong><a href="#solution-outcome-title">Keep the cube in reach on a phone.</a></strong> A visitor can scroll to see the cube while the Guide keeps playing.</li>
-          <li><strong><a href="#solution-repeatability-title">Test the square during its turn.</a></strong> Tap the moving target and check which button regains focus on return.</li>
+          <li><strong><a href="#solution-repeatability-title">Touch and keyboard tests.</a></strong> The browser checks recorded which row turned and where keyboard focus returned.</li>
         </ol>
       </article>
       <article data-case-brief-track="implementation">
         <h4 data-case-brief-track-title>Implementation</h4>
         <ol>
           <li><strong><a href="#implementation-debrief-title">Keep the selected decision.</a></strong> The cube, matrix, and browser link use the same choice ID.</li>
-          <li><strong><a href="#implementation-bottleneck-title">Let the visitor take over.</a></strong> The Guide retires the current step when the visitor changes the decision.</li>
-          <li><strong><a href="#implementation-intervention-title">Give each agent a checkable change.</a></strong> Separate reviewers exercised focus, resizing, and opening the same link again.</li>
-          <li><strong><a href="#implementation-outcome-title">Test with the old browser cache.</a></strong> Changed loader files get new addresses so a returning visitor can open the current Guide.</li>
+          <li><strong><a href="#implementation-bottleneck-title">Interruptions.</a></strong> The Guide stops its timer when someone changes a decision.</li>
+          <li><strong><a href="#implementation-intervention-title">Independent review.</a></strong> Other agents checked keyboard focus, resized the window and reopened shared links.</li>
+          <li><strong><a href="#implementation-outcome-title">Browser cache.</a></strong> I reproduced the Engineering guide failure by keeping the previous release in the browser cache.</li>
           <li><strong><a href="#implementation-repeatability-title">Reopen a saved decision after rollback.</a></strong> The deployment check reopens the same decision after installing the previous app.</li>
         </ol>
       </article>

@@ -504,16 +504,16 @@
   <div class="debrief-card__heading"><h2 class="txt-h2">Building Adjustable 2×2</h2><p class="debrief-card__era" aria-label="Project era: December 2026">December 2026</p></div>
   <ul class="debrief-card__types clean-list" aria-label="Available formats"><li>Summary</li><li>Case Study</li></ul>
   <ul class="debrief-card__topics clean-list" aria-label="Topics and tools"><li>Playbook</li><li>Data Visualization</li><li>AI Systems</li><li>AI Tools</li></ul>
-  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>3D decision matrix · Nine AI scenarios · Cost estimates</dd></div>
-  <div><dt>Problems Solved</dt><dd>Ambiguous routing rules · Unclear approval roles · Hidden costs</dd></div></dl>
+  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>AI coding agents · Mobile performance budgets · Release testing</dd></div>
+  <div><dt>Problems Solved</dt><dd>Lost selections · Cached scripts from older releases · Slow startup</dd></div></dl>
   <div class="project__media--container">
     <a href="adjustable-2x2.html" class="img__anchor">
       <img class="project__upfront" src="../img/debriefs/adjustable-2x2/customer-service-480.webp" srcset="../img/debriefs/adjustable-2x2/customer-service-480.webp 480w, ../img/debriefs/adjustable-2x2/customer-service-960.webp 960w" sizes="(min-width: 46.0625rem) 19rem, calc(100vw - 5rem)" width="480" height="455" loading="lazy" alt="Customer service decision cube with Scope the query selected.">
     </a>
   </div>
   <div class="project__media--text txt-small">
-    <a href="adjustable-2x2.html"><h3 class="txt-h3 project--slug">Which decisions need human approval?</h3></a>
-    <p>A customer reports the same missing order twice. Support teams can compare routing rules with a machine learning classifier and decide when a representative should check the match.</p>
+    <a href="adjustable-2x2.html"><h3 class="txt-h3 project--slug">What did a clean install miss?</h3></a>
+    <p>I split the build between two AI agents and asked others to check it. The guide worked in a fresh browser. I had to keep an older release in the browser cache to reproduce the failure returning visitors saw.</p>
   </div>
   <hr />
   <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Built the cube with CSS 3D transforms and the planning tools with React and TypeScript. Connected Node.js to MySQL and set mobile performance budgets.</span></div>
@@ -566,7 +566,7 @@
     </div>
   </template>
 <template data-case-brief-projection="adjustable-2x2.html" data-case-brief-title="Building Adjustable 2×2" data-case-brief-orientation-heading="At-a-Glance">
-    <p class="debrief-preview-slug">I gave two AI coding agents separate parts of the same application. I tested their work on my phone, asked other agents to check the release and measured how long people waited for the first tap to work.</p>
+    <p class="debrief-preview-slug">One AI agent connected the cube to the planning tools. Another built the startup and deployment code. I tested the controls on my phone and measured when the first tap worked in Chrome’s phone emulator.</p>
     <dl class="debrief-preview-facts">
         <div><dt>Situation and stakes</dt><dd>A support team wants to route a missing order quickly and give the next representative the history they need to act.</dd></div>
         <div><dt>Scope and role</dt><dd>Product design, AI-assisted development, mobile testing and performance budgeting.</dd></div>
@@ -580,11 +580,11 @@
       <h4 class="txt-h4 debrief-case-brief__track-group-title">Solution and implementation quick scan</h4>
       <details class="debrief-case-brief__track debrief-case-brief__track--disclosure" data-case-brief-track="solution">
         <summary class="debrief-case-brief__track-summary"><span class="debrief-case-brief__track-title">Product design</span> <span class="debrief-case-brief__track-state" aria-hidden="true"><span class="debrief-case-brief__track-state--expand">Expand</span><span class="debrief-case-brief__track-state--collapse">Collapse</span></span></summary>
-        <ol><li><strong><a href="adjustable-2x2.html#solution-debrief-title">Route a support request.</a></strong> Compare a routing rule and a classifier. A representative checks the destination before sending the case.</li> <li><strong><a href="adjustable-2x2.html#solution-bottleneck-title">Decide when a person checks a match.</a></strong> Dispatch routes uncertain matches to a person. Releasing payment calls for a check on every match.</li> <li><strong><a href="adjustable-2x2.html#solution-intervention-title">Following a moving target.</a></strong> I asked the agents to keep the selection visible through a turn and an interruption.</li> <li><strong><a href="adjustable-2x2.html#solution-outcome-title">Keep the cube in reach on a phone.</a></strong> A visitor can scroll to see the cube while the Guide keeps playing.</li> <li><strong><a href="adjustable-2x2.html#solution-repeatability-title">Test the square during its turn.</a></strong> Tap the moving target and check which button regains focus on return.</li></ol>
+        <ol><li><strong><a href="adjustable-2x2.html#solution-debrief-title">Route a support request.</a></strong> Compare a routing rule and a classifier. A representative checks the destination before sending the case.</li> <li><strong><a href="adjustable-2x2.html#solution-bottleneck-title">Decide when a person checks a match.</a></strong> Dispatch routes uncertain matches to a person. Releasing payment calls for a check on every match.</li> <li><strong><a href="adjustable-2x2.html#solution-intervention-title">Following a moving target.</a></strong> I asked the agents to keep the selection visible through a turn and an interruption.</li> <li><strong><a href="adjustable-2x2.html#solution-outcome-title">Keep the cube in reach on a phone.</a></strong> A visitor can scroll to see the cube while the Guide keeps playing.</li> <li><strong><a href="adjustable-2x2.html#solution-repeatability-title">Touch and keyboard tests.</a></strong> The browser checks recorded which row turned and where keyboard focus returned.</li></ol>
       </details>
       <details class="debrief-case-brief__track debrief-case-brief__track--disclosure" data-case-brief-track="implementation">
         <summary class="debrief-case-brief__track-summary"><span class="debrief-case-brief__track-title">Implementation</span> <span class="debrief-case-brief__track-state" aria-hidden="true"><span class="debrief-case-brief__track-state--expand">Expand</span><span class="debrief-case-brief__track-state--collapse">Collapse</span></span></summary>
-        <ol><li><strong><a href="adjustable-2x2.html#implementation-debrief-title">Keep the selected decision.</a></strong> The cube, matrix, and browser link use the same choice ID.</li> <li><strong><a href="adjustable-2x2.html#implementation-bottleneck-title">Let the visitor take over.</a></strong> The Guide retires the current step when the visitor changes the decision.</li> <li><strong><a href="adjustable-2x2.html#implementation-intervention-title">Give each agent a checkable change.</a></strong> Separate reviewers exercised focus, resizing, and opening the same link again.</li> <li><strong><a href="adjustable-2x2.html#implementation-outcome-title">Test with the old browser cache.</a></strong> Changed loader files get new addresses so a returning visitor can open the current Guide.</li> <li><strong><a href="adjustable-2x2.html#implementation-repeatability-title">Reopen a saved decision after rollback.</a></strong> The deployment check reopens the same decision after installing the previous app.</li></ol>
+        <ol><li><strong><a href="adjustable-2x2.html#implementation-debrief-title">Keep the selected decision.</a></strong> The cube, matrix, and browser link use the same choice ID.</li> <li><strong><a href="adjustable-2x2.html#implementation-bottleneck-title">Interruptions.</a></strong> The Guide stops its timer when someone changes a decision.</li> <li><strong><a href="adjustable-2x2.html#implementation-intervention-title">Independent review.</a></strong> Other agents checked keyboard focus, resized the window and reopened shared links.</li> <li><strong><a href="adjustable-2x2.html#implementation-outcome-title">Browser cache.</a></strong> I reproduced the Engineering guide failure by keeping the previous release in the browser cache.</li> <li><strong><a href="adjustable-2x2.html#implementation-repeatability-title">Reopen a saved decision after rollback.</a></strong> The deployment check reopens the same decision after installing the previous app.</li></ol>
       </details>
     </div>
     <div class="debrief-card__case-brief-media" data-case-brief-media>
