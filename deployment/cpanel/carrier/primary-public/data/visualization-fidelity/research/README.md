@@ -1,14 +1,14 @@
 # Public research extract: works and editorial topics
 
-This companion makes 13 selected public visualization works and their
-21 editorial topic memberships inspectable through the Atlas's topic-by-kind
+This companion makes selected public visualization works and their
+editorial topic memberships inspectable through the Atlas's topic-by-kind
 figure, exact table, and source-record account. It describes a curated
 bibliography, with coverage complete only for the explicitly listed subset.
 
 The source of record is [sources.v1.json](sources.v1.json). The deterministic
 [summary.v1.json](summary.v1.json) carries both aggregates and full admitted
-records. The selection date is 2026-10-04. The current request authorizes this
-bounded extract of already-public citations and public Registry guidance.
+records. The selection date is 2026-10-04. The extract contains public citations
+and public Registry guidance.
 
 ## Selection and source standing
 
@@ -20,10 +20,10 @@ source credit, evidence standing, supported consequence, and transfer boundary.
 
 Selection favors useful decisions about comparison, interpretation,
 distribution/missingness, accessibility, web delivery/state, and production.
-The 13 records themselves are the exact enumeration. The source's
+The source records supply the exact selection. The source's
 `selection.exclusions` and `selection.coverage` retain the selection boundary;
 this is not a systematic review or a census of literature, the Registry, or a
-workspace. Search retrieval counts play no part in the dataset.
+workspace.
 
 Inspection used primary/author documentation, public articles/PDFs, or the
 publisher/author abstract where the record says so. The Registry record was
@@ -51,11 +51,10 @@ application claim.
   evidence-strength ranks.
 - A topic membership is an explicit editorial classification, not a measured
   outcome, demonstrated application, citation frequency, or impact score.
-- Each work contributes at most once to each topic. Within one topic the three
-  evidence-kind counts partition its works. Across topics a work can recur:
-  topic totals sum to 21 memberships, not 13 unique works.
-- Seven works have multiple topics. The kind totals are 2 empirical, 6
-  technical-guidance, and 5 practitioner works.
+- Each work contributes at most once to each topic. Evidence kinds partition
+  a topic's works. Across topics a work can recur, so topic memberships and
+  unique works remain distinct. The [summary](summary.v1.json) carries the
+  resulting values.
 - D3's inspected sections form one documentation-work record; Wilke's inspected
   chapter contributes one book record. Distinct commentary and the study it
   discusses are separate works, not independent empirical confirmations.
@@ -171,6 +170,6 @@ the separately owned Atlas instrument outside this observation. Source counts,
 rendered legibility, assistive-technology use, and organizational application
 remain distinct evidence questions.
 
-The asset inventory and production route manifest include the SVG and its three
-source companions. Hosted publication remains held until a reviewed tag and
-complete public carrier are produced.
+The asset inventory and production route manifest include the SVG and its
+source companions. The [deployment guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/deployment/cpanel/README.md)
+owns the hosted receiver and release route.
