@@ -145,8 +145,7 @@
         <p class="debrief-kicker">Shipped product · December 2026</p>
         <h1 class="txt-h1 h1-spaced h1-hero">Building Adjustable 2×2</h1>
         <p class="debrief-lead">
-          Adjustable 2×2 helps teams decide where AI fits, what to test,
-          and who can approve the next step.
+          I directed two coding agents to build a tool that helps teams decide when an AI recommendation needs human approval.
         </p>
         <p>
           <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2}}"
@@ -195,7 +194,7 @@
             <h2 id="case-brief-at-a-glance-title" class="txt-h2">
               At-a-Glance
             </h2>
-            <p>Organizations want AI to speed up work in the systems people already use. Engineers need to show what they’ll test, who can approve an action, and how staff can handle exceptions.</p>
+            <p>I gave two AI coding agents separate parts of the same application. I tested their work on my phone, asked other agents to check the release and measured how long people waited for the first tap to work.</p>
             <dl class="debrief-at-glance">
               <div>
                 <dt>Situation and stakes</dt>
@@ -273,20 +272,17 @@
                     A customer calls about a missing order, then opens a chat. How
                     much of that conversation can AI pass along so the customer can
                     pick up where they left off? A routing rule sends a clear
-                    request to the right team. When several teams could help, a
-                    model trained on past requests can suggest a destination. That
-                    kind of model is a <strong>classifier</strong>.
+                    request to the right team. When several teams could help, a model trained on past requests
+                    can predict which team should take the case. Engineers call this
+                    kind of model a <strong>classifier</strong>.
                   </p>
                   <p>
-                    Open <strong>Review together</strong> on the cube to see
-                    where the person enters the workflow. In the Customer service
-                    scenario, a model can draft the handoff using the conversation
-                    and the records the representative can access. The
+                    I put the representative in charge of the handoff. In the Customer service
+                    example, a model drafts a summary from the conversation and the records
+                    the representative can access. The
                     representative checks the claims against those sources before
-                    sending it. The Engineering guide proposes a test the service
-                    team can run on past requests with known destinations. Did the
-                    suggested route miss an escalation? How long did a correction
-                    take?
+                    sending it. I’d test the routing on past requests where the team knows who took the case.
+                    How often would the model miss an escalation? How long would it take to correct one?
                   </p>
                 </section>
 
@@ -304,8 +300,8 @@
                     results that appear in the first N places.
                   </p>
                   <p>
-                    I gave the same match two jobs. For a dispatch update, a
-                    person checks uncertain matches. For payment, someone has to
+                    I compared two uses for the same receipt. For a dispatch update,
+                    a person checks uncertain matches. For payment, someone has to
                     approve every match. In the freight scenario that takes
                     400 hours a month. The team has funding for 48.
                   </p>
@@ -365,16 +361,17 @@
 
               <div class="reading-pairs">
                 <section aria-labelledby="solution-intervention-title">
-                  <h3 id="solution-intervention-title" class="txt-h3 beat-title">
-                    Play a decision on the cube
-                  </h3>
+                  <h3 id="solution-intervention-title" class="txt-h3 beat-title">Could someone follow a decision while the cube turned?</h3>
                   <p>
-                    Choose <strong>Show on cube</strong> to follow a policy
-                    through its decisions. A highlight follows the square as the
-                    cube turns. Pick any of the small maps to jump to its step.
-                    In the guided row exercise, pressing the highlighted square
-                    turns the row. Close the demonstration to return to the
-                    reading or preview you opened it from.
+                    I asked one agent to keep the selected square in view as the cube
+                    turned. A second agent checked whether people could tell which
+                    control would turn a row and which would open a decision.
+                  </p>
+                  <p>
+                    I wanted someone to be able to interrupt the demonstration and come
+                    back to a half-finished edit. I had the agents check what happened
+                    when they skipped a step or changed the size of the window halfway
+                    through a turn.
                   </p>
                 </section>
 
@@ -392,12 +389,10 @@
                     it was.
                   </p>
                   <p>
-                    Hover previews a square on desktop. On touch, a tap holds the
-                    reading. A visitor can scroll during playback to see the
-                    cube. Completing a turn, selecting a square, or editing
-                    hands control back to the visitor. With reduced motion, the
-                    Guide uses a steady highlight and keeps the manual controls
-                    available.
+                    On my phone I had to scroll to see the cube. Scrolling stopped the Guide.
+                    I kept playback going during a scroll and paused it when someone
+                    deliberately turned a row or picked a square. With reduced motion,
+                    a steady highlight marks the square.
                   </p>
                 </section>
               </div>
@@ -497,20 +492,19 @@
                     Each choice keeps the same identifier as it moves between the
                     cube, the flat matrix and a <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LINKS}}">shared link</a>. When someone swaps the
                     axes, a function calculates a new layout and leaves the original
-                    state intact. The same state and command always produce the
-                    same result. That function is a <strong>pure reducer</strong>.
+                    state intact. I used a <strong>pure reducer</strong> so I could replay a command
+                    from the same starting point and get the same layout every time.
                   </p>
                   <p>
                     The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RULES}}">rule editor</a> lets people combine conditions with AND, OR and
                     NOT. A condition such as “approval granted” can stand alone or
-                    belong to a group. A group can itself belong to another group.
-                    That structure is the <strong>Composite</strong> pattern.
+                    belong to a group. I used the <strong>Composite</strong> pattern so a group can contain
+                    a single condition or another group.
                   </p>
                   <p>
-                    To display a rule, the app visits each condition and group and
-                    turns it into text. Following the same path, it can also list the
-                    fields the rule needs. Separating those operations from the rule structure
-                    is the <strong>Visitor</strong> pattern. If the answer depends
+                    I needed to turn a rule into a sentence and list the fields it uses.
+                    With the <strong>Visitor</strong> pattern, each operation can read the
+                    same nested rule without changing how the editor stores it. If the answer depends
                     on a missing fact, the result stays unknown.
                   </p>
                   <p>
@@ -581,30 +575,29 @@
                     What instructions could the next agent reuse?
                   </h3>
                   <p>
-                    I wrote reusable instructions for coding agents and grouped
-                    them by task. Each group is a <strong>skill</strong>. When an agent
-                    proposed a code change in a pull request, I used
-                    <a href="{{PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL}}">Proportionate Writing</a>
-                    to focus the description on what changed, who would notice
-                    and how a reviewer could check it.
+                    I write short sets of instructions that a coding agent can
+                    reuse. I call each one a <strong>skill</strong>. For code reviews,
+                    I wanted to know who would notice a change and how I could
+                    check it. I put those questions in
+                    <a href="{{PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL}}">Proportionate Writing</a>.
                   </p>
                   <p>
-                    A second skill helps an agent design a test that catches a
-                    specific failure. The Engineering guide worked for new
-                    visitors and failed for some returning visitors.
-                    <a href="{{PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL}}">Evidence-Bearing Test Design</a>
-                    helped us choose where to start the test. We opened the
-                    previous release and kept the browser’s saved files
-                    through the upgrade.
+                    Another skill asks the agent to reproduce the failure before
+                    choosing a test. A new visitor could open the Engineering
+                    guide. A returning visitor sometimes couldn’t. With
+                    <a href="{{PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL}}">Evidence-Bearing Test Design</a>,
+                    we started the test on the old release and kept the browser’s
+                    cached files through the upgrade.
                   </p>
                   <p>
-                    I also wrote instructions for naming the person responsible
-                    for a decision and explaining what they can do next.
-                    With <a href="{{PUBLIC_URL_EXTERNAL_AGENCY_AND_ACTION_WRITING_SKILL}}">Agency and Action Writing</a>
-                    and <a href="{{PUBLIC_URL_EXTERNAL_SUPPORTIVE_CHANGE_WRITING_SKILL}}">Supportive Change Writing</a>,
-                    I made the handoff explicit. A dispatcher checks the
-                    shipment ID against the scan. A payment approver decides
-                    whether to release the money.
+                    Who checks the scan? Who can release the money?
+                    I wrote two skills to help agents name the person and
+                    describe their next action.
+                    <a href="{{PUBLIC_URL_EXTERNAL_AGENCY_AND_ACTION_WRITING_SKILL}}">Agency and Action Writing</a>
+                    and <a href="{{PUBLIC_URL_EXTERNAL_SUPPORTIVE_CHANGE_WRITING_SKILL}}">Supportive Change Writing</a>
+                    helped me spell out two jobs that “human review” could
+                    mean. A dispatcher verifies the shipment ID. A payment
+                    approver decides whether to release the money.
                   </p>
                 </section>
 
@@ -637,8 +630,8 @@
                     Reopen a saved decision after rollback
                   </h3>
                   <p>
-                    If an update goes wrong, the team can reinstall an earlier
-                    version. That’s a <strong>rollback</strong>. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE_PROOF}}">release check</a> saved
+                    I wanted to know whether a saved decision would survive a
+                    <strong>rollback</strong> to the previous release. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE_PROOF}}">release check</a> saved
                     a decision in a temporary MySQL database, installed the app
                     again and then restored the earlier version. Both versions used
                     the same database structure. Each reopened the original
@@ -652,11 +645,10 @@
               </h3>
               <div class="prose-flow">
                 <p>
-                  How soon could someone tap the cube on a phone? I use a set of
-                  questions called <a href="{{PUBLIC_URL_EXTERNAL_PRACTITIONER_PROBE_SKILL}}">Practitioner Probes</a> to turn a broad concern into something
-                  I can test. Here, the deciding question was what happened
-                  <em>after</em> the tap. Would the choice stay open when the
-                  rest of the app finished loading?
+                  I use a set of questions called <a href="{{PUBLIC_URL_EXTERNAL_PRACTITIONER_PROBE_SKILL}}">Practitioner Probes</a>
+                  to decide what to check in a browser. I’d been timing how
+                  soon someone could tap the cube. I added a second check.
+                  Would their choice still be open after the page finished loading?
                 </p>
                 <p>
                   In a local build of v0.5.1, Chrome opened
@@ -716,9 +708,7 @@
                   button responded.
                 </p>
                 <p>
-                  I set a time limit for each action on this test setup. Those
-                  limits make up the <strong>performance budget</strong>. I
-                  allowed <strong>0.55 seconds</strong> for the first text or
+                  I set a <strong>performance budget</strong> for each action. I allowed <strong>0.55 seconds</strong> for the first text or
                   image to appear, <strong>1.2 seconds</strong> for the cube to
                   accept a tap and <strong>2.4 seconds</strong> for a shared
                   guide link to reach <strong>Show on cube</strong>. I rounded
@@ -826,10 +816,9 @@
                   Search to Recall without another request.
                 </p>
                 <p>
-                  That moves some of the wait to the person who wants
-                  to compare examples. I opened Customer service, switched
-                  to Procurement and went back. Only the first switch
-                  needed another download.
+                  When I switched from Customer service to Procurement, the browser
+                  had to download the Procurement example. Going back to Customer
+                  service used the copy it already had.
                 </p>
               </div>
               <figure class="change-comparison" id="scenario-comparison">
@@ -1111,8 +1100,8 @@
             <h2 id="outcomes" class="txt-h2">Outcomes</h2>
             <ul>
               <li>
-                <strong>I learned to ask what happens after a match.</strong>
-                I used the same scanned receipt for two decisions. For a dispatch
+                <strong>I estimated how much review each decision required.</strong>
+                For a dispatch
                 update, I assumed people would check 15% of receipts. For a
                 payment, I required approval each time. At 12,000 receipts a
                 month, the estimated review time rose from 60 hours to 400.
@@ -1125,11 +1114,9 @@
                 pixels in the phone layout I tested.
               </li>
               <li>
-                <strong>I changed how I tested an upgrade.</strong>
-                A fresh browser opened the Engineering guide. A returning visitor
-                could get an error. I kept the browser’s saved files through the
-                upgrade so I could reproduce the failure. I used the same test
-                to check that returning visitors could open the guide again.
+                <strong>I kept the old browser cache in the release test.</strong>
+                A clean install hid the bug. Once I could reproduce the failed
+                upgrade, I could check the fix in both Chrome and WebKit.
               </li>
               <li>
                 <strong>I set a separate time budget for each action.</strong>

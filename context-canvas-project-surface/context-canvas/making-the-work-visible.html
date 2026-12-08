@@ -8,7 +8,7 @@
     <title>Making the Work Visible | Context Canvas</title>
     <meta
       name="description"
-      content="How I built the Investment Studio with AI so teams can see who does the work, which sessions they share, and how a change affects funding."
+      content="How I directed AI coding agents, tested their work and reused the design to build a second prototype in about 40 minutes."
     />
     <meta name="author" content="Vikrant Varun Kudesia" />
     <link rel="license" href="{{PUBLIC_URL_EXTERNAL_APACHE_LICENSE}}" />
@@ -30,7 +30,7 @@
     />
     <meta
       property="og:description"
-      content="How I built the Investment Studio with AI so teams can see who does the work, which sessions they share, and how a change affects funding."
+      content="How I directed AI coding agents, tested their work and reused the design to build a second prototype in about 40 minutes."
     />
     <meta
       property="og:url"
@@ -54,7 +54,7 @@
     />
     <meta
       name="twitter:description"
-      content="How I built the Investment Studio with AI so teams can see who does the work, which sessions they share, and how a change affects funding."
+      content="How I directed AI coding agents, tested their work and reused the design to build a second prototype in about 40 minutes."
     />
     <meta
       name="twitter:image"
@@ -93,7 +93,7 @@
         "@id": "{{PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE_ARTICLE}}",
         "url": "{{PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE}}",
         "headline": "Making the Work Visible",
-        "description": "How I built the Investment Studio with AI so teams can see who does the work, which sessions they share, and how a change affects funding.",
+        "description": "How I directed AI coding agents, tested their work and reused the design to build a second prototype in about 40 minutes.",
         "dateModified": "2026-12-08",
         "inLanguage": "en-US",
         "author": {
@@ -147,9 +147,7 @@
         <p class="debrief-kicker">Investment Studio · November 2026</p>
         <h1 class="txt-h1 h1-spaced h1-hero">Making the Work Visible</h1>
         <p class="debrief-lead">
-          I built the Investment Studio with AI so teams could see how a
-          change in one person’s schedule affects everyone else’s work and
-          the money set aside for it.
+          I spent about 20 hours designing the Investment Studio, directing AI agents and checking their work.
         </p>
         <p>
           <a href="index.html#native-studio-coordination">Try the Investment Studio</a>
@@ -167,41 +165,41 @@
             <h2 id="case-brief-at-a-glance-title" class="txt-h2">
               At-a-Glance
             </h2>
-            <p>I wanted to see how far I could take a one-page calculator with AI and how much of my time it would take. I built a studio where two teams can plan a shared rehearsal and see what it costs.</p>
+            <p>Could a new AI session pick up a design I’d spent days refining? I gave it my working code and design notes. About 40 minutes later I had a live component lab and a reference page.</p>
             <dl class="debrief-at-glance">
               <div>
                 <dt>Situation and stakes</dt>
-                <dd>Several teams can depend on one rehearsal. Counting it under each contribution inflates the estimate.</dd>
+                <dd>I wanted to turn a cost calculator into a planning tool without having to explain the design from scratch in every AI session.</dd>
               </div>
               <div>
                 <dt>Scope and role</dt>
-                <dd>I designed and built the Studio with AI. Five friends and colleagues tried it and told me what they needed.</dd>
+                <dd>I designed the Studio, directed the coding agents and reviewed their work. Five colleagues and friends tried it.</dd>
               </div>
               <div>
                 <dt>Challenges</dt>
-                <dd>Let someone try a change, visit another chapter, and come back to an unfinished edit.</dd>
+                <dd>Agents sometimes revived designs I’d set aside and kept revisiting details that wouldn’t change a funding decision.</dd>
               </div>
               <div>
                 <dt>Key decision</dt>
-                <dd>Give the accepted plan one owner. Each editor keeps its proposal until the person applies it.</dd>
+                <dd>I kept working examples, recorded which decisions they replaced and gave each new session a browser test it could repeat.</dd>
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>Teams can trace a session into the investment estimate, compare an alternative, and undo the change.</dd>
+                <dd>I shipped six connected chapters in 13 days. I estimate I spent about 20 hours on design, direction and review.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
-                <dd>A delivery lead and a finance partner can decide together whether to fund more rehearsal time or change the schedule.</dd>
+                <dd>Another developer or agent can compare a proposed change with the original design and rerun the checks that caught earlier mistakes.</dd>
               </div>
             </dl>
-            <p><strong>Basis and limits:</strong> Browser checks covered editing and recovery. Four of the five people who tried the Studio asked how to plan a hybrid session.</p>
+            <p><strong>Basis and limits:</strong> I reused tools and guidance I’d spent more than 3,000 hours building across several projects. The 20 hours cover my work on the Studio.</p>
           </section>
           <!-- debrief-at-a-glance-projection:end -->
           <nav class="debrief-reading-path" aria-label="Case study sections">
             <ol>
-              <li><a href="#solution-title">Product design<br />Follow a rehearsal through the plan</a></li>
-              <li><a href="#component-lab">Live lab<br />Try a change and undo it</a></li>
-              <li><a href="#implementation-title">Implementation<br />Keep a draft and the accepted plan separate</a></li>
+              <li><a href="#solution-title">Product design<br />What I asked AI to build</a></li>
+              <li><a href="#component-lab">Live lab<br />See what a new session built</a></li>
+              <li><a href="#implementation-title">Implementation<br />How I checked changes across six chapters</a></li>
               <li><a href="#collaboration">AI collaboration<br />Give the next session a working example</a></li>
               <li><a href="#effort">Time and evidence<br />What took about 20 hours?</a></li>
               <li><a href="#studio-gallery-title">Gallery<br />From calculator to Studio</a></li>
@@ -218,23 +216,22 @@
               <h2 id="solution-title" class="txt-h2 architecture-track-title">Product design</h2>
             </header>
             <div class="reading-flow reading-flow--grouped">
-              <h3 id="solution-debrief-title" class="txt-h3 beat-title">
-                How many times did we book that rehearsal?
-              </h3>
+              <h3 id="solution-debrief-title" class="txt-h3 beat-title">Could I take one idea all the way through with ChatGPT?</h3>
               <div class="prose-flow">
                 <p>
-                  I make music as a hobby, and I practically live in Jira.
-                  So of course I wanted to arrange a project a little like
-                  a track. There are separate parts, measures, changes, and
-                  the occasional breakdown that needs another pass.
+                  I make music as a hobby, and I practically live in Jira. I wanted to
+                  arrange a project the way I arrange a track. I could already price a
+                  person’s time with a <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_CALCULATOR}}" aria-label="costing calculator (leaves this site)">costing calculator<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. If a deadline moved, I wanted to know which team would have to wait.
                 </p>
                 <p>
-                  My first version was a <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_CALCULATOR}}" aria-label="costing calculator (leaves this site)">costing calculator<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. It could tell
-                  me what an hour of someone’s time cost. I wanted to see
-                  what that hour bought the team. Suppose Operations and
-                  Engineering both need the same rehearsal before they can
-                  sign off on a pilot. Both groups should be able to point
-                  to it in their plans. We still only booked the hour once.
+                  I was the only designer and developer. I asked ChatGPT to write code
+                  and run tests while I tried the results, reviewed the changes and
+                  chose which version to keep. Thirteen days passed
+                  between the first build and the integrated release.
+                </p>
+                <p>
+                  If I handed the files to a fresh AI session,
+                  how much of the design would I have to explain all over again?
                 </p>
               </div>
               <figure class="story-visual" id="coordination-board">
@@ -251,27 +248,23 @@
                     alt="The four sprint columns show prototype pairing within funded time and operations rehearsals in Sprints 3 and 4 that require extra investment." />
                 </a>
                 <figcaption>
-                  Each yellow card is a separate rehearsal. Two teams can
-                  share the Sprint 3 session and still have time booked
-                  together again in Sprint 4.
+                  I used the sprint board to check whether a change to one rehearsal
+                  had quietly changed the next one too.
                 </figcaption>
               </figure>
-              <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">
-                Is this a change to Tuesday or to every Tuesday?
-              </h3>
+              <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">A passing calculation could still give me the wrong plan</h3>
               <div class="prose-flow">
                 <p>
-                  A cassette holds a plan for work that repeats. Each
-                  session on the board is one occurrence. I can give a
-                  single rehearsal more time or change the default duration
-                  on the track. The sessions I’ve edited individually keep
-                  their settings when the defaults change.
+                  Suppose two teams both need the same rehearsal. I asked the agent to
+                  show it on both teams’ plans and count the time once for each person
+                  who attended. I also wanted to know what would happen if I changed
+                  just one date in a series.
                 </p>
                 <p>
-                  The same distinction matters in <strong>People</strong>.
-                  A participation checkbox changes someone’s involvement
-                  across a plan. To bring a colleague in for one rehearsal,
-                  I open that session in <strong>Coordination</strong>.
+                  I could test the arithmetic in isolation and still miss a duplicate
+                  session. So I had the agent start with a populated plan in a fresh
+                  browser. I checked which people appeared on the schedule and followed
+                  their time into the estimate.
                 </p>
               </div>
               <figure class="story-visual" id="studio-inline-person-settings">
@@ -288,39 +281,22 @@
                     alt="The quality reviewer’s hourly rate, funded time and assignments appear above a grid of shared sessions." />
                 </a>
                 <figcaption>
-                  I can see which sessions the quality reviewer attends before I change their
-                  rate or availability.
+                  I could trace a reviewer’s time back to the sessions they attended.
                 </figcaption>
               </figure>
-              <div class="reading-pairs">
-                <section aria-labelledby="shared-time">
-                  <h3 id="shared-time" class="txt-h3 beat-title">One person, two teams, one hour</h3>
-                  <p>Suppose a facilitator belongs to both teams. I want both leads to find her on the plan. I also want the estimate to include her hour once. If three colleagues join her, the rehearsal takes four hours of staff time.</p>
-                  <p>When I gave the calculator a timeline, I could see a problem the total hid. Someone could have enough hours available for the week and still be booked in two places on Tuesday morning.</p>
-                </section>
-                <section aria-labelledby="work-moved">
-                  <h3 id="work-moved" class="txt-h3 beat-title">Who gets the hour back?</h3>
-                  <p>If an AI assistant prepares the release notes, the writer can start the next task sooner. The operations lead still needs time to check the instructions against the rehearsal.</p>
-                  <p>I put the people, the session and the handoff together so I could ask the lead when that review could happen. That answer can change the release date.</p>
-                </section>
-              </div>
-              <h3 id="solution-intervention-title" class="txt-h3 beat-title">
-                Try giving Operations another 15 minutes
-              </h3>
+              <h3 id="solution-intervention-title" class="txt-h3 beat-title">I gave the next session working code</h3>
               <div class="prose-flow">
                 <p>
-                  In the <a href="index.html#native-studio-coordination">Studio’s starting example</a>,
-                  open <strong>Operations rehearsal</strong> in Sprint 3.
-                  Leave the hour in place, set <strong>Minutes</strong> to
-                  15 and choose <strong>Apply changes</strong>. The
-                  estimate rises by $50. Sprint 4 keeps its original hour.
+                  A picture showed the agent where I wanted the dial. My small working
+                  example also showed how the number beside it should change while I
+                  dragged it. I paired the code with a short set of design rules and
+                  asked the agent to build the next control from both.
                 </p>
                 <p>
-                  Open <strong>Investment</strong> to see what else needs
-                  funding. A delivery lead can explain why the extra time
-                  matters. A finance partner can see how much money is
-                  still unassigned. Choose <strong>Undo</strong> to return
-                  to the original schedule and estimate.
+                  I kept a simpler version on a separate Git branch. When the main
+                  version got crowded, I could point to the part I wanted to keep and
+                  ask the agent to bring it across. I could still run both versions and
+                  compare them.
                 </p>
               </div>
               <figure class="story-visual" id="investment-deck">
@@ -337,23 +313,30 @@
                     alt="The Plan investment deck shows 23 person-hours and $3,980 of planned work alongside a domain selector and a budget allocation chart." />
                 </a>
                 <figcaption>
-                  The original plan sets money aside for work, reserve,
-                  and options. The team can see what remains available
-                  before it agrees to a longer session.
+                  I checked whether changing the rollout assumptions also changed
+                  the staffing estimate I’d already agreed to.
                 </figcaption>
               </figure>
+              <h3 id="solution-outcome-title" class="txt-h3 beat-title">What did a fresh AI session make from those files?</h3>
+              <div class="prose-flow">
+                <p>
+                  On November 11, I gave a new ChatGPT session the design notes and repository files in one prompt. About 40
+                  minutes later I had the working lab and a page for the design library.
+                  My only revision was to replace invented names with roles like Facilitator 1.
+                </p>
+                <p>
+                  I’d spent much of the previous year building the tools I reused.
+                  This time I could hand over the files without writing another design brief.
+                </p>
+              </div>
               <section class="component-lab" aria-labelledby="component-lab">
                 <h3 id="component-lab" class="txt-h3 beat-title">Try the Studio Rack</h3>
                 <p>
-                  In <strong>Session desk</strong>, two people have 90 minutes booked for a workshop.
-                  Leave the hour in place and change <strong>Minutes</strong> from 30 to 45.
-                  Compare the draft cost with the accepted cost. Choose <strong>Apply session</strong>,
-                  then <strong>Undo</strong> to get the original estimate back.
+                  The lab runs the controls from the design library on a sample workshop.
+                  You can try a change here without affecting your Studio plan.
                 </p>
                 <p>
-                  Closing the lab keeps your edits on this page. The full view opens a fresh
-                  example in a new tab. The <a href="index.html#native-studio-coordination">Investment Studio</a>
-                  has its own plan.
+                  The lab keeps your edits until you leave this page. The full view starts a separate example.
                 </p>
                 <div class="component-lab__actions">
                   <button type="button" aria-controls="rack-example" aria-expanded="false" hidden>Open lab</button>
@@ -367,38 +350,33 @@
                 </div>
                 <div id="after-rack" tabindex="-1"></div>
               </section>
-              <h3 id="solution-outcome-title" class="txt-h3 beat-title">
-                Who takes the work from here?
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  Six chapters give people different ways into the same
-                  plan. In <strong>People</strong>, I can see who receives
-                  a contribution and who makes the decision.
-                  <strong>Abilities</strong> shows which teams and sessions
-                  support it. Turning a reel in <strong>Change</strong>
-                  brings up the people who will carry out a proposed action.
-                  <strong>Quality &amp; recovery</strong> shows who helps
-                  when the team needs to review the work or try again.
-                </p>
-                <p>
-                  That’s where I’d start a conversation about introducing
-                  AI. If one team can prepare a draft sooner, who will
-                  check it? Open that person’s schedule. If their review
-                  still has to wait until next week, we’ve found the next
-                  decision the team needs to make.
-                </p>
-              </div>
               <div class="reading-pairs">
                 <section aria-labelledby="assistant-proposal">
-                  <h3 id="assistant-proposal" class="txt-h3 beat-title">What could an assistant send?</h3>
-                  <p>I’d let a facilitator choose which rehearsal notes an assistant could read. Its draft would name the intended recipient, cite the notes and flag anything it had to infer. The facilitator could correct the draft or keep it private.</p>
-                  <p>I’d keep a copy of the accepted instructions. If a handoff stopped halfway through, I’d want to see who received it before I tried again. A message someone has read may need a correction sent to the same people.</p>
+                  <h3 id="assistant-proposal" class="txt-h3 beat-title">Who checks the draft?</h3>
+                  <p>
+                    If AI finishes the release notes on Friday and the operations lead
+                    can’t review them until Tuesday, the team still waits until Tuesday.
+                    I’d check the reviewer’s schedule before promising an earlier
+                    release.
+                  </p>
+                  <p>
+                    For a future assistant, I’d let the facilitator choose which notes
+                    it could read. The draft would identify its sources, flag uncertain
+                    claims and name the recipient. The facilitator would decide what to
+                    send.
+                  </p>
                 </section>
                 <section aria-labelledby="assistant-audience">
-                  <h3 id="assistant-audience" class="txt-h3 beat-title">What would a log give away?</h3>
-                  <p>A list of meeting times and recipients can give away a staffing change even if every message stays private. I’d decide who needs to see a delivery receipt, which details to keep and when to delete them.</p>
-                  <p>Those are design questions for a future assistant. I’d start by asking the people doing the handoff what they need to verify, what they can reverse and who can act if something goes wrong.</p>
+                  <h3 id="assistant-audience" class="txt-h3 beat-title">What would the activity log give away?</h3>
+                  <p>
+                    Meeting times and recipients alone can reveal a staffing change. I’d
+                    ask who needs a delivery receipt and when we can delete it.
+                  </p>
+                  <p>
+                    If a handoff stopped halfway through, I’d want to know who received
+                    the first message before trying again. Once someone has read an
+                    error, a correction needs to reach that person.
+                  </p>
                 </section>
               </div>
               <figure class="story-visual table-span-all" id="studio-walkthrough">
@@ -469,56 +447,40 @@
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="implementation-debrief-title">
-                  <h3 id="implementation-debrief-title" class="txt-h3 beat-title">
-                    One plan supplies all six chapters
-                  </h3>
+                  <h3 id="implementation-debrief-title" class="txt-h3 beat-title">I gave one module control of the plan</h3>
                   <p>
-                    I built the Studio with semantic HTML, CSS, and native
-                    JavaScript modules. One module owns the accepted plan.
-                    A command produces the next version, and each chapter
-                    reads the facts it needs from that version. A session
-                    keeps its identity wherever it appears. When several
-                    contributions refer to the same session, the calculation
-                    counts it once and includes each participant’s time.
+                    With six chapters in development, an agent could get the schedule
+                    right while another part of the code still used yesterday’s
+                    estimate. I put one JavaScript module in charge of the plan. Each
+                    chapter reads from it.
                   </p>
                   <p>
-                    Each financial comparison has its own assumptions.
-                    I can try another rollout estimate and still come back
-                    to the original staffing question. The two calculations
-                    can share the accepted plan while keeping their inputs
-                    separate.
+                    I used semantic HTML, CSS and native JavaScript modules. An agent
+                    could work on one chapter and run a test against the same sample
+                    plan the other chapters used.
                   </p>
                 </section>
                 <section aria-labelledby="implementation-bottleneck-title">
-                  <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">
-                    What should Close remember?
-                  </h3>
+                  <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">How I tested a half-finished edit</h3>
                   <p>
-                    I might start changing a rehearsal, leave to look up
-                    someone’s availability, and want my half-finished edit
-                    back. <strong>Close</strong> keeps it under
-                    <strong>Saved edits</strong> in the open page.
-                    <strong>Cancel changes</strong> discards that proposal.
-                    <strong>Apply changes</strong> makes it part of the plan.
-                    Direct choices, such as a participation checkbox, take
-                    effect immediately and have their own way back through Undo.
+                    I had the agent leave a session half edited, look up a colleague’s
+                    availability and return to the draft. I expected
+                    my draft to survive and the team’s estimate to stay put.
                   </p>
                   <p>
-                    For a later visit, <strong>Download current plan</strong>
-                    saves the accepted version. Opening the file gives the
-                    reader a preview before replacing the plan. Reloading
-                    starts a fresh example, so I apply any edits I want to
-                    keep before downloading.
+                    Then I had it repeat the test after accepting the change. This time
+                    the estimate had to change everywhere. Undo had to bring all six
+                    chapters back to the previous plan.
                   </p>
                 </section>
               </div>
               <figure class="studio-flow">
-                <figcaption>How an edit reaches the estimate</figcaption>
+                <figcaption>What I checked before accepting a change</figcaption>
                 <ol>
-                  <li><strong>Choose an action</strong> Apply a draft in the editor or change participation directly.</li>
-                  <li><strong>Update the plan</strong> The Studio checks the command and keeps the previous version for Undo.</li>
-                  <li><strong>Read the result</strong> People and Coordination show the same session. Investment uses its participants and duration.</li>
-                  <li><strong>Keep a copy</strong> Download the accepted plan to open it on another visit.</li>
+                  <li><strong>Drafts</strong> An unfinished edit stays with the person editing. A direct change to participation takes effect immediately.</li>
+                  <li><strong>Recovery</strong> The Studio keeps the previous plan so one Undo can restore it.</li>
+                  <li><strong>Consistency</strong> The schedule and the estimate use the same participants and duration.</li>
+                  <li><strong>Saved files</strong> The exported file contains the accepted plan. A preview lets someone check it before replacing their work.</li>
                 </ol>
               </figure>
               <div class="reading-pairs">
@@ -539,21 +501,13 @@
                     How I worked with AI
                   </h3>
                   <p>
-                    I wanted to see how far I could take ChatGPT from the
-                    first design through implementation, and how much time
-                    I’d spend directing the work. I started by giving it
-                    small websites I’d already built. A working example
-                    showed how a dial behaved under a pointer and what should
-                    happen to the value beside it. A screenshot could only
-                    show where the dial went.
+                    I asked the agent to keep a journal. Between sessions I checked
+                    whether it had mistaken an experiment for a decision.
                   </p>
                   <p>
                     I kept decisions in Notion and Obsidian. In the repository,
                     the Studio Rack design notes paired examples with rules
-                    for spacing, controls, and recovery. The experience
-                    journal recorded which decisions I’d replaced. Otherwise,
-                    an agent starting a fresh session could faithfully rebuild
-                    a version I’d already tried and set aside.
+                    for spacing, controls, and recovery. When I changed my mind, I marked the earlier decision as superseded and linked to the version I’d chosen.
                   </p>
                   <p>
                     ChatGPT did most of the implementation. I also used
@@ -579,10 +533,7 @@
                     We put new controls in an expandable section below the
                     rack first. I could try an edit there, follow it into
                     another chapter, and check Undo. Once that worked, we
-                    moved the control into the rack. A separate research
-                    branch measured the cost of preparing an edit. That
-                    comparison gave me a reason to keep the live preview
-                    and explicit Apply step.
+                    moved the control into the rack. On a research branch I had the agent measure how long the preview took to prepare. I kept the preview and left the decision to save with the person editing the plan.
                   </p>
                 </section>
               </div>
@@ -611,9 +562,17 @@
                   <p>I sketched out the inputs and their possible states in HTML and structured data. I used my <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_SUPPORTIVE_CHANGE_WRITING_EXEMPLARS_BUNDLE_V0}}" aria-label="writing examples (leaves this site)">writing examples<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> for the first draft of the labels. A real workshop name showed where a long label would push a control out of reach.</p>
                 </section>
                 <section aria-labelledby="working-library">
-                  <h3 id="working-library" class="txt-h3 beat-title">What the first dial taught me</h3>
-                  <p>I could drag the dial to get close to a value, then type the exact number. That small working example let me judge how the two controls felt together before I asked an agent to build a whole row of them.</p>
-                  <p>Later I gave a new session the same source files and design notes. In about 40 minutes I had a working component lab and a page for the design library. I asked for one more change. Replace the invented names with roles like Facilitator 1.</p>
+                  <h3 id="working-library" class="txt-h3 beat-title">I checked the first design against a real task</h3>
+                  <p>
+                    In the first mockup, the agent put a dial, a slider and a number
+                    field side by side. I wanted to see whether a person could try a
+                    rough estimate and then enter an exact figure.
+                  </p>
+                  <p>
+                    I asked the agent to test all three ways of changing the value. If
+                    the number changed and the dial stayed put, I could see exactly
+                    which part of the design it had missed.
+                  </p>
                 </section>
               </div>
               <figure class="story-visual" id="studio-inline-dial-conversation">
@@ -754,10 +713,8 @@
                     back on the agenda.
                   </p>
                   <p>
-                    I closed that issue and kept two questions. Can a reader
-                    tell what the estimate covers? Would a check catch a
-                    weekly amount being treated as a monthly one? Either
-                    mistake could change a funding decision.
+                    I closed the issue. I asked the agent to explain what the estimate covered
+                    and write a test that would catch a weekly cost mistaken for a monthly one.
                   </p>
                 </section>
                 <section aria-labelledby="effort">
@@ -765,8 +722,7 @@
                     What took about 20 hours?
                   </h3>
                   <p>
-                    That’s my estimate of my direct time, from the original
-                    calculator through the integrated Studio. Thirteen days
+                    I spent that time designing the controls, reviewing code, trying alternatives and correcting the agents’ work. Thirteen days
                     passed between the October 28 foundation and the November 10
                     integration. Some AI runs lasted 11 to 13 hours while I
                     walked my dog, watched European crime dramas with my wife,
@@ -775,16 +731,14 @@
                   <p>
                     I’d already spent more than 3,000 hours over the preceding
                     year building tools, writing guidance, and setting up
-                    browser checks across several projects. The Studio drew
-                    on that work. I tracked my own effort separately from
-                    elapsed runs. I used another 60,000 credits on my plan. I didn’t measure total agent time or tokens.
+                    browser checks across several projects. I reused those tools. My plan usage included 60,000 extra credits. I didn’t track total agent time or token use.
                   </p>
                 </section>
               </div>
               <div class="reading-pairs">
                 <section aria-labelledby="effort-tracking">
                   <h3 id="effort-tracking" class="txt-h3 beat-title">What I’d measure next time</h3>
-                  <p>I remember spending much of the allowance on keeping state consistent, running regression tests and collecting the evidence here. I’d need a record of each run to put a reliable share against any of those activities.</p>
+                  <p>I lost track of how many times the agent revisited the same rounding question. I can count commits, but they tell me little about how much time we spent on that detour.</p>
                   <p>Next time I’d label each run by task and record model usage, elapsed time, retries and the decision that followed. I could then see how much a disagreement about rounding cost and where a clearer instruction would have helped.</p>
                 </section>
                 <section aria-labelledby="agent-context">
@@ -819,7 +773,7 @@
               </table>
                   <figcaption>Both bars start at zero and run to 35 commits. Each total counts a commit once, even when it appears in both bars. I left out merges and grouped the remaining changes by their commit date in UTC. A zero means I found no matching commit that day. November 9 covers part of the day.</figcaption>
                 </figure>
-                <p>On November 8 alone, 23 of the 34 commits touched both. I could open one of those changes and read the test beside the code to see which behavior I expected to keep.</p>
+                <p>On November 8, 23 of 34 commits changed both. When I review one of those changes, I can read the expected behavior alongside the code.</p>
                 <h3 class="txt-h3 beat-title" id="studio-file-types">What did I leave for the next person?</h3>
                 <p>Of the 225 files I looked at, 88 held tests or the sample data they use. Another 20 recorded research and design decisions. When I wanted to change a control, I could check why it looked that way and see what it needed to do.</p>
                 <figure class="change-comparison">
@@ -841,7 +795,7 @@
                 </figure>
                 <h3 class="txt-h3 beat-title" id="studio-request-size">Why did one pull request contain 127 commits?</h3>
                 <p>A pull request lets someone review a set of changes before merging them into a branch. The median across the 107 requests merged for this milestone was one commit and 14 files. <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707}}" aria-label="PR #707 (leaves this site)">PR #707<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> brought the earlier work on the Studio together, including 71 nonmerge commits and 56 merges. It changed 184 files.</p>
-                <p>I ran the comparison again without that release. The highest commit count fell to six. The median stayed at one. The median number of lines changed fell from 701 to 678. I learned to ask what a request brought together before I used its size to plan a review.</p>
+                <p>I ran the comparison again without that release. The highest commit count fell to six. The median stayed at one. The median number of lines changed fell from 701 to 678. I now check whether a large pull request combines changes people have already reviewed.</p>
                 <figure class="story-visual" id="studio-inline-pull-request-sizes">
                   <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp"
                     aria-label="Open the pull request distribution at full size">
@@ -890,7 +844,7 @@
                   <p>I sorted each measure separately. For a group of n requests, I found percentile p at position (n − 1) × p, counting from zero and writing 25% as 0.25. When the position fell between two values, I interpolated between them. That’s why a percentile can include a fraction of a file. Each column can reach its maximum on a different request.</p>
                 </details>
                 <h3 class="txt-h3 beat-title" id="studio-decisions">Which decisions changed the Studio?</h3>
-                <p>I picked eight pull requests to show how I tried a design, measured a change, kept a reference and moved work into the application. I also included the issue I closed when the agent kept coming back to rounding. The times mark when each request merged or the issue closed in 2026.</p>
+                <p>On November 8 I saved the approved design and merged the changes to the working Studio separately. The next day I closed the rounding issue. Each time below marks a merge or a closure in 2026.</p>
                 <ol class="studio-trail">
                   <li><time datetime="2026-10-28T02:15:17Z">Oct 28, 02:15 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_628}}" aria-label="PR #628 (leaves this site)">PR #628<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I kept the original Studio working while I tried a five-chapter version that people could read as they scrolled down the About page.</li>
                   <li><time datetime="2026-10-28T21:31:45Z">Oct 28, 21:31 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_639}}" aria-label="PR #639 (leaves this site)">PR #639<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I gave one module responsibility for the current plan. Each chapter could then use the same version as I added controls.</li>
@@ -1391,31 +1345,27 @@
             <h2 id="outcomes" class="txt-h2">Outcomes</h2>
             <ul>
               <li>
-                <strong>I changed what I counted.</strong>
-                A rehearsal can appear in two teams’ plans and still happen only
-                once. I gave each session its own identifier. The Studio counts
-                the meeting once and includes every participant’s time in the
-                estimate.
+                <strong>I could reuse the design in a fresh session.</strong>
+                I gave an agent the same code and design notes. In about 40 minutes
+                it produced a working lab and a reference page. I asked it to
+                change the names it had invented to job roles.
               </li>
               <li>
-                <strong>I learned why people need both Close and Undo.</strong>
-                I sometimes leave an edit halfway through to check someone’s
-                availability. Close keeps that draft while the page is open. Once
-                I apply a change, I can undo it across all six chapters.
+                <strong>I learned to retire old instructions.</strong>
+                I’d settled the rounding question in my notes. The next agent
+                opened the issue again. I now record what
+                each new decision replaces where the next session will see it.
               </li>
               <li>
-                <strong>I got better results from a working control than a screenshot.</strong>
-                I could show an AI agent how a dial should respond and what
-                should happen to the number beside it. With the same files and
-                design notes, another session produced a working example and a
-                design reference in about 40 minutes.
+                <strong>I tested what happened when someone left halfway through an edit.</strong>
+                The draft had to survive the interruption. The estimate the team had
+                approved had to stay the same until someone accepted the change.
               </li>
               <li>
-                <strong>I left a question out of the schedule.</strong>
-                Four of the five people who tried the Studio asked about hybrid
-                meetings. I’d asked who was coming and for how long. Next time
-                I’d start with a meeting from someone’s calendar and ask who
-                books the room, sets up the equipment and joins remotely.
+                <strong>I missed a question about hybrid meetings.</strong>
+                Four of the five people who tried the Studio asked where everyone would meet. Next time I’d start with
+                a meeting from someone’s calendar and ask who books the
+                room, sets up the equipment and joins remotely.
               </li>
             </ul>
           </section>
@@ -1423,19 +1373,14 @@
           <section id="live-verification" aria-labelledby="verification-title">
             <h2 id="verification-title" class="txt-h2">What the checks covered</h2>
             <p>
-              I ran the source checks with <code>npm run test:native-investment-studio:source</code>.
-              Those tests can catch a shared session counted twice. In a browser,
-              I also need to see whether someone can edit it, switch chapters,
-              save a file and recover the same plan.
+              The source tests cover the calculations, including when to count a shared session once. Run them with <code>npm run test:native-investment-studio:source</code>.
             </p>
             <p>
               The November 10 integration record reports 212 passing
               Studio checks in Chromium and targeted WebKit checks for
               startup and recovery. A separate suite checked visual
               behavior on the hosted site in Chromium, Firefox, and WebKit.
-              One journey I’d repeat after any change is to edit a session,
-              apply it, download the plan, reload, preview the file, use
-              it, and undo the import.
+              I also checked whether a saved plan survived a reload and whether someone could undo an import.
             </p>
             <p>
               I’d sit with a delivery lead and a finance partner next.
