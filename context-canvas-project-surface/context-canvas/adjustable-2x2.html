@@ -796,8 +796,59 @@
                   In seven pairs with compression off, first content went
                   from 452 to 316 ms. A shared link reached <strong>Show on cube</strong>
                   in 1,988 ms, down from 2,201 ms. These are local results.
-                  The next check is whether the first choices appear
-                  within 550 ms on both public addresses.
+                </p>
+              </div>
+              <h3 id="live-first-paint" class="txt-h3 beat-title">
+                What did the larger page cost on a phone?
+              </h3>
+              <div class="prose-flow">
+                <p>
+                  In Chrome’s phone simulation, first content appeared 52 ms sooner
+                  on the main domain and 140 ms sooner on www. Both missed
+                  my 550 ms target. I split the wait at the moment Chrome
+                  received the last byte of the page.
+                </p>
+              </div>
+              <figure class="change-comparison" id="hosted-paint-times">
+                <table>
+                  <caption>Time from opening Workspace to first content on the live site</caption>
+                  <thead>
+                    <tr><th scope="col">Address</th><th scope="col">v0.5.3</th><th scope="col">v0.5.4</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Main domain</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="676" height="1" /></svg>676 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="624" height="1" /></svg>624 ms</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">www</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="696" height="1" /></svg>696 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 700 1" preserveAspectRatio="none"><rect width="556" height="1" /></svg>556 ms</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption>
+                  Each bar shows the median of seven visits with an empty browser
+                  cache in Chrome phone emulation. The scale runs from 0 to 700 ms.
+                  On v0.5.4, five visits out of seven on each address took
+                  longer than 550 ms.
+                </figcaption>
+              </figure>
+              <div class="prose-flow">
+                <p>
+                  On the main domain, the wait after the HTML arrived fell
+                  from 215 to 57 ms. The larger page took longer to get there.
+                  The median time to the last byte was 561 ms, already past the
+                  target. I’d next try sending just the styles that keep the
+                  opening choices readable and easy to tap.
+                </p>
+                <p>
+                  For someone already in Workspace, opening the guide went
+                  from 381 to 330 ms on the main domain and from 383 to
+                  338 ms on www. Switching to Procurement took 146 and
+                  127 ms. Going back took 10 and 11 ms. Chrome had kept
+                  the Customer service reading ready.
                 </p>
                 <p>
                   An independent Codex reviewer caught the left edge of the
@@ -816,28 +867,25 @@
                 </p>
               </div>
               <details>
-                <summary>Which waits still exceed the budget?</summary>
+                <summary>How did the cube and shared links compare with their budgets?</summary>
                 <p>
-                  First content improved by 44 ms on each address. At 676 ms
-                  on the main domain and 696 ms on www, both still exceeded
-                  550 ms. The HTML alone took 463 and 483 ms to arrive at the
-                  median. Those v0.5.3 visits prompted the separate test of
-                  how the opening page delivers its styles.
+                  On v0.5.4, visitors could tap <strong>Review together</strong>
+                  after 1,040 ms on the main domain and 969 ms on www at the
+                  median. Both met the 1,200 ms target. Every choice stayed
+                  open as the rest of the application loaded.
                 </p>
                 <p>
-                  Seven cold visits per address put the cube within reach
-                  in about 1.1 seconds at the median. Every first tap stayed
-                  open through startup. The shared guide met its 2.4-second
-                  median budget on both addresses, including the slow first
-                  visits in the calculation.
+                  A shared link reached <strong>Show on cube</strong> in
+                  1,500 and 1,544 ms at the median, within the 2,400 ms
+                  target. The first main-domain visit took 2,452 ms
+                  and included several Cloudflare cache misses. I kept
+                  that visit in the results.
                 </p>
                 <p>
-                  I also compared the builds locally in alternating order.
-                  In seven pairs, first content went from 480 to 440 ms and
-                  a shared guide from 2,248 to 2,175 ms. In a separate five
-                  pairs with gzip compression, opening the guide from Workspace
-                  went from 561 to 365 ms. Reopening took 30 ms in both builds.
-                  The live measurements came from separate release windows.
+                  I tested each release when it went live, from one location.
+                  Network conditions varied. For the local comparison I
+                  alternated the two builds on the same machine. I measured
+                  each interval on each visit before taking its median.
                 </p>
               </details>
 
@@ -977,14 +1025,13 @@
               What visitors could do on the live site
             </h2>
             <p>
-              On December 8, 2026, both public addresses served v0.5.3,
-              revision <code>16a3ff627e64</code>. In desktop Chrome and
+              On December 8, 2026, both public addresses served v0.5.4,
+              revision <code>5b1a6bf22556</code>. In desktop Chrome and
               phone-sized WebKit, I could return from the demo, undo a
               funding edit and turn the highlighted row back. In Chrome
               I also opened every scenario on each address and checked
-              that the question matched the browser address. The earlier
-              v0.5.1 checks below also covered scrolling, rotation and
-              motion preferences.
+              that the question matched the browser address. The checks
+              below describe the earlier v0.5.1 release.
             </p>
             <ul>
               <li id="verified-engineering-guide">

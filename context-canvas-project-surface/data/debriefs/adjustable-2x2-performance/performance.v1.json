@@ -29,7 +29,13 @@
     "toolsStart": "First tools script request start from navigation",
     "assetMiss": "Cloudflare reported a static asset miss during this shared guide visit",
     "htmlFirstByte": "Workspace navigation to first byte",
-    "htmlComplete": "Workspace navigation to HTML response end"
+    "htmlComplete": "Workspace navigation to HTML response end",
+    "htmlBytes": "Workspace encoded document body in bytes",
+    "afterHtml": "Workspace first contentful paint minus navigation responseEnd on the same visit",
+    "bodyMs": "Workspace navigation responseEnd minus responseStart on the same visit",
+    "firstSwitch": "After reopening the guide, tap Next scenario to the first frame with the Procurement question laid out",
+    "returnSwitch": "Tap Previous scenario to the first frame with the Customer service question laid out",
+    "scenarioStart": "Customer service JSON request start from navigation on a shared guide visit"
   },
   "live": {
     "0.5.2": {
@@ -99,7 +105,10 @@
           "shared": 1536,
           "open": 381,
           "reopen": 31
-        }
+        },
+        "htmlBytes": [4531, 4531, 4531, 4537, 4537, 4531, 4531],
+        "afterHtml": [215, 210, 216, 211, 219, 209, 248],
+        "bodyMs": [85, 92, 90, 150, 150, 51, 75]
       },
       "www": {
         "paint": [696, 760, 608, 736, 584, 492, 748],
@@ -121,7 +130,72 @@
           "shared": 1553,
           "open": 383,
           "reopen": 29
-        }
+        },
+        "htmlBytes": [4550, 4531, 4537, 4531, 4531, 4531, 4531],
+        "afterHtml": [213, 218, 216, 213, 212, 214, 226],
+        "bodyMs": [98, 84, 76, 44, 106, 53, 90]
+      }
+    },
+    "0.5.4": {
+      "main": {
+        "paint": [624, 480, 516, 768, 648, 556, 636],
+        "cube": [1040, 894, 937, 1210, 1063, 955, 1057],
+        "shared": [2452, 1562, 1494, 1543, 1450, 1392, 1500],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169103, 169035, 169046, 169104, 169293, 169103, 168927],
+        "guideBytes": [297502, 297578, 297651, 297428, 297569, 297453, 297462],
+        "open": [328, 328, 335, 363, 330],
+        "reopen": [26, 54, 39, 30, 27],
+        "firstSwitch": [153, 142, 146, 142, 185],
+        "returnSwitch": [10, 12, 10, 10, 10],
+        "htmlFirstByte": [392, 218, 229, 498, 372, 336, 354],
+        "htmlComplete": [564, 423, 480, 734, 561, 482, 606],
+        "guidePanelStart": [1709, 1141, 1144, 1184, 1079, 1033, 1171],
+        "toolsStart": [1710, 1142, 1145, 1185, 1079, 1034, 1172],
+        "scenarioStart": [1708, 1140, 1144, 1184, 1077, 1032, 1171],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 624,
+          "cube": 1040,
+          "shared": 1500,
+          "open": 330,
+          "reopen": 30,
+          "firstSwitch": 146,
+          "returnSwitch": 10
+        },
+        "htmlBytes": [19055, 19061, 19055, 19055, 19055, 19055, 18982],
+        "afterHtml": [60, 57, 36, 34, 87, 74, 30],
+        "bodyMs": [172, 205, 251, 236, 189, 146, 252]
+      },
+      "www": {
+        "paint": [664, 540, 548, 684, 616, 556, 556],
+        "cube": [1069, 941, 950, 1135, 1035, 953, 969],
+        "shared": [1905, 1544, 1571, 1599, 1407, 1438, 1544],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169129, 169090, 169374, 169079, 169103, 169109, 169139],
+        "guideBytes": [297456, 297693, 297487, 297593, 297372, 297410, 297576],
+        "open": [338, 358, 339, 334, 331],
+        "reopen": [25, 31, 35, 25, 25],
+        "firstSwitch": [120, 162, 127, 127, 153],
+        "returnSwitch": [11, 10, 13, 10, 11],
+        "htmlFirstByte": [392, 231, 272, 391, 365, 305, 284],
+        "htmlComplete": [580, 455, 462, 628, 558, 465, 493],
+        "guidePanelStart": [1267, 1200, 1200, 1245, 1061, 1089, 1208],
+        "toolsStart": [1267, 1202, 1202, 1246, 1062, 1090, 1209],
+        "scenarioStart": [1266, 1200, 1200, 1244, 1060, 1089, 1207],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 556,
+          "cube": 969,
+          "shared": 1544,
+          "open": 338,
+          "reopen": 25,
+          "firstSwitch": 127,
+          "returnSwitch": 11
+        },
+        "htmlBytes": [19055, 19055, 19055, 19025, 19055, 19055, 19055],
+        "afterHtml": [84, 85, 86, 56, 58, 91, 63],
+        "bodyMs": [188, 224, 190, 237, 193, 160, 209]
       }
     }
   },

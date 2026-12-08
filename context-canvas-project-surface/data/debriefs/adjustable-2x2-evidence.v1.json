@@ -3,8 +3,8 @@
   "case": "adjustable-2x2",
   "evidenceThrough": "2026-12-08",
   "release": {
-    "version": "0.5.3",
-    "revision": "16a3ff627e64aa8c9f67fc5884ac03cefcbbe1e722d2a7a65bb830ce17329088"
+    "version": "0.5.4",
+    "revision": "5b1a6bf22556a157d93ec9397eb8619a2c5f0293ba50d20be9a2ce411be1cf75"
   },
   "publicReceivers": {
     "application": "https://driftframestudios.com/",
@@ -352,11 +352,29 @@
       "series": "scenarioPairs"
     },
     {
+      "id": "hosted-first-paint",
+      "caseSection": "hosted-paint-times",
+      "basis": "live-browser",
+      "observation": "Both sites drew the first content sooner and still exceeded 550 ms at the median. Receiving the HTML took longer. The interval between the last byte and first paint shrank on both addresses.",
+      "coverage": "Live v0.5.3 and v0.5.4, measured separately from one location. Chrome phone emulation, seven cold visits per route and address. Each interval uses timestamps from the same navigation.",
+      "samples": "adjustable-2x2-performance/performance.v1.json",
+      "series": "live"
+    },
+    {
+      "id": "hosted-scenario-loading",
+      "caseSection": "one-scenario",
+      "basis": "live-browser",
+      "observation": "Both addresses delivered the selected reading on demand. Each new scenario fetched its own file. Returning to Customer service reused the first reading. Both guides restored the selected task and Undo restored the funding estimate.",
+      "coverage": "Live v0.5.4. Chrome timed five guide sessions per address and checked each scenario against its URL. Desktop Chrome and phone-sized WebKit exercised the walkthrough, demo return and funding edit on both addresses.",
+      "samples": "adjustable-2x2-performance/performance.v1.json",
+      "series": "live"
+    },
+    {
       "id": "hosted-guide-comparison",
       "caseSection": "guide-open-times",
       "basis": "live-browser",
       "observation": "Both addresses met the first-open, shared-link and cube budgets at the median. First content exceeded 550 ms. Every first choice survived startup and every demonstration restored the reading, disclosure and focus.",
-      "coverage": "Seven cold visits per journey and five first-open sessions per host per release, in separate release windows. Chrome phone emulation at one location. Desktop Chrome and phone-sized WebKit also exercised both guides and a reversible funding change.",
+      "coverage": "Live v0.5.2 and v0.5.3. Seven cold visits per journey and five first-open sessions per host per release, in separate release windows. Chrome phone emulation at one location. Desktop Chrome and phone-sized WebKit also exercised both guides and a reversible funding change.",
       "samples": "adjustable-2x2-performance/performance.v1.json",
       "series": "live"
     },
