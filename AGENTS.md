@@ -44,6 +44,7 @@ The on-demand workflows live in `.agents/skills/`:
 - `test-suite-composition` maps owned checks, dependencies, runners, environment preparation, phase cost, result meaning, expansion events, and recovery into proportionate execution routes.
 - `relational-execution-review` connects relational contracts, ordinary-role SQL, query plans, object ownership, and named recovery events to bounded implementation evidence.
 - `supportive-change-writing` shapes repository prose and instruction surfaces.
+- `proportionate-writing` selects the detail and form needed for a reader to act, decide, understand, or resume work.
 - `agency-and-action-writing` restores truthful actors, actual actions, concrete objects, and material consequences when prose hides them while preserving flexible voice and precise abstractions.
 - `audit-anthropomorphic-cues` inspects bundled person-like cues, separates human effects from system-output hypotheses, and restores precise technical and authority referents before interface language changes.
 - `contextual-jargon-scan` classifies potentially inside wording within a bounded corpus and revises only shorthand whose meaning becomes clearer in ordinary language.

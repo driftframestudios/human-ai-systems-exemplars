@@ -21,54 +21,18 @@ this Worker and the repository-owned GitHub Actions receiver.
 
 ## Accepted peer-release coordinate
 
-The selected publication is bound to the reviewed Pages release:
-
-| Role | Coordinate |
-| --- | --- |
-| Exact Worker publication | `a8f9c75244f72e9ec9bec195e6fc0c324ccf8424` |
-| Semantic and schema source | `a5ed640bb0982044d46e6e874867eb8f0e760169` |
-| Pages release | `pages-v0.4.0` |
-| Annotated tag object | `2c253529e85f3b853e139a4c5fd6d83cd328037e` |
-| Reviewed Pages projection | `4a4a37633e81a80f1ef45386ce22d3de4657384d` |
-| Complete Pages closure | `80cb2f1100adaedcda8179abbd4e1c84bcc8fbc5af60ce6eab4ec37cf587d2cb` |
-
-`accepted-publication-lock.json` records the exact Worker-tree coordinate.
-`publication-manifest.json` records the selected source and annotated Pages
-coordinate. Preparation verifies the tag binding before it receives shared
-files. The source revision remains the meaning and schema coordinate; the Pages
-projection remains the reviewed peer artifact used for exact cross-receiver
-comparison.
-
-Issues [#1001](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/1001)
-and [#1008](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/1008)
-record this successor publication's lock, promotion, activation, observation,
-and recovery receipts.
+The [publication record](PUBLICATION-RECORD.md#accepted-peer-release-coordinate)
+links the selected Pages release and the Worker publication lock.
 
 ## Active production observation
 
-The v0.3.1 Worker closure became active at `https://schemas.vik.guru/` on
-2026-10-18 from accepted `prod@a2545cb03e2e3767cfa5abd167f017944498dcd7`.
-The signed-out receiver check observed all 17 contracts, 33 schema routes, 27
-public-ready skills, 86 skill artifacts, and 160 allowlisted routes. It also
-established the declared redirect, byte, media-type, cache, CORS, validator,
-conditional-request, `HEAD`, method, and bounded JSON `404` behavior. The
-JavaScript-disabled browser check passed at 390 px and 1280 px. Issue
-[#531](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/531)
-records the activation, Worker-version, and recovery receipt.
-
-| Production role | Accepted coordinate |
-| --- | --- |
-| Production source | `prod@a2545cb03e2e3767cfa5abd167f017944498dcd7` |
-| GitHub Actions run | `39166814705`, attempt 2 |
-| GitHub deployment | `7160825687` |
-| Active Worker version | `93a84428-b8c4-4f25-aa92-8e64bedf8b77` |
-| Active Cloudflare deployment | `f3b1a792-dae6-40d2-9107-fe52b133ac27` |
-| Immediate recovery version | `a21e8ecf-01c2-4bac-9c2c-db2a8371b817` |
-| Immediate recovery deployment | `3fc0be95-d114-43f7-bdea-470ab3b4d6b7` |
+The [production observation](PUBLICATION-RECORD.md#active-production-observation)
+records the v0.3.1 activation and recovery coordinate. The publication lock,
+release Issues, and live receiver checks establish later state.
 
 ## Publication boundary
 
-The accepted v0.4.0 source coordinate selects 33 schema contracts and 20
+The accepted v0.4.0 source coordinate selects schema contracts and
 examples, contexts, and guide companions. The checked-in route ledger names
 this successor cohort; a reviewed activation will establish its production
 membership. `tools/schema-publication-lock.json` binds every selected schema
@@ -76,28 +40,27 @@ contract to its accepted digest. The Worker publishes each accepted contract
 through its established route and its `/schemas/` asset route while preserving
 its canonical `$id`.
 
-The accepted skill boundary contains 102 shared files under `/skills/`:
+The accepted skill boundary contains the shared resources under `/skills/`:
 
 - `/skills/catalog.json` is the exact reviewed public-ready catalog.
-- `/skills/<name>/projection.json` carries each of the 31 machine-readable
-  projections at its declared `https://schemas.vik.guru/skills/<name>/projection.json`
+- `/skills/<name>/projection.json` carries each machine-readable
+  projection at its declared `https://schemas.vik.guru/skills/<name>/projection.json`
   identity.
-- `/skills/source/` carries 70 unique source files: all 31 exact `SKILL.md`
+- `/skills/source/` carries the exact `SKILL.md`
   semantic authorities, their declared public dependencies, and the catalog's
   supporting source.
 
-GitHub Pages owns the 32 skill HTML discovery files: one Skills index and 31
-readable skill pages. This Worker carries the shared catalog, projections, and
+GitHub Pages owns the skill HTML discovery index and readable skill pages. This Worker carries the shared catalog, projections, and
 source closure, so `/skills/index.html` and `/skills/<name>/index.html` stay with
-the Pages receiver. The eight `public_possible` packages retain their
+the Pages receiver. The `public_possible` packages retain their
 repository-only standing and remain outside every Worker route and artifact
 manifest.
 
-The complete checked-in Worker publication contains 163 regular files:
+The checked-in Worker publication contains:
 
-- 33 schemas and 20 companions;
-- 102 skill catalog, projection, semantic-source, and dependency files;
-- five attribution and data-use carriers; and
+- schemas and companions;
+- the skill catalog, projections, semantic sources, and dependencies;
+- attribution and data-use carriers; and
 - the root registry, schema catalog, and publication manifest.
 
 ## Identity, retrieval, and exact bytes
@@ -136,9 +99,9 @@ successful responses use `public, max-age=0, must-revalidate`. The same policy
 applies to catalogs, examples, contexts, guides, orientation, attribution, and
 the publication manifest.
 
-Thirty-two exact-version schemas use `public, max-age=31536000, immutable`
-through both their established and `/schemas/` routes. One route is already
-its own `/schemas/` asset path, producing 63 unique immutable request paths. The
+Exact-version schemas use `public, max-age=31536000, immutable`
+through their established and `/schemas/` routes. A route already at its
+`/schemas/` asset path keeps that identity. The
 unversioned `prototype-local-manifest.schema.json` remains revalidatable.
 
 Missing resources, asset failures, redirects, preflight responses, and
@@ -173,7 +136,7 @@ The accepted-release check uses `accepted-publication-lock.json` to compare the
 entire checked-in Worker tree with the exact commit that formed the publication.
 It also validates the annotated Pages tag and complete closure digest, reads
 skill selection from the manifest's accepted source revision, and confirms the
-33-schema, 20-companion, and 102-file skill closure. The unit suite exercises the
+schema, companion, and skill closure. The unit suite exercises the
 same manifest through the production handler.
 
 `npm run check:publication` retains a distinct job: it compares the prepared
@@ -327,8 +290,8 @@ and [HTML handling](https://developers.cloudflare.com/workers/static-assets/rout
 
 ### Catalog source and edge observation
 
-The single root capture on 2026-10-04 UTC returned HTTP 200 HTML. All 8,116
-authored bytes remained in their original order, with one 938-byte script
+The single root capture on 2026-10-04 UTC returned HTTP 200 HTML. All
+authored bytes remained in their original order, with a script
 inserted immediately before the unique authored `</body>` boundary. The capture
 stays in ignored local evidence. Its observed script references the platform's
 challenge-detection route; that observation establishes a transformation shape
@@ -341,7 +304,7 @@ containing ten decimal digits. Every other added byte, the insertion position,
 and every authored byte remain exact. A changed edge shape receives another
 bounded observation and review.
 
-The 2026-10-18 production acceptance matched this recorded 938-byte addition at
+The 2026-10-18 production acceptance matched this recorded addition at
 both `/` and `/index.html`; every authored byte remained in order. That dated
 match records current delivery evidence, while subsequent deliveries receive
 fresh checks.

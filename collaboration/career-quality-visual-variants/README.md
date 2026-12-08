@@ -4,22 +4,24 @@ This directory preserves the design comparison that led to the production **Twin
 
 ## Artifacts
 
-- [`index.html`](./index.html) — five complete renderings of one Career and Quality record.
+- [`index.html`](./index.html) — alternative renderings of the Career and Quality record.
 - [`threadkeeping/about-career-quality-treatment-comparison.md`](../../threadkeeping/about-career-quality-treatment-comparison.md) — selection history, fidelity invariants, unresolved source questions, and the production handoff.
 - [`context-canvas-project-surface/context-canvas/index.html`](../../context-canvas-project-surface/context-canvas/index.html) — the production About surface receiving the selected treatment.
 
 ## Shared content model
 
-The comparison keeps one semantic source for two records:
+The comparison keeps a shared semantic source for the records:
 
-- 16 operating facts;
-- 6 role records;
-- 11 consequential situation records; and
-- 4 Quality qualification states.
+- operating facts;
+- role records;
+- consequential situation records; and
+- Quality qualification states.
 
-Every situation carries its situation, mechanism, changed work, boundary, phase, domain, and qualification. The comparison checks that all five treatments retain the same record before they are compared aesthetically.
+Every situation carries its situation, mechanism, changed work, boundary, phase, domain, and qualification. The comparison checks that each treatment retains the same record before aesthetic review.
 
-## Five transferable treatments
+<a id="five-transferable-treatments"></a>
+
+## Transferable treatments
 
 1. **Twin Operating Folios** — simultaneous, equal-standing comparison. Selected for the About page.
 2. **Rotating Dossier** — focused reading when vertical space is scarce and switching is materially useful.
@@ -41,4 +43,4 @@ These are compositional patterns, not page templates. Reuse the cognitive move a
 - Maintain a complete no-JavaScript and print reading when interaction is present.
 - Treat the comparison's content-carriage receipt as an evaluation aid; it does not travel into production pages.
 
-The five treatments draw from the [operating-field composition guide](../../visual-fidelity-contracts/cobalt-operating-field.md). Side-by-side, focused-record, lifecycle, expandable-service, and compact-case arrangements let each reading task choose a useful evidence density without changing the underlying records.
+The treatments draw from the [operating-field composition guide](../../visual-fidelity-contracts/cobalt-operating-field.md). Side-by-side, focused-record, lifecycle, expandable-service, and compact-case arrangements let each reading task choose a useful evidence density without changing the underlying records.

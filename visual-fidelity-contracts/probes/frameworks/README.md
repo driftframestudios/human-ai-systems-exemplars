@@ -66,4 +66,4 @@ compatibility.
 
 ## Evidence boundary
 
-The [browser and framework lifecycle lab](../../labs/lifecycle-lab/) supplies executable platform evidence, deterministic mechanism models, and two React 19.2.0 browser adapters. Those adapters establish the named StrictMode and external-store behavior through React DOM 19.2.0. Each additional framework result gains runtime standing when its named adapter runs these probes and records the corresponding receipt.
+The [browser and framework lifecycle lab](../../labs/lifecycle-lab/) supplies executable platform evidence, deterministic mechanism models, and React 19.2.0 browser adapters. Those adapters establish the named StrictMode and external-store behavior through React DOM 19.2.0. Each additional framework result gains runtime standing when its named adapter runs these probes and records the corresponding receipt.

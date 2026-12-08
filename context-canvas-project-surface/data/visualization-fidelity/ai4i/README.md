@@ -1,7 +1,7 @@
 # AI4I: product mix, overlapping flags, and label reconciliation
 
-This source supplies a second manufacturing comparison for the Visual Fidelity
-Atlas. Its 10,000 published, generated operating records support product-type
+This source supplies a manufacturing comparison for the Visual Fidelity
+Atlas. Its published, generated operating records support product-type
 comparisons and a precise distinction between a failure label, a failure-mode
 membership, and a record carrying any mode flag. SECOM retains its separate
 population, measure, and time basis.
@@ -24,37 +24,18 @@ license governs the surrounding implementation; dataset attribution and CC BY
 
 Source SHA-256: `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`.
 
-## Counts come from records
+## Source labels and reconciliation
 
-| Source Type | Records | Machine-failure label | Any mode flag | Label/flag disagreements |
-| --- | ---: | ---: | ---: | ---: |
-| L | 6,000 | 235 | 243 | 16 |
-| M | 2,997 | 83 | 81 | 6 |
-| H | 1,003 | 21 | 24 | 5 |
-| All types | 10,000 | 339 | 348 | 27 |
+The [derived summary](summary.v1.json) carries the product-type comparisons
+and the reconciliation of machine-failure labels with mode flags. Type denotes
+the source's product quality variant; UDI identifies each record. Time windows
+and independent physical-machine identity remain unspecified.
 
-Type denotes the source's product quality variant. It supplies a cohort
-dimension, rather than a site, business unit, or organization. The source
-page's prose percentages differ from the released row counts; the table above
-uses the records themselves. UDI provides record identity. It leaves elapsed
-time, calendar windows, and independent physical-machine identity unspecified.
-
-The five failure-mode fields are TWF (tool wear), HDF (heat dissipation), PWF
-(power), OSF (overstrain), and RNF (random). The source retains each field as a
-binary label. A row may carry several mode labels.
-
-| Published Machine failure label | At least one mode flag | Records |
-| --- | --- | ---: |
-| 0 | No | 9,643 |
-| 0 | Yes | 18 |
-| 1 | No | 9 |
-| 1 | Yes | 330 |
-
-Mode memberships sum to 373 across 348 distinct flagged records; 24 records
-carry several modes. The published target and the union of flags disagree on
-27 records. The derivation preserves both definitions and reports the
-disagreement. Repairing or relabeling the upstream records would constitute a
-different dataset and require its own question and source decision.
+The failure-mode fields are TWF (tool wear), HDF (heat dissipation), PWF
+(power), OSF (overstrain), and RNF (random). Each field is a binary label, and
+a record can carry multiple mode labels. The published target and the union of
+flags can disagree; the derivation retains both definitions. Relabeling the
+upstream records would require a separate dataset and source decision.
 
 ## Derivation and absence semantics
 
@@ -85,17 +66,16 @@ node --test tests/visualization-fidelity-atlas/atlas-maintenance-data.test.mjs
 
 ## Receiving views and release boundary
 
-Issue #358 owns the next gallery views. Product-type rate/count comparisons,
-a label-reconciliation matrix, and a speed-by-torque heatmap can reuse this
-source contract. A heatmap first declares its bin edges, denominator, common
-scale, empty-bin state, and exact-value companion. The labels support a
-descriptive reading of this published reference, rather than operational
-claims about a particular organization or causal risk estimates.
+The [coordinated manufacturing gallery](../../../context-canvas/visualization-fidelity-atlas.html#gallery-title)
+uses this source contract for product-type comparisons, label reconciliation,
+and an operating-condition heatmap. The heatmap declares bin edges,
+denominator, scale, empty-bin state, and an exact-value companion. These labels
+support a descriptive reading of the published reference; organizational
+operations and causal risk require their own evidence.
 
-The existing Atlas page owns styling: its figure links, flat comparison
-surface, semantic tables, native controls, and disclosure patterns remain the
-first choices. This admission slice adds data and focused checks only. The
-existing full Atlas instrument retains import, recovery, reset, and capsule
-ownership. Issue #360 records dataset/view admission and the distinct research
-coverage extract gate. Hosted publication waits for a new tag and complete
-public carrier.
+The Atlas page owns its visual presentation, native controls, semantic tables,
+and disclosure patterns. The full Atlas instrument retains import, recovery,
+reset, and capsule ownership. [Issue #358](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/358)
+records the accepted gallery and its evidence. The repository's
+[deployment guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/deployment/cpanel/README.md) owns the hosted
+receiver and release route.

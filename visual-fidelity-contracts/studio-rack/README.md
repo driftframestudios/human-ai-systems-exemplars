@@ -71,10 +71,10 @@ Local Rename accepts a referenced person/team name while retaining the support
 proposal. Change and Quality keep their distinctive primary instrumentation
 and use compact attached detail receivers with the shared owner/current header,
 Apply and Close. Related views retain mounted fields and their unfinished work.
-Change's four action keys use the same resting/selected grammar, with state tied
+Change's action keys use the same resting/selected grammar, with state tied
 to the open component receiver.
 
-Investment receives the preserved five-type VHS-C workbench with independently
+Investment receives the preserved VHS-C workbench with independently
 owned decks, connected reels and fixed-light money controls. The shared accepted
 plan supplies work and pricing; each deck retains its comparison assumptions.
 Baseline and saved-plan owners remain accessible through compact utility routes.
@@ -104,7 +104,7 @@ The amp retains its cobalt chapter-key shadows and names the purpose control
 **Set vision**. Its reading appears when opened: ruled-paper sections connect
 people, the desired outcome, an explicitly authored example starting situation
 and current planned work. A compact evidence/decision table sits alongside at
-wide widths and below on phones. The six saved purpose fields keep their meanings
+wide widths and below on phones. The saved purpose fields keep their meanings
 and existing edit/recovery owner; this supersedes their equal-weight reading grid
 (#945). The funding breakdown sits at the left, balancing the total on the right.
 Plan reference, History and visible Animation speed choices form
