@@ -772,48 +772,50 @@
     </div>
   </article>
   <article data-case-brief-source="adjustable-2x2.html">
-    <!-- case-brief-sync ebd1702efbdf14eb9b09e466953a6f7794e8a656295f55206d81085ea39b845e 162579075c98d82b8b417beada9897bb902e7d536dbf9d56d767c493a4dcebe0 -->
+    <!-- case-brief-sync 3913d6f0498de4330f98c09c5372bf809f899ccc645bc8257e2bddd5646fc31d 02142ce4571365a8815516cd5b6da8e215529acd30c8ee16c74b997c59978d22 -->
     <h2 data-case-brief-title>Building Adjustable 2×2</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>Adjustable 2×2 gives engineers and budget owners a shared place to decide where AI fits, what a person checks, and what the work costs.</p>
+    <p data-case-brief-orientation>Organizations want AI to speed up work in the systems people already use. Engineers need to show what they’ll test, who can approve an action, and how staff can handle exceptions.</p>
     <dl data-case-brief-fields>
-      <div><dt>Situation and stakes</dt><dd>A team discussing human review needs to know which cases reach a person and how much time the resulting work takes.</dd></div>
-      <div><dt>Scope and role</dt><dd>I directed the product and reviewed the interaction on a phone. Codex agents helped build the interface, investigate failures, and verify the release.</dd></div>
-      <div><dt>Challenges</dt><dd>Fit readable cube controls around phone gestures, protect a visitor’s unfinished decision during a demonstration, and recover from mixed release assets in a returning browser.</dd></div>
-      <div><dt>Key decision</dt><dd>Keep choices, assumptions and previews independent of camera movement. Use the working cube to demonstrate the consequences of a policy.</dd></div>
-      <div><dt>Results</dt><dd>v0.5.1 shipped with nine scenario walkthroughs, a funding preview with Undo, and versioned loaders. The three tools passed the live Chrome and WebKit journeys on both hostnames.</dd></div>
-      <div><dt>What this enables</dt><dd>A team can see why checking freight exceptions needs different staff time from authorizing every payment, then return to its earlier decision.</dd></div>
+      <div><dt>Situation and stakes</dt><dd>A support team wants to route a missing order quickly and give the next representative the history they need to act.</dd></div>
+      <div><dt>Scope and role</dt><dd>I directed the product and tried it on a phone. Codex agents built parts of the interface and reproduced failures on the release candidate.</dd></div>
+      <div><dt>Challenges</dt><dd>Keep the selected decision available through a phone gesture, a Guide demonstration, and a browser update.</dd></div>
+      <div><dt>Key decision</dt><dd>Give each choice one identity across the cube, flat matrix, and shared link so the team can return to the same decision.</dd></div>
+      <div><dt>Results</dt><dd>On both public addresses, visitors could open the Engineering guide, return from a demonstration, and try a funding change with Undo.</dd></div>
+      <div><dt>What this enables</dt><dd>An engineer can show what the system proposes, and a service lead can decide who checks and approves the handoff.</dd></div>
     </dl>
-    <p data-case-brief-basis><strong>Basis and limits:</strong> The case follows shipped changes and live browser observations. Mobile browser checks used emulation, and staffing figures come from the scenario’s example inputs.</p>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The startup comparison used two local builds in Chrome phone emulation.</p>
     <div data-case-brief-detail>
       <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
       <article data-case-brief-track="solution">
         <h4 data-case-brief-track-title>Product design</h4>
         <ol>
-          <li><strong><a href="#solution-debrief-title">Share a decision.</a></strong> Start with four plain-language choices and open the technologies and checks behind one of them.</li>
-          <li><strong><a href="#solution-bottleneck-title">Connect policy to paid work.</a></strong> Freight payment approval changes the workload from uncertain matches to every match.</li>
-          <li><strong><a href="#solution-intervention-title">Demonstrate in place.</a></strong> Follow the live cube with a spotlight and jump to any step in the policy.</li>
-          <li><strong><a href="#solution-outcome-title">Keep the Guide and cube in view.</a></strong> Move the main controls close to the cube and let a vertical scroll coexist with playback.</li>
-          <li><strong><a href="#solution-repeatability-title">Check reach and return.</a></strong> Verify the selected square accepts a tap and that a returned reading keeps focus.</li>
+          <li><strong><a href="#solution-debrief-title">Route a support request.</a></strong> Compare a routing rule and a classifier. A representative checks the destination before sending the case.</li>
+          <li><strong><a href="#solution-bottleneck-title">Decide when a person checks a match.</a></strong> Dispatch routes uncertain matches to a person. Releasing payment calls for a check on every match.</li>
+          <li><strong><a href="#solution-intervention-title">Play a decision on the cube.</a></strong> Pick a step below the cube, then return to the reading that opened the demo.</li>
+          <li><strong><a href="#solution-outcome-title">Keep the cube in reach on a phone.</a></strong> A visitor can scroll to see the cube while the Guide keeps playing.</li>
+          <li><strong><a href="#solution-repeatability-title">Test the square during its turn.</a></strong> Tap the moving target and check which button regains focus on return.</li>
         </ol>
       </article>
       <article data-case-brief-track="implementation">
         <h4 data-case-brief-track-title>Implementation</h4>
         <ol>
-          <li><strong><a href="#implementation-debrief-title">Preserve identity.</a></strong> Commands address stable outcomes. The rule tree, funding preview and renderer each own separate behavior.</li>
-          <li><strong><a href="#implementation-bottleneck-title">Bind work to the current step.</a></strong> A delayed animation completes within its own request while the visitor keeps control.</li>
-          <li><strong><a href="#implementation-intervention-title">Divide work and review independently.</a></strong> Agents owned implementation and proof in parallel. A separate review exercised keyboard focus, resizing and repeated URL entry.</li>
-          <li><strong><a href="#implementation-outcome-title">Reproduce the older cache.</a></strong> The exact files Chrome requested identified a previous release. Content-hashed loader URLs let returning browsers open the current tool.</li>
-          <li><strong><a href="#implementation-repeatability-title">Verify what reached visitors.</a></strong> Compare each archive and then run the three tools on both live hostnames.</li>
+          <li><strong><a href="#implementation-debrief-title">Keep the selected decision.</a></strong> The cube, matrix, and browser link use the same choice ID.</li>
+          <li><strong><a href="#implementation-bottleneck-title">Let the visitor take over.</a></strong> The Guide retires the current step when the visitor changes the decision.</li>
+          <li><strong><a href="#implementation-intervention-title">Give each agent a checkable change.</a></strong> Separate reviewers exercised focus, resizing, and opening the same link again.</li>
+          <li><strong><a href="#implementation-outcome-title">Test with the old browser cache.</a></strong> Changed loader files get new addresses so a returning visitor can open the current Guide.</li>
+          <li><strong><a href="#implementation-repeatability-title">Reopen a saved decision after rollback.</a></strong> The deployment check reopens the same decision after installing the previous app.</li>
         </ol>
       </article>
     </div>
     <div data-case-brief-media>
       <h3 data-case-brief-media-heading>Product captures and verification</h3>
       <ul>
-        <li><strong><a href="#freight-approval">Freight payment on desktop.</a></strong> The spotlight frames the approval step.</li>
-        <li><strong><a href="#phone-guide">Guide after a phone row turn.</a></strong> The current labels, turn back button and area navigation stay visible.</li>
-        <li><strong><a href="#live-verification">Live verification.</a></strong> The three tool journeys and their observed results appear together.</li>
+        <li><strong><a href="#startup-comparison">The first tap.</a></strong> See what happened when someone chose a square while the app was still loading.</li>
+        <li><strong><a href="#change-comparison">Reviewing changes.</a></strong> Compare the size of each change with the time its browser job took.</li>
+        <li><strong><a href="#freight-approval">Freight payment on desktop.</a></strong> The cube highlights who approves a match before payment.</li>
+        <li><strong><a href="#phone-guide">Guide after a phone row turn.</a></strong> The controls stay above and below the cube.</li>
+        <li><strong><a href="#live-verification">Live verification.</a></strong> See what a visitor could open, change, and return to.</li>
       </ul>
     </div>
   </article>

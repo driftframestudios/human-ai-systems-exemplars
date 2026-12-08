@@ -13,6 +13,146 @@
     "wwwApplication": "https://www.driftframestudios.com/",
     "wwwReleaseMarker": "https://www.driftframestudios.com/release.json"
   },
+  "deliveryMeasurements": {
+    "scope": "Merged changes behind this case through v0.5.1.",
+    "lineCounts": "GitHub counts lines added and removed. The counts include code, tests, and documentation.",
+    "runnerTime": "Seconds from job start to finish on GitHub-hosted Linux runners. Final job times come from passing jobs on the final revision. Observed PR time also includes earlier attempts that received a runner. GitHub reports billed minutes in the account usage report.",
+    "pullRequests": [
+      {
+        "id": "production-tool-entry",
+        "label": "Production tool entry",
+        "evidenceId": "scene-tool-ownership",
+        "commits": 3,
+        "addedLines": 1627,
+        "removedLines": 70,
+        "finalBrowserJobSeconds": 40,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 56
+      },
+      {
+        "id": "cube-tool-integration",
+        "label": "Cube and tool integration",
+        "evidenceId": "scene-tool-ownership",
+        "commits": 28,
+        "addedLines": 744,
+        "removedLines": 66,
+        "finalBrowserJobSeconds": 43,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 193,
+        "mergeCommits": 20
+      },
+      {
+        "id": "zip-release-and-rollback",
+        "label": "ZIP rollout and rollback",
+        "evidenceId": "database-release-proof",
+        "commits": 7,
+        "addedLines": 503,
+        "removedLines": 18,
+        "finalBrowserJobSeconds": 39,
+        "finalDatabaseJobSeconds": 60,
+        "observedPrRunnerSeconds": 440
+      },
+      {
+        "id": "scenario-setup-and-funding",
+        "label": "Scenario setup and funding",
+        "evidenceId": "freight-policy",
+        "commits": 3,
+        "addedLines": 1999,
+        "removedLines": 196,
+        "finalBrowserJobSeconds": 65,
+        "finalDatabaseJobSeconds": 36,
+        "observedPrRunnerSeconds": 140
+      },
+      {
+        "id": "opening-matrix",
+        "label": "Working opening matrix",
+        "evidenceId": "phone-first-use",
+        "commits": 2,
+        "addedLines": 372,
+        "removedLines": 87,
+        "finalBrowserJobSeconds": 74,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 130
+      },
+      {
+        "id": "phone-framing-and-turns",
+        "label": "Phone framing and button turns",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 177,
+        "removedLines": 13,
+        "finalBrowserJobSeconds": 58,
+        "finalDatabaseJobSeconds": 77,
+        "observedPrRunnerSeconds": 135
+      },
+      {
+        "id": "startup-and-guide-scroll",
+        "label": "Cube startup and Guide scrolling",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 481,
+        "removedLines": 175,
+        "finalBrowserJobSeconds": 71,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 71
+      },
+      {
+        "id": "phone-header-stability",
+        "label": "Phone header stability",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 17,
+        "removedLines": 9,
+        "finalBrowserJobSeconds": 56,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 56
+      },
+      {
+        "id": "interactive-guide",
+        "label": "Interactive Guide",
+        "evidenceId": "guided-review",
+        "commits": 3,
+        "addedLines": 574,
+        "removedLines": 77,
+        "finalBrowserJobSeconds": 62,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 144
+      },
+      {
+        "id": "browser-cache-recovery",
+        "label": "Recovery with an older browser cache",
+        "evidenceId": "lazy-loader-upgrade",
+        "commits": 1,
+        "addedLines": 42,
+        "removedLines": 14,
+        "finalBrowserJobSeconds": 82,
+        "finalDatabaseJobSeconds": 80,
+        "observedPrRunnerSeconds": 162
+      }
+    ],
+    "skills": [
+      {
+        "name": "Proportionate Writing",
+        "usedFor": "The product runbook gives the reviewer one change to inspect and a behavior to try.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Evidence-Bearing Test Design",
+        "usedFor": "The product runbook pairs a user action with a failure the check needs to expose, such as losing keyboard focus when the motion setting changes.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Agency and Action Writing",
+        "usedFor": "The case names who verifies a recommendation and who approves the action.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Supportive Change Writing",
+        "usedFor": "The case connects the decision to what a team can do next and the staff time it needs.",
+        "caseSection": "collaboration"
+      }
+    ]
+  },
   "records": [
     {
       "id": "scene-tool-ownership",
@@ -24,7 +164,7 @@
     {
       "id": "freight-policy",
       "caseSection": "solution-bottleneck-title",
-      "basis": "worked-example",
+      "basis": "illustrative-scenario",
       "observation": "The dispatch policy sends uncertain freight matches to a person. Releasing payment requires checking and authorizing every match in the example.",
       "coverage": "Illustrative scenario with editable volume, labor rate and capacity assumptions.",
       "assumptions": {
@@ -42,6 +182,139 @@
       "results": {
         "checkExceptions": { "checkingHoursPerMonth": 60, "additionalPilotFundingDollars": 6600 },
         "checkEveryMatch": { "checkingHoursPerMonth": 400, "additionalPilotFundingDollars": 67800 }
+      }
+    },
+    {
+      "id": "startup-comparison",
+      "caseSection": "startup-comparison",
+      "basis": "local-browser-experiment",
+      "observation": "The first tap opened Review together in both builds. The v0.5.1 workspace closed it during startup. The candidate kept it open and recorded the view in the address bar. Median time to Show on cube fell from 2,579 to 2,272 ms.",
+      "coverage": "Fresh local production builds served by Node. Seven cold runs per build per journey, alternating build order each round. Chrome phone emulation on one machine. The candidate is a local experiment.",
+      "profile": {
+        "browser": "148.0.7778.98",
+        "viewportCssPixels": [
+          390,
+          844
+        ],
+        "deviceScaleFactor": 2,
+        "cache": "disabled",
+        "cpuSlowdown": 4,
+        "latencyMs": 80,
+        "downloadMbps": 4,
+        "uploadMbps": 1
+      },
+      "endpoints": {
+        "clock": "Milliseconds since navigation start. Target time is the first sampled animation frame when the enabled control has a box and receives a hit at its center.",
+        "cube": "Tap Review together on the 3D cube. Check for an open detail and a choice URL 500 ms after the navigation controller mounts. Use Back to return to the cube when retained.",
+        "customerService": "Open the Customer service link at What to build. After Show on cube is available, open Technical details, play and exit the demonstration. Verify the same address, open details and focus on Show on cube.",
+        "bytes": "Sum of encoded body sizes for the document and resource entries completed by the guide target. Excludes headers."
+      },
+      "candidateChange": "Load navigation alongside the decision session. Prepare the renderer for a validated tool link. On a plain workspace start, carry an already open choice into navigation.",
+      "exploratoryPreload": {
+        "change": "Preload the cube module from the document head and overlap navigation with session loading.",
+        "workspaceFirstContentfulPaintMs": [664, 656],
+        "cubeTargetMs": [891, 892],
+        "decision": "Keep the earlier first paint. These two exploratory runs were separate from the paired series."
+      },
+      "proposedMedianBudgetMs": {
+        "workspaceFirstContentfulPaint": 550,
+        "cubeTarget": 1200,
+        "customerServiceTarget": 2400
+      },
+      "acceptance": "Each early tap must survive startup. Every guide return must preserve the reading, disclosure and focus.",
+      "baseline": {
+        "workspaceFirstContentfulPaintMs": [
+          480,
+          488,
+          488,
+          492,
+          484,
+          488,
+          484
+        ],
+        "cubeTargetMs": [
+          1099,
+          1099,
+          1106,
+          1099,
+          1102,
+          1098,
+          1098
+        ],
+        "earlyTapRetained": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "customerServiceTargetMs": [
+          2578,
+          2588,
+          2582,
+          2568,
+          2591,
+          2579,
+          2576
+        ],
+        "customerServiceEncodedBodyBytes": [
+          814017,
+          814017,
+          814017,
+          814017,
+          814017,
+          814017,
+          814017
+        ]
+      },
+      "candidate": {
+        "workspaceFirstContentfulPaintMs": [
+          484,
+          488,
+          480,
+          488,
+          492,
+          488,
+          492
+        ],
+        "cubeTargetMs": [
+          1097,
+          1108,
+          1098,
+          1109,
+          1108,
+          1097,
+          1099
+        ],
+        "earlyTapRetained": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "customerServiceTargetMs": [
+          2272,
+          2272,
+          2272,
+          2274,
+          2277,
+          2275,
+          2267
+        ],
+        "customerServiceEncodedBodyBytes": [
+          814183,
+          814183,
+          814183,
+          814183,
+          814183,
+          814183,
+          814183
+        ]
       }
     },
     {

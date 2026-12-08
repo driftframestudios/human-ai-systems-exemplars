@@ -4241,6 +4241,7 @@ function directoryDocument(text, file, routes) {
     }
     if (/^<object\b/iu.test(tag)) tag = rewriteHtmlAttribute(tag, "data", resolve);
     tag = rewriteHtmlAttribute(tag, "data-case-brief-routes", list => list.split(/\s+/u).map(resolve).join(" "));
+    tag = rewriteHtmlAttribute(tag, "data-case-brief-projection", resolve);
     for (const attribute of ["srcset","imagesrcset","data-catalog-preview-srcset"]) {
       tag = rewriteHtmlAttribute(tag, attribute, list => mapImageCandidates(list, resolve));
     }

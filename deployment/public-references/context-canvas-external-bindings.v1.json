@@ -1636,6 +1636,24 @@
       "url": "https://vik.guru/v1-cdn/video/genomics-plate-history/v0.1.0/poster.webp",
       "allowed_carriers": ["video_poster"],
       "selection_basis": "Selected poster for the genomic plate history demonstration."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_AGENCY_AND_ACTION_WRITING_SKILL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/agency-and-action-writing/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for naming the decision owner in the Adjustable 2×2 case."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/evidence-bearing-test-design/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for tying release checks to the failure they need to catch."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/proportionate-writing/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Source for scoping review work in the Adjustable 2×2 case."
     }
   ]
 }
