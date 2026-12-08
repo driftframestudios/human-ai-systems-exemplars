@@ -1,0 +1,305 @@
+/* These two articles share a dedicated stylesheet so an earlier cached copy of
+   the general reading styles can still display the columns, lab and figures. */
+/* The caption paints outside the table grid. Give it the same surface as the figure. */
+.debrief-reading .change-comparison {
+  margin: 2rem auto;
+  inline-size: min(100%, 60rem);
+  scroll-margin-block-start: 5rem;
+  padding: clamp(.5rem, 2vw, 1.5rem);
+  background: var(--debrief-paper);
+  color: var(--debrief-cobalt-ink);
+  border: .125rem solid currentColor;
+  box-shadow: .4rem .4rem 0 var(--debrief-cobalt-ink);
+}
+.change-comparison table { table-layout: fixed; background: transparent; }
+.change-comparison caption {
+  background: var(--debrief-paper);
+  color: var(--debrief-cobalt-ink);
+  text-align: start;
+  font-weight: 700;
+  padding: 0 0 .75rem;
+  font-size: 1.125rem;
+}
+.change-comparison :is(th, td) {
+  vertical-align: middle;
+  padding: .65rem .4rem;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+.change-comparison tr > :first-child { inline-size: 38%; }
+.change-comparison td { text-align: start; font-variant-numeric: tabular-nums; }
+.change-comparison td svg {
+  display: inline-block;
+  vertical-align: middle;
+  inline-size: calc(100% - 4.5rem);
+  block-size: .75rem;
+  margin-inline-end: .5rem;
+  background: var(--debrief-cobalt-pale);
+  fill: var(--debrief-cobalt-deep);
+}
+.change-comparison td:last-child svg { fill: #00685e; background: var(--debrief-sea); }
+.change-comparison__focus > * { background: var(--debrief-cream); font-weight: 700; }
+.debrief-reading .change-comparison figcaption {
+  max-inline-size: none;
+  padding: 0;
+  text-align: start;
+  margin: .75rem 0 0;
+  font-size: .95rem;
+  line-height: 1.45;
+  color: inherit;
+}
+@media (max-width: 48rem) {
+  .change-comparison :is(th, td) { padding: .55rem .25rem; font-size: .9375rem; }
+  .change-comparison td svg { display: block; inline-size: 100%; margin: 0 0 .35rem; }
+}
+@media (forced-colors: active), print {
+  .debrief-reading .change-comparison { box-shadow: none; background: Canvas; color: CanvasText; }
+  .change-comparison caption { background: Canvas; color: CanvasText; }
+  .change-comparison td svg rect { fill: CanvasText; }
+}
+
+/* Making the Work Visible and Adjustable 2×2 pair complete sections between full-width figures. */
+.reading-flow--grouped {
+  container: grouped-reading / inline-size;
+}
+.reading-flow--grouped > .prose-flow {
+  column-count: 1;
+  max-inline-size: 68ch;
+}
+.reading-flow--grouped > .prose-flow + :is(details, .reading-pairs) {
+  margin-block-start: 2rem;
+}
+.reading-pairs {
+  display: grid;
+  gap: 2rem 4rem;
+  margin-block-end: 2rem;
+}
+.reading-pairs > section {
+  position: relative;
+  max-inline-size: 68ch;
+}
+.reading-pairs .beat-title {
+  margin-block-start: 0;
+  break-after: avoid;
+}
+.reading-pairs p:last-child {
+  margin-block-end: 0;
+}
+@media screen {
+  @container grouped-reading (min-width: 62rem) {
+    .reading-pairs {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 3.25rem;
+    }
+    .reading-pairs > section:nth-child(even)::before {
+      content: "";
+      position: absolute;
+      inset-block: 0;
+      inset-inline-start: -2rem;
+      border-inline-start: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+    }
+  }
+}
+
+.case-outcomes {
+  container: outcomes / inline-size;
+  margin-block-end: clamp(2rem, 4vw, 4rem);
+}
+.case-outcomes ul {
+  display: grid;
+  gap: 1.5rem 4rem;
+  padding-inline-start: 1.25em;
+  list-style: disc;
+}
+.case-outcomes li {
+  max-inline-size: 65ch;
+  break-inside: avoid;
+  margin: 0;
+}
+.case-outcomes strong {
+  display: block;
+  margin-block-end: .4em;
+}
+@media screen {
+  @container outcomes (min-width: 62rem) {
+    .case-outcomes ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+
+.component-lab {
+  margin-block: 2rem;
+  min-inline-size: 0;
+}
+.component-lab p {
+  max-inline-size: 68ch;
+  margin-block: 1rem;
+}
+.component-lab__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  align-items: center;
+}
+.component-lab iframe {
+  display: block;
+  inline-size: 100%;
+  block-size: clamp(30rem, var(--about-content-block-size, 45rem), 14000px);
+  border: 0;
+  margin-block: 1rem;
+}
+@media print {
+  .component-lab iframe, .component-lab a[href="#assistant-proposal"] {
+    display: none;
+  }
+}
+#assistant-proposal { scroll-margin-block-start: 5rem; }
+
+/* The sketches use the shared image grid. Keep the two rack screens wide enough to compare. */
+.studio-gallery {
+  container: studio-gallery / inline-size;
+  margin-block: var(--canvas-section-space);
+}
+.studio-gallery > .txt-h4 {
+  color: inherit;
+  break-after: avoid;
+}
+.studio-gallery__images,
+.studio-stages {
+  display: grid;
+  gap: 2rem;
+  margin-block: 1.5rem 3rem;
+}
+.debrief-composition-page .reading-flow--grouped :is(.studio-gallery__images, .studio-stages, .debrief-image-grid) .story-visual {
+  inset-inline: auto;
+  inline-size: 100%;
+  min-inline-size: 0;
+  margin: 0;
+  transform: none;
+  break-inside: avoid;
+}
+.studio-gallery__images strong {
+  display: block;
+}
+@media screen {
+  @container studio-gallery (min-width: 42rem) {
+    .studio-gallery__images {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @container studio-gallery (min-width: 68rem) {
+    .studio-gallery__images {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @container grouped-reading (min-width: 62rem) {
+    .studio-stages {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+@media print {
+  .studio-gallery__images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* The two commit series share a scale. The other columns count overlap and unique IDs. */
+.studio-record {
+  container: studio-record / inline-size;
+  margin-block: 2rem;
+  scroll-margin-block-start: 5rem;
+}
+.studio-record :is(p, ul, ol) { max-inline-size: 74ch; }
+.studio-record > .beat-title:not(:first-child) { margin-block-start: 2rem; }
+.studio-record details { margin-block: 1.25rem; }
+.studio-record li + li { margin-block-start: 1rem; }
+.studio-record time { font-variant-numeric: tabular-nums; }
+.studio-record .studio-trail time { font-weight: 700; }
+.studio-record .change-comparison table { inline-size: 100%; }
+.studio-record .change-comparison table + table { margin-block-start: 1.75rem; }
+.studio-record .change-comparison tfoot tr > *,
+.studio-record .studio-distribution tbody tr:nth-child(3) > * { font-weight: 700; }
+.studio-record .studio-days tr > :first-child { inline-size: 17%; }
+.studio-record .studio-days tr > :nth-child(n + 4) { inline-size: 13%; }
+.studio-record .studio-days td:nth-child(3) svg { fill: #00685e; background: var(--debrief-sea); }
+.studio-record .studio-files tr > :last-child { inline-size: 25%; }
+.studio-record .studio-distribution tr > :first-child { inline-size: 31%; }
+.studio-record .studio-scope tr > :first-child { inline-size: 18%; }
+.studio-record .studio-scope tr > :nth-child(3) { inline-size: 15%; }
+.studio-record .studio-scope tr > :nth-child(4) { inline-size: 26%; }
+.studio-record .change-comparison :is(th, td) { text-align: end; }
+.studio-record .change-comparison tr > :first-child,
+.studio-record .studio-days tr > :is(:nth-child(2), :nth-child(3)),
+.studio-record .studio-files tr > :nth-child(2) { text-align: start; }
+@container studio-record (max-width: 40rem) {
+  .studio-record .change-comparison :is(th, td) { padding: .5rem .2rem; font-size: .9375rem; }
+  .studio-record .change-comparison td svg { display: block; inline-size: 100%; margin: 0 0 .25rem; }
+  .studio-record .studio-files tr > :last-child { inline-size: 33%; }
+  .studio-record .studio-distribution tr > :nth-child(2) { inline-size: 28%; }
+  .studio-record .studio-distribution tr > :nth-child(3) { inline-size: 17%; }
+  .studio-record .studio-scope tr > :nth-child(2) { inline-size: 23%; }
+  .studio-record .studio-days tr > :nth-child(n + 4) { inline-size: 17%; }
+  .studio-record .studio-days tr > :first-child { inline-size: 22%; }
+}
+
+.studio-flow, .studio-questions, .studio-sources {
+  margin: 2rem 0;
+  min-inline-size: 0;
+}
+.studio-flow figcaption, .studio-questions caption {
+  font-weight: 700;
+  font-size: 1.125em;
+  text-align: start;
+  margin-block-end: 1rem;
+  color: inherit;
+}
+.studio-flow ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.studio-flow li {
+  border-block-start: 2px solid currentColor;
+  padding-block-start: .75rem;
+}
+.studio-flow li strong { display: block; }
+.studio-questions table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  color: var(--canvas-ink);
+  background: var(--canvas-paper, #fffdf8);
+}
+.studio-questions caption { padding: .8rem; background: inherit; }
+.studio-questions :is(th, td) {
+  border-block-end: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+  vertical-align: top;
+  text-align: start;
+  padding: .8rem;
+  overflow-wrap: anywhere;
+}
+.studio-sources li {
+  margin-block: .9rem;
+  max-inline-size: 72ch;
+}
+@container grouped-reading (max-width: 43rem) {
+  .studio-questions :is(table, tbody, tr, th, td, caption) { display: block; }
+  .studio-questions thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .studio-questions :is(td,th) { border: none; padding: .25rem 0; }
+  .studio-questions tbody tr {
+    border-block-start: 1px solid currentColor;
+    padding-block: .75rem;
+    break-inside: avoid;
+  }
+}

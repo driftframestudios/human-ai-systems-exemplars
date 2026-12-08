@@ -3,11 +3,6 @@
   "version": "1",
   "files": [
     {
-      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/bridge.js",
-      "projected_path": "studio-rack/bridge.js",
-      "media_type": "text/javascript"
-    },
-    {
       "source_path": "context-canvas-project-surface/context-canvas/studio-rack/lab.html",
       "projected_path": "studio-rack/lab.html",
       "media_type": "text/html"
@@ -3125,6 +3120,11 @@
     {
       "source_path": "context-canvas-project-surface/context-canvas/styles/components/reading-flow.css",
       "projected_path": "styles/components/reading-flow.css",
+      "media_type": "text/css"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/styles/components/showcase-studies.css",
+      "projected_path": "styles/components/showcase-studies.css",
       "media_type": "text/css"
     },
     {
