@@ -3,7 +3,7 @@
 ## Current standing
 
 This folder is a source-extraction route. It has not yet been hydrated as a
-complete Field Guide section. Its checked-in summary preserves two candidate
+complete Field Guide section. Its checked-in summary preserves candidate
 postures without presenting them as a settled package release.
 
 ## Reader job

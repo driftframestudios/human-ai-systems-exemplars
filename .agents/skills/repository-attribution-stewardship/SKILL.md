@@ -63,7 +63,7 @@ through an explicit reviewed decision.
 
 State what the collaborator should use and what that carrier establishes.
 Place a required placement or recovery route immediately before any
-load-bearing exclusion. This keeps Semantic Attractor Design and Supportive
+load-bearing exclusion. This keeps desired-state guidance and Supportive
 Change Writing active in prose, machine fields, assertions, and examples.
 
 ### Rule: Repository guidance keeps a coordination scope

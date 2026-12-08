@@ -22,7 +22,7 @@ node tools/test-suite-plan.mjs --suite python.tables.table-context --json
 node tools/test-suite-plan.mjs --bundle source-unit --bundle carrier --json
 ```
 
-The [manual full-browser groups](prototype-browser-group.sh) preserve the ordered npm commands in two lists. Use `bash tests/suites/prototype-browser-group.sh selected` to run both lists in sequence on a prepared workstation. Use `reading` or `production` for one group. The [automation guide](../../.github/AUTOMATION.md) describes full browser dispatch, Linux package reuse and the 30-minute investigation boundary.
+The [manual full-browser groups](prototype-browser-group.sh) preserve ordered npm command lists. Use `bash tests/suites/prototype-browser-group.sh selected` to run both lists in sequence on a prepared workstation. Use `reading` or `production` for one group. The [automation guide](../../.github/AUTOMATION.md) describes full browser dispatch, Linux package reuse and the 30-minute investigation boundary.
 
 Use `--suite` for a small receiver. A `--bundle` lists its broader composition.
 Both accept repetition with distinct IDs. Overlapping bundle membership appears
@@ -34,7 +34,8 @@ runtime, prerequisites, execution effects, artifacts and timeout owner.
 `declared` describes a specified route. `held` preserves a named missing
 input or gate, even when the command itself is known. Both are plan-only states.
 
-## Seven distinct compositions
+<a id="seven-distinct-compositions"></a>
+## Suite compositions
 
 | Bundle | Receiving question |
 | --- | --- |
@@ -50,12 +51,12 @@ The bundles overlap intentionally. Their counts represent suite membership,
 rather than disjoint totals. Whole-file selection retains all cases inside the
 file: for example, the gallery browser module includes print and forced-color
 observations alongside its other journeys. This planner supplies neither
-case-name filtering nor an automatic sequence across all seven bundles.
+case-name filtering nor an automatic sequence across the bundles.
 
 ## Source ownership
 
 - [catalog.json](catalog.json) owns suite IDs, exact entry paths, runtime profiles, bundle membership, related aliases, held conditions and exclusions.
-- [baseline-e1f00de.json](baseline-e1f00de.json) preserves the independently enumerated 81 root Node-test modules and original package commands for this migration comparison.
+- [baseline-e1f00de.json](baseline-e1f00de.json) preserves the independently enumerated root Node-test modules and original package commands for this migration comparison.
 - [test-suite-plan.mjs](../../tools/test-suite-plan.mjs) owns metadata admission, deterministic selection and presentation.
 - [planner.test.mjs](planner.test.mjs) supplies independent fixtures for selection, gates, path/array admission, alias graphs, source membership and import inactivity.
 - Existing suite files and their nearest owners retain assertions, scenarios, dependencies, fixture preparation, artifact rules and recovery.
@@ -67,7 +68,7 @@ case-name filtering nor an automatic sequence across all seven bundles.
 The catalog lists the accepted baseline and the new planner test separately.
 Source-file counts describe organization; runtime test-case counts and results
 come from actual runner evidence. Held local research and generated copies
-retain their named exclusions. Five nested Python projects plus a separate
+retain their named exclusions. Nested Python projects and the separate
 governance owner keep their runtime and workflow gates.
 
 The carrier bundle includes the non-mutating Debrief derivative check as its
@@ -77,23 +78,23 @@ build mode uses `cwebp` after an accepted full-size source changes.
 The public-reference source suite includes the Registry binding, repository
 route binding, structured-head validator, occurrence matrix, materializer, and
 synthetic live-route verifier. Its `test:context-canvas-head-routes` alias is a
-repository-state gate over the current 40-page manifest and sitemap; the suite
+repository-state gate over the current manifest and sitemap; the suite
 planner continues to present the focused Node modules without dispatching that
 gate.
 
 ## Python table components
 
 The [table component entry](../tables/README.md#python-component-entry) keeps
-four native unittest owners separately selectable. A catalog selection names
-its exact component command; the convenience route explicitly selects all four:
+native unittest owners separately selectable. A catalog selection names
+its exact component command; the convenience route selects the complete component set:
 
 ```sh
 npm run test:tables:python
 npm run test:tables:python:entry
 ```
 
-The first command runs the four existing components. The second runs only the
-new entry's independent fixtures. Discovery imports selected modules, while
+`test:tables:python` runs the existing components. `test:tables:python:entry`
+runs the entry's independent fixtures. Discovery imports selected modules, while
 this catalog's plan-only command continues to read metadata alone. Native
 unittest skips remain visible; exit zero describes the runner's success
 semantics rather than proof that every selected assertion executed.
@@ -102,7 +103,7 @@ retain their separate commands and permissions.
 
 ## Browser-helper pilot
 
-The investment capsule browser entry reuses Core serving and four-channel
+The investment capsule browser entry reuses Core serving and
 telemetry through a family-local lifecycle adapter. Its native case keeps the
 existing scripted/scriptless, keyboard/focus, viewport and download assertions.
 
@@ -111,8 +112,8 @@ node --test tests/investment-analysis/browser-helper.test.mjs
 node --test tests/investment-analysis/capsule.browser.test.mjs
 ```
 
-The first command exercises lifecycle faults with doubles; the second uses real
-Chromium. [Browser ownership](browser-ownership.md) describes the retained
+`browser-helper.test.mjs` exercises lifecycle faults with doubles;
+`capsule.browser.test.mjs` uses real Chromium. [Browser ownership](browser-ownership.md) describes the retained
 server/consumer dispositions and the Worker root-toolchain prerequisite.
 Other browser families keep their established routes and evidence contracts.
 

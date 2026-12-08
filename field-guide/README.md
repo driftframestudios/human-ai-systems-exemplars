@@ -28,11 +28,11 @@ exact external coordinate when a source-changing task requires it.
 | --- | --- | --- |
 | Write instructions toward a stable desired state | [Semantic Attractors](src/semantic-attractors/README.md) | Hydrated local guidance and its evidence-aware boundary |
 | Select a technical question or verification probe | [Practitioner Probes](src/practitioner-probes-entry/README.md) | Active reader entry with package and schema owners |
-| Inspect collaboration-memory source extraction | [Collaboration Postures](src/collaboration-postures/README.md) | Two extracted source rows and their promotion route |
+| Inspect collaboration-memory source extraction | [Collaboration Postures](src/collaboration-postures/README.md) | Extracted source rows and their promotion route |
 | Enter the local Core prototype family | [Core Architectures](src/core-architectures-entry/README.md) | Root pack and Context Canvas projection routes |
-| Enter Narrative prototypes and exchange contracts | [Narrative Architecture](src/narrative-architecture-entry/README.md) | Four-family Context Canvas source route |
+| Enter Narrative prototypes and exchange contracts | [Narrative Architecture](src/narrative-architecture-entry/README.md) | Context Canvas source route |
 | Inspect recovery routing | [Recovery and Failure Geometries](src/recovery-and-failure-geometries/README.md) | Extraction summary and runnable Recovery Routing Atlas |
-| Inspect a research coverage instrument | [Research Atlases](src/research-atlases-entry/README.md) | Two local atlas exemplars with distinct authority scopes |
+| Inspect a research coverage instrument | [Research Atlases](src/research-atlases-entry/README.md) | Local atlas exemplars with distinct authority scopes |
 | Select a visual form by cognitive job | [Visual and Data Communication](src/visual-data-communication/README.md) | Visualization Fidelity Atlas source and visitor route |
 | Locate interpretive-system package terrain | [Interpretive Systems](src/interpretive-systems-entry/README.md) | Source-owned placeholder and hydration boundary |
 

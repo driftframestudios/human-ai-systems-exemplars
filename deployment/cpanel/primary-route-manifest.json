@@ -3,6 +3,36 @@
   "version": "1",
   "files": [
     {
+      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/bridge.js",
+      "projected_path": "studio-rack/bridge.js",
+      "media_type": "text/javascript"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/lab.html",
+      "projected_path": "studio-rack/lab.html",
+      "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/lab.css",
+      "projected_path": "studio-rack/lab.css",
+      "media_type": "text/css"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/lab.js",
+      "projected_path": "studio-rack/lab.js",
+      "media_type": "text/javascript"
+    },
+    {
+      "source_path": "collaboration/embedded-content-fit.js",
+      "projected_path": "collaboration/embedded-content-fit.js",
+      "media_type": "text/javascript"
+    },
+    {
+      "source_path": "context-canvas-project-surface/data/debriefs/making-the-work-visible-evidence.v1.json",
+      "projected_path": "data/debriefs/making-the-work-visible-evidence.v1.json",
+      "media_type": "application/json"
+    },
+    {
       "source_path": "collaboration/native-investment-studio/rack-creation-controls.mjs",
       "projected_path": "collaboration/native-investment-studio/rack-creation-controls.mjs",
       "media_type": "text/javascript"
@@ -1518,6 +1548,591 @@
       "media_type": "image/webp"
     },
     {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/operations-rehearsal.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/operations-rehearsal-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/operations-rehearsal-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/browser-notes.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/browser-notes-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/browser-notes-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/browser-notes-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-investment.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-investment-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-investment-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-investment-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-report.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-report-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-report-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-report-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-source.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-source-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-source-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/calculator-source-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/change-attention.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/change-attention-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/change-attention-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/change-attention-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/coordination-horizon.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/coordination-horizon-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/coordination-horizon-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/coordination-horizon-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/customer-rollout.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/customer-rollout-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/customer-rollout-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/customer-rollout-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/dial-conversation.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/dial-conversation-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/dial-conversation-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/dial-conversation-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/integrated-rack.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/integrated-rack-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/integrated-rack-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/integrated-rack-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/issue-periods.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/issue-periods-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/issue-periods-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/long-name.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/long-name-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/long-name-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/long-name-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/network-panel.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/network-panel-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/network-panel-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/network-panel-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/people-and-teams.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/people-and-teams-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/people-and-teams-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/people-and-teams-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/person-settings.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/person-settings-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/person-settings-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/person-settings-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/project-team.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/project-team-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/project-team-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/project-team-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-movements.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-movements-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-movements-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-sizes-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-sizes-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/pull-request-sizes-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rack-sketch.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rack-sketch-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rack-sketch-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rack-sketch-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rehearsal-recovery.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rehearsal-recovery-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rehearsal-recovery-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/rehearsal-recovery-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/session-settings.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/session-settings-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/session-settings-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/session-settings-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/source-corpus.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/source-corpus-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/source-corpus-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/sprint-delay.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/sprint-delay-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/sprint-delay-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/sprint-delay-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/team-pod.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/team-pod-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/team-pod-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/team-pod-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/temporary-controls.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/temporary-controls-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/temporary-controls-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/temporary-controls-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workflow-sketch.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workflow-sketch-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workflow-sketch-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workflow-sketch-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workspace-sketch.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workspace-sketch-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workspace-sketch-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-1920.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/archive/workspace-sketch-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/customer-service.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-480.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/customer-service-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-960.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/customer-service-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/freight-desktop.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/freight-desktop-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/guide-phone.webp",
+      "projected_path": "img/debriefs/adjustable-2x2/guide-phone.webp",
+      "media_type": "image/webp"
+    },
+    {
       "source_path": "context-canvas-project-surface/img/debriefs/recoverable-enterprise-forms/payment-step-reference.webp",
       "projected_path": "img/debriefs/recoverable-enterprise-forms/payment-step-reference.webp",
       "media_type": "image/webp"
@@ -2441,6 +3056,26 @@
       "source_path": "context-canvas-project-surface/context-canvas/readable-tables-reusable-evidence.html",
       "projected_path": "readable-tables-reusable-evidence.html",
       "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+      "projected_path": "making-the-work-visible.html",
+      "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+      "projected_path": "adjustable-2x2.html",
+      "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/data/debriefs/adjustable-2x2-performance/performance.v1.json",
+      "projected_path": "data/debriefs/adjustable-2x2-performance/performance.v1.json",
+      "media_type": "application/json"
+    },
+    {
+      "source_path": "context-canvas-project-surface/data/debriefs/adjustable-2x2-evidence.v1.json",
+      "projected_path": "data/debriefs/adjustable-2x2-evidence.v1.json",
+      "media_type": "application/json"
     },
     {
       "source_path": "context-canvas-project-surface/context-canvas/recoverable-enterprise-forms.html",

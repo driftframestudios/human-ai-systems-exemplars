@@ -59,13 +59,13 @@ the selected delivery service retain existing ownership.
   — semantic placement of the reviewed video and raster families in their
   Debrief and AI Systems receivers.
 - [Impact Map progressive-video preparation exercise](exercises/impact-map-r2-progressive-preflight.v0.1.md)
-  — the first two-file exercise of the local preparation, metadata, Fast
+  — the initial exercise of the local preparation, metadata, Fast
   Start, semantic-preservation, and packet-preservation contracts.
 - [Choose Your Player native-video receiver exercise](exercises/choose-your-player-native-video-receiver.v0.1.md)
   — the first accepted R2 family, accepted-byte poster, silent visual sequence,
   and Context Canvas visitor-frame exercise.
 - [R2 multi-family progressive-video batch exercise](exercises/r2-multi-family-video-batch-v0.1.md)
-  — eleven independently resumable movie/poster families, one explicit timing
+  — independently resumable movie/poster families, one explicit timing
   decision, serialized Wrangler publication, exact remote comparison, and live
   same-origin transport acceptance.
 - [About problem-to-system sequence R2 exercise](exercises/about-problem-to-system-sequence-r2-publication.v0.1.md)
@@ -77,7 +77,7 @@ the selected delivery service retain existing ownership.
 
 The skills remain planning candidates while real asset families exercise the
 complete paths. The first image exercise can use a bounded Issue #286 tranche.
-The first video-preparation exercise used the two selected Impact Map files and
+The first video-preparation exercise used the selected Impact Map files and
 accepted a lossless Fast Start remux for both. The Choose Your Player exercise
 then selected a poster from accepted bytes, described a verified silent
 sequence, and formed the first native Context Canvas receiver. These exercises

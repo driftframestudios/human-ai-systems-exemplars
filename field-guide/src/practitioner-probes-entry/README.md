@@ -8,9 +8,15 @@ folder_contract:
   refactor_pass: "DCP-043-practitioner-probes-namespace-and-narrative-refactor"
 ```
 
-This folder is the Field Guide reader entry for practitioner probes. It explains
-probe concepts for readers while package-owned probe material remains in
-`packages/practitioner-probes/`.
+Use a practitioner probe to turn an uncertain technical concern into a
+question and an observation that can change a decision. Start with the local
+[practitioner-probe skill](../../../.agents/skills/practitioner-probe/SKILL.md)
+for the method, or explore the [technology-fit probe registry](../../../context-canvas-project-surface/context-canvas/prototypes/narrative-architectures/technology-fit-sampling-tableau/front-end-practitioner-probe-registry.v0.1.json)
+for a concrete repository example.
+
+This reader-entry stub routes to the wider Driftframe Constellation package,
+whose paths below are source-owner coordinates rather than paths in this
+checkout. The package retains its own publication boundary.
 
 Source rules:
 
@@ -22,3 +28,5 @@ Source rules:
 - Reader-facing extracts must preserve source-band and source-of-truth-band
   references.
 - Promote planning prose here after publication-boundary review passes.
+
+Return to the [Field Guide index](../../README.md) or the [repository root](../../../README.md).

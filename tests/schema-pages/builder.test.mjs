@@ -738,6 +738,15 @@ test("the private selection ledger classifies the complete repository skill fami
     .filter((entry) => entry.publicationStanding === "public_possible")
     .map((entry) => entry.name);
   assert.ok(readyNames.includes("ascii-zine-composition"), "the portable ASCII composition method is selected for public release");
+  for (const skillName of [
+    "pdf-delivery-preflight",
+    "pdf-upload-optimization",
+    "proportionate-writing",
+    "selected-work-slide-art-direction",
+    "semantic-attractor-design",
+  ]) {
+    assert.ok(readyNames.includes(skillName), `${skillName} is selected for the next Pages release`);
+  }
   assert.deepEqual(possibleNames, [
     "agency-and-action-writing",
     "citation-atlas-selection",

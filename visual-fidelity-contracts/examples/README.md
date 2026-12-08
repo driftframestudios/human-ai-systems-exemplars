@@ -18,7 +18,9 @@ implementation meaning.
 | Component and recovery | A panel, drawer, or commerce flow needs accepted state, local intent, authority, and recovery | [Component Lab](../labs/component-lab/README.md) |
 | Data view and evidence | A data view needs a visible decision purpose, value standing, lineage, and an exact-value twin | [Data-View Lab](../labs/data-view-lab/README.md) |
 
-## See the four visual families
+<a id="see-the-four-visual-families"></a>
+
+## See the visual families
 
 Each preview below is a repository-generated documentation image. Its linked
 source and semantic companion carry the state, behavior, and reading meaning
@@ -56,14 +58,14 @@ The graphical view and exact-value representation derive from the same accepted
 dataset. [Open the full-size image](./images/data-view-and-evidence/data-view-value-standing-1600.webp)
 or [inspect the owning lab](../labs/data-view-lab/README.md).
 
-Open the [rendered gallery](./index.html) to compare all four families. The
+Open the [rendered gallery](./index.html) to compare the families. The
 machine-readable [`catalog.v1.json`](./catalog.v1.json) joins each preview to
 its source, contract, responsive derivatives, checksum, semantic companion,
 rights standing, and focused checks.
 
 ## Read a pattern record
 
-Every record answers six questions:
+Every record answers the following questions:
 
 1. **What work does this pattern support?** The everyday-language description
    names the task and changed ability.

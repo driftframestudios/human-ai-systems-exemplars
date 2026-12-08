@@ -23,11 +23,11 @@ This foundation connects those owners through one visual contract.
 
 ## Concrete example
 
-**Situation:** Three product groups have different record counts and a binary
+**Situation:** Product groups have different record counts and a binary
 failure label. A reader wants to compare both total burden and frequency.
 
 **Use:** Admit the record unit and inclusion rule, calculate counts and rates
-with each group’s denominator, then choose a paired view that keeps the two
+with each group’s denominator, then choose a paired view that keeps those
 questions distinct.
 
 **Observable return:** The reader can identify the group with the most failures,
