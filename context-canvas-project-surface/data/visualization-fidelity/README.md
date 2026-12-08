@@ -1,6 +1,6 @@
 # SECOM: rate and event volume
 
-This reference compares observed in-house line-test results across the four calendar months represented in the released SECOM labels. The production entities belong to a semiconductor manufacturing process. July and October have partial observation coverage.
+This reference compares observed in-house line-test results across the calendar months represented in the released SECOM labels. The production entities belong to a semiconductor manufacturing process. July and October have partial observation coverage.
 
 ## Source and attribution
 
@@ -13,7 +13,7 @@ Source SHA-256: `126884cf453705c9e61a903fe906f0665a3b45ce3639e621edc5c93c89627e0
 ## Derivation
 
 - Each source line contains a label and quoted civil timestamp. `-1` means pass; `1` means fail.
-- All 1,567 records contribute to exactly one calendar-month group; 104 have the failure label.
+- Every record contributes to its calendar-month group. The [derived data](secom-monthly.json) carries the failure observations.
 - Month membership comes from the source timestamp. The source leaves timezone unspecified.
 - Each rate is `100 * failed / tested`. JSON retains the numeric calculation; SVG and HTML show one decimal. Counts remain integers.
 - First and last observed days describe coverage. The July 19-31 and October 1-17 groups are partial months.

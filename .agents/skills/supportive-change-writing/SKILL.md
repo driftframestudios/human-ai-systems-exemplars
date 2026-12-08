@@ -14,6 +14,8 @@ description: Shapes repository prose, plans, issues, READMEs, instructions, and 
 
 ## Conditional context
 
+For material authored prose, including Issues, PR bodies, and handbacks, apply `semantic-attractor-design` to the completed receiving text. It owns the full polarity ladder; this skill retains register and evidence calibration.
+
 Substantial prose work begins with the register index:
 
 - `../../../supportive-change-writing-exemplars-bundle-v0.1/tone-goals/README.md`

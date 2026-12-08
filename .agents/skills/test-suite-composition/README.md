@@ -36,9 +36,9 @@ before the team changes coverage. The provisioning guide includes a same-length 
 
 | Part | Example |
 | --- | --- |
-| Situation | A media CI job reaches 29 minutes, while its media and browser assertions finish in seconds. |
+| Situation | A media CI job spends most of its time preparing the runner while its media and browser assertions finish quickly. |
 | Use | Measure phase ownership, retain the complete behavior population, select a hosted browser already present on the runner, and cache the verified media package closure with a direct-install fallback. |
-| Observable return | The lane keeps all behavior checks, reports exact cache and phase standings, and finishes the first cold path in about a minute. Browser segmentation remains available if browser execution later consumes the declared ceiling. |
+| Observable return | The lane keeps its behavior checks and reports cache and phase standings for review. Browser segmentation remains available if browser execution later consumes the declared ceiling. |
 
 ## Working route
 

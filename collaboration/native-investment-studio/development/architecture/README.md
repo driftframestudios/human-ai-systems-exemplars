@@ -23,7 +23,7 @@ the page that renders it.
 | People and teams | Ordered `people` and `teams`, keyed by record IDs. A person has funded minutes, a nullable hourly rate in cents, role, lifecycle, and nullable availability intervals. A team has ordered `personIds`. | A person has one capacity account across teams. A null rate means unknown. Zero is a known rate. Labels can change while IDs continue to identify the record. |
 | Work and schedule | Ordered `work` rows carry host, ordered participant IDs, duration, repeat count, funding, status and nullable timing. A sparse `sessionOverrides` array carries complete session settings for selected occurrences. `scoreSettings` holds the optional coordination window, cadence placements and other scheduling records. | A scheduled occurrence is addressed by `workId` and zero-based `occurrenceIndex` within a captured plan. Its board position comes from the placement's period and subdivision. Removing an occurrence shifts later indices and their placements. |
 | Responsibility and support | `abilities`, `practices`, `capabilityEvidence`, `contributions`, `connections`, `arrangements` | Keep definition IDs and versions, support bindings, and the actual receiver and decision owner explicit. Many views can refer to one work record without creating duplicate work. |
-| Chapter settings | `changeSettings`, `assuranceSettings`, `investmentSettings` | Store selections and assumptions that carry across visits. The accepted plan and its model own staffing and work costs. Investment comparisons can vary assumptions independently of those costs. |
+| Chapter settings | `changeSettings`, `assuranceSettings`, `investmentSettings` | Store selections and assumptions in the plan; exporting and importing the plan carries them between visits. The accepted plan and its model own staffing and work costs. Investment comparisons can vary assumptions independently of those costs. |
 
 [Portable state and field details](../../implementation-reference.md#portable-state)
 
@@ -157,7 +157,7 @@ EOF_NODE
 The current application loads one bounded document into a browser tab and can
 run its local example, previews and Undo without a remote service. GraphQL
 would earn its place if multiple authorized clients needed selective reads or
-shared accepted plans. There are two separate choices. A read-only API could
+shared accepted plans. A read-only API could
 expose subsets of accepted plans while keeping local editing and file export.
 A shared write API moves acceptance, access decisions, and durability to the
 server. Both approaches can reuse the admitted model and pricing rules. The transport

@@ -17,7 +17,7 @@ and this derived artifact keep their independent routes and source owners.
 - [`chapters.css`](chapters.css) supplies this derived presentation’s geometry
   and reuses the original Studio palette and panel treatment.
 - [`../../tools/materialize-about-studio-chapters.mjs`](../../tools/materialize-about-studio-chapters.mjs)
-  derives [`index.html`](index.html) from the full Studio, these two presentation
+  derives [`index.html`](index.html) from the full Studio, the presentation
   sources, and the shared child height adapter. Edit the named sources and
   regenerate; the derived HTML remains a self-contained receiver.
 - [`../../iframe-route-families/canvas/public-iframe-route-manifest-v1.json`](../../iframe-route-families/canvas/public-iframe-route-manifest-v1.json)
@@ -26,7 +26,7 @@ and this derived artifact keep their independent routes and source owners.
 
 The presentation keeps one mounted document and one planning state.
 Coordination opens first, followed by Plan, People, Work & recovery, Change
-Modeling, and Comparison. The six chapters expose the original controls;
+Modeling, and Comparison. The chapters expose the original controls;
 chapter changes select presentation rather than recreate data.
 Native buttons expose the current chapter. Inputs, assumptions, calculations,
 and provisional standing retain their original meaning.

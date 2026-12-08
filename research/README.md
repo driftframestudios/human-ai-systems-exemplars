@@ -92,7 +92,7 @@ or receipt when it is part of reproducibility.
 ### Use `res/<feature-slug>` for one bounded question
 
 A research feature has one primary question, one intended receiver, and a
-locally reversible change. Examples include comparing two verification
+locally reversible change. Examples include comparing alternative verification
 policies, rehearsing a schema migration, or testing whether one interface
 instrument changes a named decision.
 
@@ -126,7 +126,7 @@ reviewable improvement to current behavior can target `main` directly.
 
 ## Start or re-enter from current truth
 
-Begin with read-only branch evidence:
+Refresh the remote-tracking refs, then inspect the branch evidence:
 
 ```sh
 git fetch --prune origin
@@ -156,8 +156,8 @@ depends on it.
 
 ## Give each study a readable and reproducible shape
 
-A small study can use only a README, one source file, and one focused test. A
-larger study earns additional files when each one carries a distinct job:
+A small study can use a README, a source file, and a focused test. A
+larger study earns additional files when each carries a distinct job:
 
 ```text
 research/<study-slug>/

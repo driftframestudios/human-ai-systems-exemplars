@@ -7,8 +7,8 @@ custody. An electronic laboratory notebook records experimental work and its
 interpretation so teams can review and reproduce it.
 
 This directory lets a reader follow one synthetic specimen through both kinds
-of responsibility. It then brings five independently governed repositories
-into one integrated encounter: shared contracts, a simulated selected future,
+of responsibility. It then brings independently governed repositories
+into an integrated encounter: shared contracts, a simulated selected future,
 a working implementation, an independent comparison engine, and the governance
 rules that connect their evidence and authority.
 
@@ -43,7 +43,7 @@ flowchart LR
     I -->|local simulated observation| C
 ```
 
-| Directory | Role | Current component release | Practical entry point |
+| Directory | Role | Captured component release | Practical entry point |
 | --- | --- | --- | --- |
 | [`site-reading-governance`](site-reading-governance) | Shared evidence, authority, decision, and comparison grammar | Governance schema `2.0.1` | `tools/validate_governance.py` |
 | [`lims-eln-program-specification`](lims-eln-program-specification) | Requirements, acceptance semantics, operation catalog, shared Python contracts, and the golden-specimen scenario | `0.3.1` | `src/lims_eln_contracts` |
@@ -53,17 +53,21 @@ flowchart LR
 
 The governance schema and the constellation release carry different meanings.
 Schema `2.0.1` versions the shared governance grammar. Nucleus `0.3.1` aligns
-the four program repositories on Control Plane Profile `0.3.0` while each
+the program repositories on Control Plane Profile `0.3.0` while each
 repository retains its own release authority.
 
 ### Read captured member documentation as snapshot evidence
 
-The five linked member READMEs describe the exact source revisions recorded in
+The linked member READMEs describe the exact source revisions recorded in
 the manifest and copy receipt. They are useful for reproducing this integrated
 encounter; the corresponding standalone repository README and live GitHub work
 remain the collaboration truth after the capture date. Scan aids belong in
 this parent orientation unless a later snapshot regeneration explicitly
 updates captured bytes.
+
+The captured Governance introduction describes runtime code flowing from
+Program. The maintained constellation uses Program-owned shared contracts;
+each implementation owns its runtime code.
 
 For infrastructure questions, the captured Enterprise
 [`infra/README.md`](lims-eln-enterprise-implementation/infra/README.md) explains
@@ -159,8 +163,8 @@ python3 -m pip install -e './lims-eln-comparative-evidence[validation]'
 (cd lims-eln-comparative-evidence && PYTHONPATH=src python3 tools/validate_repository.py && PYTHONPATH=src python3 -m unittest discover -s tests -v && PYTHONPATH=src python3 tools/check_contract_conformance.py --contract-source ../lims-eln-program-specification/src)
 ```
 
-The enterprise validator runs 197 local tests. Seventeen live PostgreSQL, RLS,
-and upgrade receipts activate when configured DSNs, a synthetic HMAC key, and
+The captured enterprise validator runs local checks. PostgreSQL, RLS, and upgrade
+checks activate when configured DSNs, a synthetic HMAC key, and
 `psql` are available; static SQL, Flyway, tenancy, and workbench proofs remain
 part of every local run.
 
@@ -169,8 +173,8 @@ fixtures, and evidence boundaries.
 
 ## Snapshot and authority posture
 
-This encounter captures the exact committed HEAD from each of the five sibling
-source repositories after integration with its `develop` foundation. Every
+This encounter captures the exact committed HEAD from each sibling
+source repository after integration with its `develop` foundation. Every
 source status was empty at capture. The manifest and copy receipt name each
 branch, base branch, and commit, so a future collaborator can reproduce the
 source state before applying the declared generated-output exclusions.
@@ -181,24 +185,21 @@ and dormant `.github` references. Nested Git databases, local environments,
 package/build products, bytecode, test caches, and editor metadata stay outside
 the encounter. Nested `.github` directories remain source-repository context;
 workflows rooted at `human-ai-systems-exemplars/.github/workflows` form this
-repository's runnable set. The enclosing repository carries two manual-gated
+repository's runnable set. The enclosing repository carries manual-gated
 LIMS/ELN workflow definitions, including a bounded functional-nucleus proof.
 Dependabot scheduling rests in `.github/dependabot.manual.yml`, a reviewed
 activation template for npm, GitHub Actions, and the selected Python packages.
-The resting repository setting keeps Actions disabled at a `$0` spend posture,
-and local proof is the standing path.
+The [automation guide](../.github/AUTOMATION.md) and [repository collaboration ground](../AGENTS.md#keep-evidence-useful)
+own the current hosted-check and budget posture; local proof remains the standing
+path for the captured application behavior.
 
-Across the five source repositories, the active **Control Plane Protected
-Delivery** rulesets retain deletion and non-fast-forward protection, one
-approval, CODEOWNER review, stale-review dismissal, last-push approval,
-review-thread resolution, unattributed-change approval, and the reviewed merge
-methods. Their hosted required-check set is empty. The manifest records the
-approved settings change; administrative-setting verification remains a
-separate repository-settings receipt.
+The manifest records the approved **Control Plane Protected Delivery**
+settings change. GitHub’s aggregate ruleset view shows active rules; the separate
+administrative receipt records its observation.
 
 Changes made here should name the owning role and a bounded reconciliation
 route. This keeps the integrated encounter useful for cross-repository design
-while the five standalone repositories continue to carry source history,
+while the standalone repositories continue to carry source history,
 release promotion, and issue ownership. See [`CONTRIBUTING.md`](CONTRIBUTING.md)
 for the compact working agreement.
 

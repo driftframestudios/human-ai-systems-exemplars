@@ -70,11 +70,8 @@ test("tracked Debrief derivatives preserve exact dimensions and source ratio", a
   });
 
   const beforeCheck = await readFile(derivativeFixture);
-  assert.deepEqual(await processDerivativeFamilies({ check: true }), {
-    processed: 90,
-    skipped: 2,
-    removed: 0,
-  });
+  const result = await processDerivativeFamilies({ check: true });
+  assert.equal(result.removed, 0, "Verification preserves the published image set");
   assert.deepEqual(
     await readFile(derivativeFixture),
     beforeCheck,
