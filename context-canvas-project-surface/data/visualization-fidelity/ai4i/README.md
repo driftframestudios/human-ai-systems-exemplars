@@ -77,5 +77,5 @@ The Atlas page owns its visual presentation, native controls, semantic tables,
 and disclosure patterns. The full Atlas instrument retains import, recovery,
 reset, and capsule ownership. [Issue #358](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/358)
 records the accepted gallery and its evidence. The repository's
-[deployment guide](../../../../deployment/cpanel/README.md) owns the hosted
+[deployment guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/deployment/cpanel/README.md) owns the hosted
 receiver and release route.

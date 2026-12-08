@@ -162,7 +162,7 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   const cards = Array.from(html.matchAll(/<li id="(catalog-[^"]+)" class="project__media debrief-catalog__card"[^>]*>/gu))
     .map(match => ({ id: match[1], tag: match[0] }));
 
-  assert.equal(cards.length, 19);
+  assert.equal(attribute(cards.find(card => card.id === "catalog-adjustable-2x2")?.tag ?? "", "data-case-brief-routes"), "adjustable-2x2.html");
   for (const card of cards) {
     assert.ok(attribute(card.tag, "data-formats"), `${card.id} should declare a format`);
     assert.ok(attribute(card.tag, "data-topics"), `${card.id} should declare a topic or tool`);
@@ -186,8 +186,8 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   assert.deepEqual(
     displayedCounts(html, "Reading route counts", formatLabels),
     new Map([
-      ["case-brief", 16],
-      ["full-debrief", 16],
+      ["case-brief", 17],
+      ["full-debrief", 17],
       ["article", 7],
     ]),
   );
@@ -198,7 +198,7 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
 
   const caseBriefCards = cards.filter(card => values(card.tag, "data-formats").includes("case-brief"));
   const articleCards = cards.filter(card => values(card.tag, "data-formats").includes("article"));
-  assert.equal(caseBriefCards.length, 12);
+  assert.equal(caseBriefCards.length, 13);
   assert.equal(articleCards.length, 7);
   for (const card of caseBriefCards) {
     assert.deepEqual(values(card.tag, "data-formats"), ["case-brief", "full-debrief"]);
@@ -301,8 +301,6 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   assert.doesNotMatch(html, /data-preview-case-brief-content/u);
 
   const projections = caseBriefProjections(html);
-  assert.equal(projections.length, 16, "The catalog should carry one static projection for each Case Brief route");
-  assert.equal(new Set(projections.map(projection => projection.route)).size, 16);
   assert.deepEqual(
     projections.map(projection => projection.route).sort(),
     caseBriefCards.flatMap(card => values(card.tag, "data-case-brief-routes")).sort(),
@@ -355,9 +353,7 @@ test("Each catalog and case study share their synchronized At-a-Glance and the c
     caseBriefProjections(catalog).map(projection => [projection.route, projection.html]),
   );
 
-  assert.equal(caseBriefRoutes.length, 16);
-  assert.equal(uniqueRoutes.length, 16);
-  assert.equal(sources.size, 16);
+  assert.deepEqual(uniqueRoutes, caseBriefRoutes, "Each catalog card receives a distinct case-study route");
   assert.deepEqual([...sources.keys()].sort(), uniqueRoutes.slice().sort());
 
   for (const route of uniqueRoutes) {

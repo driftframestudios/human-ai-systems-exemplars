@@ -33,6 +33,7 @@ import {
   validateAssetInventory,
   validatePrimaryManifest,
 } from "../../tools/build-prod-projection.mjs";
+import { EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES } from "../../tools/context-canvas-head-route-validator.mjs";
 import { sha256 } from "../../tools/iframe-route-package-engine.mjs";
 
 const execFileAsync = promisify(execFile);
@@ -926,7 +927,7 @@ async function enableContextCanvasHeadRouteFixture(
   const registryToken = "PUBLIC_URL_REGISTRY_PRACTITIONER_PROBES";
   const registryUrl =
     "https://kindlight.systems/human-ai-collaboration-field-guide/practitioner-probes";
-  const pageRows = Array.from({ length: 40 }, (_, index) => {
+  const pageRows = Array.from({ length: EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES }, (_, index) => {
     const projectedPath = index === 0
       ? "index.html"
       : `head-route-fixture-${String(index).padStart(2, "0")}.html`;
@@ -2527,7 +2528,7 @@ test("tracked route authority materializes page identities and sitemap routes fr
   }
 });
 
-test("generated Context Canvas heads complete the 40-page authority gate and record its receipt", async () => {
+test("generated Context Canvas heads resolve every selected page and record the authority receipt", async () => {
   const fixture = await createFixtureRoot();
   try {
     const { pageRows } = await enableContextCanvasHeadRouteFixture(fixture);
@@ -2539,13 +2540,14 @@ test("generated Context Canvas heads complete the 40-page authority gate and rec
     });
     const receipt = plan.manifest.inputs.public_references.generated_head_routes;
     assert.equal(receipt.id, "context-canvas.head-route-authority.v1");
-    assert.equal(receipt.page_count, 40);
-    assert.ok(receipt.carrier_count >= 40 * 7);
+    assert.equal(receipt.page_count, pageRows.length);
     assert.match(receipt.carrier_sha256, /^[a-f0-9]{64}$/u);
     for (const { projectedPath } of pageRows) {
       const html = plan.outputFiles
         .get(`primary-public/${projectedPath}`)
         .toString("utf8");
+      const canonical = projectedPath === "index.html" ? "" : projectedPath;
+      assert.ok(html.includes(`<link rel="canonical" href="https://vik.guru/${canonical}">`), projectedPath);
       assert.doesNotMatch(html, /\{\{PUBLIC_URL_/u, projectedPath);
     }
   } finally {

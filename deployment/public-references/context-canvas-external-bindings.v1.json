@@ -1318,6 +1318,38 @@
       "selection_basis": "Author-selected reference in who-to-believe-reviews-platform.html."
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2",
+      "url": "https://driftframestudios.com/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "The published Adjustable 2×2 application is the primary route for trying this case."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LEARN",
+      "url": "https://driftframestudios.com/learn.html",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "The application’s public learning page carries the worked examples."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE",
+      "url": "https://driftframestudios.com/release.json",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "The public release marker exposes the deployed revision."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_WWW",
+      "url": "https://www.driftframestudios.com/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "The www hostname was the site of the reported failure and is part of the live verification."
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_RFC_EDITOR_RFC_9111_HTTP_CACHING",
       "url": "https://www.rfc-editor.org/rfc/rfc9111",
       "allowed_carriers": ["anchor"],

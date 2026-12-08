@@ -28,6 +28,7 @@ const repositoryRoot = path.resolve(
 const canvasRoot = "context-canvas-project-surface/context-canvas";
 const execFileAsync = promisify(execFile);
 const acceptedRoutes = [
+  "adjustable-2x2.html",
   "index.html",
   "ai-systems.html",
   "collaboration-skills.html",
@@ -164,7 +165,7 @@ function pageDateModified(html, location, label, authority) {
   return [...dates][0];
 }
 
-test("the production manifest carries the accepted 40-route primary collection and its explicit closure", async () => {
+test("the production manifest carries the accepted primary routes and their explicit closure", async () => {
   const manifest = await loadPrimaryManifest();
   const projectedPaths = new Set(manifest.files.map(({ projected_path }) => projected_path));
   const rootHtml = manifest.files
@@ -262,6 +263,65 @@ test("the ASCII family guide carries its complete source and working-example clo
   const guide = await readFile(path.join(repositoryRoot, family, "ascii-zine-field/index.html"), "utf8");
   assert.ok(guide.includes('href="../ascii-zine-field.md"'), "readers can retrieve the full family rather than only its summary");
   assert.ok(guide.includes('href="../catalog.v1.json"'), "readers can retrieve the exact contract registration");
+});
+
+test("the Adjustable 2×2 case carries locator-safe evidence with a reading destination for every record", async () => {
+  const manifest = await loadPrimaryManifest();
+  const evidence = manifest.files.find(({ projected_path }) =>
+    projected_path === "data/debriefs/adjustable-2x2-evidence.v1.json");
+  assert.equal(evidence?.media_type, "application/json");
+  const [html, source] = await Promise.all([
+    readFile(path.join(repositoryRoot, canvasRoot, "adjustable-2x2.html"), "utf8"),
+    readFile(path.join(repositoryRoot, evidence.source_path), "utf8"),
+  ]);
+  const link = html.match(/<a\b[^>]*href="\.\.\/data\/debriefs\/adjustable-2x2-evidence\.v1\.json"[^>]*>/u)?.[0];
+  assert.ok(link, "The published reading offers the evidence before scripting");
+  assert.equal(quotedHtmlAttribute(link, "type"), evidence.media_type);
+
+  const collection = JSON.parse(source);
+  assert.equal(collection.schemaVersion, 1);
+  assert.equal(collection.case, "adjustable-2x2");
+  assert.ok(html.includes(`<code>${collection.release.revision.slice(0, 12)}</code>`),
+    "The prose and data identify the same observed release");
+  const approvedReceivers = new Set([
+    "https://driftframestudios.com/",
+    "https://driftframestudios.com/learn.html",
+    "https://driftframestudios.com/release.json",
+    "https://www.driftframestudios.com/",
+    "https://www.driftframestudios.com/release.json",
+  ]);
+  assert.deepEqual(new Set(Object.values(collection.publicReceivers)), approvedReceivers);
+  const normalized = JSON.stringify(collection);
+  for (const reference of normalized.match(/https?:\/\/[^"\s]+/gu) ?? []) {
+    assert.ok(approvedReceivers.has(reference), "Evidence routes only to the approved public product surfaces");
+  }
+  assert.doesNotMatch(normalized, /file:\/\/|\/(?:Users|private\/tmp|pull|actions\/runs)\//u);
+  const ids = new Set();
+  for (const record of collection.records) {
+    assert.match(record.id, /^[a-z]+(?:-[a-z]+)+$/u);
+    assert.ok(!ids.has(record.id), `Stable public evidence key: ${record.id}`);
+    ids.add(record.id);
+    assert.ok(html.includes(`id="${record.caseSection}"`), `Case destination for ${record.id}`);
+    assert.ok(record.observation && record.coverage, `Result and coverage for ${record.id}`);
+  }
+  assert.ok(ids.has("database-release-proof") && ids.has("live-engineering-guide"),
+    "Controlled release proof and live browser evidence remain separately addressable");
+
+  const freight = collection.records.find(({ id }) => id === "freight-policy");
+  const {
+    receiptsPerMonth, checksPerPaidHour, dollarsPerPaidHour, fundedHoursPerMonth,
+    receiptsCheckedPercent, implementationDollars, trainingDollars,
+    ocrAndMatchingDollarsPerMonth, pilotMonths,
+  } = freight.assumptions;
+  for (const [policy, share] of Object.entries(receiptsCheckedPercent)) {
+    const hours = receiptsPerMonth * share / 100 / checksPerPaidHour;
+    const extraLaborPerMonth = Math.max(0, hours - fundedHoursPerMonth) * dollarsPerPaidHour;
+    assert.deepEqual(freight.results[policy], {
+      checkingHoursPerMonth: Math.round(hours),
+      additionalPilotFundingDollars: Math.round(implementationDollars + trainingDollars +
+        pilotMonths * (extraLaborPerMonth + ocrAndMatchingDollarsPerMonth)),
+    }, `${policy} can be recalculated from the published assumptions`);
+  }
 });
 
 test("every local stylesheet linked by production-selected HTML belongs to the explicit closure", async () => {
@@ -505,7 +565,7 @@ test("the semantic inventory resolves every selected image without becoming a me
   }
 });
 
-test("the sitemap identifies exactly the 40 indexable production routes with page-owned dates", async () => {
+test("the sitemap identifies the accepted indexable production routes with page-owned dates", async () => {
   const authority = await loadSourceRouteAuthority();
   const sitemap = await readFile(
     path.join(repositoryRoot, canvasRoot, "sitemap.xml"),

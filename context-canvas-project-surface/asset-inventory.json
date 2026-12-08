@@ -4,6 +4,35 @@
   "scope": "primary_and_iframe_selected_images",
   "families": [
     {
+      "id": "context-canvas.debrief-media.adjustable-2x2",
+      "selector": {
+        "prefix": "context-canvas-project-surface/img/debriefs/adjustable-2x2/"
+      },
+      "semantic_owner": "Adjustable 2×2 Debrief",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "See who approves a freight payment and how the Guide keeps the selected row legible at phone width.",
+          "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+        }
+      ],
+      "build_consumers": [
+        "production_projection",
+        "public_reference_materializer"
+      ],
+      "public_path_standing": {
+        "standing": "source_root_relative_path_preserved",
+        "source_root": "context-canvas-project-surface"
+      },
+      "source_relationship": {
+        "standing": "accepted_generated_asset",
+        "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+        "lineage_standing": "The desktop and phone captures record the public v0.5.1 build. The phone image shows a settled row after a turn in WebKit emulation."
+      },
+      "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
+      "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+    },
+    {
       "id": "a3-stacked-cube.visual-derivative",
       "selector": {
         "prefix": "a3-stacked-cube-visual-system-bundle-v0.1/assets/"
@@ -592,6 +621,16 @@
   ],
   "variant_groups": [
     {
+      "id": "adjustable-2x2-freight-desktop",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp"
+      ],
+      "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the Showcase card and case study.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths."
+    },
+    {
       "id": "assessment-plan-backgrounds",
       "members": [
         "context-canvas-project-surface/img/bgr/bgr_assessment_plan.jpg",
@@ -692,6 +731,42 @@
     }
   ],
   "overrides": [
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+      "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.width-480",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See the approval decision in the freight walkthrough.",
+          "accessibility_text_owner": "The Adjustable 2×2 Showcase card and case study figures."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-480-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp",
+      "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.width-960",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See the approval decision in the freight walkthrough.",
+          "accessibility_text_owner": "The Adjustable 2×2 Showcase card and case study figures."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview."
+    },
     {
       "source_path": "context-canvas-project-surface/img/debriefs/choose-your-player/robotics-upfront-480.webp",
       "semantic_key": "context-canvas.debrief-media.choose-your-player.catalog-orientation.width-480",
