@@ -14,7 +14,7 @@ description: Designs and reviews negation-aware guidance using a fitted semantic
 
 ## Fit and composition
 
-Use for a polarity-sensitive instruction, a repeated negative framing, or a final pass over authored prose including Issues, PR bodies, comments and handbacks. A single factual correction can use the smallest passage-level pass. `supportive-change-writing` owns register and evidence calibration; `agency-and-action-writing` owns truthful actors and actions; `proportionate-writing`, when available, owns reader-specific depth. This skill supplies polarity classification and the fitted ladder to those receivers. Source and actual behavior retain authority.
+Use for a polarity-sensitive instruction, a repeated negative framing, or a final pass over authored prose including Issues, PR bodies, comments and handbacks. A single factual correction can use the smallest passage-level pass. Companion methods own register and evidence calibration, truthful actors and actions, and reader-specific depth. This skill supplies polarity classification and the fitted ladder to those receivers. Source and actual behavior retain authority.
 
 ## Rules
 
@@ -79,7 +79,7 @@ A stable editorial rewrite receives meaning and authority review. Consequential 
 
 ## Conditional context
 
-Read the complete [Semantic Attractor Design source](../../../field-guide/src/semantic-attractors/Output%20Guidance%20Documentation%20%E2%80%94%20Semantic%20Attractor%20Design%20%E2%80%94%20Negation-Aware%20Instructions.md) when designing consequential instructions, evaluating research transfer, or resolving a difficult polarity or code-layer case. Its ladder, evidence classes, emoji and code guidance, limitations, and references remain the source context. A receiving-task observation can reopen this contract.
+Read the complete [Semantic Attractor Design source](https://kindlight.systems/human-ai-collaboration-field-guide/semantic-attractor-design-negation-aware-instructions) when designing consequential instructions, evaluating research transfer, or resolving a difficult polarity or code-layer case. Its ladder, evidence classes, emoji and code guidance, limitations, and references remain the source context. A receiving-task observation can reopen this contract.
 
 ## Completion
 

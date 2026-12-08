@@ -144,6 +144,32 @@ observation, settlement, consolidation, or retirement. The
 preserve decision-changing field evidence. Git history carries contract
 evolution; GitHub Issues retain current outcomes and acceptance.
 
+### Promote a skill into the public Pages catalog
+
+A public-ready decision travels through one connected publication path:
+
+1. Review the complete `SKILL.md` and every supporting source needed to follow
+   its relative links. Keep those files source-owned and publication-safe.
+2. Change the skill's entry in
+   [`publication-selection.json`](publication-selection.json) to
+   `public_ready`, set `sourceAvailability` to `included`, and declare the
+   complete supporting-file closure in `dependencies`.
+3. Add the visitor-readable route to
+   [`context-canvas-route-bindings.v1.json`](../../deployment/public-references/context-canvas-route-bindings.v1.json)
+   with `skill_pages_html` ownership and the accepted Pages host.
+4. Add the skill's use and result to the current catalog table in
+   [`collaboration-skills.html`](../../context-canvas-project-surface/context-canvas/collaboration-skills.html).
+   The route token, selection entry, and table row identify the same skill.
+5. Update the explicit held-skill expectation in
+   [`builder.test.mjs`](../../tests/schema-pages/builder.test.mjs), then run
+   `npm run test:schema-pages`. The test rebuilds the site and compares the
+   selection, route binding, visitor table, source closure, JSON projection,
+   readable page, and Markdown links.
+
+The reviewed `docs` projection and annotated `pages-v*` tag carry the accepted
+site release. A later skill draft can remain `public_possible` with its return
+condition until the complete route is ready.
+
 [`AGENTS.md`](../../AGENTS.md) supplies standing repository ground, while
 [`runbooks`](../runbooks/README.md) carry known multi-phase procedures. A skill
 owns one reusable result; a runbook sequences existing owners for one known
