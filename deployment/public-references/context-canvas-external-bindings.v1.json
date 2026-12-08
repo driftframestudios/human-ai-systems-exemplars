@@ -22,12 +22,6 @@
       "selection_basis": "Current public repository owner for the native Investment Studio source."
     },
     {
-      "token": "PUBLIC_URL_EXTERNAL_STUDIO_BUILDING_ACCOUNT",
-      "url": "https://kindlight.systems/context-canvas-site-readings-enterprise-systems-change-human-judgment-and-recoverable-practice/making-the-work-visible-building-an-investment-studio-with-ai",
-      "allowed_carriers": ["anchor"],
-      "selection_basis": "Author-selected public account in the About revision; selected separately from the dated Registry Atlas."
-    },
-    {
       "token": "PUBLIC_URL_EXTERNAL_LIMS_VENDOR_ANALYSIS",
       "url": "https://kindlight.systems/research-atlas-observatory/lims-build-or-buy-self-contained-deep-research-payload-v07",
       "allowed_carriers": ["anchor"],

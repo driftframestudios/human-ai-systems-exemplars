@@ -98,7 +98,15 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(
     page.locator('footer').getByRole('link', { name: "View the author's professional profile", exact: true }),
   ).toHaveAttribute('href', 'https://www.linkedin.com/in/vik-kudesia/');
-  await page.goto(server.origin + '/making-the-work-visible/#component-lab');
+  const account = page.getByRole('link', {
+    name: 'Read how I used AI to build the Investment Studio end-to-end', exact: true,
+  });
+  await expect(account).toHaveAttribute('href', '/making-the-work-visible/');
+  await expect(account).toHaveAttribute('title', 'Making the Work Visible · Showcase case study');
+  await expect(account.locator('.canvas-link-icon')).not.toBeAttached();
+  await account.click();
+  await expect(page).toHaveURL(server.origin + '/making-the-work-visible/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Making the Work Visible');
   const lab = page.locator('.component-lab');
   const toggle = lab.locator('button[aria-expanded]');
   const rack = lab.frameLocator('iframe');
