@@ -20,7 +20,9 @@
     if (!open) toggle.focus();
   }
 
-  toggle.addEventListener("click", () => setOpen(example.hidden || example.inert));
+  toggle.addEventListener("click", () =>
+    setOpen(example.hidden || example.inert),
+  );
   example
     .querySelector("button")
     .addEventListener("click", () => setOpen(false));

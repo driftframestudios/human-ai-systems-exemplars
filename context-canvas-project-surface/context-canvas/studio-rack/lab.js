@@ -1930,6 +1930,43 @@
     }
     releaseGesture(el);
   }
+  // In a scrolled sandbox Chrome can offset the compatibility click by the
+  // frame's position. Only complete a tap that ended on the original control.
+  function bindEmbeddedTaps(listen) {
+    if (window === window.parent) return;
+    const selector =
+      'button, input[type="checkbox"], input[type="text"], label.participation, summary';
+    let pressed;
+    listen(root, "pointerdown", (event) => {
+      pressed =
+        event.isPrimary && event.pointerType === "touch"
+          ? event.target.closest(selector)
+          : null;
+    });
+    listen(root, "pointercancel", () => {
+      pressed = null;
+    });
+    listen(
+      root,
+      "touchend",
+      (event) => {
+        const control = pressed;
+        pressed = null;
+        if (!control || !event.cancelable || event.touches.length) return;
+        const { clientX, clientY } = event.changedTouches[0];
+        if (!control.contains(document.elementFromPoint(clientX, clientY)))
+          return;
+        if (control.type === "text" && document.activeElement === control)
+          return;
+        event.preventDefault();
+        if (control.type === "text") {
+          control.focus({ preventScroll: true });
+          control.select();
+        } else control.click();
+      },
+      { passive: false },
+    );
+  }
   function mount() {
     if (controller) controller.destroy();
     mountEpoch++;
@@ -1938,6 +1975,7 @@
     let released = false;
     const listen = (target, name, fn, opts = {}) =>
       target.addEventListener(name, fn, { ...opts, signal });
+    bindEmbeddedTaps(listen);
     listen(root, "click", onClick);
     listen(root, "input", onInput);
     listen(root, "change", onChange);
