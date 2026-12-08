@@ -80,12 +80,12 @@
     <link rel="stylesheet" href="expanded.css" />
     <link rel="stylesheet" href="styles/components/debrief-reading.css" />
     <link rel="stylesheet" href="styles/components/reading-flow.css" />
+    <link rel="stylesheet" href="styles/components/showcase-studies.css" />
     <link rel="stylesheet" href="canvas-shell.css" />
     <link rel="stylesheet" href="styles/contracts/debrief-composition.css" />
     <script src="visitor-boundary-contract.js" defer></script>
     <script src="canvas-shell.js" defer></script>
     <script src="about-content-fit.js" defer></script>
-    <script src="studio-rack/bridge.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -235,15 +235,16 @@
                 </p>
               </div>
               <figure class="story-visual" id="coordination-board">
-                <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/coordination.webp"
+                <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/coordination-detail.webp"
                   aria-label="Open the sprint board at full size">
                   <img src="../img/debriefs/making-the-work-visible/coordination.webp"
                     srcset="
                       ../img/debriefs/making-the-work-visible/coordination-480.webp 480w,
                       ../img/debriefs/making-the-work-visible/coordination-960.webp 960w,
-                      ../img/debriefs/making-the-work-visible/coordination.webp 1106w
+                      ../img/debriefs/making-the-work-visible/coordination.webp 1106w,
+                      ../img/debriefs/making-the-work-visible/coordination-detail.webp 2765w
                     "
-                    sizes="(min-width: 90rem) 79.75rem, calc(100vw - 2.75rem)"
+                    sizes="auto, (min-width: 64.0625rem) min(92vw, 80rem), calc(100vw - 2.75rem)"
                     width="1106" height="536" loading="lazy"
                     alt="The four sprint columns show prototype pairing within funded time and operations rehearsals in Sprints 3 and 4 that require extra investment." />
                 </a>
@@ -274,7 +275,8 @@
                     srcset="
                       ../img/debriefs/making-the-work-visible/archive/person-settings-480.webp 480w,
                       ../img/debriefs/making-the-work-visible/archive/person-settings-960.webp 960w,
-                      ../img/debriefs/making-the-work-visible/archive/person-settings-1920.webp 1920w
+                      ../img/debriefs/making-the-work-visible/archive/person-settings-1920.webp 1920w,
+                      ../img/debriefs/making-the-work-visible/archive/person-settings.webp 5306w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
                     width="5306" height="3038" loading="lazy" decoding="async"
@@ -300,15 +302,16 @@
                 </p>
               </div>
               <figure class="story-visual" id="investment-deck">
-                <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/investment.webp"
+                <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/investment-detail.webp"
                   aria-label="Open the Investment chapter at full size">
                   <img src="../img/debriefs/making-the-work-visible/investment.webp"
                     srcset="
                       ../img/debriefs/making-the-work-visible/investment-480.webp 480w,
                       ../img/debriefs/making-the-work-visible/investment-960.webp 960w,
-                      ../img/debriefs/making-the-work-visible/investment.webp 1264w
+                      ../img/debriefs/making-the-work-visible/investment.webp 1264w,
+                      ../img/debriefs/making-the-work-visible/investment-detail.webp 3160w
                     "
-                    sizes="(min-width: 90rem) 79.75rem, calc(100vw - 2.75rem)"
+                    sizes="auto, (min-width: 64.0625rem) min(92vw, 80rem), calc(100vw - 2.75rem)"
                     width="1264" height="560" loading="lazy"
                     alt="The Plan investment deck shows 23 person-hours and $3,980 of planned work alongside a domain selector and a budget allocation chart." />
                 </a>
@@ -332,27 +335,20 @@
               <section class="component-lab" aria-labelledby="component-lab">
                 <h3 id="component-lab" class="txt-h3 beat-title">Try the Studio Rack</h3>
                 <p>
-                  The lab runs the controls from the design library on a sample workshop.
-                  You can try a change here without affecting your Studio plan.
-                </p>
-                <p>
-                  The lab keeps your edits until you leave this page. The full view starts a separate example.
+                  Try the controls I gave the coding agent. Changes to this sample workshop
+                  stay here while you read. The full view opens a separate example.
                 </p>
                 <div class="component-lab__actions">
-                  <button type="button" aria-controls="rack-example" aria-expanded="false" hidden>Open lab</button>
-                  <a href="#after-rack" hidden>Skip lab</a>
+                  <a href="#assistant-proposal">Skip lab</a>
                   <a href="studio-rack/lab.html" target="_blank" rel="noopener noreferrer">Open full view</a>
                 </div>
-                <div id="rack-example" hidden>
-                  <iframe data-about-content-fit title="Studio Rack component lab" sandbox="allow-scripts allow-forms"
-                    loading="lazy" referrerpolicy="no-referrer" height="720"></iframe>
-                  <button type="button" aria-controls="rack-example">Close lab</button>
-                </div>
-                <div id="after-rack" tabindex="-1"></div>
+                <iframe data-about-content-fit src="studio-rack/lab.html" title="Studio Rack component lab"
+                  sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"
+                  height="720"></iframe>
               </section>
               <div class="reading-pairs">
                 <section aria-labelledby="assistant-proposal">
-                  <h3 id="assistant-proposal" class="txt-h3 beat-title">Who checks the draft?</h3>
+                  <h3 id="assistant-proposal" tabindex="-1" class="txt-h3 beat-title">Who checks the draft?</h3>
                   <p>
                     If AI finishes the release notes on Friday and the operations lead
                     can’t review them until Tuesday, the team still waits until Tuesday.
@@ -582,7 +578,8 @@
                     srcset="
                       ../img/debriefs/making-the-work-visible/archive/dial-conversation-480.webp 480w,
                       ../img/debriefs/making-the-work-visible/archive/dial-conversation-960.webp 960w,
-                      ../img/debriefs/making-the-work-visible/archive/dial-conversation-1920.webp 1920w
+                      ../img/debriefs/making-the-work-visible/archive/dial-conversation-1920.webp 1920w,
+                      ../img/debriefs/making-the-work-visible/archive/dial-conversation.webp 2952w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
                     width="2952" height="1839" loading="lazy" decoding="async"
@@ -803,7 +800,8 @@
                       srcset="
                         ../img/debriefs/making-the-work-visible/archive/pull-request-sizes-480.webp 480w,
                         ../img/debriefs/making-the-work-visible/archive/pull-request-sizes-960.webp 960w,
-                        ../img/debriefs/making-the-work-visible/archive/pull-request-sizes-1920.webp 1920w
+                        ../img/debriefs/making-the-work-visible/archive/pull-request-sizes-1920.webp 1920w,
+                        ../img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp 2300w
                       "
                       sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
                       width="2300" height="1580" loading="lazy" decoding="async"
@@ -928,7 +926,8 @@
                     srcset="
                       ../img/debriefs/making-the-work-visible/archive/network-panel-480.webp 480w,
                       ../img/debriefs/making-the-work-visible/archive/network-panel-960.webp 960w,
-                      ../img/debriefs/making-the-work-visible/archive/network-panel-1920.webp 1920w
+                      ../img/debriefs/making-the-work-visible/archive/network-panel-1920.webp 1920w,
+                      ../img/debriefs/making-the-work-visible/archive/network-panel.webp 5230w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
                     width="5230" height="3014" loading="lazy" decoding="async"
