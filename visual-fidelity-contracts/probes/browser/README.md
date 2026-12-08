@@ -64,4 +64,4 @@ These probes turn browser behavior into reviewable questions. Each probe names t
 
 ## Related executable reference
 
-The [browser and framework lifecycle lab](../../labs/lifecycle-lab/) exercises these four probe families with native HTML, CSS, SVG, and ECMAScript modules. The lab’s script-independent reading preserves the questions when enhancement is unavailable.
+The [browser and framework lifecycle lab](../../labs/lifecycle-lab/) exercises these browser probe families with native HTML, CSS, SVG, and ECMAScript modules. The lab’s script-independent reading preserves the questions when enhancement is unavailable.

@@ -1,7 +1,7 @@
 # Planning
 
 This directory holds options, open questions, research, and implementation
-plans that have yet to become source changes. Use it to compare consequential
+plans, including guidance that informs accepted source and later work. Use it to compare consequential
 choices, prepare design sprints, and give unfinished work a clear next receiver.
 Runnable source, GitHub work, and release records continue to own current
 behavior and delivery state.
@@ -35,8 +35,8 @@ preserves the decision and return point.
 - [Repository skill architecture and research spike](repository-skill-architecture.md)
 - [Visual Fidelity Contracts research](visual-fidelity-contracts/README.md) — current design-token pipeline, DTCG, compiler, and receiving-framework evidence with explicit implementation holds.
 - [Repository collaboration cycle — docket and tranche architecture](repository-collaboration-cycle-options.md) — the selected cold-session launcher, full-cycle runbook, conditional domain overlays, capacity-aware bounded-support branch, environment preparation, and first exercise route.
-- [Repositories with Friends — owner-operable foundations and delivery forms](repositories-with-friends-owner-operable-foundations.md) — the direct Context Canvas transfer sequence, portable readiness skill and handoff runbook, bounded drift reconciliation, event-triggered context routing, and four future delivery forms.
-- [Schema contract research and implementation](schema-contract-research-and-implementation-plan.md) — the v1 schema nucleus, dual retrieval model, evidence-grounded pitfalls, and three receiving collaboration waves.
+- [Repositories with Friends — owner-operable foundations and delivery forms](repositories-with-friends-owner-operable-foundations.md) — the direct Context Canvas transfer sequence, portable readiness skill and handoff runbook, bounded drift reconciliation, event-triggered context routing, and future delivery forms.
+- [Schema contract research and implementation](schema-contract-research-and-implementation-plan.md) — the v1 schema nucleus, dual retrieval model, evidence-grounded pitfalls, and receiving collaboration waves.
 - [Locator-free public-history rehearsal](locator-free-public-history-rehearsal.md) — the cutoff-bound ref, pull-ref, Pages, schema-link, GitHub-prose, metadata, recovery, and route-confidence packet. Repository-wide source and collaboration-link settlement supplies its prerequisite. The clean-successor hybrid is the selected route; shared pre-cutover preparation continues here while technical-collaboration replay develops independently.
 
 ## Working posture

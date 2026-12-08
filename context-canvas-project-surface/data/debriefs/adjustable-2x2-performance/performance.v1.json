@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "observed": "2026-12-08",
+  "product": "Adjustable 2×2",
+  "profile": {
+    "browser": "Chrome 148.0.7778.98",
+    "touchViewport": [390, 844],
+    "deviceScaleFactor": 2,
+    "cpuSlowdown": 4,
+    "latencyMs": 80,
+    "downMbps": 4,
+    "upMbps": 1,
+    "cache": "Fresh context per visit, browser cache disabled. CDN unchanged. Host or build order alternates each round."
+  },
+  "units": "Timings in milliseconds, in run order. Encoded body bytes include completed responses through each target, excluding headers. Each open and reopen share a document.",
+  "medianBudgetMs": {
+    "paint": 550,
+    "cube": 1200,
+    "shared": 2400,
+    "open": 500
+  },
+  "endpoints": {
+    "paint": "Workspace first contentful paint",
+    "cube": "Review together accepts a center tap",
+    "shared": "Customer service link to Show on cube accepting a center tap",
+    "open": "First Workspace click to the same guide control with compression",
+    "reopen": "Repeat after closing the guide",
+    "guidePanelStart": "Guide script request start from navigation",
+    "toolsStart": "First tools script request start from navigation",
+    "assetMiss": "Cloudflare reported a static asset miss during this shared guide visit",
+    "htmlFirstByte": "Workspace navigation to first byte",
+    "htmlComplete": "Workspace navigation to HTML response end",
+    "htmlBytes": "Workspace encoded document body in bytes",
+    "afterHtml": "Workspace first contentful paint minus navigation responseEnd on the same visit",
+    "bodyMs": "Workspace navigation responseEnd minus responseStart on the same visit",
+    "firstSwitch": "After reopening the guide, tap Next scenario to the first frame with the Procurement question laid out",
+    "returnSwitch": "Tap Previous scenario to the first frame with the Customer service question laid out",
+    "scenarioStart": "Customer service JSON request start from navigation on a shared guide visit"
+  },
+  "live": {
+    "0.5.2": {
+      "main": {
+        "paint": [720, 816, 760, 488, 696, 812, 548],
+        "cube": [1122, 1158, 1143, 871, 1062, 1205, 891],
+        "shared": [3775, 1752, 1862, 1834, 1675, 1796, 1768],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169165, 168927, 169155, 169105, 168809, 169106, 169118],
+        "guideBytes": [313185, 313372, 313473, 313376, 313411, 313476, 313381],
+        "open": [624, 599, 570, 586, 568],
+        "reopen": [29, 32, 32, 32, 30],
+        "htmlFirstByte": [420, 431, 460, 197, 405, 447, 265],
+        "htmlComplete": [493, 589, 535, 266, 472, 589, 325],
+        "guidePanelStart": [3255, 1522, 1616, 1612, 1450, 1565, 1534],
+        "toolsStart": [2189, 1200, 1306, 1303, 1088, 1173, 1223],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 720,
+          "cube": 1122,
+          "shared": 1796,
+          "open": 586,
+          "reopen": 32
+        }
+      },
+      "www": {
+        "paint": [652, 816, 740, 800, 508, 516, 756],
+        "cube": [999, 1214, 1081, 1197, 911, 916, 1095],
+        "shared": [2777, 1829, 1822, 1797, 1816, 1710, 1889],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169120, 169082, 169134, 169118, 169106, 169135, 169124],
+        "guideBytes": [313375, 313227, 313388, 313569, 313486, 313521, 313397],
+        "open": [647, 621, 582, 575, 609],
+        "reopen": [32, 25, 32, 26, 39],
+        "htmlFirstByte": [356, 470, 415, 408, 236, 192, 515],
+        "htmlComplete": [428, 558, 517, 580, 287, 278, 526],
+        "guidePanelStart": [2397, 1601, 1584, 1563, 1590, 1474, 1645],
+        "toolsStart": [1870, 1233, 1269, 1203, 1272, 1164, 1339],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 740,
+          "cube": 1081,
+          "shared": 1822,
+          "open": 609,
+          "reopen": 32
+        }
+      }
+    },
+    "0.5.3": {
+      "main": {
+        "paint": [660, 696, 676, 748, 760, 672, 620],
+        "cube": [1072, 1064, 1075, 1160, 1107, 1078, 983],
+        "shared": [2828, 1691, 1403, 1536, 1484, 1403, 1556],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [170054, 170048, 170054, 170061, 170067, 170073, 170048],
+        "guideBytes": [314366, 314915, 314820, 314882, 314887, 314753, 314884],
+        "open": [383, 377, 381, 369, 386],
+        "reopen": [31, 32, 29, 32, 31],
+        "htmlFirstByte": [360, 394, 370, 387, 391, 412, 297],
+        "htmlComplete": [445, 486, 460, 537, 541, 463, 372],
+        "guidePanelStart": [2152, 1309, 1021, 1143, 1111, 1031, 1186],
+        "toolsStart": [2153, 1310, 1022, 1144, 1112, 1032, 1187],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 676,
+          "cube": 1075,
+          "shared": 1536,
+          "open": 381,
+          "reopen": 31
+        },
+        "htmlBytes": [4531, 4531, 4531, 4537, 4537, 4531, 4531],
+        "afterHtml": [215, 210, 216, 211, 219, 209, 248],
+        "bodyMs": [85, 92, 90, 150, 150, 51, 75]
+      },
+      "www": {
+        "paint": [696, 760, 608, 736, 584, 492, 748],
+        "cube": [1053, 1109, 963, 1095, 1010, 900, 1105],
+        "shared": [2787, 1548, 1688, 1592, 1553, 1503, 1495],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [170074, 170055, 170055, 170027, 170340, 170055, 170039],
+        "guideBytes": [314479, 314873, 314859, 314846, 314970, 314750, 314910],
+        "open": [430, 383, 377, 389, 368],
+        "reopen": [29, 29, 31, 25, 33],
+        "htmlFirstByte": [385, 458, 316, 479, 266, 225, 432],
+        "htmlComplete": [483, 542, 392, 523, 372, 278, 522],
+        "guidePanelStart": [2150, 1178, 1314, 1217, 1168, 1110, 1090],
+        "toolsStart": [2150, 1179, 1315, 1218, 1169, 1111, 1091],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 696,
+          "cube": 1053,
+          "shared": 1553,
+          "open": 383,
+          "reopen": 29
+        },
+        "htmlBytes": [4550, 4531, 4537, 4531, 4531, 4531, 4531],
+        "afterHtml": [213, 218, 216, 213, 212, 214, 226],
+        "bodyMs": [98, 84, 76, 44, 106, 53, 90]
+      }
+    },
+    "0.5.4": {
+      "main": {
+        "paint": [624, 480, 516, 768, 648, 556, 636],
+        "cube": [1040, 894, 937, 1210, 1063, 955, 1057],
+        "shared": [2452, 1562, 1494, 1543, 1450, 1392, 1500],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169103, 169035, 169046, 169104, 169293, 169103, 168927],
+        "guideBytes": [297502, 297578, 297651, 297428, 297569, 297453, 297462],
+        "open": [328, 328, 335, 363, 330],
+        "reopen": [26, 54, 39, 30, 27],
+        "firstSwitch": [153, 142, 146, 142, 185],
+        "returnSwitch": [10, 12, 10, 10, 10],
+        "htmlFirstByte": [392, 218, 229, 498, 372, 336, 354],
+        "htmlComplete": [564, 423, 480, 734, 561, 482, 606],
+        "guidePanelStart": [1709, 1141, 1144, 1184, 1079, 1033, 1171],
+        "toolsStart": [1710, 1142, 1145, 1185, 1079, 1034, 1172],
+        "scenarioStart": [1708, 1140, 1144, 1184, 1077, 1032, 1171],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 624,
+          "cube": 1040,
+          "shared": 1500,
+          "open": 330,
+          "reopen": 30,
+          "firstSwitch": 146,
+          "returnSwitch": 10
+        },
+        "htmlBytes": [19055, 19061, 19055, 19055, 19055, 19055, 18982],
+        "afterHtml": [60, 57, 36, 34, 87, 74, 30],
+        "bodyMs": [172, 205, 251, 236, 189, 146, 252]
+      },
+      "www": {
+        "paint": [664, 540, 548, 684, 616, 556, 556],
+        "cube": [1069, 941, 950, 1135, 1035, 953, 969],
+        "shared": [1905, 1544, 1571, 1599, 1407, 1438, 1544],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "cubeBytes": [169129, 169090, 169374, 169079, 169103, 169109, 169139],
+        "guideBytes": [297456, 297693, 297487, 297593, 297372, 297410, 297576],
+        "open": [338, 358, 339, 334, 331],
+        "reopen": [25, 31, 35, 25, 25],
+        "firstSwitch": [120, 162, 127, 127, 153],
+        "returnSwitch": [11, 10, 13, 10, 11],
+        "htmlFirstByte": [392, 231, 272, 391, 365, 305, 284],
+        "htmlComplete": [580, 455, 462, 628, 558, 465, 493],
+        "guidePanelStart": [1267, 1200, 1200, 1245, 1061, 1089, 1208],
+        "toolsStart": [1267, 1202, 1202, 1246, 1062, 1090, 1209],
+        "scenarioStart": [1266, 1200, 1200, 1244, 1060, 1089, 1207],
+        "assetMiss": [true, false, false, false, false, false, false],
+        "medianMs": {
+          "paint": 556,
+          "cube": 969,
+          "shared": 1544,
+          "open": 338,
+          "reopen": 25,
+          "firstSwitch": 127,
+          "returnSwitch": 11
+        },
+        "htmlBytes": [19055, 19055, 19055, 19025, 19055, 19055, 19055],
+        "afterHtml": [84, 85, 86, 56, 58, 91, 63],
+        "bodyMs": [188, 224, 190, 237, 193, 160, 209]
+      }
+    }
+  },
+  "localPairs": {
+    "0.5.2": {
+      "paint": [480, 480, 480, 492, 484, 480, 480],
+      "cube": [1089, 1095, 1102, 1104, 1095, 1094, 1092],
+      "shared": [2248, 2247, 2253, 2244, 2251, 2248, 2252],
+      "firstTapRetained": [true, true, true, true, true, true, true],
+      "cubeBytes": [372494, 372494, 372494, 372494, 372494, 372494, 372494],
+      "guideBytes": [814351, 814351, 814351, 814351, 814351, 814351, 814351],
+      "open": [578, 568, 545, 561, 553],
+      "reopen": [31, 30, 30, 30, 27],
+      "uncompressedTap": {
+        "open": [900, 907, 917, 910, 912],
+        "reopen": [26, 29, 29, 30, 32]
+      }
+    },
+    "0.5.3": {
+      "paint": [432, 440, 440, 428, 444, 444, 436],
+      "cube": [1095, 1100, 1098, 1093, 1097, 1105, 1100],
+      "shared": [2167, 2178, 2173, 2171, 2182, 2177, 2175],
+      "firstTapRetained": [true, true, true, true, true, true, true],
+      "cubeBytes": [373255, 373255, 373255, 373255, 373255, 373255, 373255],
+      "guideBytes": [814786, 814786, 814786, 814786, 814786, 814786, 814786],
+      "open": [383, 375, 365, 363, 365],
+      "reopen": [30, 25, 31, 30, 30],
+      "uncompressedTap": {
+        "open": [723, 724, 718, 719, 723],
+        "reopen": [28, 29, 25, 33, 29]
+      }
+    }
+  },
+  "earlierLocal": {
+    "v051": {
+      "paint": [480, 488, 488, 492, 484, 488, 484],
+      "cube": [1099, 1099, 1106, 1099, 1102, 1098, 1098],
+      "shared": [2578, 2588, 2582, 2568, 2591, 2579, 2576],
+      "firstTapRetained": [false, false, false, false, false, false, false],
+      "cubeBytes": [372390, 372390, 372390, 372390, 372390, 372390, 372390],
+      "guideBytes": [814017, 814017, 814017, 814017, 814017, 814017, 814017]
+    },
+    "navigationTrial": {
+      "paint": [484, 488, 480, 488, 492, 488, 492],
+      "cube": [1097, 1108, 1098, 1109, 1108, 1097, 1099],
+      "shared": [2272, 2272, 2272, 2274, 2277, 2275, 2267],
+      "firstTapRetained": [true, true, true, true, true, true, true],
+      "cubeBytes": [372423, 372423, 372423, 372423, 372423, 372423, 372423],
+      "guideBytes": [814183, 814183, 814183, 814183, 814183, 814183, 814183]
+    },
+    "v052Release": {
+      "paint": [492, 500, 504, 504, 492, 488, 500],
+      "cube": [1111, 1119, 1116, 1119, 1119, 1111, 1116],
+      "shared": [2304, 2285, 2294, 2294, 2298, 2284, 2284],
+      "firstTapRetained": [true, true, true, true, true, true, true],
+      "cubeBytes": [372494, 372494, 372494, 372494, 372494, 372494, 372494],
+      "guideBytes": [814351, 814351, 814351, 814351, 814351, 814351, 814351]
+    },
+    "cubePreloadTrial": {
+      "paint": [664, 656],
+      "cube": [891, 892]
+    }
+  },
+  "hostedHintExperiment052": {
+    "normal": {
+      "shared": [1680, 1664, 1551, 1777, 1718],
+      "paintOnGuide": [656, 672, 488, 720, 656],
+      "cubeDownload": [323, 336, 324, 323, 322],
+      "open": [598, 592, 563, 573, 579],
+      "reopen": [33, 31, 33, 28, 33]
+    },
+    "early": {
+      "shared": [1824, 1686, 1564, 1646, 1556],
+      "paintOnGuide": [812, 748, 552, 696, 536],
+      "cubeDownload": [504, 507, 514, 511, 523],
+      "open": [497, 518, 463, 479, 497],
+      "reopen": [30, 47, 32, 31, 32]
+    }
+  },
+  "v053BuildBytes": {
+    "columns": ["production JS bytes", "local gzip bytes"],
+    "scene": [159652, 56544],
+    "tools": [139775, 45548],
+    "guidePanel": [98326, 32741],
+    "readingLibrary": [106096, 30312],
+    "session": [54401, 19715],
+    "investmentPanel": [56990, 18352]
+  },
+  "v053ContentProbe": {
+    "columns": ["compact JSON bytes", "local gzip bytes"],
+    "allScenarios": [60425, 19084],
+    "customerService": [5746, 2384],
+    "menuIdsAreasActions": [518, 314],
+    "scenarioFaces": [78056, 19667],
+    "serviceFaces": [8627, 2713],
+    "relatedPaths": [9536, 2988],
+    "sources": [12605, 4335],
+    "topicChecksAndKeys": [13543, 5538]
+  },
+  "scenarioPairs": {
+    "0.5.3": {
+      "node": {
+        "paint": [460, 452, 452, 452, 456, 452, 448],
+        "cube": [1111, 1125, 1113, 1118, 1124, 1122, 1117],
+        "shared": [2200, 2202, 2190, 2224, 2202, 2186, 2201],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "htmlComplete": [125, 124, 125, 123, 125, 125, 123],
+        "htmlBytes": [16442, 16442, 16442, 16442, 16442, 16442, 16442],
+        "cubeBytes": [373255, 373255, 373255, 373255, 373255, 373255, 373255],
+        "guideBytes": [814786, 814786, 814786, 814786, 814786, 814786, 814786],
+        "open": [728, 747, 747, 732, 734],
+        "reopen": [32, 34, 35, 33, 31]
+      },
+      "gzip": {
+        "paint": [320, 324, 328, 316, 320],
+        "cube": [674, 681, 680, 724, 732],
+        "shared": [1211, 1194, 1155, 1220, 1145],
+        "firstTapRetained": [true, true, true, true, true],
+        "htmlComplete": [99, 101, 103, 100, 101],
+        "htmlBytes": [4524, 4524, 4524, 4524, 4524],
+        "cubeBytes": [170470, 170470, 170470, 170470, 170470],
+        "guideBytes": [315386, 315386, 315386, 315386, 315386],
+        "open": [384, 375, 376, 384, 375],
+        "reopen": [31, 27, 33, 30, 31],
+        "firstSwitch": [12, 12, 13, 11, 14],
+        "returnSwitch": [10, 10, 11, 10, 11]
+      }
+    },
+    "0.5.4": {
+      "node": {
+        "paint": [324, 312, 312, 336, 308, 316, 320],
+        "cube": [1024, 1015, 1017, 1028, 1012, 1008, 1019],
+        "shared": [1988, 1980, 1987, 2002, 1980, 1994, 2000],
+        "firstTapRetained": [true, true, true, true, true, true, true],
+        "htmlComplete": [291, 287, 285, 288, 286, 281, 285],
+        "htmlBytes": [88669, 88669, 88669, 88669, 88669, 88669, 88669],
+        "cubeBytes": [373207, 373207, 373207, 373207, 373207, 373207, 373207],
+        "guideBytes": [757658, 757658, 757658, 757658, 757658, 757658, 757658],
+        "open": [623, 621, 619, 618, 618],
+        "reopen": [29, 27, 30, 29, 31]
+      },
+      "gzip": {
+        "paint": [180, 188, 176, 184, 172],
+        "cube": [603, 608, 605, 601, 607],
+        "shared": [1097, 1085, 1091, 1101, 1135],
+        "firstTapRetained": [true, true, true, true, true],
+        "htmlComplete": [127, 128, 123, 127, 125],
+        "htmlBytes": [19246, 19246, 19246, 19246, 19246],
+        "cubeBytes": [169842, 169576, 169576, 169576, 169576],
+        "guideBytes": [298066, 298066, 298066, 298066, 298066],
+        "open": [353, 348, 350, 348, 347],
+        "reopen": [33, 31, 24, 46, 30],
+        "firstSwitch": [116, 116, 113, 117, 117],
+        "returnSwitch": [11, 12, 10, 12, 13]
+      }
+    }
+  }
+}

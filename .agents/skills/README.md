@@ -56,7 +56,9 @@ completes the job.
 | [`relational-execution-review`](relational-execution-review/README.md) · [contract](relational-execution-review/SKILL.md) | SQL, relationships, roles, objects, query plans, or restart claims need source-bound review | Localized findings and independently reviewed repairs with exact execution and recovery evidence |
 | [`evidence-grounded-research-spike`](evidence-grounded-research-spike/README.md) · [contract](evidence-grounded-research-spike/SKILL.md) | Current expert evidence should change a repository decision | An evidence map, transfer limits, and a direct account of what the evidence changes |
 | [`citation-atlas-selection`](citation-atlas-selection/README.md) · [contract](citation-atlas-selection/SKILL.md) | A supplied citation Atlas should resolve to one exact public reference or a bounded candidate set | A deterministic lookup with exact coordinates and visible selection limits |
+| [`semantic-attractor-design`](semantic-attractor-design/README.md) · [contract](semantic-attractor-design/SKILL.md) | Guidance or collaboration records need a faithful desired state and local polarity boundaries | A fitted ladder pass with exact meaning and receiving-task evidence |
 | [`supportive-change-writing`](supportive-change-writing/README.md) · [contract](supportive-change-writing/SKILL.md) | Human-facing prose or instructions change materially | Desired-state, negation-aware, evidence-calibrated language |
+| [`proportionate-writing`](proportionate-writing/README.md) · [contract](proportionate-writing/SKILL.md) | A reader needs the right depth and form to act, decide, or understand | Complete, concise writing with useful onward routes |
 | [`agency-and-action-writing`](agency-and-action-writing/README.md) · [contract](agency-and-action-writing/SKILL.md) | Prose obscures who acted, what they did, what changed, or why it mattered | Direct, evidence-calibrated language with truthful agency and precise abstractions |
 | [`declarative-skill-authoring`](declarative-skill-authoring/README.md) · [contract](declarative-skill-authoring/SKILL.md) | A reusable collaboration affordance has earned a portable contract | A skill with explicit trigger, boundaries, rules, and completion |
 | [`collaboration-accounting`](collaboration-accounting/README.md) · [contract](collaboration-accounting/SKILL.md) | Material work changes the disposition of a skill or candidate | One create, revise, observe, settle, consolidate, or retire route |
@@ -85,7 +87,7 @@ completes the job.
 
 ## Visualization skill ladder
 
-These four portable contracts share one data-and-evidence foundation. Select the
+These portable contracts share a data-and-evidence foundation. Select the
 destination owner for the receiving artifact; the foundation supplies meaning
 and form-selection decisions. The ladder describes progressive disclosure and
 composition. Select each skill independently and combine the subset fitted to
@@ -98,6 +100,10 @@ the receiving result.
 | [web-data-visualization](web-data-visualization/README.md) · [contract](web-data-visualization/SKILL.md) | A web figure or coordinated view integrated with the receiving page's existing design and behavior. |
 | [pdf-data-visualization](pdf-data-visualization/README.md) · [contract](pdf-data-visualization/SKILL.md) | A reproducible figure that remains readable and interpretable in its final PDF placement. |
 
+- [PDF upload optimization](pdf-upload-optimization/README.md) · [contract](pdf-upload-optimization/SKILL.md) — Reduce a PDF to its receiving byte budget while preserving labels and navigation.
+
+- [PDF delivery preflight](pdf-delivery-preflight/README.md) · [contract](pdf-delivery-preflight/SKILL.md) — Check what a recipient can read, open, and follow in the final PDF.
+
 The foundation's [evidence map](data-visualization-foundations/references/evidence-and-source-map.md)
 preserves research, practitioner guidance, public Registry lineage, and their
 distinct warrants. [Atlas exercises](data-visualization-foundations/references/atlas-exercises.md)
@@ -105,6 +111,8 @@ provide bounded practice cases for coordinated views. Each `SKILL.md` owns its
 method. The publication selection and release records own inclusion and release
 state; collaboration accounts own observed exercise state. This catalog stays
 focused on selection and navigation.
+
+- [Selected-work slide art direction](selected-work-slide-art-direction/README.md) · [contract](selected-work-slide-art-direction/SKILL.md) — Compare a restrained baseline and a ruled editorial deck using the same content and evidence.
 
 ### Continue into a scientific or database example
 
@@ -135,6 +143,32 @@ observation, settlement, consolidation, or retirement. The
 [`collaboration accounts`](../../threadkeeping/collaboration-accounts/README.md)
 preserve decision-changing field evidence. Git history carries contract
 evolution; GitHub Issues retain current outcomes and acceptance.
+
+### Promote a skill into the public Pages catalog
+
+A public-ready decision travels through one connected publication path:
+
+1. Review the complete `SKILL.md` and every supporting source needed to follow
+   its relative links. Keep those files source-owned and publication-safe.
+2. Change the skill's entry in
+   [`publication-selection.json`](publication-selection.json) to
+   `public_ready`, set `sourceAvailability` to `included`, and declare the
+   complete supporting-file closure in `dependencies`.
+3. Add the visitor-readable route to
+   [`context-canvas-route-bindings.v1.json`](../../deployment/public-references/context-canvas-route-bindings.v1.json)
+   with `skill_pages_html` ownership and the accepted Pages host.
+4. Add the skill's use and result to the current catalog table in
+   [`collaboration-skills.html`](../../context-canvas-project-surface/context-canvas/collaboration-skills.html).
+   The route token, selection entry, and table row identify the same skill.
+5. Update the explicit held-skill expectation in
+   [`builder.test.mjs`](../../tests/schema-pages/builder.test.mjs), then run
+   `npm run test:schema-pages`. The test rebuilds the site and compares the
+   selection, route binding, visitor table, source closure, JSON projection,
+   readable page, and Markdown links.
+
+The reviewed `docs` projection and annotated `pages-v*` tag carry the accepted
+site release. A later skill draft can remain `public_possible` with its return
+condition until the complete route is ready.
 
 [`AGENTS.md`](../../AGENTS.md) supplies standing repository ground, while
 [`runbooks`](../runbooks/README.md) carry known multi-phase procedures. A skill

@@ -13,9 +13,10 @@ Removing the decoration leaves the complete task available.
 
 The [ASCII Zine Field guide](../../../visual-fidelity-contracts/ascii-zine-field/index.html)
 and [family source](../../../visual-fidelity-contracts/ascii-zine-field.md)
-provide one concrete palette and vocabulary. This skill owns the transferable
-composition method; the family owns those visual choices. The reviewed skill
-selection prepares the contract for the next tagged Pages projection, while
-the production manifest separately selects the guide and specimen.
+provide a concrete palette and vocabulary. This skill owns the transferable
+composition method; the family owns those visual choices. The
+[publication selection](../publication-selection.json) names the contract,
+while the production manifest selects the guide and specimen. Release records
+own delivery standing.
 
 [Return to the skill collection](../README.md).

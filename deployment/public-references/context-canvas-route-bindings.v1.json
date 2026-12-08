@@ -27,6 +27,24 @@
       "selection_basis": "The primary route manifest projects this structured-head image at the production origin."
     },
     {
+      "token": "PUBLIC_URL_ASSET_ADJUSTABLE_2X2_FREIGHT_DESKTOP",
+      "authority_class": "asset",
+      "role": "primary_asset",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "media_type": "image/webp"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/img/debriefs/adjustable-2x2/freight-desktop.webp",
+      "allowed_carriers": [
+        "jsonld",
+        "open_graph_image",
+        "twitter_image"
+      ],
+      "selection_basis": "The live freight example supplies the case study’s social and structured-data image."
+    },
+    {
       "token": "PUBLIC_URL_ASSET_BENCHMARK_RESULT_COORDINATE",
       "authority_class": "asset",
       "role": "primary_asset",
@@ -615,6 +633,24 @@
       "selection_basis": "The primary route manifest projects this structured-head image at the production origin."
     },
     {
+      "token": "PUBLIC_URL_ASSET_STUDIO_COORDINATION",
+      "authority_class": "asset",
+      "role": "primary_asset",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+        "media_type": "image/webp"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/img/debriefs/making-the-work-visible/coordination.webp",
+      "allowed_carriers": [
+        "jsonld",
+        "open_graph_image",
+        "twitter_image"
+      ],
+      "selection_basis": "The Studio sprint board supplies the case study’s social and structured-data image."
+    },
+    {
       "token": "PUBLIC_URL_ASSET_TABLE_READING_CONTRACT",
       "authority_class": "asset",
       "role": "primary_asset",
@@ -879,6 +915,39 @@
         "jsonld"
       ],
       "selection_basis": "The primary page route and authored structured-data fragment establish this complete public identifier."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/adjustable-2x2.html",
+      "allowed_carriers": [
+        "canonical",
+        "jsonld",
+        "open_graph_url",
+        "sitemap"
+      ],
+      "selection_basis": "The Showcase case study uses the indexed route in the primary route manifest."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF_ARTICLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+      },
+      "fragment": "article",
+      "expected_url": "https://vik.guru/adjustable-2x2.html#article",
+      "allowed_carriers": [
+        "jsonld"
+      ],
+      "selection_basis": "The case study uses the article fragment as its structured-data identity."
     },
     {
       "token": "PUBLIC_URL_PAGE_AI_SYSTEMS",
@@ -1652,6 +1721,39 @@
         "jsonld"
       ],
       "selection_basis": "The primary page route and authored structured-data fragment establish this complete public identifier."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/making-the-work-visible.html",
+      "allowed_carriers": [
+        "canonical",
+        "jsonld",
+        "open_graph_url",
+        "sitemap"
+      ],
+      "selection_basis": "The Showcase case study uses the indexed route in the primary route manifest."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE_ARTICLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+      },
+      "fragment": "article",
+      "expected_url": "https://vik.guru/making-the-work-visible.html#article",
+      "allowed_carriers": [
+        "jsonld"
+      ],
+      "selection_basis": "The case study uses the article fragment as its structured-data identity."
     },
     {
       "token": "PUBLIC_URL_PAGE_MAPS_EVALUATIONS",
@@ -2598,6 +2700,36 @@
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
     },
     {
+      "token": "PUBLIC_URL_SKILL_PDF_DELIVERY_PREFLIGHT",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "pdf-delivery-preflight"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/pdf-delivery-preflight/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PDF_UPLOAD_OPTIMIZATION",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "pdf-upload-optimization"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/pdf-upload-optimization/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
       "token": "PUBLIC_URL_SKILL_PORTABLE_SKILL_EXAMPLE",
       "authority_class": "skill",
       "role": "skill_retrieval",
@@ -2629,6 +2761,21 @@
         "anchor"
       ],
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PROPORTIONATE_WRITING",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "proportionate-writing"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/proportionate-writing/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_REPOSITORY_ATTRIBUTION_STEWARDSHIP",
@@ -2706,6 +2853,36 @@
         "anchor"
       ],
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_SELECTED_WORK_SLIDE_ART_DIRECTION",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "selected-work-slide-art-direction"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/selected-work-slide-art-direction/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_SEMANTIC_ATTRACTOR_DESIGN",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "semantic-attractor-design"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/semantic-attractor-design/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_SEMANTIC_TABLE_DESIGN",

@@ -4,7 +4,7 @@ This lab shows what happens when a screen starts work, replaces it, encounters a
 
 ## Start here
 
-Open [`index.html`](./index.html) through the repository’s static server. The source HTML preserves the eight scenario questions, framework mapping, and receipt fields when JavaScript is unavailable. The module layer adds deterministic transitions, executable bounded adapters, live resource counts, and a browser-supplied runtime receipt.
+Open [`index.html`](./index.html) through the repository’s static server. The source HTML preserves the scenario questions, framework mapping, and receipt fields when JavaScript is unavailable. The module layer adds deterministic transitions, executable bounded adapters, live resource counts, and a browser-supplied runtime receipt.
 
 The fastest useful sequence is:
 
@@ -65,7 +65,7 @@ transactional teardown and re-entry; retained incumbent behavior after rejected
 successor admission; owner-generation invalidation; inline SVG identity, labels, transforms, clipping, and
 paint order; 320-pixel layout; enlarged text; print; forced colors; reduced
 motion; CSP; and sandbox isolation. The React 19.2.0 adapter receipt currently
-establishes its two named runtime behaviors in Chromium.
+establishes its named runtime behaviors in Chromium.
 
 The adapter follows the supported React routes for
 [`<StrictMode>`](https://react.dev/reference/react/StrictMode),

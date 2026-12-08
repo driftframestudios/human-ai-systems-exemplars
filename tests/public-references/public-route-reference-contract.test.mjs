@@ -213,13 +213,13 @@ test('loads the complete source inventory as an immutable destination authority'
   assert.throws(() => {
     result.routes[0].url = 'https://vik.guru/unreviewed';
   }, TypeError);
-  assert.deepEqual(result.receipt.authorityCounts, {
-    page: 86,
-    asset: 39,
-    iframe: 6,
-    schema: 2,
-    skill: 36,
-  });
+  const keysByClass = Object.groupBy(
+    requiredKeys,
+    (token) => token.split('_')[2].toLowerCase(),
+  );
+  assert.deepEqual(result.receipt.authorityCounts, Object.fromEntries(
+    Object.entries(keysByClass).map(([kind, keys]) => [kind, keys.length]),
+  ));
   assert.equal(result.receipt.bindingCount, requiredKeys.length);
   assert.deepEqual(Object.keys(result.receipt.sourceDigests), [
     'binding',
@@ -246,7 +246,10 @@ test('derives page, fragment, asset, iframe, schema, and skill destinations from
     ['PUBLIC_URL_PAGE_ABOUT', 'https://vik.guru/'],
     ['PUBLIC_URL_PAGE_ABOUT_ABOUT', 'https://vik.guru/#about'],
     ['PUBLIC_URL_PAGE_ABOUT_STUDIO', 'https://vik.guru/#studio-title'],
+    ['PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF', 'https://vik.guru/adjustable-2x2.html'],
+    ['PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF_ARTICLE', 'https://vik.guru/adjustable-2x2.html#article'],
     ['PUBLIC_URL_PAGE_EHR_THREE_FRONT_DOORS_ARTICLE', 'https://vik.guru/ehr-three-front-doors.html#article'],
+    ['PUBLIC_URL_ASSET_ADJUSTABLE_2X2_FREIGHT_DESKTOP', 'https://vik.guru/img/debriefs/adjustable-2x2/freight-desktop.webp'],
     ['PUBLIC_URL_ASSET_PORTRAIT_OF_VVK_TECHNOLOGY_LEADER', 'https://vik.guru/portrait-of-vvk-technology-leader.jpg'],
     ['PUBLIC_URL_ASSET_VISUALIZATION_FIDELITY_CLEAN_EXEMPLAR', 'https://vik.guru/img/plot/visualization_fidelity_clean_exemplar.svg'],
     ['PUBLIC_URL_IFRAME_CORE_ARCHITECTURES', 'https://iframes.vik.guru/v1/core/'],
