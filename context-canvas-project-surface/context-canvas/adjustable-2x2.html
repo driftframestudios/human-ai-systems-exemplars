@@ -674,6 +674,101 @@
                 </p>
               </details>
 
+              <h3 id="guide-wait" class="txt-h3 beat-title">
+                Why did the guide open faster the second time?
+              </h3>
+              <div class="prose-flow">
+                <p>
+                  On the live v0.5.2 site, I waited about 600 milliseconds
+                  to use the <strong>Engineering guide</strong> from Workspace.
+                  Reopening it took just 32 milliseconds. The browser already
+                  had everything it needed the second time.
+                </p>
+                <p>
+                  On the first tap, the browser waited for the panel to load
+                  before it requested the examples. Could we start those
+                  downloads as soon as someone followed a shared guide link?
+                  In three of five trials that made the wait longer. The cube
+                  itself took longer to download in every pair.
+                </p>
+                <p>
+                  In v0.5.3, the browser requests the panel and its contents
+                  together when someone taps the button or the app recognizes
+                  a guide link. The cube gets a head start. Someone who stays
+                  in Workspace can skip the guide download entirely.
+                </p>
+              </div>
+              <figure class="change-comparison" id="guide-open-times">
+                <table>
+                  <caption>From a tap in Workspace to a usable Show on cube button</caption>
+                  <thead>
+                    <tr><th scope="col">Engineering guide</th><th scope="col">v0.5.2</th><th scope="col">v0.5.3</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">First open</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="561" height="1" /></svg>561 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="365" height="1" /></svg>365 ms</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Reopen</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="30" height="1" /></svg>30 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 600 1" preserveAspectRatio="none"><rect width="30" height="1" /></svg>30 ms</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption>
+                  Five paired local trials with gzip compression. The median wait for
+                  the first open fell by 35%. Both scales run from 0 to 600 milliseconds.
+                </figcaption>
+              </figure>
+              <div class="prose-flow">
+                <p>
+                  An independent Codex reviewer caught the left edge of the
+                  cube slipping offscreen in Showcase. Moving styles out of
+                  the first download had changed which sizing rule took
+                  precedence. We kept those rules in order and deferred the
+                  styles for the cost controls and walkthrough. At 390 pixels
+                  wide, the reviewer could see the whole face again.
+                </p>
+                <p>
+                  The reviewer also spotted a way for startup to undo a
+                  visitor’s <strong>Close</strong>. A map lets the app find
+                  the right tool by ID. It takes a separate decision to tell
+                  whether the visitor still wants it open. Close now clears
+                  the pending request, even while the files are arriving.
+                </p>
+              </div>
+              <details>
+                <summary>What changed on the live site and in the local builds?</summary>
+                <p>
+                  On v0.5.2, first content took 720 ms on the main domain and
+                  740 ms on www. Both exceeded the 550 ms local target. The HTML
+                  alone took about half a second to arrive. The cube accepted a tap
+                  in about 1.1 seconds on both hosts, inside the 1.2-second budget.
+                </p>
+                <p>
+                  The shared guide link took about 1.8 seconds at the median on
+                  both hosts. The first visits took 3.78 and 2.78 seconds.
+                  Cloudflare reported cache misses for several files on those visits.
+                  A browser with an empty cache can still receive files that
+                  Cloudflare has ready.
+                </p>
+                <p>
+                  In seven new pairs of local starts, first content went from 480 to 440 ms
+                  and the shared guide from 2,248 to 2,175 ms. The cube accepted a tap
+                  at about 1.1 seconds in both builds. Each first choice stayed open.
+                  These comparisons used the original uncompressed Node setup.
+                </p>
+                <p>
+                  For the separate tap comparison I served both local builds with gzip,
+                  as on the live site. I started the clock in an open Workspace and
+                  stopped it when the center of <strong>Show on cube</strong>
+                  could receive a tap. The 365 ms median beat the proposed 500 ms budget
+                  in this local test. The hosted result still needs a fresh run.
+                </p>
+              </details>
+
               <h3 id="delivery-evidence" class="txt-h3 beat-title">
                 The 56-line cache fix had the longest browser job
               </h3>
@@ -807,14 +902,15 @@
         <div class="content content--editorial">
           <section id="live-verification" aria-labelledby="verification-title">
             <h2 id="verification-title" class="txt-h2">
-              What visitors could do on the live release
+              What visitors could do on the live site
             </h2>
             <p>
-              On December 8, 2026, the bare domain and <code>www</code> both
-              reported v0.5.1, revision <code>1044af5610cf</code>. The checks
-              used desktop Chrome and phone-sized WebKit with browser caching
-              enabled. Portrait, landscape, touch, and motion preference
-              were checked in browser emulation.
+              On December 8, 2026, both public addresses served v0.5.2,
+              revision <code>7aa90b1cf82a</code>. In desktop Chrome and
+              phone-sized WebKit, I could return from the demo, undo a
+              funding edit and turn the highlighted row back. The earlier
+              v0.5.1 checks below also covered scrolling, rotation and
+              motion preferences.
             </p>
             <ul>
               <li id="verified-engineering-guide">

@@ -3,8 +3,8 @@
   "case": "adjustable-2x2",
   "evidenceThrough": "2026-12-08",
   "release": {
-    "version": "0.5.1",
-    "revision": "1044af5610cf4e24d3ac6ffc72497569f30d0904bc3bef2b8511c0bae4c422f8"
+    "version": "0.5.2",
+    "revision": "7aa90b1cf82a6d32fcebb5cba55587555113cc8047240c9187ac7549457ea609"
   },
   "publicReceivers": {
     "application": "https://driftframestudios.com/",
@@ -318,6 +318,79 @@
       }
     },
     {
+      "id": "live-guide-wait",
+      "caseSection": "guide-wait",
+      "basis": "live-browser",
+      "observation": "Both addresses kept the first choice open and returned to the expanded guide with focus restored. The slowest guide visit on each host coincided with asset cache misses.",
+      "coverage": "v0.5.2 in Chrome phone emulation. Seven cold visits per route and host, including the first visit. Five separate sessions per host measured opening and reopening from Workspace. Times are medians except for the first visit.",
+      "milliseconds": {
+        "main": {
+          "firstContent": 720,
+          "cubeChoice": 1122,
+          "guideLink": 1796,
+          "firstGuideVisit": 3775,
+          "open": 586,
+          "reopen": 32
+        },
+        "www": {
+          "firstContent": 740,
+          "cubeChoice": 1081,
+          "guideLink": 1822,
+          "firstGuideVisit": 2777,
+          "open": 609,
+          "reopen": 32
+        }
+      }
+    },
+    {
+      "id": "guide-request-timing",
+      "caseSection": "guide-wait",
+      "basis": "browser-experiment",
+      "observation": "Requesting guide scripts at DOM ready slowed three of five shared-link visits relative to their paired controls. Starting on the first click improved all five Workspace pairs.",
+      "coverage": "Browser-only module hints on the live v0.5.2 main domain. Each experiment alternated order across five pairs. The controls belong to their own experiment.",
+      "medianMilliseconds": {
+        "sharedLink": {
+          "control": 1680,
+          "early": 1646
+        },
+        "workspaceTap": {
+          "control": 579,
+          "early": 497
+        }
+      }
+    },
+    {
+      "id": "guide-parallel-loading",
+      "caseSection": "guide-open-times",
+      "basis": "local-browser-experiment",
+      "observation": "Starting panel and renderer together cut the median first open from 561 to 365 ms with gzip. The first tap and demo return succeeded throughout the cold comparison.",
+      "coverage": "Production builds of v0.5.2 and v0.5.3 on loopback. Chrome 148, 390 × 844 touch viewport, 4× CPU slowdown, 80 ms latency, 4/1 Mbps down/up. Seven cold pairs per route on Node. Five pairs per encoding from a ready Workspace. Each pair alternated build order. Open ends at the first frame when Show on cube accepts a center tap.",
+      "medianBudgetMilliseconds": {
+        "firstContent": 550,
+        "cubeChoice": 1200,
+        "guideLink": 2400,
+        "gzipOpen": 500
+      },
+      "medianMilliseconds": {
+        "0.5.2": {
+          "firstContent": 480,
+          "cubeChoice": 1095,
+          "guideLink": 2248,
+          "gzipOpen": 561,
+          "gzipReopen": 30,
+          "plainOpen": 910
+        },
+        "0.5.3": {
+          "firstContent": 440,
+          "cubeChoice": 1098,
+          "guideLink": 2175,
+          "gzipOpen": 365,
+          "gzipReopen": 30,
+          "plainOpen": 723
+        }
+      }
+    },
+    {
       "id": "phone-first-use",
       "caseSection": "solution-outcome-title",
       "basis": "comparative-browser-check",
@@ -352,6 +425,7 @@
     },
     {
       "id": "live-engineering-guide",
+      "version": "0.5.1",
       "caseSection": "verified-engineering-guide",
       "basis": "live-browser",
       "observation": "The Customer service example highlighted Preview an edit on its third decision. Closing the demo restored the original reading, its open disclosure and keyboard focus on Show on cube.",
@@ -359,6 +433,7 @@
     },
     {
       "id": "live-cost-and-funding",
+      "version": "0.5.1",
       "caseSection": "verified-cost-and-funding",
       "basis": "live-browser",
       "observation": "Changing funded capacity updated the pilot estimate. Apply accepted the change, Undo restored it, and reloading reopened the funding drawer.",
@@ -373,6 +448,7 @@
     },
     {
       "id": "live-guide",
+      "version": "0.5.1",
       "caseSection": "verified-guide",
       "basis": "live-browser",
       "observation": "The Guide showed Plan peak load and turned the row back with the choice retained. Scrolling could coexist with autoplay, the cue followed a landscape resize, and reduced motion moved focus to Next.",
