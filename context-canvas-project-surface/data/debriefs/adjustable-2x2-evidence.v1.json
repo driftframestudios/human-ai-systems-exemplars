@@ -13,6 +13,146 @@
     "wwwApplication": "https://www.driftframestudios.com/",
     "wwwReleaseMarker": "https://www.driftframestudios.com/release.json"
   },
+  "deliveryMeasurements": {
+    "scope": "Merged changes behind this case through v0.5.1.",
+    "lineCounts": "GitHub counts lines added and removed. The counts include code, tests, and documentation.",
+    "runnerTime": "Seconds from job start to finish on GitHub-hosted Linux runners. Final job times come from passing jobs on the final revision. Observed PR time also includes earlier attempts that received a runner. GitHub reports billed minutes in the account usage report.",
+    "pullRequests": [
+      {
+        "id": "production-tool-entry",
+        "label": "Production tool entry",
+        "evidenceId": "scene-tool-ownership",
+        "commits": 3,
+        "addedLines": 1627,
+        "removedLines": 70,
+        "finalBrowserJobSeconds": 40,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 56
+      },
+      {
+        "id": "cube-tool-integration",
+        "label": "Cube and tool integration",
+        "evidenceId": "scene-tool-ownership",
+        "commits": 28,
+        "addedLines": 744,
+        "removedLines": 66,
+        "finalBrowserJobSeconds": 43,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 193,
+        "mergeCommits": 20
+      },
+      {
+        "id": "zip-release-and-rollback",
+        "label": "ZIP rollout and rollback",
+        "evidenceId": "database-release-proof",
+        "commits": 7,
+        "addedLines": 503,
+        "removedLines": 18,
+        "finalBrowserJobSeconds": 39,
+        "finalDatabaseJobSeconds": 60,
+        "observedPrRunnerSeconds": 440
+      },
+      {
+        "id": "scenario-setup-and-funding",
+        "label": "Scenario setup and funding",
+        "evidenceId": "freight-policy",
+        "commits": 3,
+        "addedLines": 1999,
+        "removedLines": 196,
+        "finalBrowserJobSeconds": 65,
+        "finalDatabaseJobSeconds": 36,
+        "observedPrRunnerSeconds": 140
+      },
+      {
+        "id": "opening-matrix",
+        "label": "Working opening matrix",
+        "evidenceId": "phone-first-use",
+        "commits": 2,
+        "addedLines": 372,
+        "removedLines": 87,
+        "finalBrowserJobSeconds": 74,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 130
+      },
+      {
+        "id": "phone-framing-and-turns",
+        "label": "Phone framing and button turns",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 177,
+        "removedLines": 13,
+        "finalBrowserJobSeconds": 58,
+        "finalDatabaseJobSeconds": 77,
+        "observedPrRunnerSeconds": 135
+      },
+      {
+        "id": "startup-and-guide-scroll",
+        "label": "Cube startup and Guide scrolling",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 481,
+        "removedLines": 175,
+        "finalBrowserJobSeconds": 71,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 71
+      },
+      {
+        "id": "phone-header-stability",
+        "label": "Phone header stability",
+        "evidenceId": "phone-first-use",
+        "commits": 1,
+        "addedLines": 17,
+        "removedLines": 9,
+        "finalBrowserJobSeconds": 56,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 56
+      },
+      {
+        "id": "interactive-guide",
+        "label": "Interactive Guide",
+        "evidenceId": "guided-review",
+        "commits": 3,
+        "addedLines": 574,
+        "removedLines": 77,
+        "finalBrowserJobSeconds": 62,
+        "finalDatabaseJobSeconds": null,
+        "observedPrRunnerSeconds": 144
+      },
+      {
+        "id": "browser-cache-recovery",
+        "label": "Recovery with an older browser cache",
+        "evidenceId": "lazy-loader-upgrade",
+        "commits": 1,
+        "addedLines": 42,
+        "removedLines": 14,
+        "finalBrowserJobSeconds": 82,
+        "finalDatabaseJobSeconds": 80,
+        "observedPrRunnerSeconds": 162
+      }
+    ],
+    "skills": [
+      {
+        "name": "Proportionate Writing",
+        "usedFor": "The product runbook gives the reviewer one change to inspect and a behavior to try.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Evidence-Bearing Test Design",
+        "usedFor": "The product runbook pairs a user action with a failure the check needs to expose, such as losing keyboard focus when the motion setting changes.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Agency and Action Writing",
+        "usedFor": "The case names who verifies a recommendation and who approves the action.",
+        "caseSection": "collaboration"
+      },
+      {
+        "name": "Supportive Change Writing",
+        "usedFor": "The case connects the decision to what a team can do next and the staff time it needs.",
+        "caseSection": "collaboration"
+      }
+    ]
+  },
   "records": [
     {
       "id": "scene-tool-ownership",
