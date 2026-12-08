@@ -1,7 +1,7 @@
 {
   "id": "prod-projection.deployment-manifest.v1",
   "version": "1",
-  "source_sha": "e93f75c766654bd0999d19a30e18721538d3955d",
+  "source_sha": "f9e9d92a141d1a25fcba91363281388da4fa1864",
   "inputs": {
     "configuration": {
       "source_path": "deployment/cpanel/production-projection.config.json",
@@ -12,15 +12,15 @@
       "id": "prod-projection.primary-route-manifest.v1",
       "version": "1",
       "source_path": "deployment/cpanel/primary-route-manifest.json",
-      "git_blob_id": "a162a65ecad9655bdd51bd397e5370fadf11c90f",
-      "sha256": "1d337603fda3181578165a7b30523357c49025945c1bff0332fe2e06da35be7d"
+      "git_blob_id": "83a968c68c8b6b6b72268fc1eb438980577e358b",
+      "sha256": "4e1d036b0ff1efbfe8d532cf1325abc654a06932a1a0b66995cf45fa3fe5351a"
     },
     "asset_inventory": {
       "id": "prod-projection.asset-inventory.v1",
       "version": "1",
       "source_path": "context-canvas-project-surface/asset-inventory.json",
-      "git_blob_id": "fae88e10fccdeae09b9b8f48a6c0b98f717676d4",
-      "sha256": "9d6e26b203713d5b0da61b71da3af4032df5f47366d92057e5a7b78fdf50e834"
+      "git_blob_id": "61d31bf11b27cc733dfc67ac2b1622d1633151a3",
+      "sha256": "781f876357f59df09d2212a1d8593ddad1b08d8e45bc2162d38eeb35194841e4"
     },
     "public_references": {
       "source_relationship": "tracked_registry_and_route_bindings_with_external_digest_bound_input",
@@ -1236,8 +1236,8 @@
         "authorities": {
           "primaryManifest": {
             "source_path": "deployment/cpanel/primary-route-manifest.json",
-            "git_blob_id": "a162a65ecad9655bdd51bd397e5370fadf11c90f",
-            "sha256": "1d337603fda3181578165a7b30523357c49025945c1bff0332fe2e06da35be7d"
+            "git_blob_id": "83a968c68c8b6b6b72268fc1eb438980577e358b",
+            "sha256": "4e1d036b0ff1efbfe8d532cf1325abc654a06932a1a0b66995cf45fa3fe5351a"
           },
           "productionConfig": {
             "source_path": "deployment/cpanel/production-projection.config.json",
@@ -1323,8 +1323,8 @@
   "surfaces": {
     "primary": {
       "root": "primary-public/",
-      "files": 756,
-      "bytes": 70510706
+      "files": 760,
+      "bytes": 71676706
     },
     "iframe": {
       "root": "iframe-public/",
@@ -4514,8 +4514,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-          "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
-          "provenance_owner_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
         },
         "variant_family": {
           "id": "adjustable-2x2-customer-service",
@@ -4581,8 +4581,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-          "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
-          "provenance_owner_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
         },
         "variant_family": {
           "id": "adjustable-2x2-customer-service",
@@ -4646,8 +4646,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-          "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
-          "provenance_owner_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
         },
         "variant_family": {
           "id": "adjustable-2x2-customer-service",
@@ -4723,7 +4723,7 @@
         "variant_family": {
           "id": "adjustable-2x2-freight-desktop",
           "standing": "authored_variant_set",
-          "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study."
+          "profile_standing": "The catalog uses the original desktop capture and its derivatives. The article adds a 2880w capture of the same approval."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
         "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview.",
@@ -4794,7 +4794,7 @@
         "variant_family": {
           "id": "adjustable-2x2-freight-desktop",
           "standing": "authored_variant_set",
-          "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study."
+          "profile_standing": "The catalog uses the original desktop capture and its derivatives. The article adds a 2880w capture of the same approval."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
         "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview.",
@@ -4805,6 +4805,73 @@
             "media_type": "image/webp",
             "bytes": 37738,
             "sha256": "a43377c3ededc134455e0ce67613bec72b47d2aa03c700cbf19655896bf52a28",
+            "standing": "byte_preserved"
+          }
+        ]
+      },
+      {
+        "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop-detail.webp",
+        "family": "context-canvas.debrief-media.adjustable-2x2",
+        "semantic_owner": "Adjustable 2×2 Debrief",
+        "roles": [
+          {
+            "id": "live_product_capture",
+            "visitor_job": "See who approves a freight payment and how the Guide keeps the selected row legible at phone width.",
+            "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+          }
+        ],
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-detail.webp",
+        "file_kind": "raster_image",
+        "media_type": "image/webp",
+        "intrinsic_dimensions": {
+          "standing": "available",
+          "width": 2880,
+          "height": 1808,
+          "unit": "pixel",
+          "source": "webp_vp8l_header"
+        },
+        "bytes": 558864,
+        "sha256": "37d37016354a8762d823ef11fb773d16e4b93466567fc27600c72de73f64a3d3",
+        "direct_authored_consumers": [
+          "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+        ],
+        "build_consumers": [
+          "production_projection",
+          "public_reference_materializer"
+        ],
+        "public_path_standing": {
+          "primary": {
+            "standing": "source_root_relative_path_preserved",
+            "source_root": "context-canvas-project-surface",
+            "projected_path": "img/debriefs/adjustable-2x2/freight-desktop-detail.webp"
+          },
+          "iframe": {
+            "standing": "outside_iframe_closure"
+          }
+        },
+        "selected_production_closures": [
+          "primary"
+        ],
+        "source_relationship": {
+          "standing": "accepted_generated_asset",
+          "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
+        },
+        "variant_family": {
+          "id": "adjustable-2x2-freight-desktop",
+          "standing": "authored_variant_set",
+          "profile_standing": "The catalog uses the original desktop capture and its derivatives. The article adds a 2880w capture of the same approval."
+        },
+        "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+        "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths.",
+        "projections": [
+          {
+            "surface": "primary",
+            "projected_path": "primary-public/img/debriefs/adjustable-2x2/freight-desktop-detail.webp",
+            "media_type": "image/webp",
+            "bytes": 558864,
+            "sha256": "37d37016354a8762d823ef11fb773d16e4b93466567fc27600c72de73f64a3d3",
             "standing": "byte_preserved"
           }
         ]
@@ -4855,13 +4922,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-          "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
-          "provenance_owner_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
         },
         "variant_family": {
           "id": "adjustable-2x2-freight-desktop",
           "standing": "authored_variant_set",
-          "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study."
+          "profile_standing": "The catalog uses the original desktop capture and its derivatives. The article adds a 2880w capture of the same approval."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths.",
@@ -4872,6 +4939,68 @@
             "media_type": "image/webp",
             "bytes": 75600,
             "sha256": "f4c4f66a2aae024a2922a5a700b160ad47b4cb401bcdef02762efbe63cd976fa",
+            "standing": "byte_preserved"
+          }
+        ]
+      },
+      {
+        "semantic_key": "context-canvas.debrief-media.adjustable-2x2.guide-phone-detail.webp",
+        "family": "context-canvas.debrief-media.adjustable-2x2",
+        "semantic_owner": "Adjustable 2×2 Debrief",
+        "roles": [
+          {
+            "id": "live_product_capture",
+            "visitor_job": "See who approves a freight payment and how the Guide keeps the selected row legible at phone width.",
+            "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+          }
+        ],
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/guide-phone-detail.webp",
+        "file_kind": "raster_image",
+        "media_type": "image/webp",
+        "intrinsic_dimensions": {
+          "standing": "available",
+          "width": 1170,
+          "height": 2205,
+          "unit": "pixel",
+          "source": "webp_vp8l_header"
+        },
+        "bytes": 317660,
+        "sha256": "d953131db40fbaca0c3f73a7ec49e88410510fb8320d2e918a306368bb0d2cb7",
+        "direct_authored_consumers": [
+          "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+        ],
+        "build_consumers": [
+          "production_projection",
+          "public_reference_materializer"
+        ],
+        "public_path_standing": {
+          "primary": {
+            "standing": "source_root_relative_path_preserved",
+            "source_root": "context-canvas-project-surface",
+            "projected_path": "img/debriefs/adjustable-2x2/guide-phone-detail.webp"
+          },
+          "iframe": {
+            "standing": "outside_iframe_closure"
+          }
+        },
+        "selected_production_closures": [
+          "primary"
+        ],
+        "source_relationship": {
+          "standing": "accepted_generated_asset",
+          "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
+        },
+        "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+        "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
+        "projections": [
+          {
+            "surface": "primary",
+            "projected_path": "primary-public/img/debriefs/adjustable-2x2/guide-phone-detail.webp",
+            "media_type": "image/webp",
+            "bytes": 317660,
+            "sha256": "d953131db40fbaca0c3f73a7ec49e88410510fb8320d2e918a306368bb0d2cb7",
             "standing": "byte_preserved"
           }
         ]
@@ -4922,8 +5051,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-          "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
-          "provenance_owner_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+          "lineage_standing": "The freight and phone captures record v0.5.1. Detail captures use 2× Chrome on desktop and 3× WebKit phone emulation. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation.",
+          "provenance_owner_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
         "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
@@ -7998,8 +8127,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-browser-notes",
@@ -8070,8 +8199,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-browser-notes",
@@ -8142,8 +8271,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-browser-notes",
@@ -8214,8 +8343,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-browser-notes",
@@ -8286,8 +8415,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-investment",
@@ -8358,8 +8487,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-investment",
@@ -8430,8 +8559,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-investment",
@@ -8502,8 +8631,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-investment",
@@ -8574,8 +8703,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-report",
@@ -8646,8 +8775,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-report",
@@ -8718,8 +8847,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-report",
@@ -8790,8 +8919,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-report",
@@ -8862,8 +8991,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-source",
@@ -8934,8 +9063,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-source",
@@ -9006,8 +9135,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-source",
@@ -9078,8 +9207,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-calculator-source",
@@ -9150,8 +9279,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-change-attention",
@@ -9222,8 +9351,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-change-attention",
@@ -9294,8 +9423,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-change-attention",
@@ -9366,8 +9495,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-change-attention",
@@ -9438,8 +9567,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-coordination-horizon",
@@ -9510,8 +9639,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-coordination-horizon",
@@ -9582,8 +9711,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-coordination-horizon",
@@ -9654,8 +9783,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-coordination-horizon",
@@ -9726,8 +9855,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-customer-rollout",
@@ -9798,8 +9927,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-customer-rollout",
@@ -9870,8 +9999,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-customer-rollout",
@@ -9942,8 +10071,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-customer-rollout",
@@ -10014,8 +10143,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-dial-conversation",
@@ -10086,8 +10215,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-dial-conversation",
@@ -10158,8 +10287,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-dial-conversation",
@@ -10230,8 +10359,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-dial-conversation",
@@ -10302,8 +10431,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-integrated-rack",
@@ -10374,8 +10503,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-integrated-rack",
@@ -10446,8 +10575,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-integrated-rack",
@@ -10518,8 +10647,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-integrated-rack",
@@ -10590,8 +10719,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-issue-periods",
@@ -10662,8 +10791,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-issue-periods",
@@ -10734,8 +10863,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-issue-periods",
@@ -10806,8 +10935,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-long-name",
@@ -10878,8 +11007,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-long-name",
@@ -10950,8 +11079,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-long-name",
@@ -11022,8 +11151,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-long-name",
@@ -11094,8 +11223,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-network-panel",
@@ -11166,8 +11295,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-network-panel",
@@ -11238,8 +11367,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-network-panel",
@@ -11310,8 +11439,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-network-panel",
@@ -11382,8 +11511,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-people-and-teams",
@@ -11454,8 +11583,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-people-and-teams",
@@ -11526,8 +11655,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-people-and-teams",
@@ -11598,8 +11727,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-people-and-teams",
@@ -11670,8 +11799,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-person-settings",
@@ -11742,8 +11871,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-person-settings",
@@ -11814,8 +11943,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-person-settings",
@@ -11886,8 +12015,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-person-settings",
@@ -11958,8 +12087,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-project-team",
@@ -12030,8 +12159,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-project-team",
@@ -12102,8 +12231,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-project-team",
@@ -12174,8 +12303,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-project-team",
@@ -12246,8 +12375,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-movements",
@@ -12318,8 +12447,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-movements",
@@ -12390,8 +12519,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-movements",
@@ -12462,8 +12591,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-sizes",
@@ -12534,8 +12663,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-sizes",
@@ -12606,8 +12735,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-sizes",
@@ -12678,8 +12807,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-pull-request-sizes",
@@ -12750,8 +12879,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rack-sketch",
@@ -12822,8 +12951,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rack-sketch",
@@ -12894,8 +13023,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rack-sketch",
@@ -12966,8 +13095,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rack-sketch",
@@ -13038,8 +13167,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rehearsal-recovery",
@@ -13110,8 +13239,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rehearsal-recovery",
@@ -13182,8 +13311,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rehearsal-recovery",
@@ -13254,8 +13383,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-rehearsal-recovery",
@@ -13326,8 +13455,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-session-settings",
@@ -13398,8 +13527,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-session-settings",
@@ -13470,8 +13599,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-session-settings",
@@ -13542,8 +13671,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-session-settings",
@@ -13614,8 +13743,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-source-corpus",
@@ -13686,8 +13815,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-source-corpus",
@@ -13758,8 +13887,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-source-corpus",
@@ -13830,8 +13959,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-sprint-delay",
@@ -13902,8 +14031,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-sprint-delay",
@@ -13974,8 +14103,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-sprint-delay",
@@ -14046,8 +14175,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-sprint-delay",
@@ -14118,8 +14247,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-team-pod",
@@ -14190,8 +14319,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-team-pod",
@@ -14262,8 +14391,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-team-pod",
@@ -14334,8 +14463,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-team-pod",
@@ -14406,8 +14535,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-temporary-controls",
@@ -14478,8 +14607,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-temporary-controls",
@@ -14550,8 +14679,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-temporary-controls",
@@ -14622,8 +14751,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-temporary-controls",
@@ -14694,8 +14823,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workflow-sketch",
@@ -14766,8 +14895,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workflow-sketch",
@@ -14838,8 +14967,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workflow-sketch",
@@ -14910,8 +15039,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workflow-sketch",
@@ -14982,8 +15111,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workspace-sketch",
@@ -15054,8 +15183,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workspace-sketch",
@@ -15126,8 +15255,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workspace-sketch",
@@ -15198,8 +15327,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-archive-workspace-sketch",
@@ -15271,13 +15400,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-coordination",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15344,13 +15473,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-coordination",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15361,6 +15490,78 @@
             "media_type": "image/webp",
             "bytes": 21326,
             "sha256": "469aea94ef3e35b10dbaebb817cc32bbbee65760976b9e85d78034e76286a32f",
+            "standing": "byte_preserved"
+          }
+        ]
+      },
+      {
+        "semantic_key": "context-canvas.debrief-media.making-the-work-visible.coordination-detail.webp",
+        "family": "context-canvas.debrief-media.making-the-work-visible",
+        "semantic_owner": "Making the Work Visible",
+        "roles": [
+          {
+            "id": "design_and_development_record",
+            "visitor_job": "Compare the early calculator, design sketches, working controls and browser checks with the Studio that shipped.",
+            "accessibility_text_owner": "The original figures and grouped gallery in Making the Work Visible."
+          },
+          {
+            "id": "live_product_capture",
+            "visitor_job": "Follow the operations rehearsal from the sprint board to the Investment chapter and see which work needs funding.",
+            "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+          }
+        ],
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-detail.webp",
+        "file_kind": "raster_image",
+        "media_type": "image/webp",
+        "intrinsic_dimensions": {
+          "standing": "available",
+          "width": 2765,
+          "height": 1340,
+          "unit": "pixel",
+          "source": "webp_vp8l_header"
+        },
+        "bytes": 65788,
+        "sha256": "dfe16b212342034f0900247998cc30440a954d632ef04f57766abab8f51b62f6",
+        "direct_authored_consumers": [
+          "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+        ],
+        "build_consumers": [
+          "production_projection",
+          "public_reference_materializer"
+        ],
+        "public_path_standing": {
+          "primary": {
+            "standing": "source_root_relative_path_preserved",
+            "source_root": "context-canvas-project-surface",
+            "projected_path": "img/debriefs/making-the-work-visible/coordination-detail.webp"
+          },
+          "iframe": {
+            "standing": "outside_iframe_closure"
+          }
+        },
+        "selected_production_closures": [
+          "primary"
+        ],
+        "source_relationship": {
+          "standing": "accepted_generated_asset",
+          "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
+        },
+        "variant_family": {
+          "id": "investment-studio-coordination",
+          "standing": "authored_variant_set",
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
+        },
+        "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+        "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
+        "projections": [
+          {
+            "surface": "primary",
+            "projected_path": "primary-public/img/debriefs/making-the-work-visible/coordination-detail.webp",
+            "media_type": "image/webp",
+            "bytes": 65788,
+            "sha256": "dfe16b212342034f0900247998cc30440a954d632ef04f57766abab8f51b62f6",
             "standing": "byte_preserved"
           }
         ]
@@ -15416,13 +15617,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-coordination",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15488,13 +15689,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-investment",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15560,13 +15761,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-investment",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15577,6 +15778,78 @@
             "media_type": "image/webp",
             "bytes": 28092,
             "sha256": "522fe81ccae5b3548ffdfed3f23bde69ae808accf98f283931a1413bbee86402",
+            "standing": "byte_preserved"
+          }
+        ]
+      },
+      {
+        "semantic_key": "context-canvas.debrief-media.making-the-work-visible.investment-detail.webp",
+        "family": "context-canvas.debrief-media.making-the-work-visible",
+        "semantic_owner": "Making the Work Visible",
+        "roles": [
+          {
+            "id": "design_and_development_record",
+            "visitor_job": "Compare the early calculator, design sketches, working controls and browser checks with the Studio that shipped.",
+            "accessibility_text_owner": "The original figures and grouped gallery in Making the Work Visible."
+          },
+          {
+            "id": "live_product_capture",
+            "visitor_job": "Follow the operations rehearsal from the sprint board to the Investment chapter and see which work needs funding.",
+            "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+          }
+        ],
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-detail.webp",
+        "file_kind": "raster_image",
+        "media_type": "image/webp",
+        "intrinsic_dimensions": {
+          "standing": "available",
+          "width": 3160,
+          "height": 1400,
+          "unit": "pixel",
+          "source": "webp_vp8l_header"
+        },
+        "bytes": 222868,
+        "sha256": "34731ea2723d10ad691dad42d4446b83e4485db857f8c4fda32eda7c8fd28129",
+        "direct_authored_consumers": [
+          "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+        ],
+        "build_consumers": [
+          "production_projection",
+          "public_reference_materializer"
+        ],
+        "public_path_standing": {
+          "primary": {
+            "standing": "source_root_relative_path_preserved",
+            "source_root": "context-canvas-project-surface",
+            "projected_path": "img/debriefs/making-the-work-visible/investment-detail.webp"
+          },
+          "iframe": {
+            "standing": "outside_iframe_closure"
+          }
+        },
+        "selected_production_closures": [
+          "primary"
+        ],
+        "source_relationship": {
+          "standing": "accepted_generated_asset",
+          "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
+        },
+        "variant_family": {
+          "id": "investment-studio-investment",
+          "standing": "authored_variant_set",
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
+        },
+        "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+        "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
+        "projections": [
+          {
+            "surface": "primary",
+            "projected_path": "primary-public/img/debriefs/making-the-work-visible/investment-detail.webp",
+            "media_type": "image/webp",
+            "bytes": 222868,
+            "sha256": "34731ea2723d10ad691dad42d4446b83e4485db857f8c4fda32eda7c8fd28129",
             "standing": "byte_preserved"
           }
         ]
@@ -15632,13 +15905,13 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "investment-studio-investment",
           "standing": "authored_variant_set",
-          "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates."
+          "profile_standing": "The Studio guide supplies the smaller candidates. A separate high-density capture supplies the full view."
         },
         "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
         "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes.",
@@ -15704,8 +15977,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "making-the-work-visible-operations-rehearsal",
@@ -15776,8 +16049,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "making-the-work-visible-operations-rehearsal",
@@ -15846,8 +16119,8 @@
         "source_relationship": {
           "standing": "accepted_generated_asset",
           "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-          "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
-          "provenance_owner_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+          "lineage_standing": "The Studio guide supplies the standard board and investment views. The detail views capture the same sample plan at 2.5× in Chrome. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image.",
+          "provenance_owner_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
         },
         "variant_family": {
           "id": "making-the-work-visible-operations-rehearsal",
@@ -29122,20 +29395,20 @@
       "source_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
       "projected_path": "primary-public/adjustable-2x2.html",
       "media_type": "text/html",
-      "bytes": 53236,
-      "sha256": "f5e3cbcaddfb6972235817ead3976f4d90ebd7c9fa8d43cb62fdc8818328931b",
+      "bytes": 53592,
+      "sha256": "4b027c34a5d19061ab6a48b02864756832336fa13993054191d2c0308851a991",
       "standing": "generated",
-      "source_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+      "source_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
     },
     {
       "surface": "primary",
       "source_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
       "projected_path": "primary-public/adjustable-2x2/index.html",
       "media_type": "text/html",
-      "bytes": 53236,
-      "sha256": "f5e3cbcaddfb6972235817ead3976f4d90ebd7c9fa8d43cb62fdc8818328931b",
+      "bytes": 53592,
+      "sha256": "4b027c34a5d19061ab6a48b02864756832336fa13993054191d2c0308851a991",
       "standing": "generated",
-      "source_sha256": "7a25a3764a91e906c45c3fa9e88c56ab5dafd0743df9fad4bd19a77dd339e9dd"
+      "source_sha256": "2b10aeaa961936571d75eaf7e0f012d4be8cacf17b9800445658f83ca7dbce5d"
     },
     {
       "surface": "primary",
@@ -31870,6 +32143,16 @@
     },
     {
       "surface": "primary",
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-detail.webp",
+      "projected_path": "primary-public/img/debriefs/adjustable-2x2/freight-desktop-detail.webp",
+      "media_type": "image/webp",
+      "bytes": 558864,
+      "sha256": "37d37016354a8762d823ef11fb773d16e4b93466567fc27600c72de73f64a3d3",
+      "standing": "byte_preserved",
+      "semantic_asset_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop-detail.webp"
+    },
+    {
+      "surface": "primary",
       "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
       "projected_path": "primary-public/img/debriefs/adjustable-2x2/freight-desktop.webp",
       "media_type": "image/webp",
@@ -31877,6 +32160,16 @@
       "sha256": "f4c4f66a2aae024a2922a5a700b160ad47b4cb401bcdef02762efbe63cd976fa",
       "standing": "byte_preserved",
       "semantic_asset_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.webp"
+    },
+    {
+      "surface": "primary",
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/guide-phone-detail.webp",
+      "projected_path": "primary-public/img/debriefs/adjustable-2x2/guide-phone-detail.webp",
+      "media_type": "image/webp",
+      "bytes": 317660,
+      "sha256": "d953131db40fbaca0c3f73a7ec49e88410510fb8320d2e918a306368bb0d2cb7",
+      "standing": "byte_preserved",
+      "semantic_asset_key": "context-canvas.debrief-media.adjustable-2x2.guide-phone-detail.webp"
     },
     {
       "surface": "primary",
@@ -33400,6 +33693,16 @@
     },
     {
       "surface": "primary",
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-detail.webp",
+      "projected_path": "primary-public/img/debriefs/making-the-work-visible/coordination-detail.webp",
+      "media_type": "image/webp",
+      "bytes": 65788,
+      "sha256": "dfe16b212342034f0900247998cc30440a954d632ef04f57766abab8f51b62f6",
+      "standing": "byte_preserved",
+      "semantic_asset_key": "context-canvas.debrief-media.making-the-work-visible.coordination-detail.webp"
+    },
+    {
+      "surface": "primary",
       "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
       "projected_path": "primary-public/img/debriefs/making-the-work-visible/coordination.webp",
       "media_type": "image/webp",
@@ -33427,6 +33730,16 @@
       "sha256": "522fe81ccae5b3548ffdfed3f23bde69ae808accf98f283931a1413bbee86402",
       "standing": "byte_preserved",
       "semantic_asset_key": "context-canvas.debrief-media.making-the-work-visible.investment-960.webp"
+    },
+    {
+      "surface": "primary",
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-detail.webp",
+      "projected_path": "primary-public/img/debriefs/making-the-work-visible/investment-detail.webp",
+      "media_type": "image/webp",
+      "bytes": 222868,
+      "sha256": "34731ea2723d10ad691dad42d4446b83e4485db857f8c4fda32eda7c8fd28129",
+      "standing": "byte_preserved",
+      "semantic_asset_key": "context-canvas.debrief-media.making-the-work-visible.investment-detail.webp"
     },
     {
       "surface": "primary",
@@ -35455,20 +35768,20 @@
       "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
       "projected_path": "primary-public/making-the-work-visible.html",
       "media_type": "text/html",
-      "bytes": 99347,
-      "sha256": "4fdc719f08dfc476ebec13352c3b551e22d8edbc0c0292a7d3ddf23e1b6e7116",
+      "bytes": 99549,
+      "sha256": "da7b6011e029b9937c8d8bfb93590539ada22b62ab730a5854d1841a7a3560a1",
       "standing": "generated",
-      "source_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+      "source_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
     },
     {
       "surface": "primary",
       "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
       "projected_path": "primary-public/making-the-work-visible/index.html",
       "media_type": "text/html",
-      "bytes": 99347,
-      "sha256": "4fdc719f08dfc476ebec13352c3b551e22d8edbc0c0292a7d3ddf23e1b6e7116",
+      "bytes": 99549,
+      "sha256": "da7b6011e029b9937c8d8bfb93590539ada22b62ab730a5854d1841a7a3560a1",
       "standing": "generated",
-      "source_sha256": "c7fca9c90aa3b90f3dd62ee66aad6148a139bf9396c00250cc3a0f4a3eeb816c"
+      "source_sha256": "c0700fbe2be9354e9de30cfb55bfb81d9fa97cd958751a9ea47e75abe90f986e"
     },
     {
       "surface": "primary",
@@ -36452,16 +36765,6 @@
     },
     {
       "surface": "primary",
-      "source_path": "context-canvas-project-surface/context-canvas/studio-rack/bridge.js",
-      "projected_path": "primary-public/studio-rack/bridge.js",
-      "media_type": "text/javascript",
-      "bytes": 1010,
-      "sha256": "055f56d8d6fdb730a5116dd9ab0f26846c81a1a29bdb8d5e3106720ed8a4a296",
-      "standing": "generated",
-      "source_sha256": "39828dbcb79ac0cc0a31ec1b3baefa15f004a02f14c6cb5618e4d870f1fb01a2"
-    },
-    {
-      "surface": "primary",
       "source_path": "context-canvas-project-surface/context-canvas/studio-rack/lab.css",
       "projected_path": "primary-public/studio-rack/lab.css",
       "media_type": "text/css",
@@ -36505,10 +36808,10 @@
       "source_path": "context-canvas-project-surface/context-canvas/styles/components/debrief-reading.css",
       "projected_path": "primary-public/styles/components/debrief-reading.css",
       "media_type": "text/css",
-      "bytes": 19241,
-      "sha256": "51c3874bfe056c4245d97bdcfb44f1c175ca9bd8a630745653217fc3ee88b3b2",
+      "bytes": 17349,
+      "sha256": "eb6a070a898e9bc561335868574f55bff93627685612afe99c5c3bc8c3701b5a",
       "standing": "generated",
-      "source_sha256": "93dc8f9a927b935928fbd2c0439a5a5560accc731d6d33dabd558210138ba3ca"
+      "source_sha256": "a2c1f420f71ea5424d4d0b41b2fd493d4319d4286fa7b3ee06b79d0ec507557c"
     },
     {
       "surface": "primary",
@@ -36525,10 +36828,10 @@
       "source_path": "context-canvas-project-surface/context-canvas/styles/components/reading-flow.css",
       "projected_path": "primary-public/styles/components/reading-flow.css",
       "media_type": "text/css",
-      "bytes": 8242,
-      "sha256": "09dc0d7cafb77f5ad309aa4bb7bcd581550ea75a988f47ece751c7ac110f6ccc",
+      "bytes": 928,
+      "sha256": "8d3ece73bedb86dd38e46d9d66907f3b56724ad2a0c0d514f5f3083e8f61bd3d",
       "standing": "generated",
-      "source_sha256": "3cb151e32b1c255ff9b6f6f464d862d21ec481860bb5640d50e3bd6a7b62df12"
+      "source_sha256": "c8425f39978c99d81dba6cb6a363848f5f5d92a66c4c3c7fb4c02e0d5a62b4a1"
     },
     {
       "surface": "primary",
@@ -36539,6 +36842,16 @@
       "sha256": "1408d72825fe2081157afb6f0e72873461451e36d8e0b0008a6cfca80c71a954",
       "standing": "generated",
       "source_sha256": "52ca8ff2a8ea221df6c5d841f11204b0c98adebfc6effe8325d809cd7e5016c4"
+    },
+    {
+      "surface": "primary",
+      "source_path": "context-canvas-project-surface/context-canvas/styles/components/showcase-studies.css",
+      "projected_path": "primary-public/styles/components/showcase-studies.css",
+      "media_type": "text/css",
+      "bytes": 9920,
+      "sha256": "e9b3defe45a67da2ad604232ccdc1ca30169b783ec86eeabe961cc3a7139aa48",
+      "standing": "generated",
+      "source_sha256": "de44f6f31883fcfb3f807310587d14d0f5d78a79da16c05e3601a2f28c1df20c"
     },
     {
       "surface": "primary",
