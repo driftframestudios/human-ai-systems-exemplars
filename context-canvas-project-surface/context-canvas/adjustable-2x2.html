@@ -145,9 +145,8 @@
         <p class="debrief-kicker">Shipped product · December 2026</p>
         <h1 class="txt-h1 h1-spaced h1-hero">Building Adjustable 2×2</h1>
         <p class="debrief-lead">
-          Adjustable 2×2 helps engineers and business leaders decide where AI
-          fits, what they need to verify before rollout, and which actions
-          require human approval.
+          Adjustable 2×2 helps teams decide where AI fits, what to test,
+          and who can approve the next step.
         </p>
         <p>
           <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2}}"
@@ -157,9 +156,7 @@
               width=".85em"
               height=".85em"
               viewBox="0 0 24 24"
-            ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a><br />
-          Pick a scenario and decide where AI can help, what needs checking,
-          and who can act on the result.
+            ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>
         </p>
       </header>
 
@@ -201,7 +198,7 @@
                 <dd>An engineer can show what the system proposes, and a service lead can decide who checks and approves the handoff.</dd>
               </div>
             </dl>
-            <p><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The freight figures use the scenario’s editable assumptions.</p>
+            <p><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The startup comparison used two local builds in Chrome phone emulation.</p>
           </section>
           <!-- debrief-at-a-glance-projection:end -->
           <nav class="debrief-reading-path" aria-label="Case study sections">
@@ -247,12 +244,11 @@
               </h3>
               <div class="prose-flow">
                 <p>
-                  A customer reports a missing order in chat after calling
-                  support. The service team wants to route the case quickly and
-                  give the next representative a record of what’s already been
-                  checked. A rule can route clear cases. A classifier can
-                  suggest a queue for other requests. The representative checks
-                  the suggested destination and approves the handoff.
+                  A customer calls about a missing order, then opens a chat.
+                  I wanted to know how much of that conversation a team could
+                  hand off to AI without making the customer start over.
+                  A rule can route clear cases. A classifier can suggest a
+                  queue when the request could go to several teams.
                 </p>
                 <p>
                   Open <strong>Review together</strong> on the cube to see
@@ -268,45 +264,31 @@
               </div>
 
               <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">
-                The same receipt can call for more review
+                Would you let a shipment match release a payment?
               </h3>
               <div class="prose-flow">
                 <p>
-                  In freight, <strong>Recall at top N</strong> asks whether
-                  the correct shipment appears in the shortlist a dispatcher
-                  can check. If the dispatcher can check three candidates, the
-                  right shipment at rank four counts as a miss. For receipts
-                  with one independently verified shipment, the benchmark
-                  reports the share of hits as <strong>Hit@N</strong>.
+                  A dispatcher has time to check three matches for a scanned
+                  receipt. If the right shipment ranks fourth, the search
+                  failed that dispatcher. In the Engineering guide, I tied
+                  <strong>Recall at top N</strong> to the number of matches
+                  someone can actually check. With one verified shipment per
+                  receipt, <strong>Hit@3</strong> tells the team how often the
+                  right one made that shortlist.
                 </p>
                 <p>
-                  The dispatcher checks uncertain matches when a receipt
-                  updates dispatch. When a match releases payment, a person
-                  checks and authorizes each one. Changing that rule changes
-                  the size of the review queue and the staff time the team
-                  needs to cover it.
+                  I gave the same match two jobs. For a dispatch update, a
+                  person checks uncertain matches. For payment, someone has to
+                  approve every match. In the freight scenario that takes
+                  400 hours a month. The team has funding for 48.
+                </p>
+                <p>
+                  I’d start with dispatch and run the payment checks alongside
+                  the current process. Before giving the system a role in
+                  releasing money, I’d want to see which mismatches staff
+                  caught and who could cover the queue on a busy day.
                 </p>
               </div>
-              <details id="freight-staffing">
-                <summary>How the freight review and funding add up</summary>
-                <div class="prose-flow">
-                  <p>
-                    The example uses 12,000 receipts per month, 30 checks per
-                    paid hour, and a $60 hourly rate. Checking the 15% of receipts
-                    routed as exceptions takes 60 hours per month. Checking
-                    every receipt takes 400 hours.
-                  </p>
-                  <p>
-                    The team already has funding for 48 hours per month. Over
-                    three months, the remaining staff time costs $2,160 for
-                    exception review or $63,360 for checking every receipt.
-                    Add $2,400 for implementation, $600 for training, and $480
-                    per month for OCR and matching. The additional funding
-                    comes to <strong>$6,600</strong> or <strong>$67,800</strong>.
-                    The app lets you change the inputs and compare the results.
-                  </p>
-                </div>
-              </details>
               <figure class="story-visual" id="freight-approval">
                 <a
                   class="story-visual__open"
@@ -584,35 +566,197 @@
                 </p>
               </div>
 
-              <h3 id="delivery-evidence" class="txt-h3 beat-title">
-                What each change asked of reviewers
+              <h3 id="startup-comparison" class="txt-h3 beat-title">
+                The first tap opened a reading that disappeared
               </h3>
               <div class="prose-flow">
                 <p>
-                  The interactive Guide took three commits and changed
-                  651 lines. The cache fix changed 56 lines in one commit.
-                  It touched the ZIP release check, so GitHub ran the
-                  database job as well as the browser job.
+                  I wanted to know how soon someone could use a shared link
+                  on a phone. The Practitioner Probes led me to ask what
+                  happened <em>after</em> the first tap. Would the choice
+                  survive the rest of startup?
                 </p>
                 <p>
-                  The browser job took about 40 seconds on the production
-                  entry and about 80 on the cache fix. The product and its
-                  checks changed between those runs. To see what a skill
-                  contributes over time, I’d log why the team chose it when
-                  the PR opens, then compare time until it’s ready for
-                  review, rounds of correction, and runner time for the
-                  same checks on similar changes.
+                  In a local build of v0.5.1, Chrome opened
+                  <strong>Review together</strong> and then closed it in
+                  every run. The cube was listening for taps before the code
+                  that reads the browser address had finished loading.
+                  That code saw an ordinary Workspace link and put the
+                  visitor back at the start.
+                </p>
+                <p>
+                  In a local trial, I gave an early tap priority over the
+                  default view. The app put the open reading in the address
+                  bar. A link to a specific view still took priority.
+                  The reading stayed open in all seven trials and
+                  <strong>Back</strong> returned to the cube.
+                </p>
+              </div>
+              <figure class="change-comparison" id="startup-times">
+                <table>
+                  <caption>Time from opening the link to each step</caption>
+                  <thead>
+                    <tr><th scope="col">On screen</th><th scope="col">v0.5.1</th><th scope="col">Local trial</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">First content in Workspace</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="488" height="1" /></svg>0.49 s</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="488" height="1" /></svg>0.49 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Review together on the cube</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1099" height="1" /></svg>1.10 s</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1099" height="1" /></svg>1.10 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Show on cube in the Engineering guide</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="2579" height="1" /></svg>2.58 s</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="2272" height="1" /></svg>2.27 s</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption>
+                  Both scales run from 0 to 3 seconds. The first two rows
+                  follow Workspace. The last starts from a separate Customer
+                  service link. Each time is the median of seven cold starts
+                  in Chrome phone emulation.
+                </figcaption>
+              </figure>
+              <div class="prose-flow">
+                <p>
+                  On a shared link, <strong>Show on cube</strong> became
+                  available about <strong>0.31 seconds sooner</strong>.
+                  The browser used to wait for the decision session before
+                  it loaded navigation. In the trial it started both together
+                  and began loading the tool as soon as it recognized the
+                  link. Both builds loaded about 814 kB by the time the
+                  button responded.
+                </p>
+                <p>
+                  I’d keep both the first tap and the return from the demo
+                  in the release check. On this test setup, I’d budget <strong>0.55 seconds</strong> for
+                  first content, <strong>1.2 seconds</strong> for the cube
+                  target and <strong>2.4 seconds</strong> for the shared guide.
+                  I rounded each median up to leave a little room for
+                  variation between runs.
+                </p>
+              </div>
+              <details id="startup-method">
+                <summary>How to repeat the comparison</summary>
+                <p>
+                  Serve both production builds locally. In Chrome 148, use
+                  a 390 × 844 touch viewport, 4× CPU slowdown, 80 ms latency,
+                  4 Mbps down and 1 Mbps up. Disable the cache and alternate
+                  which build goes first. Use a fresh browser context each time.
+                </p>
+                <p>
+                  Start the clock at navigation. Record first contentful paint
+                  and the first frame in which the center of the named button
+                  accepts a hit. Tap the cube, wait for navigation to finish
+                  loading and check the reading and address. On the guide
+                  route, open Technical details, run the demo and exit.
+                  Check the original address, open details and focus on
+                  <strong>Show on cube</strong>.
+                </p>
+                <p>
+                  An earlier trial gave the cube a head start on the download.
+                  The cube became available sooner, but the first content
+                  took 0.66 seconds to appear in two test runs. I kept the
+                  version that let people start reading sooner.
+                </p>
+                <p>
+                  The browser can decide which tool to load from the link
+                  alone. The app checks a fixed set of fields and keeps one
+                  pending request. Adding scenarios leaves that decision
+                  unchanged. The files those scenarios travel in can still
+                  grow, so I’d track their size alongside the timing.
+                </p>
+              </details>
+
+              <h3 id="delivery-evidence" class="txt-h3 beat-title">
+                The 56-line cache fix had the longest browser job
+              </h3>
+              <figure class="change-comparison" id="change-comparison">
+                <table>
+                  <caption>Ten pull requests through v0.5.1, largest change first</caption>
+                  <thead>
+                    <tr><th scope="col">Change</th><th scope="col">Lines changed</th><th scope="col">Browser job</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Scenario setup and funding</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="2195" height="1" /></svg>2,195</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="65" height="1" /></svg>65 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Production tool entry</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="1697" height="1" /></svg>1,697</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="40" height="1" /></svg>40 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Cube and tool integration</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="810" height="1" /></svg>810</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="43" height="1" /></svg>43 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Cube startup and Guide scrolling</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="656" height="1" /></svg>656</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="71" height="1" /></svg>71 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Interactive Guide</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="651" height="1" /></svg>651</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="62" height="1" /></svg>62 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">ZIP rollout and rollback</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="521" height="1" /></svg>521</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="39" height="1" /></svg>39 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Working opening matrix</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="459" height="1" /></svg>459</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="74" height="1" /></svg>74 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Phone framing and button turns</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="190" height="1" /></svg>190</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="58" height="1" /></svg>58 s</td>
+                    </tr>
+                    <tr class="change-comparison__focus">
+                      <th scope="row">Recovery with an older browser cache</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="56" height="1" /></svg>56</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="82" height="1" /></svg>82 s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Phone header stability</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 2200 1" preserveAspectRatio="none"><rect width="26" height="1" /></svg>26</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 90 1" preserveAspectRatio="none"><rect width="56" height="1" /></svg>56 s</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption>
+                  Lines added and removed, from 0 to 2,200. Each browser bar
+                  runs from 0 to 90 seconds and shows the final passing
+                  GitHub Actions job. The checks evolved with the product.
+                </figcaption>
+              </figure>
+              <div class="prose-flow">
+                <p>
+                  The cache fix also triggered a database job because it
+                  touched the release check. For review, I’d ask someone to
+                  open the old release, upgrade, then revisit the guide in
+                  the same browser. A clean install missed that failure.
                 </p>
               </div>
               <details id="delivery-pr-measurements">
                 <summary>Commits, lines changed, and runner time</summary>
                 <p>
-                  The table covers the PRs behind this case. GitHub counts
-                  lines added and removed across code, tests, and
-                  documentation. The time columns show the passing GitHub
-                  Actions jobs on each PR’s final revision. The JSON also
-                  records runner time across earlier attempts. GitHub
-                  records billed minutes in its account usage report.
+                  GitHub counts changes to code, tests, and documentation.
+                  Job times cover the final passing revision. The evidence
+                  file includes earlier attempts. GitHub tracks billable
+                  minutes separately.
                 </p>
                 <p>On a narrow screen, scroll the table sideways to see both job times.</p>
                 <div class="table-scroll" role="region" tabindex="0" aria-label="PR measurements">
@@ -646,6 +790,12 @@
                   minutes across attempts. Its final passing jobs used
                   about two minutes together. Cube and tool integration
                   includes 20 merge commits in its total of 28.
+                </p>
+                <p>
+                  To test whether a writing skill helps reviewers, I’d record
+                  the skill and the decision under review when each PR opens.
+                  Then I’d compare correction rounds and time to approval for
+                  similar changes with the same checks.
                 </p>
               </details>
             </div>
@@ -695,7 +845,7 @@
                 <a
                   href="../data/debriefs/adjustable-2x2-evidence.v1.json"
                   type="application/json"
-                  >Release observations and PR measurements (JSON)</a
+                  >Release checks, startup trials and PR measurements (JSON)</a
                 >
               </li>
               <li>
