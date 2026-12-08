@@ -584,11 +584,11 @@ test("an unknown track-group child rejects one projection as an atomic fallback"
   await page.waitForFunction(() => (
     document.querySelectorAll(
       '[data-debrief-list] > [data-formats~="case-brief"]:not([hidden]) [data-card-case-briefs] > .debrief-card__case-brief',
-    ).length === 16
+    ).length === document.querySelectorAll("template[data-case-brief-projection]").length - 1
   ));
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.equal(projection.articles.length, 16);
+  assert.equal(projection.articles.length, (await page.locator("template[data-case-brief-projection]").count()) - 1);
   assert.equal(
     projection.articles.some(article => article.route === "choose-your-player-humatics.html"),
     false,

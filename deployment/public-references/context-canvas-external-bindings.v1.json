@@ -1654,6 +1654,48 @@
       "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/proportionate-writing/SKILL.md",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Source for scoping review work in the Adjustable 2×2 case."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_EXPERIENCE_JOURNAL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/collaboration/native-investment-studio/experience-journal.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_VISUAL_CONTRACT",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/visual-fidelity-contracts/studio-rack",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_EXPERIMENT_646",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/646",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_ROUNDING_873",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/issues/873",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_ACTIVITY_DATA",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/planning/context-canvas/studio-rack-article/data",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/707",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_STUDIO_INTEGRATION_966",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/pull/966",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Public project evidence linked from Making the Work Visible."
     }
   ]
 }

@@ -1277,6 +1277,97 @@
         "physical_safari_ios": "pending",
         "human_page_release": "pending"
       }
+    },
+    {
+      "semantic_id": "investment-studio",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Making the Work Visible",
+      "visitor_page": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+      "visitor_placement": "#studio-walkthrough before #solution-repeatability-title",
+      "source": {
+        "standing": "web_master_derived_from_author_recording",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "1c9d29b7ee0bcfd33cb1b442bac537017bf05f477cefc1c42ce88bf93233a0f8"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/investment-studio/v1.0.0/movie.mp4",
+          "object_key": "v1/video/investment-studio/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "1c9d29b7ee0bcfd33cb1b442bac537017bf05f477cefc1c42ce88bf93233a0f8",
+          "bytes": 26852198,
+          "width": 1920,
+          "height": 1014,
+          "duration_seconds": 232.266667,
+          "frame_rate": "30/1",
+          "audio_standing": "verified_silent"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/investment-studio/v1.0.0/poster.webp",
+          "object_key": "v1/video/investment-studio/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "44db474a2f13c5a8cd850401d7a6f533b205ca022e04e6cb69d6e94245b7a28e",
+          "bytes": 73762,
+          "width": 1920,
+          "height": 1014,
+          "source_master_sha256": "1c9d29b7ee0bcfd33cb1b442bac537017bf05f477cefc1c42ce88bf93233a0f8",
+          "timestamp_seconds": 170,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 82,
+              "metadata": "none"
+            }
+          },
+          "selection_reason": "At 2:50 the sliders connect release checks with monitoring after launch.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_release_controls",
+            "rights_standing": "author_supplied_walkthrough_for_publication",
+            "evidence": "planning/media-publication/exercises/investment-studio.md"
+          }
+        }
+      },
+      "accessibility": {
+        "branch": "verified_silent_visual_sequence",
+        "accessible_name": "Planning team time, release checks and investment in the Studio",
+        "figure_caption_id": "studio-movie-caption",
+        "visual_sequence_id": "studio-movie-sequence",
+        "visual_sequence_relationship": "aria-details",
+        "captions_standing": "not_applicable_verified_silent_source",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/investment-studio.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/investment-studio.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
     }
   ]
 }

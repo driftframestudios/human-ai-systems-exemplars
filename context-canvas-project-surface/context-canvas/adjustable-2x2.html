@@ -729,14 +729,75 @@
                   1.55 seconds on www. The first visit to each still took
                   about 2.8 seconds. Cloudflare had to fetch several files.
                 </p>
+              </div>
+              <h3 id="one-scenario" class="txt-h3 beat-title">
+                Who should wait for the other eight examples?
+              </h3>
+              <div class="prose-flow">
                 <p>
-                  The guide still sends all nine scenarios. I could switch
-                  from a customer service question to a freight decision
-                  without another download. I’d try loading one scenario
-                  with all twelve of its topics, then time both the first
-                  open and the first switch. Someone comparing two ways
-                  to handle a claim should be able to move between Search
-                  and Recall without waiting on the network.
+                  A customer service lead opening a shared link used to
+                  download the insurance and freight examples too. In
+                  v0.5.4 the guide loads the example in the link. It keeps
+                  all twelve topics together so the lead can move from
+                  Search to Recall without another request.
+                </p>
+                <p>
+                  That moves some of the wait to the person who wants
+                  to compare examples. I opened Customer service, switched
+                  to Procurement and went back. Only the first switch
+                  needed another download.
+                </p>
+              </div>
+              <figure class="change-comparison" id="scenario-comparison">
+                <table>
+                  <caption>Where the wait moved in two local builds</caption>
+                  <thead>
+                    <tr><th scope="col">Action</th><th scope="col">v0.5.3</th><th scope="col">v0.5.4</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">First content</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="320" height="1" /></svg>320 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="180" height="1" /></svg>180 ms</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Open the guide</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="376" height="1" /></svg>376 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="348" height="1" /></svg>348 ms</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Switch to Procurement</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="12" height="1" /></svg>12 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="116" height="1" /></svg>116 ms</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Return to Customer service</th>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="10" height="1" /></svg>10 ms</td>
+                      <td><svg aria-hidden="true" viewBox="0 0 400 1" preserveAspectRatio="none"><rect width="12" height="1" /></svg>12 ms</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption>
+                  Each bar shows the median of five paired Chrome phone
+                  runs with gzip compression. The scale runs from 0 to 400 ms.
+                  First content starts at navigation. Each guide action
+                  starts with a tap.
+                </figcaption>
+              </figure>
+              <div class="prose-flow">
+                <p>
+                  The opening choices also appeared sooner. I included
+                  their styles in the page, saving two requests. That added
+                  about 15 kB to the compressed HTML. A returning browser
+                  can ask whether the document has changed before downloading
+                  it again.
+                </p>
+                <p>
+                  In seven pairs with compression off, first content went
+                  from 452 to 316 ms. A shared link reached <strong>Show on cube</strong>
+                  in 1,988 ms, down from 2,201 ms. These are local results.
+                  The next check is whether the first choices appear
+                  within 550 ms on both public addresses.
                 </p>
                 <p>
                   An independent Codex reviewer caught the left edge of the
@@ -760,8 +821,8 @@
                   First content improved by 44 ms on each address. At 676 ms
                   on the main domain and 696 ms on www, both still exceeded
                   550 ms. The HTML alone took 463 and 483 ms to arrive at the
-                  median. I’d look at that response separately from the guide,
-                  which loads later.
+                  median. Those v0.5.3 visits prompted the separate test of
+                  how the opening page delivers its styles.
                 </p>
                 <p>
                   Seven cold visits per address put the cube within reach

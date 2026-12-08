@@ -343,6 +343,15 @@
       }
     },
     {
+      "id": "scenario-loading",
+      "caseSection": "scenario-comparison",
+      "basis": "browser-experiment",
+      "observation": "The first choices and guide appeared sooner. Opening a second scenario added a request, and returning reused the first reading.",
+      "coverage": "Alternating v0.5.3 and v0.5.4 local builds in Chrome phone emulation. Seven cold visits per build and route on Node, five with gzip, and five separate guide sessions per build and encoding.",
+      "samples": "adjustable-2x2-performance/performance.v1.json",
+      "series": "scenarioPairs"
+    },
+    {
       "id": "hosted-guide-comparison",
       "caseSection": "guide-open-times",
       "basis": "live-browser",
