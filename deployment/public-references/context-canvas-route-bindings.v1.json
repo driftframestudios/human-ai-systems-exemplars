@@ -633,6 +633,24 @@
       "selection_basis": "The primary route manifest projects this structured-head image at the production origin."
     },
     {
+      "token": "PUBLIC_URL_ASSET_STUDIO_COORDINATION",
+      "authority_class": "asset",
+      "role": "primary_asset",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+        "media_type": "image/webp"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/img/debriefs/making-the-work-visible/coordination.webp",
+      "allowed_carriers": [
+        "jsonld",
+        "open_graph_image",
+        "twitter_image"
+      ],
+      "selection_basis": "The Studio sprint board supplies the case study’s social and structured-data image."
+    },
+    {
       "token": "PUBLIC_URL_ASSET_TABLE_READING_CONTRACT",
       "authority_class": "asset",
       "role": "primary_asset",
@@ -1703,6 +1721,39 @@
         "jsonld"
       ],
       "selection_basis": "The primary page route and authored structured-data fragment establish this complete public identifier."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/making-the-work-visible.html",
+      "allowed_carriers": [
+        "canonical",
+        "jsonld",
+        "open_graph_url",
+        "sitemap"
+      ],
+      "selection_basis": "The Showcase case study uses the indexed route in the primary route manifest."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_MAKING_THE_WORK_VISIBLE_ARTICLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+      },
+      "fragment": "article",
+      "expected_url": "https://vik.guru/making-the-work-visible.html#article",
+      "allowed_carriers": [
+        "jsonld"
+      ],
+      "selection_basis": "The case study uses the article fragment as its structured-data identity."
     },
     {
       "token": "PUBLIC_URL_PAGE_MAPS_EVALUATIONS",

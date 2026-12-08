@@ -6,7 +6,7 @@ export const CONTEXT_CANVAS_HEAD_ROUTE_CONTRACT_ID =
   "context-canvas.head-route-authority.v1";
 export const CONTEXT_CANVAS_SOURCE_ROOT =
   "context-canvas-project-surface/context-canvas";
-export const EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES = 41;
+export const EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES = 42;
 export const CONTEXT_CANVAS_404_PATH =
   `${CONTEXT_CANVAS_SOURCE_ROOT}/404.html`;
 export const CONTEXT_CANVAS_RETAINED_EXEMPLAR_PATH =

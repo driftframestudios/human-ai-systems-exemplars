@@ -1518,6 +1518,36 @@
       "media_type": "image/webp"
     },
     {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/coordination.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-480.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-960.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment.webp",
+      "projected_path": "img/debriefs/making-the-work-visible/investment.webp",
+      "media_type": "image/webp"
+    },
+    {
       "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
       "projected_path": "img/debriefs/adjustable-2x2/freight-desktop.webp",
       "media_type": "image/webp"
@@ -2460,6 +2490,11 @@
     {
       "source_path": "context-canvas-project-surface/context-canvas/readable-tables-reusable-evidence.html",
       "projected_path": "readable-tables-reusable-evidence.html",
+      "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+      "projected_path": "making-the-work-visible.html",
       "media_type": "text/html"
     },
     {

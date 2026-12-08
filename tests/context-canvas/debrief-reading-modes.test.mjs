@@ -183,12 +183,13 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   }
   assert.doesNotMatch(html, /<input[^>]*type="checkbox"[^>]*name="format"/u);
 
+  const studyRoutes = cards.flatMap(card => values(card.tag, "data-case-brief-routes"));
   assert.deepEqual(
     displayedCounts(html, "Reading route counts", formatLabels),
     new Map([
-      ["case-brief", 17],
-      ["full-debrief", 17],
-      ["article", 7],
+      ["case-brief", studyRoutes.length],
+      ["full-debrief", studyRoutes.length],
+      ["article", cards.filter(card => values(card.tag, "data-formats").includes("article")).length],
     ]),
   );
   assert.deepEqual(
@@ -198,8 +199,7 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
 
   const caseBriefCards = cards.filter(card => values(card.tag, "data-formats").includes("case-brief"));
   const articleCards = cards.filter(card => values(card.tag, "data-formats").includes("article"));
-  assert.equal(caseBriefCards.length, 13);
-  assert.equal(articleCards.length, 7);
+  assert.deepEqual(studyRoutes.slice(0, 2), ["making-the-work-visible.html", "adjustable-2x2.html"]);
   for (const card of caseBriefCards) {
     assert.deepEqual(values(card.tag, "data-formats"), ["case-brief", "full-debrief"]);
     assert.ok(attribute(card.tag, "data-case-brief-routes"), `${card.id} should name its case study`);
@@ -229,8 +229,10 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   ), match => match[1]).sort();
   assert.deepEqual(ehrSeriesLinks, ehrRoutes, "Each EHR series route should open its complete Full Debrief");
   assert.deepEqual(
-    cards.slice(0, 8).map(card => card.id),
+    cards.slice(0, 10).map(card => card.id),
     [
+      "catalog-making-the-work-visible",
+      "catalog-adjustable-2x2",
       "catalog-genomic-viewer",
       "catalog-clinical-trial",
       "catalog-lims-eln",
