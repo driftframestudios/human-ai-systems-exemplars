@@ -2,6 +2,33 @@
 
 [Download the samples and budgets](performance.v1.json).
 
+## What changed on the live site in v0.5.4
+
+On December 8, 2026, both HTTPS addresses served revision `5b1a6bf22556`. The shared guide document matched the ordinary ZIP byte for byte. The guide, cube and shared link met their median budgets. **First paint missed by 74 ms on the main domain and 6 ms on www.** Five of seven visits to each address exceeded 550 ms.
+
+| Visitor action, median ms | Main domain, v0.5.3 → v0.5.4 | www, v0.5.3 → v0.5.4 | Budget |
+| --- | ---: | ---: | ---: |
+| See the first Workspace content | 676 → 624 | 696 → 556 | 550 |
+| Tap Review together | 1,075 → 1,040 | 1,053 → 969 | 1,200 |
+| Follow the Customer service link to Show on cube | 1,536 → 1,500 | 1,553 → 1,544 | 2,400 |
+| Open Engineering guide from Workspace | 381 → 330 | 383 → 338 | 500 |
+| Close and reopen it | 31 → 30 | 29 → 25 | Observe |
+
+**Where the first paint changed.** Including the opening styles in the page increased the median compressed HTML body from 4,531 to 19,055 bytes on both hosts. Chrome spent less time between receiving the last byte and painting content. The larger document took longer to receive. For each interval, subtract timestamps on the same visit before taking the median. The medians can come from different visits.
+
+| Workspace interval, median ms | Main domain, v0.5.3 → v0.5.4 | www, v0.5.3 → v0.5.4 |
+| --- | ---: | ---: |
+| Navigation to first byte | 387 → 354 | 385 → 305 |
+| First byte to last byte | 90 → 205 | 84 → 193 |
+| Navigation to last byte | 463 → 561 | 483 → 493 |
+| Last byte to first paint | 215 → 57 | 214 → 84 |
+
+The next experiment should compare a smaller set of opening styles with this build under the same compression, in alternating order. Track document size, delivery time, paint and the first retained tap together. Keep the initial labels readable with scripting disabled. These live runs used one location in separate release windows. A different network path or cache state can change the result.
+
+**What a reader downloads.** The median encoded bodies through Show on cube fell from about 315 to 298 kB on both addresses. The Customer service file and the panel script began within 2 ms of each other on every shared visit. The first visit on each host included static asset cache misses and took 2,452 ms and 1,905 ms respectively. We kept both in the comparison. The main domain also had one 1,210 ms cube visit.
+
+Switching to Procurement took 146 ms on the main domain and 127 ms on www. Returning to Customer service took 10 and 11 ms. Live switch timing starts with v0.5.4. The earlier 12 ms first switch was a local test. On both sites Chrome opened every scenario, matched the question to the URL and requested a reading only on its first selection. Changing topics reused the scenario. Desktop Chrome and phone-sized WebKit restored focus after the demo, turned the guided row back and undid a funding edit.
+
 ## Local release comparison for v0.5.4
 
 Each pair alternated production builds under the phone profile below. The first three rows use seven cold visits per build on Node. The guide actions use five sessions per build with gzip. All times are medians in milliseconds.
@@ -16,13 +43,13 @@ Each pair alternated production builds under the phone profile below. The first 
 | Switch to Procurement | 12 | 116 | Observe |
 | Return to Customer service | 10 | 12 | Observe |
 
-The opening HTML carries the two stylesheets that previously delayed the first paint. In five additional cold gzip pairs, HTML grew from 4,524 to 19,246 bytes and finished at 101 and 127 ms. First paint moved from 320 to 180 ms. A matching document validator lets the server return 304 on the next visit. Measure both addresses after upload to isolate host and CDN effects.
+The opening HTML carries the two stylesheets that previously delayed the first paint. In five additional cold gzip pairs, HTML grew from 4,524 to 19,246 bytes and finished at 101 and 127 ms. First paint moved from 320 to 180 ms. A matching document validator lets the server return 304 on the next visit. The live comparison above includes the delivery time on each host.
 
 The compressed shared guide delivered 315,386 and 298,066 bytes through Show on cube. A visitor now gets the menu and one scenario alongside the panel. Switching to a new scenario costs one request. Its twelve topics stay together. For S scenarios and T topics, the build still processes O(S × T) readings. The browser starts with O(S + T) records and retains O(S + K × T) after K distinct scenarios. A map keeps each scenario’s loading state and completed reading under its ID. A late response can fill its own entry while the active route chooses what to display.
 
 Use the scenarioPairs series for this comparison. For switch timings, reopen the guide, tap Next scenario and then Previous scenario. Measure from each click to the first animation frame with the requested question laid out. Check the question and requested files each time. The Node and gzip series keep the uncompressed control separate.
 
-## Live comparison through v0.5.3
+## Earlier live comparison from v0.5.2 to v0.5.3
 
 Each live column compares v0.5.2 with v0.5.3 on December 8, 2026. Values are medians in milliseconds. The first three limits began as local regression budgets. The last covers the first guide open with compression.
 
@@ -36,14 +63,14 @@ Each live column compares v0.5.2 with v0.5.3 on December 8, 2026. Values are med
 
 On v0.5.3 the browser started the guide and renderer requests within one millisecond of each other. The median completed body size through Show on cube stayed near 315 kB. The first shared guide visits took 2,828 and 2,787 ms with CDN misses. The next six on each host had asset hits. A visitor’s browser cache and the CDN cache are independent.
 
-**First paint is still over budget.** The Workspace HTML finished at 463 and 483 ms at the median. Separate connection, response and render time before choosing a fix. A guide split targets later work. These synthetic visits came from one location in separate release windows. The paired local builds provide the controlled comparison.
+**First paint exceeded the target on v0.5.3.** The Workspace HTML finished at 463 and 483 ms at the median. The next release measured document delivery and time to paint separately. These synthetic visits came from one location in separate release windows. The paired local builds provide the controlled comparison.
 
 ## Repeat the study
 
 1. Verify both release markers, HTTPS and the same build. Start with a clean Chrome context per visit, touch at 390 × 844 CSS pixels, scale 2, 4× CPU slowdown, 80 ms configured latency, 4 Mbps down and 1 Mbps up. Disable browser caching. Keep the first visit. Record browser version, environment and any failures.
 2. Run seven rounds. Visit the shared Customer service methods link on both domains, then Workspace on both. Alternate domain order. Sample each animation frame for an enabled target whose center receives a hit. Start timing at navigation. Record Workspace first contentful paint separately.
-3. Tap Review together. Check the open reading and choice address 500 ms after navigation attaches. Back restores the cube. From the shared guide, expand Technical details, use Show on cube and exit. Verify the address, expanded reading and keyboard focus. All v0.5.3 journeys passed. Desktop Chrome and phone-sized WebKit also turned a guided row and applied and undid a funding change on both sites.
-4. In five fresh Workspace sessions per host, wait for navigation to attach. Time the guide click event to a usable Show on cube button. Close and repeat in the same document. Keep the hosts and journeys separate. Compare the middle sample after sorting each series. Retain run order in the file.
+3. Tap Review together. Check the open reading and choice address 500 ms after navigation attaches. Back restores the cube. From the shared guide, expand Technical details, use Show on cube and exit. Verify the address, expanded reading and keyboard focus. Every first tap survived startup on both v0.5.3 and v0.5.4. Desktop Chrome and phone-sized WebKit also turned a guided row and applied and undid a funding change on both sites.
+4. In five fresh Workspace sessions per host, wait for navigation to attach. Time the guide click event to a usable Show on cube button. Close and repeat in the same document. On v0.5.4, follow the repeat open with Next scenario and Previous scenario. Check the Procurement and Customer service questions and the JSON requests for each. Keep the hosts and journeys separate. Compare the middle sample after sorting each series. Retain run order in the file.
 5. Repeat locally with alternating builds. The cold Node comparison used uncompressed responses. The first-open comparison used local gzip and a separate uncompressed control. The older preload and navigation experiments have their own controls. Keep a missed action visible alongside the timing.
 
 The earlier hosted v0.4.0 comparison used three cold visits. First paint fell in the 660–760 ms range, the cube in 1,050–1,120 ms and input dispatch in 7–13 ms. The earlier local renderer trial recorded 272–276 ms for paint, 573–609 ms for the first hit-testable choice and 5–7 ms for dispatch. Different builds and endpoints limit direct comparisons.
