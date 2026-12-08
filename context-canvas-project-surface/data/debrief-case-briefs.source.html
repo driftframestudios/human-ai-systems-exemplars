@@ -9,13 +9,13 @@
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
   <article data-case-brief-source="making-the-work-visible.html">
-    <!-- case-brief-sync 26e62a72d36709a7893fbadeb5376d0d366bf5a18f4c987f58c4ff6adc5ef2ee 6700d2050a2c45bcde88f9f60746548dc752b6fe5a688c717b0f40a3522e9a93 -->
+    <!-- case-brief-sync d81de8e2bbfe9e6d1806f51750c867bd367a92ac580e0d8469511181ffa2f2a8 e47316e7776c326a4327b0c81bd9bd9cd80ffe6f37b4cdd4dd81761a0233e0a4 -->
     <h2 data-case-brief-title>Making the Work Visible</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>A project estimate can hide the time people spend together. I wanted teams to see which sessions they share, who picks up the work, and what a change asks of each person.</p>
+    <p data-case-brief-orientation>A one-hour rehearsal with four people takes four hours of staff time. The estimate includes each person’s hourly rate.</p>
     <dl data-case-brief-fields>
       <div><dt>Situation and stakes</dt><dd>Several teams can depend on one rehearsal. Counting it under each contribution inflates the estimate.</dd></div>
-      <div><dt>Scope and role</dt><dd>I designed the Studio, directed AI agents, and chose which changes to ship. Five colleagues and friends tried it.</dd></div>
+      <div><dt>Scope and role</dt><dd>Product design, AI-assisted development and feedback from five people who tried the Studio.</dd></div>
       <div><dt>Challenges</dt><dd>Let someone try a change, visit another chapter, and come back to an unfinished edit.</dd></div>
       <div><dt>Key decision</dt><dd>Give the accepted plan one owner. Each editor keeps its proposal until the person applies it.</dd></div>
       <div><dt>Results</dt><dd>Teams can trace a session into the investment estimate, compare an alternative, and undo the change.</dd></div>
@@ -50,24 +50,24 @@
       <ul>
           <li><strong><a href="#studio-walkthrough">Watch the plan change.</a></strong> Follow a team from scheduling through release and adoption.</li>
           <li><strong><a href="#investment-deck">See the allocation.</a></strong> Compare planned work, reserve and options.</li>
-          <li><strong><a href="#effort">Read the delivery record.</a></strong> Compare the time I spent with the activity recorded in GitHub.</li>
+          <li><strong><a href="#effort">Read the delivery record.</a></strong> Compare estimated hands-on time with the changes recorded in GitHub.</li>
         </ul>
     </div>
   </article>
   <article data-case-brief-source="adjustable-2x2.html">
-    <!-- case-brief-sync 3913d6f0498de4330f98c09c5372bf809f899ccc645bc8257e2bddd5646fc31d 02142ce4571365a8815516cd5b6da8e215529acd30c8ee16c74b997c59978d22 -->
+    <!-- case-brief-sync f0c5af4be2261a6cce7316133de1550e5f326b7fdbc401cd92267d64cc7b9801 38d6e40e09a7595cb84ef082e5c8c0008143fbf543d8f039ff0a2ecfa0e75894 -->
     <h2 data-case-brief-title>Building Adjustable 2×2</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
     <p data-case-brief-orientation>Organizations want AI to speed up work in the systems people already use. Engineers need to show what they’ll test, who can approve an action, and how staff can handle exceptions.</p>
     <dl data-case-brief-fields>
       <div><dt>Situation and stakes</dt><dd>A support team wants to route a missing order quickly and give the next representative the history they need to act.</dd></div>
-      <div><dt>Scope and role</dt><dd>I directed the product and tried it on a phone. Codex agents built parts of the interface and reproduced failures on the release candidate.</dd></div>
+      <div><dt>Scope and role</dt><dd>Product design, AI-assisted development, mobile testing and performance budgeting.</dd></div>
       <div><dt>Challenges</dt><dd>Keep the selected decision available through a phone gesture, a Guide demonstration, and a browser update.</dd></div>
       <div><dt>Key decision</dt><dd>Give each choice one identity across the cube, flat matrix, and shared link so the team can return to the same decision.</dd></div>
-      <div><dt>Results</dt><dd>On both public addresses, visitors could open the Engineering guide, return from a demonstration, and try a funding change with Undo.</dd></div>
+      <div><dt>Results</dt><dd>Median time to open the Engineering guide from the workspace fell from 381 to 330 ms. The first cube action met its 1.2-second budget.</dd></div>
       <div><dt>What this enables</dt><dd>An engineer can show what the system proposes, and a service lead can decide who checks and approves the handoff.</dd></div>
     </dl>
-    <p data-case-brief-basis><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The startup comparison used two local builds in Chrome phone emulation.</p>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> The timings compare v0.5.3 and v0.5.4 on the live main domain in Chrome phone emulation. First content still took 624 ms against a 550 ms target.</p>
     <div data-case-brief-detail>
       <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
       <article data-case-brief-track="solution">
@@ -98,7 +98,7 @@
         <li><strong><a href="#change-comparison">Reviewing changes.</a></strong> Compare the size of each change with the time its browser job took.</li>
         <li><strong><a href="#freight-approval">Freight payment on desktop.</a></strong> The cube highlights who approves a match before payment.</li>
         <li><strong><a href="#phone-guide">Guide after a phone row turn.</a></strong> The controls stay above and below the cube.</li>
-        <li><strong><a href="#live-verification">Live verification.</a></strong> See what a visitor could open, change, and return to.</li>
+        <li><strong><a href="#live-first-paint">Mobile performance.</a></strong> Compare page rendering and download times against the performance budget.</li>
       </ul>
     </div>
   </article>

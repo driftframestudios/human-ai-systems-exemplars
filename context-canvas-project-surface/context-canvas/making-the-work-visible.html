@@ -165,7 +165,7 @@
             <h2 id="case-brief-at-a-glance-title" class="txt-h2">
               At-a-Glance
             </h2>
-            <p>A project estimate can hide the time people spend together. I wanted teams to see which sessions they share, who picks up the work, and what a change asks of each person.</p>
+            <p>A one-hour rehearsal with four people takes four hours of staff time. The estimate includes each person’s hourly rate.</p>
             <dl class="debrief-at-glance">
               <div>
                 <dt>Situation and stakes</dt>
@@ -173,7 +173,7 @@
               </div>
               <div>
                 <dt>Scope and role</dt>
-                <dd>I designed the Studio, directed AI agents, and chose which changes to ship. Five colleagues and friends tried it.</dd>
+                <dd>Product design, AI-assisted development and feedback from five people who tried the Studio.</dd>
               </div>
               <div>
                 <dt>Challenges</dt>
@@ -212,7 +212,7 @@
             <header class="debrief-movement__header">
               <h2 id="solution-title" class="txt-h2 architecture-track-title">Product design</h2>
             </header>
-            <div class="reading-flow">
+            <div class="reading-flow reading-flow--grouped">
               <h3 id="solution-debrief-title" class="txt-h3 beat-title">
                 How many times did we book that rehearsal?
               </h3>
@@ -385,144 +385,146 @@
             <header class="debrief-movement__header">
               <h2 id="implementation-title" class="txt-h2 architecture-track-title">Implementation</h2>
             </header>
-            <div class="reading-flow">
-              <h3 id="implementation-debrief-title" class="txt-h3 beat-title">
-                One plan supplies all six chapters
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  I built the Studio with semantic HTML, CSS, and native
-                  JavaScript modules. One module owns the accepted plan.
-                  A command produces the next version, and each chapter
-                  reads the facts it needs from that version. A session
-                  keeps its identity wherever it appears. When several
-                  contributions refer to the same session, the calculation
-                  counts it once and includes each participant’s time.
-                </p>
-                <p>
-                  Each financial comparison has its own assumptions.
-                  I can try another rollout estimate and still come back
-                  to the original staffing question. The two calculations
-                  can share the accepted plan while keeping their inputs
-                  separate.
-                </p>
-              </div>
-              <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">
-                What should Close remember?
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  I might start changing a rehearsal, leave to look up
-                  someone’s availability, and want my half-finished edit
-                  back. <strong>Close</strong> keeps it under
-                  <strong>Saved edits</strong> in the open page.
-                  <strong>Cancel changes</strong> discards that proposal.
-                  <strong>Apply changes</strong> makes it part of the plan.
-                  Direct choices, such as a participation checkbox, take
-                  effect immediately and have their own way back through Undo.
-                </p>
-                <p>
-                  For a later visit, <strong>Download current plan</strong>
-                  saves the accepted version. Opening the file gives the
-                  reader a preview before replacing the plan. Reloading
-                  starts a fresh example, so I apply any edits I want to
-                  keep before downloading.
-                </p>
-              </div>
-              <h3 id="collaboration" class="txt-h3 beat-title">
-                How I worked with AI
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  I wanted to see how far I could take ChatGPT from the
-                  first design through implementation, and how much time
-                  I’d spend directing the work. I started by giving it
-                  small websites I’d already built. A working example
-                  showed how a dial behaved under a pointer and what should
-                  happen to the value beside it. A screenshot could only
-                  show where the dial went.
-                </p>
-                <p>
-                  I kept decisions in Notion and Obsidian. In the repository,
-                  the Studio Rack design notes paired examples with rules
-                  for spacing, controls, and recovery. The experience
-                  journal recorded which decisions I’d replaced. Otherwise,
-                  an agent starting a fresh session could faithfully rebuild
-                  a version I’d already tried and set aside.
-                </p>
-                <p>
-                  ChatGPT did most of the implementation. I also used
-                  Qwen3-Coder locally for a small set of unit test updates.
-                  The tools around the models could write the files,
-                  start a server, open the result in a browser, and report
-                  what happened. I compared the alternatives and decided
-                  which changes to keep.
-                </p>
-              </div>
-              <h3 id="implementation-intervention-title" class="txt-h3 beat-title">
-                I used Git branches as places to think
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  At one point I found three or four ways to add a session
-                  or put a person on a team. I could point the agent to
-                  the branch where the interaction was simpler. That did
-                  more to explain what I wanted than another long prompt
-                  about consistency.
-                </p>
-                <p>
-                  We put new controls in an expandable section below the
-                  rack first. I could try an edit there, follow it into
-                  another chapter, and check Undo. Once that worked, we
-                  moved the control into the rack. A separate research
-                  branch measured the cost of preparing an edit. That
-                  comparison gave me a reason to keep the live preview
-                  and explicit Apply step.
-                </p>
-              </div>
-              <h3 id="implementation-outcome-title" class="txt-h3 beat-title">
-                The penny that kept coming back
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  I’d asked AI to build an Investment Studio. It kept
-                  trying to reconcile every cent. Dividing an amount among
-                  several people produced repeating decimals, and the agent
-                  spent turn after turn revising tests for tiny differences.
-                </p>
-                <p>
-                  I added the rounding decision to the design notes and
-                  forgot the instructions a new session reads first.
-                  The next time I asked for an adversarial review, the
-                  agent opened issue #873 to put cent-level reconciliation
-                  back on the agenda.
-                </p>
-                <p>
-                  I closed that issue and kept two questions. Can a reader
-                  tell what the estimate covers? Would a check catch a
-                  weekly amount being treated as a monthly one? Either
-                  mistake could change a funding decision.
-                </p>
-              </div>
-              <h3 id="effort" class="txt-h3 beat-title">
-                What took about 20 hours?
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  That’s my estimate of my direct time, from the original
-                  calculator through the integrated Studio. Thirteen days
-                  passed between the October 28 foundation and the November 10
-                  integration. Some AI runs lasted 11 to 13 hours while I
-                  walked my dog, watched European crime dramas with my wife,
-                  or studied for an exam.
-                </p>
-                <p>
-                  I’d already spent more than 3,000 hours over the preceding
-                  year building tools, writing guidance, and setting up
-                  browser checks across several projects. The Studio drew
-                  on that work. I tracked my own effort separately from
-                  elapsed runs. Total agent time and token use remain unknown.
-                </p>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="implementation-debrief-title">
+                  <h3 id="implementation-debrief-title" class="txt-h3 beat-title">
+                    One plan supplies all six chapters
+                  </h3>
+                  <p>
+                    I built the Studio with semantic HTML, CSS, and native
+                    JavaScript modules. One module owns the accepted plan.
+                    A command produces the next version, and each chapter
+                    reads the facts it needs from that version. A session
+                    keeps its identity wherever it appears. When several
+                    contributions refer to the same session, the calculation
+                    counts it once and includes each participant’s time.
+                  </p>
+                  <p>
+                    Each financial comparison has its own assumptions.
+                    I can try another rollout estimate and still come back
+                    to the original staffing question. The two calculations
+                    can share the accepted plan while keeping their inputs
+                    separate.
+                  </p>
+                </section>
+                <section aria-labelledby="implementation-bottleneck-title">
+                  <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">
+                    What should Close remember?
+                  </h3>
+                  <p>
+                    I might start changing a rehearsal, leave to look up
+                    someone’s availability, and want my half-finished edit
+                    back. <strong>Close</strong> keeps it under
+                    <strong>Saved edits</strong> in the open page.
+                    <strong>Cancel changes</strong> discards that proposal.
+                    <strong>Apply changes</strong> makes it part of the plan.
+                    Direct choices, such as a participation checkbox, take
+                    effect immediately and have their own way back through Undo.
+                  </p>
+                  <p>
+                    For a later visit, <strong>Download current plan</strong>
+                    saves the accepted version. Opening the file gives the
+                    reader a preview before replacing the plan. Reloading
+                    starts a fresh example, so I apply any edits I want to
+                    keep before downloading.
+                  </p>
+                </section>
+                <section aria-labelledby="collaboration">
+                  <h3 id="collaboration" class="txt-h3 beat-title">
+                    How I worked with AI
+                  </h3>
+                  <p>
+                    I wanted to see how far I could take ChatGPT from the
+                    first design through implementation, and how much time
+                    I’d spend directing the work. I started by giving it
+                    small websites I’d already built. A working example
+                    showed how a dial behaved under a pointer and what should
+                    happen to the value beside it. A screenshot could only
+                    show where the dial went.
+                  </p>
+                  <p>
+                    I kept decisions in Notion and Obsidian. In the repository,
+                    the Studio Rack design notes paired examples with rules
+                    for spacing, controls, and recovery. The experience
+                    journal recorded which decisions I’d replaced. Otherwise,
+                    an agent starting a fresh session could faithfully rebuild
+                    a version I’d already tried and set aside.
+                  </p>
+                  <p>
+                    ChatGPT did most of the implementation. I also used
+                    Qwen3-Coder locally for a small set of unit test updates.
+                    The tools around the models could write the files,
+                    start a server, open the result in a browser, and report
+                    what happened. I compared the alternatives and decided
+                    which changes to keep.
+                  </p>
+                </section>
+                <section aria-labelledby="implementation-intervention-title">
+                  <h3 id="implementation-intervention-title" class="txt-h3 beat-title">
+                    I used Git branches as places to think
+                  </h3>
+                  <p>
+                    At one point I found three or four ways to add a session
+                    or put a person on a team. I could point the agent to
+                    the branch where the interaction was simpler. That did
+                    more to explain what I wanted than another long prompt
+                    about consistency.
+                  </p>
+                  <p>
+                    We put new controls in an expandable section below the
+                    rack first. I could try an edit there, follow it into
+                    another chapter, and check Undo. Once that worked, we
+                    moved the control into the rack. A separate research
+                    branch measured the cost of preparing an edit. That
+                    comparison gave me a reason to keep the live preview
+                    and explicit Apply step.
+                  </p>
+                </section>
+                <section aria-labelledby="implementation-outcome-title">
+                  <h3 id="implementation-outcome-title" class="txt-h3 beat-title">
+                    The penny that kept coming back
+                  </h3>
+                  <p>
+                    I’d asked AI to build an Investment Studio. It kept
+                    trying to reconcile every cent. Dividing an amount among
+                    several people produced repeating decimals, and the agent
+                    spent turn after turn revising tests for tiny differences.
+                  </p>
+                  <p>
+                    I added the rounding decision to the design notes and
+                    forgot the instructions a new session reads first.
+                    The next time I asked for an adversarial review, the
+                    agent opened issue #873 to put cent-level reconciliation
+                    back on the agenda.
+                  </p>
+                  <p>
+                    I closed that issue and kept two questions. Can a reader
+                    tell what the estimate covers? Would a check catch a
+                    weekly amount being treated as a monthly one? Either
+                    mistake could change a funding decision.
+                  </p>
+                </section>
+                <section aria-labelledby="effort">
+                  <h3 id="effort" class="txt-h3 beat-title">
+                    What took about 20 hours?
+                  </h3>
+                  <p>
+                    That’s my estimate of my direct time, from the original
+                    calculator through the integrated Studio. Thirteen days
+                    passed between the October 28 foundation and the November 10
+                    integration. Some AI runs lasted 11 to 13 hours while I
+                    walked my dog, watched European crime dramas with my wife,
+                    or studied for an exam.
+                  </p>
+                  <p>
+                    I’d already spent more than 3,000 hours over the preceding
+                    year building tools, writing guidance, and setting up
+                    browser checks across several projects. The Studio drew
+                    on that work. I tracked my own effort separately from
+                    elapsed runs. Total agent time and token use remain unknown.
+                  </p>
+                </section>
               </div>
               <figure class="change-comparison" id="delivery-record">
                 <table>

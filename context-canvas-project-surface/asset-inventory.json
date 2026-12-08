@@ -27,9 +27,9 @@
       "source_relationship": {
         "standing": "accepted_generated_asset",
         "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
-        "lineage_standing": "The two masters reproduce the Studio guide captures in collaboration/native-investment-studio/guide. The catalog and case study use source-sized or smaller WebP candidates."
+        "lineage_standing": "The board and investment images come from the Studio guide. The card isolates the Operations rehearsal cassette with extra shelf spacing. The catalog and case study use source-sized or smaller WebP candidates."
       },
-      "recovery_condition": "Restore coordination.webp and investment.webp from the same Studio guide revision and rebuild the responsive derivatives.",
+      "recovery_condition": "Restore the guide captures and the selected rehearsal cassette, then rebuild the responsive derivatives.",
       "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
     },
     {
@@ -56,7 +56,7 @@
       "source_relationship": {
         "standing": "accepted_generated_asset",
         "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
-        "lineage_standing": "The desktop and phone captures record the public v0.5.1 build. The phone image shows a settled row after a turn in WebKit emulation."
+        "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation."
       },
       "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
       "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
@@ -650,6 +650,26 @@
   ],
   "variant_groups": [
     {
+      "id": "making-the-work-visible-operations-rehearsal",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-960.webp"
+      ],
+      "profile_standing": "The selected control supplies 480w and 960w card images.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the selected label at card width."
+    },
+    {
+      "id": "adjustable-2x2-customer-service",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-480.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-960.webp"
+      ],
+      "profile_standing": "The selected control supplies 480w and 960w card images.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the selected label at card width."
+    },
+    {
       "id": "investment-studio-coordination",
       "members": [
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
@@ -676,7 +696,7 @@
         "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
         "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp"
       ],
-      "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the Showcase card and case study.",
+      "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study.",
       "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths."
     },
     {

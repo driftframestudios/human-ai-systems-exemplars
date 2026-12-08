@@ -8,3 +8,43 @@
    core foundation owns their responsive columns. Routes retain palette,
    measure, rhythm, and independent panel composition. */ /* Headings and wide evidence keep their authored order as ordinary blocks.
    Core foundation owns the responsive columns inside each prose run. */ .reading-flow > .beat-title { break-inside: avoid; break-after: avoid; } .reading-flow > .beat-title:first-child { margin-block-start: 0; }
+
+/* Making the Work Visible and Adjustable 2×2 pair complete sections between full-width figures. */
+.reading-flow--grouped {
+  container: grouped-reading / inline-size;
+}
+.reading-flow--grouped > .prose-flow {
+  column-count: 1;
+  max-inline-size: 68ch;
+}
+.reading-pairs {
+  display: grid;
+  gap: 2rem 4rem;
+  margin-block-end: 2rem;
+}
+.reading-pairs > section {
+  position: relative;
+  max-inline-size: 68ch;
+}
+.reading-pairs .beat-title {
+  margin-block-start: 0;
+  break-after: avoid;
+}
+.reading-pairs p:last-child {
+  margin-block-end: 0;
+}
+@media screen {
+  @container grouped-reading (min-width: 62rem) {
+    .reading-pairs {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 3.25rem;
+    }
+    .reading-pairs > section:nth-child(even)::before {
+      content: "";
+      position: absolute;
+      inset-block: 0;
+      inset-inline-start: -2rem;
+      border-inline-start: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+    }
+  }
+}

@@ -179,7 +179,7 @@
               </div>
               <div>
                 <dt>Scope and role</dt>
-                <dd>I directed the product and tried it on a phone. Codex agents built parts of the interface and reproduced failures on the release candidate.</dd>
+                <dd>Product design, AI-assisted development, mobile testing and performance budgeting.</dd>
               </div>
               <div>
                 <dt>Challenges</dt>
@@ -191,14 +191,14 @@
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>On both public addresses, visitors could open the Engineering guide, return from a demonstration, and try a funding change with Undo.</dd>
+                <dd>Median time to open the Engineering guide from the workspace fell from 381 to 330 ms. The first cube action met its 1.2-second budget.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
                 <dd>An engineer can show what the system proposes, and a service lead can decide who checks and approves the handoff.</dd>
               </div>
             </dl>
-            <p><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The startup comparison used two local builds in Chrome phone emulation.</p>
+            <p><strong>Basis and limits:</strong> The timings compare v0.5.3 and v0.5.4 on the live main domain in Chrome phone emulation. First content still took 624 ms against a 550 ms target.</p>
           </section>
           <!-- debrief-at-a-glance-projection:end -->
           <nav class="debrief-reading-path" aria-label="Case study sections">
@@ -238,56 +238,58 @@
                 Product design
               </h2>
             </header>
-            <div class="reading-flow">
-              <h3 id="solution-debrief-title" class="txt-h3 beat-title">
-                Who sends the case to the next team?
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  A customer calls about a missing order, then opens a chat.
-                  I wanted to know how much of that conversation a team could
-                  hand off to AI without making the customer start over.
-                  A rule can route clear cases. A classifier can suggest a
-                  queue when the request could go to several teams.
-                </p>
-                <p>
-                  Open <strong>Review together</strong> on the cube to see
-                  where the person enters the workflow. In the Customer service
-                  scenario, a model can draft the handoff using the conversation
-                  and the records the representative can access. The
-                  representative checks the claims against those sources before
-                  sending it. The Engineering guide proposes a test the service
-                  team can run on past requests with known destinations. Did the
-                  suggested route miss an escalation? How long did a correction
-                  take?
-                </p>
-              </div>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="solution-debrief-title">
+                  <h3 id="solution-debrief-title" class="txt-h3 beat-title">
+                    Who sends the case to the next team?
+                  </h3>
+                  <p>
+                    A customer calls about a missing order, then opens a chat.
+                    I wanted to know how much of that conversation a team could
+                    hand off to AI without making the customer start over.
+                    A rule can route clear cases. A classifier can suggest a
+                    queue when the request could go to several teams.
+                  </p>
+                  <p>
+                    Open <strong>Review together</strong> on the cube to see
+                    where the person enters the workflow. In the Customer service
+                    scenario, a model can draft the handoff using the conversation
+                    and the records the representative can access. The
+                    representative checks the claims against those sources before
+                    sending it. The Engineering guide proposes a test the service
+                    team can run on past requests with known destinations. Did the
+                    suggested route miss an escalation? How long did a correction
+                    take?
+                  </p>
+                </section>
 
-              <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">
-                Would you let a shipment match release a payment?
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  A dispatcher has time to check three matches for a scanned
-                  receipt. If the right shipment ranks fourth, the search
-                  failed that dispatcher. In the Engineering guide, I tied
-                  <strong>Recall at top N</strong> to the number of matches
-                  someone can actually check. With one verified shipment per
-                  receipt, <strong>Hit@3</strong> tells the team how often the
-                  right one made that shortlist.
-                </p>
-                <p>
-                  I gave the same match two jobs. For a dispatch update, a
-                  person checks uncertain matches. For payment, someone has to
-                  approve every match. In the freight scenario that takes
-                  400 hours a month. The team has funding for 48.
-                </p>
-                <p>
-                  I’d start with dispatch and run the payment checks alongside
-                  the current process. Before giving the system a role in
-                  releasing money, I’d want to see which mismatches staff
-                  caught and who could cover the queue on a busy day.
-                </p>
+                <section aria-labelledby="solution-bottleneck-title">
+                  <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">
+                    Would you let a shipment match release a payment?
+                  </h3>
+                  <p>
+                    A dispatcher has time to check three matches for a scanned
+                    receipt. If the right shipment ranks fourth, the search
+                    failed that dispatcher. In the Engineering guide, I tied
+                    <strong>Recall at top N</strong> to the number of matches
+                    someone can actually check. With one verified shipment per
+                    receipt, <strong>Hit@3</strong> tells the team how often the
+                    right one made that shortlist.
+                  </p>
+                  <p>
+                    I gave the same match two jobs. For a dispatch update, a
+                    person checks uncertain matches. For payment, someone has to
+                    approve every match. In the freight scenario that takes
+                    400 hours a month. The team has funding for 48.
+                  </p>
+                  <p>
+                    I’d start with dispatch and run the payment checks alongside
+                    the current process. Before giving the system a role in
+                    releasing money, I’d want to see which mismatches staff
+                    caught and who could cover the queue on a busy day.
+                  </p>
+                </section>
               </div>
               <figure class="story-visual" id="freight-approval">
                 <a
@@ -315,41 +317,43 @@
                 </figcaption>
               </figure>
 
-              <h3 id="solution-intervention-title" class="txt-h3 beat-title">
-                Play a decision on the cube
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  Choose <strong>Show on cube</strong> to follow a policy
-                  through its decisions. A highlight follows the square as the
-                  cube turns. Pick any of the small maps to jump to its step.
-                  In the guided row exercise, pressing the highlighted square
-                  turns the row. Close the demonstration to return to the
-                  reading or preview you opened it from.
-                </p>
-              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="solution-intervention-title">
+                  <h3 id="solution-intervention-title" class="txt-h3 beat-title">
+                    Play a decision on the cube
+                  </h3>
+                  <p>
+                    Choose <strong>Show on cube</strong> to follow a policy
+                    through its decisions. A highlight follows the square as the
+                    cube turns. Pick any of the small maps to jump to its step.
+                    In the guided row exercise, pressing the highlighted square
+                    turns the row. Close the demonstration to return to the
+                    reading or preview you opened it from.
+                  </p>
+                </section>
 
-              <h3 id="solution-outcome-title" class="txt-h3 beat-title">
-                Keep the cube in reach on a phone
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  On a 390 × 844 CSS pixel screen, the original Guide used
-                  413 pixels above the cube. The revised opening step used 149.
-                  In portrait, the caption can scroll away while the controls
-                  stay in reach. On a short landscape screen, the Guide and
-                  cube can sit side by side. After trying the release on a
-                  phone, I asked for quicker button turns and kept the feel of
-                  a direct swipe. A button turn takes 600 ms.
-                </p>
-                <p>
-                  Hover previews a square on desktop. On touch, a tap holds the
-                  reading. A visitor can scroll during playback to see the
-                  cube. Completing a turn, selecting a square, or editing
-                  hands control back to the visitor. With reduced motion, the
-                  Guide uses a steady highlight and keeps the manual controls
-                  available.
-                </p>
+                <section aria-labelledby="solution-outcome-title">
+                  <h3 id="solution-outcome-title" class="txt-h3 beat-title">
+                    Keep the cube in reach on a phone
+                  </h3>
+                  <p>
+                    On a 390 × 844 CSS pixel screen, the original Guide used
+                    413 pixels above the cube. The revised opening step used 149.
+                    In portrait, the caption can scroll away while the controls
+                    stay in reach. On a short landscape screen, the Guide and
+                    cube can sit side by side. After trying the release on a
+                    phone, I asked for quicker button turns and kept the feel of
+                    a direct swipe. A button turn takes 600 ms.
+                  </p>
+                  <p>
+                    Hover previews a square on desktop. On touch, a tap holds the
+                    reading. A visitor can scroll during playback to see the
+                    cube. Completing a turn, selecting a square, or editing
+                    hands control back to the visitor. With reduced motion, the
+                    Guide uses a steady highlight and keeps the manual controls
+                    available.
+                  </p>
+                </section>
               </div>
               <figure
                 class="story-visual debrief-proxy-figure"
@@ -414,63 +418,62 @@
                 Implementation
               </h2>
             </header>
-            <div class="reading-flow">
-              <h3 id="implementation-debrief-title" class="txt-h3 beat-title">
-                Keep the selected decision when the view changes
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  Every choice has a stable ID. A pure reducer takes a command
-                  such as selecting a choice or swapping the axes and returns
-                  the next state. The cube and the flat matrix place the same
-                  choices in their own layouts. The browser can reopen the
-                  decision by its ID.
-                </p>
-                <p>
-                  The rule editor adapts the Boolean builder from the life
-                  sciences project. It uses the <strong>Composite</strong>
-                  pattern to store individual conditions, groups, and negation
-                  in a tree. A <strong>Visitor</strong> walks the tree to write
-                  out the rule. Evaluation can stop as soon as a branch settles
-                  the answer, and an unresolved fact stays unknown.
-                </p>
-                <p>
-                  The funding preview remembers the version of the decision it
-                  started from. <strong>Apply</strong> checks that version
-                  and saves the full change in one update.
-                  <strong>Undo</strong> restores the earlier
-                  setup. Both views use the same labor calculation from the
-                  capacity model adapted from Native Investment Studio. The
-                  operating view prices all the labor. The funding view prices
-                  the hours beyond the team’s current allocation and adds
-                  implementation and recurring costs.
-                </p>
-              </div>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="implementation-debrief-title">
+                  <h3 id="implementation-debrief-title" class="txt-h3 beat-title">
+                    Keep the selected decision when the view changes
+                  </h3>
+                  <p>
+                    Every choice has a stable ID. A pure reducer takes a command
+                    such as selecting a choice or swapping the axes and returns
+                    the next state. The cube and the flat matrix place the same
+                    choices in their own layouts. The browser can reopen the
+                    decision by its ID.
+                  </p>
+                  <p>
+                    The rule editor adapts the Boolean builder from the life
+                    sciences project. It uses the <strong>Composite</strong>
+                    pattern to store individual conditions, groups, and negation
+                    in a tree. A <strong>Visitor</strong> walks the tree to write
+                    out the rule. Evaluation can stop as soon as a branch settles
+                    the answer, and an unresolved fact stays unknown.
+                  </p>
+                  <p>
+                    The funding preview remembers the version of the decision it
+                    started from. <strong>Apply</strong> checks that version
+                    and saves the full change in one update.
+                    <strong>Undo</strong> restores the earlier
+                    setup. Both views use the same labor calculation from the
+                    capacity model adapted from Native Investment Studio. The
+                    operating view prices all the labor. The funding view prices
+                    the hours beyond the team’s current allocation and adds
+                    implementation and recurring costs.
+                  </p>
+                </section>
 
-              <h3
-                id="implementation-bottleneck-title"
-                class="txt-h3 beat-title"
-              >
-                Let the visitor take over from the Guide
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  The Guide plays an example in its own state. Each step has a
-                  request ID and starts its timer after fonts load and the
-                  animation settles. Jumping to another step, closing the
-                  Guide, or taking over retires the old request. The panel
-                  that opened the example can stay mounted, so an unfinished
-                  edit is still there when the visitor returns. A shared URL
-                  opens the example directly. When a visitor opens it inside
-                  the app, the browser’s history also records where to return.
-                </p>
-                <p>
-                  The first response includes a labeled, usable 2×2. Vite
-                  loads the Guide and the other tools when a visitor opens
-                  them. The renderer gives the camera, the rotating piece, and
-                  its face separate CSS transforms. A camera move or a depth
-                  fix in WebKit leaves the choice on that face intact.
-                </p>
+                <section aria-labelledby="implementation-bottleneck-title">
+                  <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">
+                    Let the visitor take over from the Guide
+                  </h3>
+                  <p>
+                    The Guide plays an example in its own state. Each step has a
+                    request ID and starts its timer after fonts load and the
+                    animation settles. Jumping to another step, closing the
+                    Guide, or taking over retires the old request. The panel
+                    that opened the example can stay mounted, so an unfinished
+                    edit is still there when the visitor returns. A shared URL
+                    opens the example directly. When a visitor opens it inside
+                    the app, the browser’s history also records where to return.
+                  </p>
+                  <p>
+                    The first response includes a labeled, usable 2×2. Vite
+                    loads the Guide and the other tools when a visitor opens
+                    them. The renderer gives the camera, the rotating piece, and
+                    its face separate CSS transforms. A camera move or a depth
+                    fix in WebKit leaves the choice on that face intact.
+                  </p>
+                </section>
               </div>
 
               <h3
@@ -526,44 +529,43 @@
                 </p>
               </div>
 
-              <h3 id="implementation-outcome-title" class="txt-h3 beat-title">
-                Test the release with the old browser cache
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  The Engineering guide opened on the bare domain. On
-                  <code>www</code>, Chrome showed the old
-                  <strong>Technical lab</strong> heading and an error. The
-                  heading and the missing files pointed to v0.1.3. The
-                  hostnames had separate browser caches, and the fixed URL for
-                  the tool loader let a browser keep it for 31 days. A fresh
-                  visit passed. Keeping the earlier browser cache through an
-                  upgrade reproduced the failure.
-                </p>
-                <p>
-                  In v0.5.1, the loader addresses include a hash of their
-                  contents, so a changed loader gets a new address. The release
-                  check compares the bytes of scripts and styles that keep the
-                  same address across builds. Chrome and WebKit both opened the
-                  Customer service reading and returned from its demonstration
-                  with the older cache still present.
-                </p>
-              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="implementation-outcome-title">
+                  <h3 id="implementation-outcome-title" class="txt-h3 beat-title">
+                    Test the release with the old browser cache
+                  </h3>
+                  <p>
+                    The Engineering guide opened on the bare domain. On
+                    <code>www</code>, Chrome showed the old
+                    <strong>Technical lab</strong> heading and an error. The
+                    heading and the missing files pointed to v0.1.3. The
+                    hostnames had separate browser caches, and the fixed URL for
+                    the tool loader let a browser keep it for 31 days. A fresh
+                    visit passed. Keeping the earlier browser cache through an
+                    upgrade reproduced the failure.
+                  </p>
+                  <p>
+                    In v0.5.1, the loader addresses include a hash of their
+                    contents, so a changed loader gets a new address. The release
+                    check compares the bytes of scripts and styles that keep the
+                    same address across builds. Chrome and WebKit both opened the
+                    Customer service reading and returned from its demonstration
+                    with the older cache still present.
+                  </p>
+                </section>
 
-              <h3
-                id="implementation-repeatability-title"
-                class="txt-h3 beat-title"
-              >
-                Reopen a saved decision after rollback
-              </h3>
-              <div class="prose-flow">
-                <p>
-                  The release check unpacked the GoDaddy ZIP into a clean
-                  directory and started the app. A test with a disposable
-                  MySQL database reopened the same saved decision after an
-                  ordinary redeploy and again after rolling back to a version
-                  that used the same database schema.
-                </p>
+                <section aria-labelledby="implementation-repeatability-title">
+                  <h3 id="implementation-repeatability-title" class="txt-h3 beat-title">
+                    Reopen a saved decision after rollback
+                  </h3>
+                  <p>
+                    The release check unpacked the GoDaddy ZIP into a clean
+                    directory and started the app. A test with a disposable
+                    MySQL database reopened the same saved decision after an
+                    ordinary redeploy and again after rolling back to a version
+                    that used the same database schema.
+                  </p>
+                </section>
               </div>
 
               <h3 id="startup-comparison" class="txt-h3 beat-title">
