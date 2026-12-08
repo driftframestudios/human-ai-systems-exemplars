@@ -2700,6 +2700,36 @@
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
     },
     {
+      "token": "PUBLIC_URL_SKILL_PDF_DELIVERY_PREFLIGHT",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "pdf-delivery-preflight"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/pdf-delivery-preflight/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PDF_UPLOAD_OPTIMIZATION",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "pdf-upload-optimization"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/pdf-upload-optimization/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
       "token": "PUBLIC_URL_SKILL_PORTABLE_SKILL_EXAMPLE",
       "authority_class": "skill",
       "role": "skill_retrieval",
@@ -2731,6 +2761,21 @@
         "anchor"
       ],
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PROPORTIONATE_WRITING",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "proportionate-writing"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/proportionate-writing/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_REPOSITORY_ATTRIBUTION_STEWARDSHIP",
@@ -2808,6 +2853,36 @@
         "anchor"
       ],
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_SELECTED_WORK_SLIDE_ART_DIRECTION",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "selected-work-slide-art-direction"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/selected-work-slide-art-direction/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_SEMANTIC_ATTRACTOR_DESIGN",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "semantic-attractor-design"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/semantic-attractor-design/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_SEMANTIC_TABLE_DESIGN",

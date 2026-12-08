@@ -16,17 +16,16 @@ bind address was broader than the loopback boundary described beside it. The
 revised command served the intended page over loopback in one local observation.
 These cases motivate anchor compatibility and checking command effects in the
 receiving environment; they do not establish a general reader-comprehension effect.
-[Root README draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1024)
 
 A separate package-guide review found an older handoff next to the current
 consumer dependency. The Program and Enterprise draft guides now label the
 0.4.0 example as historical and route to the 0.6.1 consumer coordinate. The
 dependency and release-binding files established those version roles at the
-reviewed revisions. [Program draft](https://github.com/driftframestudios/lims-eln-program-specification/pull/102) · [Enterprise draft](https://github.com/driftframestudios/lims-eln-enterprise-implementation/pull/95)
+reviewed revisions.
 
 The Context Canvas planning entry described an earlier hosted-check posture as
-current. Its [draft correction](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1034)
-routes readers to the maintained automation guide and collaboration ground.
+current. Its reviewed correction routes readers to the maintained automation
+guide and collaboration ground.
 This case reinforces routing mutable operational state to its owner; it does
 not establish hosted workflow behavior.
 
@@ -36,7 +35,7 @@ The first hosted skill-closure check exposed a missing repository publication
 selection entry. Registering the skill as `public_possible` and
 `repository_only` passed that check while retaining the human-cued public
 release. This is a repository-specific inventory requirement; a receiving
-repository supplies its own publication contract. [Skill draft](https://github.com/driftframestudios/human-ai-systems-exemplars/pull/1022)
+repository supplies its own publication contract.
 
 A Governance schema-projection guide supplied hash-locked dependencies but left
 the Python version and installation environment implicit. Its revised commands
@@ -44,7 +43,7 @@ name an isolated Python 3.12 environment and preserve the hash check. In one
 prepared environment, the documented projection validation and 20 focused tests
 passed. This observation supports making environment ownership visible when a
 setup command changes it; it does not establish that every README needs a
-dedicated environment. [Governance draft](https://github.com/driftframestudios/site-reading-governance/pull/74)
+dedicated environment.
 
 ## Structure, information seeking, and decision carriers
 
@@ -64,9 +63,8 @@ dedicated environment. [Governance draft](https://github.com/driftframestudios/s
 - [Information foraging theory](https://doi.org/10.1037/0033-295X.106.4.643)
   models information seeking through value, cost, and cues. Treat informative
   headings and links as a design hypothesis for findability, not measured
-  utility or a universal model of reader behavior. Repository research on
-  [reading patterns](../planning/context-canvas/contrast-convergence-and-visual-consistency-plan.md)
-  likewise treats scanning patterns as observations, not a mandated layout.
+  utility or a universal model of reader behavior. Repository observations
+  likewise treat scanning patterns as context rather than a mandated layout.
 - GitHub documents [review comments and resolvable conversations](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/commenting-on-a-pull-request),
   [sub-issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues),
   and [Mermaid diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).

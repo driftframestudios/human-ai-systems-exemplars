@@ -17,7 +17,7 @@ description: Selects the detail and form a reader needs to act, decide, understa
 - **Useful when:** A reader must find a first action, make a decision, recover work, or understand a technical relationship.
 - **Poor fit when:** A fixed legal, contractual, or executable form already governs the exact wording. Preserve that form and improve its surrounding orientation.
 - **Smallest useful dose:** Revise the smallest passage whose missing context, repeated detail, or ordering obstructs the reader.
-- **Interactions:** `supportive-change-writing` supplies the negation-aware register; `agency-and-action-writing` restores truthful actors and actions; `repository-orientation-stewardship` owns the README graph. Each retains its own completion boundary.
+- **Interactions:** Companion methods can supply a negation-aware register, restore truthful actors and actions, or steward the wider README graph. Each retains its own completion boundary.
 
 ## Rules
 

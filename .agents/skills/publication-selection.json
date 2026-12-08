@@ -252,18 +252,20 @@
     {
       "name": "pdf-delivery-preflight",
       "sourcePath": ".agents/skills/pdf-delivery-preflight/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/pdf-delivery-preflight/references/static-link-check.md"
+      ]
     },
     {
       "name": "pdf-upload-optimization",
       "sourcePath": ".agents/skills/pdf-upload-optimization/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/pdf-upload-optimization/references/selected-work-exercise.md"
+      ]
     },
     {
       "name": "practitioner-probe",
@@ -275,10 +277,13 @@
     {
       "name": "proportionate-writing",
       "sourcePath": ".agents/skills/proportionate-writing/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Repository use and review cultivate this skill. A future public Pages projection follows a separate human cue and publication review."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/proportionate-writing/references/structure-and-collaboration.md",
+        "proportionate-writing-exemplars-bundle-v0.1/README.md",
+        "proportionate-writing-exemplars-bundle-v0.1/evidence.md"
+      ]
     },
     {
       "name": "relational-execution-review",
@@ -348,18 +353,18 @@
     {
       "name": "selected-work-slide-art-direction",
       "sourcePath": ".agents/skills/selected-work-slide-art-direction/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete skill package and a second receiving use before selecting it for a site release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/selected-work-slide-art-direction/references/editorial-proof.md"
+      ]
     },
     {
       "name": "semantic-attractor-design",
       "sourcePath": ".agents/skills/semantic-attractor-design/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "The first repository exercise is in review. A separate source-package review and human publication decision establish any public projection."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": []
     },
     {
       "name": "semantic-table-design",
