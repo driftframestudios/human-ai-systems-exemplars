@@ -81,8 +81,11 @@ test('printed links, Showcase previews and the About Studio work from the built 
     const source = await card.getAttribute('data-catalog-preview-src');
     assert.ok(source, destination);
     await expect(image).toHaveAttribute('src', source);
-    await image.evaluate(element => element.decode());
-    assert.ok(await image.evaluate(element => element.naturalWidth > 0), destination);
+    await expect.poll(() => image.evaluate(async element => {
+      // Changing srcset during a preview swap can interrupt an earlier decode.
+      try { await element.decode(); } catch { return false; }
+      return element.complete && element.naturalWidth > 0;
+    }), { message: destination }).toBe(true);
   }
 
   await preview.locator('[data-preview-image-link]').click();
