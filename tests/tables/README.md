@@ -12,7 +12,7 @@ From the repository root, select one existing component or explicitly select
 - `hiring-table-media`: [hiring table/media source fixtures](test_hiring_table_media.py).
 - `table-context`: [source-preserving projector fixtures](test_table_context.py).
 - `visitor-labels`: [visitor-label inventory fixtures](visitor-labels/test_visitor_labels.py).
-- `all`: those four components, once each, in the order above.
+- `all`: those components, once each, in the order above.
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 uv run --isolated --no-project --python 3.12 --managed-python -- python -m tests.tables.run_components table-context
@@ -36,7 +36,7 @@ native skip reporting:
 PYTHONDONTWRITEBYTECODE=1 uv run --isolated --no-project --python 3.12 --managed-python -- python -m unittest discover -s tests/tables -p test_component_entry.py -v
 ```
 
-These entry fixtures are separate from `all`, which preserves the four existing
+These entry fixtures are separate from `all`, which preserves the existing
 components. Their original direct unittest commands remain compatible. A single
 focused module remains a complete route when it answers the question; this
 entry adds explicit selection, not new domain expectations. Browser geometry,
@@ -77,7 +77,7 @@ literal carriers. This exclusion keeps exact prompt/code formatting with its
 source owner. The verdict also includes keyboard reach, clipped controls,
 unobserved table states, page overflow and runtime errors. Declared table counts
 and an authored document heading protect each family from empty observations.
-Shared Surface's scriptless case observes its authored Prompt Capsule; its two
+Shared Surface's scriptless case observes its authored Prompt Capsule; its
 runtime tables remain explicitly outside that static view.
 The existing planning-instrument contract accepts one `--artifact` and optional
 `--resume`; its full inventory remains the default. Completed material-behavior
@@ -94,7 +94,7 @@ directory. Atomically published checkpoints reuse completed cases while the
 case parameters, harness, runtime identity and requested source/package bytes
 agree. Changed inputs and incomplete cases run again. `--case <exact-id>` selects
 one observation. Attempt summaries retain reuse, new cases and browser launches
-separately; a fully reusable campaign launches zero browsers. Temporary writes
+separately; a fully reusable campaign reuses its checkpoints without launching a browser. Temporary writes
 remain separate from accepted checkpoints. Parent checks
 fulfill public iframe requests with current local package bytes and keep the
 declared sandbox. External resources receive local empty responses, so font
@@ -129,11 +129,11 @@ uv run --no-cache --no-build --isolated --no-project \
   -- python -m tests.tables.parser_reference_comparison
 ```
 
-The #328 comparison retains the standard-library projector. Eight fixtures
-matched literal semantic expectations across all three parsers before and after
-projection; 197 outside-edit byte intervals, 189 edits and idempotence checks
-established the current patch route's preservation boundary. Both references
-recovered one omitted-end-tag fixture that the current route explicitly returns
+The #328 comparison retains the standard-library projector. The fixtures
+matched literal semantic expectations across the parsers before and after
+projection; preservation and idempotence checks established the current patch
+route's boundary. The reference parsers recovered an omitted-end-tag fixture
+that the current route explicitly returns
 to its source owner. That tolerance is a different capability from preserving
 authored serialization.
 

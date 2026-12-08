@@ -34,7 +34,7 @@ and source extract, rather than an Article draft.
 - [Studio Rack contracts](../../../visual-fidelity-contracts/studio-rack/README.md)
   carry the accepted visual and interaction grammar of the subject being studied.
 
-The extract distinguishes two original instruments: the editable
+The extract distinguishes the original instruments: the editable
 `initiative-costing-calculator` and the method-selection
 `cross-functional-investment-model-studio`. Their first appearance in this public
 successor history is availability evidence; it is not their original creation
@@ -70,16 +70,17 @@ The parent page was inspected in Chromium at 1440 × 1050 with external requests
 and the hosted iframe blocked. That observation establishes the parent treatment;
 the future Article needs its own narrow, wide, print and interaction evidence.
 
-## Two phases, five beats each
+<a id="two-phases-five-beats-each"></a>
+## Paired readings and narrative beats
 
-The two readings revisit the same consequential episodes from different
+The readings revisit the same consequential episodes from different
 questions. Solution asks how the team shaped the visitor experience.
 Implementation asks how the team made the experience usable, recoverable and
 maintainable. Design and implementation continued to affect each other throughout
 the history; the phase boundary is a reading distinction rather than a calendar
 cutoff.
 
-The closest five-beat precedent is
+The closest narrative precedent is
 [Who to Believe](../../../context-canvas-project-surface/context-canvas/who-to-believe-reviews-platform.html):
 **Debrief → Bottleneck → Intervention → Outcomes → Repeatability**, repeated for
 Solution and Implementation. The
@@ -89,7 +90,7 @@ evidence boundary for each phase. The table below specifies beat jobs, not prose
 
 | Beat | Solution: shaping the experience | Implementation: making it dependable |
 | --- | --- | --- |
-| a · Debrief | Introduce the visitor purpose, the two original instruments and the developing showcase. | Locate inherited instruments, shared analysis, the chapter bridge, native JavaScript and the About receiver. Introduce the folder map. |
+| a · Debrief | Introduce the visitor purpose, the original instruments and the developing showcase. | Locate inherited instruments, shared analysis, the chapter bridge, native JavaScript and the About receiver. Introduce the folder map. |
 | b · Bottleneck | Explain presentation and coordination constraints, including embedding, scattered controls and misleading precision priorities. | Explain shared-state, reference-integrity, draft/recovery and source-ownership pressures, including re-entry across sessions and models. |
 | c · Intervention | Follow human-selected concepts, materially different alternatives, the runnable rack study, aesthetic corrections and selected adoption. | Connect canonical state, controllers, shared controls, focused tests, Visual Fidelity Contracts, planning and journaling. |
 | d · Outcomes | Show visitor abilities at the accepted endpoint, retained alternatives and remaining conditions. Keep the endpoint open until selected. | Show reviewed integrations, bounded behavior observations, preserved specimens and recoverable state. Use history and material measures as navigation. |
@@ -151,7 +152,7 @@ no substitute for the receiving source observation.
 The future Article Issue owns the drafting cue and acceptance. The planning PR
 preserves this research and plan; it does not start Article drafting. On the human
 cue, confirm the intended showcase endpoint, refresh the affected datasets, select
-decision-changing episodes and visuals, and then draft the two five-beat readings.
+decision-changing episodes and visuals, and then draft the paired readings.
 
 Keep public prose and visual data locator-safe: public repository references,
 useful local explanations and semantic keys carry the lineage. Raw conversations,

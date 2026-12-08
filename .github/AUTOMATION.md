@@ -19,7 +19,7 @@ receiving job.
 | Workflow in `.github/workflows/` | Trigger and activation | Job ceiling | Superseded-run behavior | Related receiver record |
 | --- | --- | --- | --- | --- |
 | `res-public-boundary-intake.yml` | Non-draft `main` PR; `ACTIONS_BUDGET_MAIN=true` | 2 minutes | Cancel superseded PR run | #63 inventory |
-| `schema-receiver-routes.yml` | Matching non-draft `main` PR or manual dispatch; `ACTIONS_BUDGET_MAIN=true` | 6 minutes | Cancel same PR/ref run | #18 schema contracts; #63 inventory |
+| `schema-receiver-routes.yml` | Matching non-draft `main` PR or manual dispatch; `ACTIONS_BUDGET_MAIN=true` | 12 minutes | Cancel same PR/ref run | #18 schema contracts; #63 inventory |
 | `schema-pages.yml` | Manual exact source, projection, and release-tag selection; `activate_deployment=false` by default | 15 minutes | Serialize the Pages group; finish the current run | PRs #308 and #309 |
 | `schema-delivery.yml` | Non-draft PR or push to budget-enabled `release`/`prod`; only an accepted `prod` push can deploy, with the receiver and dependency gate open | Contract 12; production deployment 8 minutes | Cancel superseded contracts; serialize the production deployment | #18, #402, #406, and #531 schema delivery; #63 inventory |
 | `prototype-unit-tests.yml` | Confirmed manual suite; matching `main` PRs receive the public-reference and media jobs, while a matching non-draft PR also receives the prototype job when `PROTOTYPE_UNIT_TESTS_AUTOMATIC=true` | Public reference 5 minutes, prototype 30 minutes, media 30 minutes | Cancel same PR/ref run, including another manual suite on that ref | PRs #97 and #287; Issues #430, #433, #434, #540, and #597 |
@@ -71,8 +71,15 @@ release build and deployment evidence.
 
 The receipt is advisory: a finding appears in the run summary while the job
 keeps the pull request available for collaboration. Manual dispatch uses the
-same budget switch. The workflow has read-only contents permission, a six-minute
+same budget switch. The workflow has read-only contents permission, a twelve-minute
 ceiling, and full-length action pins.
+
+Changes beneath `.agents/skills/` enter this receipt. The schema-pages test
+rebuilds the public skill artifact and compares each public-ready selection with
+its route binding, Context Canvas catalog row, exact source package, readable
+page, and JSON projection. An advisory finding keeps the pull request available
+for repair; site-release eligibility begins when this connected check succeeds
+at the accepted source coordinate.
 
 ## Schema publication
 

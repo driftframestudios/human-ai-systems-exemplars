@@ -16,7 +16,7 @@ The companion labs provide small systems that can answer each question with code
 | How asynchronous work remains eligible | Identity and time | Request or intent identity at launch and settlement |
 | Which visualization fits | Decision shape and scale | A deterministic renderer rule with bounded thresholds |
 | How a value should be interpreted | Data standing and lineage | Units, scope, denominator, revision, and standing travel together |
-| Whether two representations agree | Semantic twins | Table, SVG, prose, and export derive from one accepted record set |
+| Whether representations agree | Semantic twins | Table, SVG, prose, and export derive from one accepted record set |
 | How a person recovers | Failure and recovery | Prior useful state, specific message, and a bounded next action |
 | How interaction works across input modes | Browser semantics | Native focus, labels, live status, local overflow, and keyboard reachability |
 
@@ -97,7 +97,7 @@ Start request A, start request B, then settle A. Confirm that the accepted model
 ## 8. SVG and graphical semantics
 
 1. Does each SVG instance own a unique identifier namespace?
-2. Do every `url(#…)`, marker, mask, clip path, and label reference resolve inside that instance?
+2. Does every `url(#…)`, marker, mask, clip path, and label reference resolve inside that instance?
 3. Does painter order place connectors behind nodes and selection outlines above marks?
 4. Does the `viewBox` describe the actual coordinate system?
 5. Does transform order match the intended geometry?

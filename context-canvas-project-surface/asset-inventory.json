@@ -4,6 +4,69 @@
   "scope": "primary_and_iframe_selected_images",
   "families": [
     {
+      "id": "context-canvas.debrief-media.making-the-work-visible",
+      "selector": {
+        "prefix": "context-canvas-project-surface/img/debriefs/making-the-work-visible/"
+      },
+      "semantic_owner": "Making the Work Visible",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "Follow the operations rehearsal from the sprint board to the Investment chapter and see which work needs funding.",
+          "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+        },
+        {
+          "id": "design_and_development_record",
+          "visitor_job": "Compare the early calculator, design sketches, working controls and browser checks with the Studio that shipped.",
+          "accessibility_text_owner": "The original figures and grouped gallery in Making the Work Visible."
+        }
+      ],
+      "build_consumers": [
+        "production_projection",
+        "public_reference_materializer"
+      ],
+      "public_path_standing": {
+        "standing": "source_root_relative_path_preserved",
+        "source_root": "context-canvas-project-surface"
+      },
+      "source_relationship": {
+        "standing": "accepted_generated_asset",
+        "provenance_owner_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+        "lineage_standing": "The Studio guide supplies the board and investment views. The card isolates the Operations rehearsal cassette. The archive preserves the original sketches and screen captures at their full oriented dimensions in sRGB WebP. The article and gallery share one person-settings image."
+      },
+      "recovery_condition": "Restore the guide captures, cassette and full-size archive WebPs, then rebuild their responsive derivatives.",
+      "semantic_authority_path": "context-canvas-project-surface/context-canvas/making-the-work-visible.html"
+    },
+    {
+      "id": "context-canvas.debrief-media.adjustable-2x2",
+      "selector": {
+        "prefix": "context-canvas-project-surface/img/debriefs/adjustable-2x2/"
+      },
+      "semantic_owner": "Adjustable 2×2 Debrief",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "See who approves a freight payment and how the Guide keeps the selected row legible at phone width.",
+          "accessibility_text_owner": "The case study figure alternatives and captions, with separate alternatives for the Showcase card."
+        }
+      ],
+      "build_consumers": [
+        "production_projection",
+        "public_reference_materializer"
+      ],
+      "public_path_standing": {
+        "standing": "source_root_relative_path_preserved",
+        "source_root": "context-canvas-project-surface"
+      },
+      "source_relationship": {
+        "standing": "accepted_generated_asset",
+        "provenance_owner_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+        "lineage_standing": "The freight and phone captures record v0.5.1. The Customer service cube comes from v0.5.4. The phone image shows a settled row after a turn in WebKit emulation."
+      },
+      "recovery_condition": "Capture the same sample choices from the recorded release and compare the selected square and visible controls.",
+      "semantic_authority_path": "context-canvas-project-surface/context-canvas/adjustable-2x2.html"
+    },
+    {
       "id": "a3-stacked-cube.visual-derivative",
       "selector": {
         "prefix": "a3-stacked-cube-visual-system-bundle-v0.1/assets/"
@@ -592,6 +655,339 @@
   ],
   "variant_groups": [
     {
+      "id": "investment-studio-archive-browser-notes",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-calculator-investment",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-investment-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-calculator-report",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-report-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-calculator-source",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/calculator-source-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-change-attention",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/change-attention-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-coordination-horizon",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/coordination-horizon-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-customer-rollout",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/customer-rollout-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-dial-conversation",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/dial-conversation-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-integrated-rack",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/integrated-rack-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-issue-periods",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/issue-periods-960.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w and 960w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-long-name",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/long-name-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-network-panel",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/network-panel-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-people-and-teams",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/people-and-teams-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-person-settings",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/person-settings-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-project-team",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/project-team-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-pull-request-movements",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-movements-960.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w and 960w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-pull-request-sizes",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/pull-request-sizes-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-rack-sketch",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rack-sketch-1920.webp"
+      ],
+      "profile_standing": "The full-size sketch supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-rehearsal-recovery",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/rehearsal-recovery-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-session-settings",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/session-settings-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-source-corpus",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/source-corpus-960.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w and 960w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-sprint-delay",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/sprint-delay-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-team-pod",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/team-pod-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-temporary-controls",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/temporary-controls-1920.webp"
+      ],
+      "profile_standing": "The full-size capture supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-workflow-sketch",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workflow-sketch-1920.webp"
+      ],
+      "profile_standing": "The full-size sketch supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "investment-studio-archive-workspace-sketch",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-960.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/workspace-sketch-1920.webp"
+      ],
+      "profile_standing": "The full-size sketch supplies 480w, 960w and 1920w candidates.",
+      "recovery_condition": "Restore the full-size WebP and run npm run build:debrief-image-derivatives."
+    },
+    {
+      "id": "making-the-work-visible-operations-rehearsal",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/operations-rehearsal-960.webp"
+      ],
+      "profile_standing": "The selected control supplies 480w and 960w card images.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the selected label at card width."
+    },
+    {
+      "id": "adjustable-2x2-customer-service",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-480.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service-960.webp"
+      ],
+      "profile_standing": "The selected control supplies 480w and 960w card images.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the selected label at card width."
+    },
+    {
+      "id": "investment-studio-coordination",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/coordination-960.webp"
+      ],
+      "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes."
+    },
+    {
+      "id": "investment-studio-investment",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-480.webp",
+        "context-canvas-project-surface/img/debriefs/making-the-work-visible/investment-960.webp"
+      ],
+      "profile_standing": "The Studio guide capture supplies the full-size view and 480w and 960w candidates.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and verify the session and funding labels at their display sizes."
+    },
+    {
+      "id": "adjustable-2x2-freight-desktop",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+        "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp"
+      ],
+      "profile_standing": "A desktop capture supplies 480w and 960w WebP images for the catalog preview and case study.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check whether the approval square and labels remain readable at both widths."
+    },
+    {
       "id": "assessment-plan-backgrounds",
       "members": [
         "context-canvas-project-surface/img/bgr/bgr_assessment_plan.jpg",
@@ -692,6 +1088,42 @@
     }
   ],
   "overrides": [
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
+      "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.width-480",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See the approval decision in the freight walkthrough.",
+          "accessibility_text_owner": "The Adjustable 2×2 Showcase card and case study figures."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-480-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-960.webp",
+      "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.width-960",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See the approval decision in the freight walkthrough.",
+          "accessibility_text_owner": "The Adjustable 2×2 Showcase card and case study figures."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Regenerate from the live capture and exercise the responsive Showcase preview."
+    },
     {
       "source_path": "context-canvas-project-surface/img/debriefs/choose-your-player/robotics-upfront-480.webp",
       "semantic_key": "context-canvas.debrief-media.choose-your-player.catalog-orientation.width-480",

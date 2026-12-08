@@ -11,7 +11,7 @@ Context Canvas pages are visitor surfaces and design inputs. This contract makes
 | `prototype_surface` | An interactive or inspectable instrument, including a Context projection of canonical source |
 | `reference_artifact` | A contract, atlas, glossary, source reading, or other material that supports another surface |
 
-The four profiles share one compact core. Profile-specific detail belongs in descriptive fields, relations, contract references, or a namespaced extension. The schema avoids an inheritance hierarchy and keeps evidence classes, cognitive moves, and authority roles open to accurate local language.
+The profiles share one compact core. Profile-specific detail belongs in descriptive fields, relations, contract references, or a namespaced extension. The schema avoids an inheritance hierarchy and keeps evidence classes, cognitive moves, and authority roles open to accurate local language.
 
 ## Files
 
@@ -80,12 +80,6 @@ product choice; signed-out parity also supports Vik Guru retrieval. Branch and
 environment describe publication and discovery projections; instance data and
 schema meaning remain invariant.
 
-The schema and examples are active repository source and published contracts.
-The seven selected pages use the released relationship; completed Issue #406
-preserves the v0.3 lineage, and completed Issue #531 retains the accepted
-v0.3.1 signed-out comparison for the Vik Guru routes within Issue #18's
-delivery family.
-
 ## Alternate projections
 
 JSON remains the authored v1 contract and example format. A YAML authoring example becomes useful after repeated manual JSON work produces concrete friction; it would remain an alternate syntax or generated projection of this contract. GraphQL follows a receiving query or API whose selection, resolver, and nullability behavior can shape an honest SDL boundary.
@@ -98,4 +92,4 @@ From the repository root:
 npm run check:schemas
 ```
 
-The check uses strict Draft 2020-12 compilation, keeps data unchanged, validates the three external examples, and observes seven consequential boundaries: serving authority, S/I/R range, independent currentness, declared focalization, core closure, namespaced extension acceptance, and required identity.
+The check uses strict Draft 2020-12 compilation, keeps data unchanged, validates the external examples, and observes consequential boundaries: serving authority, S/I/R range, independent currentness, declared focalization, core closure, namespaced extension acceptance, and required identity.

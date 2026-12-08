@@ -6,6 +6,12 @@ styles, SVG or table surface, structured state, and vanilla JavaScript
 interaction. The pack manifest supplies current identity and file discovery;
 the artifact itself supplies runtime behavior.
 
+## Explore the pack
+
+Open the [prototype pack index](core-architectures-chimeric-prototype-pack-index-v0.1.4.html)
+to choose a working instrument. Each prototype can be inspected in a browser.
+The [direct checks](#direct-checks) help a contributor verify a change.
+
 ## Source relationships
 
 - `core-architectures-chimeric-prototype-manifest-v0.1.json` names the current
@@ -30,80 +36,17 @@ Artifact variation is part of the family: route-specific layout, color,
 density, interaction, and evidence posture remain available while stable IDs,
 current versions, and declared source relationships keep the pack legible.
 
-PODA v0.1.5, Alignment Worksheet v0.1.4, Impact Map v0.1.5, and Context Tree
-v0.1.7 complete the current Orientation and Tracing family’s Prompt Capsule
-adoption. PODA carries the purpose-to-activity orientation and its accepted
-handoffs. Alignment Worksheet carries forward and backward premises together
-with the option spread and its evidence. Impact Map keeps every actor, impact,
-discoverable, and trace relationship connected. Context Tree keeps every role,
-question, context cell, status, and handoff available while focus arrangements
-remain presentation state. Each artifact supplies plain and skill-assisted
-Markdown, one view-independent represented-state fingerprint, fitting public
-collaboration loops, and a complete plain reading when JavaScript is absent.
-
-Strategy Canvas v0.2.5 and First Responsible Version Matrix v0.1.4 complete
-the current Comparison and Threshold family’s Prompt Capsule adoption. Each
-derives complete plain and skill-assisted Markdown from its own accepted state,
-keeps one view-independent state fingerprint, points to fitting public
-collaboration loops, and leaves a complete plain reading available without
-JavaScript. The matrix retains its threshold cards, focus view, routes, and
-recovery semantics as authority; the Markdown is a portable handoff from that
-state.
-
-Shared Surface Priority Map v0.1.4, Service-design Blueprint v0.2.6, AI
-Systems Service Blueprint v0.1.5, and Software Architecture Views v0.1.4
-complete the current Shared Surfaces and Topology family’s Prompt Capsule
-adoption. The map carries every stage, surface, priority cell with its channel
-intensities, and shared asset. The service blueprint carries every stage, lane, cell, and
-shared asset. The AI systems blueprint carries the complete runtime,
-knowledge, infrastructure, evidence, and governance topology. The architecture
-views carry every view and attachment for the modeled element. Their Markdown
-views retain the complete represented state while transient focus and
-selection stay with the interactive artifact.
-
-Upstream Revision Loop v0.1.5 and Recovery Routing Atlas v0.1.5 complete the
-current Recovery Routing and Revision family’s Prompt Capsule adoption. The
-loop carries downstream observations back to a named prior artifact and
-revision target. The atlas carries every recovery geometry—including entries
-hidden in the active focus view—so a receiver can distinguish a
-strain cue, restored condition, fitting route, and evidence worth preserving.
-Both Markdown views retain that complete represented state while selection and
-other interface-only details stay local to the artifact.
-
-Participatory Design Kit v0.1.4 and Specification-by-Example v0.1.7 complete
-the current Participatory Elicitation and Specification family’s Prompt
-Capsule adoption. The kit carries the complete workflow arrangement, activity
-materials, and example fragments that make participant knowledge actionable.
-The specification carries every rule and Given / When / Then scenario that
-turns shared understanding into observable behavior. Both handoffs retain the
-full represented state while interface focus stays with the working artifact.
-
-Pattern–Problem Surface Matrix v0.1.5, Jobs-to-be-Done Treemap v0.1.4, and
-Unit-test-first Design v0.1.5 complete the current Pattern Fit and Behavior
-Protection family’s Prompt Capsule adoption. The matrix carries all 48
-pattern-to-population relationships. The treemap carries each job’s purpose,
-weight, evidence, route, and review trigger. Unit-test-first Design carries
-each protected behavior from its source and preconditions through its expected
-results and platform-independent test target. Their Markdown views retain the
-complete represented state while selection remains with the working artifact.
-
-HEART Chart v0.1.6, Plus / Delta v0.1.5, and Practitioner Judgment Probes
-v0.1.5 complete the current Measurement, Reflection, and Judgment family’s
-Prompt Capsule adoption. The HEART handoff connects every goal to its signal,
-metric, interpretation, tolerance, counter-signal, and qualitative evidence.
-Plus / Delta carries each working condition or change need with the people,
-evidence, route, and review trigger it affects. The probes carry the question,
-probability target, evidence basis, technical standing, and next instruction
-that make experienced judgment actionable. Their Markdown views preserve the
-complete accepted state while interface focus stays with the working artifact.
+The [pack adoption record](pack-adoption-record.md) describes how each family
+carries its Prompt Capsule and represented state. The manifest and runnable
+artifacts own current versions and behavior.
 
 ## Visitor-visible authorship and license
 
-The pack hub and each of the 21 current prototype documents carry their own
+The pack hub and current prototype documents carry their own
 authorship and licensing context: one `author` metadata value, one Apache-2.0
 license relation, and one semantic `footer.artifact-attribution` with the full
 visitor-visible notice. The same contract is present in each Context Canvas
-projection, including its four intentional adaptations. The notice therefore
+projection, including its intentional adaptations. The notice therefore
 travels directly with each self-contained HTML carrier across projections and
 publication.
 
@@ -125,16 +68,16 @@ contract and its attribution tests.
 
 ## Public iframe route projection
 
-`public-iframe-route-manifest-v1.json` binds the pack hub, 21 current Core
-prototypes, and one supplemental Context Canvas instrument to 23 exact aliases
+`public-iframe-route-manifest-v1.json` binds the pack hub, current Core
+prototypes, and a supplemental Context Canvas instrument to exact aliases
 beneath `https://iframes.vik.guru/v1/core/`.
-It keeps five relations separate: authored source identity, transferable route
+It keeps these relations separate: authored source identity, transferable route
 projection, receiving-expression standing, package-publication eligibility,
 and live delivery. `receiver_standing` records whether a receiving Context
 Canvas expression is byte-identical, context-adapted, or held in reserve;
 package membership comes from the declared route population instead.
 `activation_standing` is the package-publication gate. Every route in the
-current 23-route population is `eligible` and is emitted. Package validation
+current route population is `eligible` and is emitted. Package validation
 rejects a declared route with any other standing. A future hold therefore
 requires an explicit contract revision that removes the route from the emitted
 population until its blocking owner resolves the hold. Actionable copy, parity,
@@ -143,8 +86,10 @@ rather than becoming alternate publication states. Forming the package
 establishes upload-ready bytes; live delivery begins with the human-controlled
 upload and its direct-route and real-parent verification.
 Supplemental delivery membership identifies the source owner explicitly; it
-does not add the Conditioning Field to the 21-member Core Architecture source
+does not add the Conditioning Field to the Core Architecture source
 manifest.
+
+### Carrier policy
 
 The same manifest carries each route's minimal carrier policy. The scriptless
 pack hub uses an empty sandbox. A prototype with executable behavior grants
@@ -158,6 +103,8 @@ browser dialogs, so no route retains a held capability. An `eligible` route is
 invalid when any hold remains. The policy vocabulary stays intentionally
 narrow: a newly observed capability returns to source review and an explicit
 contract revision before publication eligibility is restored.
+
+### Build and verify the package
 
 Build the ignored, dependency-free projection:
 
@@ -173,7 +120,7 @@ receipt. Each Core prototype becomes a route-local `index.html`; the generated
 projection gives eligible onward links secure separate-tab behavior while the
 canonical source keeps ordinary navigation. Fragment links, downloads, and
 page controls retain their local behavior. The hub receives projection-local
-links to its 21 sibling routes and `manifest.json`. The Conditioning Field
+links to its sibling routes and `manifest.json`. The Conditioning Field
 receives a deterministic embedded single-file projection that leaves its
 standalone Context Canvas page authoritative while omitting shared navigation
 and runtime subresources. A deterministic `route-manifest.json` records source and
@@ -189,6 +136,8 @@ Verify the complete package in a temporary directory without retaining output:
 npm run check:iframe-routes
 npm run test:iframe-routes
 ```
+
+### Runtime resource boundary
 
 Runtime resources remain inline unless a route declares an exact
 `package_files` source-to-target allowlist with an explicit content type. The
@@ -234,7 +183,7 @@ npm run test:core-browser
 The direct suite establishes the named state, migration, store-observation,
 aggregation, and manifest-identity cases. The browser contract establishes its
 rendered interaction, recovery, accessibility, and collaboration-channel
-slices. `test:core-browser` exercises all three current Core tranches across
+slices. `test:core-browser` exercises the current Core tranches across
 the root and Context projections. The focused commands remain available during
 a named change:
 
@@ -254,6 +203,6 @@ compatible exchange, retained-state recovery, and clear browser telemetry. The
 reference tranche covers Context Tree, Jobs-to-be-Done Treemap, Practitioner
 Judgment Probes, Pattern–Problem Surface Matrix, Unit-test-first Design,
 Recovery Routing Atlas, and the Core Architecture Family Index. It also
-confirms that the pack index directly routes to the twenty cards and root index
+confirms that the pack index directly routes to the cards and root index
 declared by the manifest. A change selects the smallest command that observes
 its behavior.

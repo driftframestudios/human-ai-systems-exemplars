@@ -22,10 +22,10 @@ If you already serve the repository root, use the same About path on that server
 
 ## Try a change you can undo
 
-Coordination opens on **All plans**, with four sprint columns. Session cards
+Coordination opens on **All plans**, with sprint columns. Session cards
 show duration and funding status. Use them to inspect the work behind the total.
 
-![Coordination board showing four sprints with funded, extra-investment and paused sessions.](guide/coordination.webp)
+![Coordination board showing funded, extra-investment and paused sessions across sprints.](guide/coordination.webp)
 
 1. In **Sprint 3**, select **Operations rehearsal**, marked **Extra investment**.
 2. In the session editor, set **Minutes** to **15** and choose **Apply changes**.

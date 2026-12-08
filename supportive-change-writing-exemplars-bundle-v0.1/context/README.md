@@ -19,7 +19,7 @@ The commissioned audience includes employees, managers, executives, enterprise t
 
 ## Testimonial-style writing
 
-The initial request called for short statements describing the talk as inspiring, practical, entertaining, and impactful. The format range was seven to twenty-three short drafts of two or three sentences, accompanied by three to seven longer drafts of four or five sentences.
+The initial request called for short and extended statements describing the talk as inspiring, practical, entertaining, and impactful.
 
 The starting voice branches were:
 
@@ -37,7 +37,7 @@ The [testimonial library](../blurbs/) preserves these as draft exemplars. Public
 
 The additional branches extend the work into executive culture, frontline teams, cross-functional collaboration, sustainable well-being, customer and community service, small-business leadership, and personal-to-work transitions.
 
-Each branch develops three complementary essay postures:
+Each branch develops complementary essay postures:
 
 1. An integrative account connecting practical change, relationships, and cognitive resources.
 2. A critical-systems account examining power, capacity, workload, incentives, unequal exposure, and institutional responsibility.

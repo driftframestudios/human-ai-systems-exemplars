@@ -58,7 +58,7 @@ revision. Outbox failure and retry preserve the committed receipt, and pending
 delivery settles before another durable effect can replace the active handoff
 record.
 
-Recovery state uses four independent channels: outbox delivery, request or
+Recovery state uses independent channels: outbox delivery, request or
 transaction work, bounded generated work, and late-result eligibility. Each
 successful recovery clears its own channel and preserves the other active
 routes. The compact primary issue is a derived reading aid; the machine view

@@ -1,10 +1,10 @@
 # Context Canvas Field Inspection pilot
 
-**Status: superseded.** The accepted production carrier owns current Context Canvas delivery. This directory preserves the earlier 14-file proof until Issue #428 coordinates its complete removal.
+**Status: superseded.** The accepted production carrier owns current Context Canvas delivery. This directory preserves the earlier pilot proof until Issue #428 coordinates its complete removal.
 
 This pilot prepared one bounded public reading for Cloudflare Workers Static Assets. It preserves the repository's path topology and gives collaborators a reproducible record of the smaller delivery surface that preceded the broader runtime.
 
-The public closure contains 14 files: 12 allowlisted Context Canvas assets and two delivery-owned files in `source/`. The builder copies only those files into ignored `dist/`; `--check` rejects missing, changed, symlinked, or extra public files.
+The public closure contains allowlisted Context Canvas assets and delivery-owned files in `source/`. The builder copies the selected files into ignored `dist/`; `--check` rejects missing, changed, symlinked, or extra public files.
 
 ## Build and inspect
 
