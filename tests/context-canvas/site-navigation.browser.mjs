@@ -298,6 +298,12 @@ test('the shared footer presents source labels and publishes three native links'
     'enhancement preserves the verified visitor boundary and final attribution in order');
   const siteMap = page.getByRole('navigation', { name: 'Site map' });
   assert.deepEqual(await siteMap.getByRole('heading').allTextContents(), ['About', 'Case Studies & Articles', 'AI Systems']);
+  const studies = siteMap.locator('[data-footer-routes="showcase"] .super-footer__list a');
+  const featured = await studies.evaluateAll(links => links.slice(0, 2).map(link => [link.textContent, link.getAttribute('href')]));
+  assert.deepEqual(featured, [
+    ['Making the Work Visible', 'making-the-work-visible.html'],
+    ['Building Adjustable 2×2', 'adjustable-2x2.html'],
+  ], 'The footer follows the Showcase order and opens each full case study');
   const aboutLinks = await siteMap.locator('[data-footer-routes="about"] li a').evaluateAll(links => links.map(a => a.href));
   const about = await page.context().newPage();
   await about.goto(new URL('index.html', page.url()).href);

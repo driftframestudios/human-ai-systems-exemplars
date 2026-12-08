@@ -50,7 +50,7 @@ uv run --isolated --no-project \
   -- <named-check>
 ```
 
-The second route records the dependency versions resolved for that run. It
+The isolated route records the dependency versions resolved for that run. It
 establishes observed behavior; dependency-byte reproducibility requires a checked lock.
 
 ## Working route

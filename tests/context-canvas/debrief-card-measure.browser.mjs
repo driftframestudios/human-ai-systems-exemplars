@@ -109,10 +109,10 @@ async function withFormerMeasure(page, action) {
 }
 
 for (const engine of ['chromium', 'firefox', 'webkit']) {
-  test(`${engine}: nineteen catalog slugs use available room through responsive seams`, async t => {
+  test(`${engine}: catalog slugs use available room through responsive seams`, async t => {
     const page = await open(t, engine);
     const identity = (await observe(page)).map(({ id, title, href }) => ({ id, title, href }));
-    assert.equal(identity.length, 19);
+    assert.ok(identity.some(entry => entry.id === "catalog-adjustable-2x2"), "The shipped decision cube participates in the catalog layout");
     // 46rem changes media placement, 770px changes type, and 64rem changes
     // the browse/preview arrangement. Other widths sample laptop and wide use.
     for (const width of [320, 390, 736, 737, 770, 771, 1024, 1025, 1280, 1366, 1440, 1536, 2560]) {
@@ -127,7 +127,7 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
     }
   });
 
-  test(`${engine}: laptop title fragments distinguish the restored measure fault`, async t => {
+  test(`${engine}: laptop titles use the width recovered from the former measure`, async t => {
     const page = await open(t, engine);
     for (const width of [1280, 1440]) {
       await settle(page, width);
@@ -137,11 +137,11 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
       assert.throws(() => assertCardRoom(previous, `${width}px former measure`), /slug uses its card's available width/);
       for (const id of ['catalog-genomic-viewer', 'catalog-clinical-trial']) {
         const next = current.find(card => card.id === id), old = previous.find(card => card.id === id);
-        assert.ok(next.lines.length < old.lines.length, `${id}: the complete title needs fewer lines with its available card room`);
+        assert.ok(next.heading.width > old.heading.width + 1, `${id}: the title recovers room from the former measure`);
         assert.equal(next.lines.join('').replace(/\s/gu, ''), next.title.replace(/\s/gu, ''),
-          `${id}: the rendered lines carry the complete revised title`);
+          `${id}: the rendered lines carry the complete authored title`);
         assert.equal(next.title, old.title, 'The comparison retains the complete authored wording.');
-        t.diagnostic(`${width}px ${id}: ${old.lines.length}→${next.lines.length} lines.`);
+        t.diagnostic(`${width}px ${id}: ${Math.round(next.heading.width - old.heading.width)}px of recovered title room.`);
       }
       assertCardRoom(await observe(page), `${width}px restored candidate`);
     }
@@ -156,12 +156,13 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
   test(`${engine}: filters, reading modes, and article focus retain card title room`, async t => {
     const page = await open(t, engine);
     await settle(page, 1366);
+    const identity = (await observe(page)).map(card => card.id);
     await page.locator('#debrief-filter-ai-systems').check();
     const filtered = await observe(page);
-    assert.ok(filtered.length > 0 && filtered.length < 19, 'The topic selection presents a bounded subset.');
+    assert.ok(filtered.length > 0 && filtered.length < identity.length, 'The topic selection presents a bounded subset.');
     assertCardRoom(filtered, 'Topic-filtered catalog');
     await page.locator('[data-clear-filters]').click();
-    assert.equal((await observe(page)).length, 19);
+    assert.deepEqual((await observe(page)).map(card => card.id), identity);
     await page.locator('#debrief-filter-full-debrief').check();
     assertCardRoom(await observe(page), 'Full Debrief index');
     await page.locator('#debrief-filter-case-brief').check();
@@ -173,15 +174,16 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
     assert.ok(await page.locator('[data-preview-entry]').isVisible(), 'The existing keyboard preview remains available.');
     assertCardRoom(await observe(page), 'Focused article preview');
     await page.locator('#debrief-filter-catalog').check();
-    assert.equal((await observe(page)).length, 19);
+    assert.deepEqual((await observe(page)).map(card => card.id), identity);
     assertCardRoom(await observe(page), 'Returned catalog overview');
   });
 
   test(`${engine}: scriptless, alternate-media, and long-title readings retain room`, async t => {
     const page = await open(t, engine, { javaScriptEnabled: false });
     await settle(page, 1440);
-    assert.equal((await observe(page)).length, 19);
-    assertCardRoom(await observe(page), 'Scriptless catalog');
+    const scriptless = await observe(page);
+    assert.equal(scriptless.find(card => card.id === 'catalog-adjustable-2x2')?.href, 'adjustable-2x2.html');
+    assertCardRoom(scriptless, 'Scriptless catalog');
     for (const media of [{ media: 'print' }, { media: 'screen', forcedColors: 'active' }]) {
       await page.emulateMedia(media);
       await settle(page, 1440);

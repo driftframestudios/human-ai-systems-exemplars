@@ -13,7 +13,7 @@ flexible working register remain visible.
 
 ## What this skill returns
 
-A completed authoring pass makes five things easy to find:
+A completed authoring pass makes these elements easy to find:
 
 1. the recurring job and trigger;
 2. the result the skill owns;
@@ -36,7 +36,7 @@ What/When/Boundaries/Result contract, add the rules that preserve semantic
 identity, and retain one boundary scenario.
 
 **Observable return:** A fresh-context collaborator can recognize a fitting
-task, create the two coordinated records, identify completion, and route a
+task, create the coordinated records, identify completion, and route a
 resolver mismatch back to its owner.
 
 ## Authoring path

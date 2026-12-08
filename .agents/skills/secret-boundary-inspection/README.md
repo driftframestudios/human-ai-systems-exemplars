@@ -29,7 +29,7 @@ or a named artifact.
 | --- | --- |
 | Situation | A release candidate contains source files, Git history, images, and a generated archive. |
 | Use | Prove the configured detector with a new canary, inspect the tree, exact index, available refs, and archive, then run a separate metadata observation for the images and archive. |
-| Observable return | The handoff receives a zero-finding, scope-explicit receipt, or pauses with a named private owner; metadata coverage remains a distinct adjacent claim. |
+| Observable return | The handoff receives a receipt confirming the inspected scopes are clear, or pauses with a named private owner; metadata coverage remains a distinct adjacent claim. |
 
 ## Working route
 

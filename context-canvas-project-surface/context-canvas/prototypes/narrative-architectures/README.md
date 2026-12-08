@@ -97,12 +97,12 @@ Vik Guru Worker:
 | Threadkeeping Ledger | `fg/schema/threadkeeping-ledger.schema.v0.1.json` | standalone context and compact public-safe continuity example |
 
 The exact schema bytes become immutable at publication. Contexts, examples,
-and family orientation remain revalidating companions. All four schemas use
+and family orientation remain revalidating companions. The schemas use
 Draft 2020-12 with local fragment references, so each schema file carries its
 complete dependency closure. The repository revision establishes the accepted
 source; the two receiving hosts establish their own delivery observations.
 
-The source family retains its material runtime fixtures. All four public-safe
+The source family retains its material runtime fixtures. The public-safe
 companion examples adapt state for open retrieval while preserving the original
 local fixtures and their prototype parity checks.
 

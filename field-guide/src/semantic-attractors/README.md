@@ -27,7 +27,7 @@ verifiable target state where the meaning survives:
 - Validate consequential rewrites with the model, retrieval system, training
   process, interface, or runtime that receives them.
 
-The three-rung ladder in the source guidance is a fitted authoring heuristic
+The ladder in the source guidance is a fitted authoring heuristic
 for generative instructions. Training-time, prompt-level, lexical,
 multilingual, embedding, and mechanistic studies measure different behavior;
 the receiving task decides whether a rewrite improves fit.
@@ -40,5 +40,4 @@ BOUNDARY: Private evidence stays private; public summaries carry reviewed source
 VERIFY: The docket, source-band row, and validation command identify the promoted state.
 ```
 
-The source guidance for this pass is
-`field-guide/src/semantic-attractors/Output Guidance Documentation \342\200\224 Semantic Attractor Design \342\200\224 Negation-Aware Instructions.md`.
+Read the [source guidance](<Output Guidance Documentation — Semantic Attractor Design — Negation-Aware Instructions.md>) for the full evidence and application boundary. Return to the [Field Guide index](../../README.md) or the [repository root](../../../README.md).

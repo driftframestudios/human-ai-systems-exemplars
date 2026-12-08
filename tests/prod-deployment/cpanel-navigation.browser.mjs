@@ -8,7 +8,7 @@ import { browserLaunchOptions, startStaticServer } from '../../tools/core-archit
 
 const catalog = '/showcase/';
 const catalogCanonical = 'https://vik.guru/showcase/';
-const cases = ['/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
+const cases = ['/making-the-work-visible/', '/adjustable-2x2/', '/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
 
 test('printed links, Showcase previews and the About Studio work from the built cPanel root', async t => {
   const root = path.resolve(process.argv[2] ?? '.prod-projection-build/primary-public');
@@ -51,6 +51,25 @@ test('printed links, Showcase previews and the About Studio work from the built 
     assert.equal(canonical, catalogCanonical, legacy);
   }
 
+  const rail = page.locator('nav[aria-label="Catalog entries"] a');
+  for (const [index, id] of ['catalog-making-the-work-visible', 'catalog-adjustable-2x2'].entries()) {
+    const card = page.locator('[data-debrief-list] > li').nth(index);
+    await expect(card).toHaveAttribute('id', id);
+    await expect(rail.nth(index)).toHaveAttribute('href', '#' + id);
+    await expect(rail.nth(index)).toHaveAccessibleName(await card.locator('h2').innerText());
+  }
+  await page.locator('#debrief-filter-case-brief').check();
+  const summary = page.locator('#catalog-adjustable-2x2 .debrief-card__case-brief');
+  await expect(summary).toBeVisible();
+  const design = summary.locator('details[data-case-brief-track="solution"]');
+  await design.locator('summary').click();
+  const decision = design.locator('a').first();
+  await expect(decision).toHaveAttribute('href', '/adjustable-2x2/#solution-debrief-title');
+  await decision.click();
+  await expect(page.locator(':target')).toHaveAttribute('id', 'solution-debrief-title');
+  await page.goBack();
+  await page.locator('#debrief-filter-catalog').check();
+
   const preview = page.locator('[data-debrief-preview]');
   for (const destination of cases) {
     const linkSelector = `a[href="${destination}"]`;
@@ -62,8 +81,11 @@ test('printed links, Showcase previews and the About Studio work from the built 
     const source = await card.getAttribute('data-catalog-preview-src');
     assert.ok(source, destination);
     await expect(image).toHaveAttribute('src', source);
-    await image.evaluate(element => element.decode());
-    assert.ok(await image.evaluate(element => element.naturalWidth > 0), destination);
+    await expect.poll(() => image.evaluate(async element => {
+      // Changing srcset during a preview swap can interrupt an earlier decode.
+      try { await element.decode(); } catch { return false; }
+      return element.complete && element.naturalWidth > 0;
+    }), { message: destination }).toBe(true);
   }
 
   await preview.locator('[data-preview-image-link]').click();
@@ -79,5 +101,36 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(
     page.locator('footer').getByRole('link', { name: "View the author's professional profile", exact: true }),
   ).toHaveAttribute('href', 'https://www.linkedin.com/in/vik-kudesia/');
+  const account = page.getByRole('link', {
+    name: 'Read how I used AI to build the Investment Studio end-to-end', exact: true,
+  });
+  await expect(account).toHaveAttribute('href', '/making-the-work-visible/');
+  await expect(account).toHaveAttribute('title', 'Making the Work Visible · Showcase case study');
+  await expect(account.locator('.canvas-link-icon')).not.toBeAttached();
+  await account.click();
+  await expect(page).toHaveURL(server.origin + '/making-the-work-visible/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Making the Work Visible');
+  const lab = page.locator('.component-lab');
+  const toggle = lab.locator('button[aria-expanded]');
+  const rack = lab.frameLocator('iframe');
+  await expect(lab.locator('iframe')).not.toHaveAttribute('src', /.+/);
+  await toggle.click();
+  const minutes = rack.locator('#session-minutes-exact');
+  await minutes.fill('45');
+  await toggle.click();
+  await toggle.click();
+  await expect(minutes).toHaveValue('45');
+  await rack.locator('#session-form button[type=submit]').first().click();
+  const reading = rack.locator('[data-session-readings]').first();
+  await expect(reading).toContainText('1h 45m');
+  await rack.locator('[data-action=undo]').click();
+  await expect(reading).toContainText('1h 30m');
+
+  const gallery = page.locator('.studio-gallery__images').first();
+  await gallery.scrollIntoViewIfNeeded();
+  assert.ok(await gallery.evaluate(grid => [...grid.querySelectorAll('figure')].every(figure => {
+    const bounds = figure.getBoundingClientRect();
+    return bounds.left >= 0 && bounds.right <= innerWidth + 1;
+  })), 'The desktop navigation rail leaves the gallery inside the viewport');
   assert.deepEqual(errors, []);
 });
