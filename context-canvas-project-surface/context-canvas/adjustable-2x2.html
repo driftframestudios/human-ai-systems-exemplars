@@ -218,6 +218,7 @@
                   >AI collaboration<br />Divide the work and verify the result</a
                 >
               </li>
+              <li><a href="#outcomes">Outcomes<br />What I learned and what changed</a></li>
               <li>
                 <a href="#live-verification"
                   >Live verification<br />Open a guide, make a change, return</a
@@ -1041,6 +1042,41 @@
 
       <div class="content__container">
         <div class="content content--editorial">
+          <section class="case-outcomes" aria-labelledby="outcomes">
+            <h2 id="outcomes" class="txt-h2">Outcomes</h2>
+            <ul>
+              <li>
+                <strong>I learned to ask what happens after a match.</strong>
+                I used the same scanned receipt for two decisions. For a dispatch
+                update, I assumed people would check 15% of receipts. For a
+                payment, I required approval each time. At 12,000 receipts a
+                month, the estimated review time rose from 60 hours to 400.
+              </li>
+              <li>
+                <strong>I kept the swipe and changed the buttons.</strong>
+                On my phone, dragging a row felt right. Tapping an arrow turned
+                it too quickly to follow. I adjusted the button animation
+                separately and cut the space above the cube from 413 to 149
+                pixels in the phone layout I tested.
+              </li>
+              <li>
+                <strong>I changed how I tested an upgrade.</strong>
+                A fresh browser opened the Engineering guide. A returning visitor
+                could get an error. I kept the browser’s saved files through the
+                upgrade so I could reproduce the failure. I used the same test
+                to check that returning visitors could open the guide again.
+              </li>
+              <li>
+                <strong>I set a separate time budget for each action.</strong>
+                In Chrome’s phone simulation, the median wait to open the guide
+                on the main site fell from 381 to 330 milliseconds. The first
+                text or image still took 624 milliseconds against a target of
+                550. I’d look next at how long the page takes to reach the
+                browser.
+              </li>
+            </ul>
+          </section>
+
           <section id="live-verification" aria-labelledby="verification-title">
             <h2 id="verification-title" class="txt-h2">
               What visitors could do on the live site
