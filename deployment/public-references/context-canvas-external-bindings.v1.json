@@ -1326,6 +1326,86 @@
       "selection_basis": "The published Adjustable 2×2 application is the primary route for trying this case."
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SOURCE",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Adjustable 2×2 source code and setup instructions."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENARIOS",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/docs/technical-field-guide.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Scenario design and technical topics."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_MOBILE",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/docs/research/guide.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Mobile walkthrough controls and interruption behavior."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LINKS",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/docs/view-links.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Decision identity and shared view links."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RULES",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/src/decision/rules.ts",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Rule evaluation and handling missing facts."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_COSTS",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/src/investment/model.mjs",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Labor cost and capacity calculations."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE_PROOF",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/tools/prove-host-release.mjs",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Deployment and rollback verification."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LOADER",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/src/field/scenario.ts",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "On-demand scenario loading and retries."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_PERFORMANCE",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/docs/performance/README.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Performance budgets and release comparisons."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENE",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/study/scene.mjs",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Cube rendering, rotation and interaction."
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LEARN",
       "url": "https://driftframestudios.com/learn.html",
       "allowed_carriers": [
