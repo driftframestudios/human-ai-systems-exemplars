@@ -291,7 +291,7 @@ test('rejects duplicate object members in the tracked authority matrix', async (
 test('accepts the repository inventory and validates its tracked matrix schema', async () => {
   const result = await runContextCanvasHeadRouteCheck();
   assert.equal(result.accepted, true, JSON.stringify(result.diagnostics, null, 2));
-  assert.equal(result.validation.pageCount, 40);
+  assert.ok(result.matrix.entries.some(entry => entry.source_path.endsWith("/adjustable-2x2.html") && entry.carrier === "canonical"));
   assert.equal(result.matrix.entries.length, result.validation.recordCount);
   assert.equal(result.matrix.counts.entries, result.matrix.entries.length);
   assert.deepEqual(

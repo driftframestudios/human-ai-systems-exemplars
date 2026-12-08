@@ -61,6 +61,7 @@ import {
 } from "./external-reference-contract.mjs";
 import {
   CONTEXT_CANVAS_SOURCE_ROOT,
+  EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES,
   formatContextCanvasHeadRouteDiagnostics,
   validateContextCanvasHeadRoutes,
 } from "./context-canvas-head-route-validator.mjs";
@@ -3877,7 +3878,7 @@ function carriesCompleteContextCanvasHeadPopulation(publication, primaryInputs) 
     const relative = path.posix.relative(CONTEXT_CANVAS_SOURCE_ROOT, sourcePath);
     return !relative.includes("/") && relative.endsWith(".html") && relative !== "404.html";
   });
-  return indexedTopLevelPages.length === 40 &&
+  return indexedTopLevelPages.length === EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES &&
     primaryInputs.has(`${CONTEXT_CANVAS_SOURCE_ROOT}/sitemap.xml`);
 }
 
@@ -4299,7 +4300,6 @@ function assertGeneratedContextCanvasHeadRoutes({
       registryReference,
       materializedRoutes: true,
     }),
-    expectedPageCount: 40,
     // The retained exemplar belongs to source validation. It remains outside
     // the production projection by design, so the generated carrier validates
     // its complete indexed population and sitemap here.

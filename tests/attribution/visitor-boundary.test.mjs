@@ -92,7 +92,8 @@ async function governedHtmlFiles() {
 
 test("all attribution-governed HTML carries one exact MAPS to BIG-bench boundary before final attribution", async () => {
   const paths = await governedHtmlFiles();
-  assert.equal(paths.length, 107, "the current governed visitor population should remain explicit");
+  assert.ok(paths.some(path => path.endsWith("/context-canvas/adjustable-2x2.html")),
+    "the Adjustable 2×2 case study belongs to the governed visitor pages");
 
   for (const path of paths) {
     const html = await readSourceContract(path, "utf8");

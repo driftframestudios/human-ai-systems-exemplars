@@ -125,7 +125,7 @@ async function waitForCaseBriefProjection(page) {
   await page.waitForFunction(() => (
     document.querySelectorAll(
       '[data-debrief-list] > [data-formats~="case-brief"]:not([hidden]) [data-card-case-briefs] > .debrief-card__case-brief',
-    ).length === 16
+    ).length === 17
   ));
 }
 
@@ -400,9 +400,9 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
     await waitForCaseBriefProjection(page);
 
     const projection = await inspectCaseBriefProjection(page);
-    assert.equal(projection.visibleCards, 12);
-    assert.equal(projection.articles.length, 16);
-    assert.equal(projection.disclosureCount, 32, "each compact account should expose two independent quick scans");
+    assert.equal(projection.visibleCards, 13);
+    assert.equal(projection.articles.length, 17);
+    assert.equal(projection.disclosureCount, 34, "each compact account should expose two independent quick scans");
     assert.equal(projection.genericFallbackCount, 0, "the catalog synthesizes no generic brief fallback");
     assert.equal(projection.linkedHeadingCount, 0, "explicit actions own the two destinations without a duplicate title link");
 
@@ -447,7 +447,7 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
       assert.equal(article.trackIntro, null, `${article.route} presents its quick scans directly`);
     }
 
-    assert.equal(projection.eras.length, 12);
+    assert.equal(projection.eras.length, 13);
     for (const era of projection.eras) {
       assert.ok(era.text, `${era.card} should name its era in Case Brief mode`);
       assert.equal(era.visible, true, `${era.card} should keep its era visible in Case Brief mode`);
@@ -479,8 +479,8 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
     await page.locator('input[data-filter][value="catalog"]').check();
     await chooseCaseBriefMode(page);
     const repeated = await inspectCaseBriefProjection(page);
-    assert.equal(repeated.articles.length, 16, "repeated mode changes should clone each projection once");
-    assert.equal(new Set(repeated.articles.map(article => article.route)).size, 16);
+    assert.equal(repeated.articles.length, 17, "repeated mode changes should clone each projection once");
+    assert.equal(new Set(repeated.articles.map(article => article.route)).size, repeated.articles.length);
     if ([390, 1024, 1440].includes(width)) {
       const retained = page.locator(
         '[data-case-brief-route="genomic-viewer-replatforming.html"] details[data-case-brief-track="implementation"]',
@@ -495,29 +495,31 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
       await retained.evaluate(node => node.removeAttribute("data-test-cycle-identity"));
     }
 
-    assert.match(await page.locator("[data-filter-status]").textContent(), /^Showing 16 summaries across 12 catalog cases/u);
+    assert.match(await page.locator("[data-filter-status]").textContent(), /^Showing 17 summaries across 13 catalog cases/u);
     assertTelemetry(telemetry);
   });
 }
 
-test("the catalog shows the shared introduction and the case study opens with its fields", async t => {
+test("a Showcase summary leads to the same case study and fields", async t => {
   const page = await browser.newPage();
   t.after(() => page.close());
-  await page.goto(server.origin + route);
-  await chooseCaseBriefMode(page);
-  const study = "genomic-viewer-replatforming.html";
-  const summary = page.locator(`[data-case-brief-route="${study}"] > .debrief-preview-slug`);
-  assert.ok(await summary.isVisible());
-  const wording = (await summary.textContent()).replace(/\s+/gu, " ").trim();
-  assert.ok(wording.length > 0);
+  for (const study of ["genomic-viewer-replatforming.html", "adjustable-2x2.html"]) {
+    await page.goto(server.origin + route);
+    await chooseCaseBriefMode(page);
+    const brief = page.locator(`[data-case-brief-route="${study}"]`);
+    const summary = brief.locator(":scope > .debrief-preview-slug");
+    assert.ok(await summary.isVisible());
+    const wording = (await summary.textContent()).replace(/\s+/gu, " ").trim();
+    assert.ok(wording.length > 0);
 
-  await page.goto(new URL(study, page.url()).href);
-  const glance = page.locator("#case-brief");
-  const introduction = glance.locator("h2 + p");
-  assert.equal((await introduction.textContent()).replace(/\s+/gu, " ").trim(), wording);
-  assert.equal(await introduction.isVisible(), false);
-  assert.ok(await glance.locator("dl").isVisible());
-  assert.ok(await glance.locator("dl + p").isVisible());
+    await brief.getByRole("link", { name: "Read the Case Study", exact: true }).click();
+    const glance = page.locator("#case-brief");
+    const introduction = glance.locator("h2 + p");
+    assert.equal((await introduction.textContent()).replace(/\s+/gu, " ").trim(), wording);
+    assert.equal(await introduction.isVisible(), false);
+    assert.ok(await glance.locator("dl").isVisible());
+    assert.ok(await glance.locator("dl + p").isVisible());
+  }
 });
 
 test("an optional quick-scan introduction carries visitors to its qualified narrative track", async t => {
@@ -582,11 +584,11 @@ test("an unknown track-group child rejects one projection as an atomic fallback"
   await page.waitForFunction(() => (
     document.querySelectorAll(
       '[data-debrief-list] > [data-formats~="case-brief"]:not([hidden]) [data-card-case-briefs] > .debrief-card__case-brief',
-    ).length === 15
+    ).length === 16
   ));
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.equal(projection.articles.length, 15);
+  assert.equal(projection.articles.length, 16);
   assert.equal(
     projection.articles.some(article => article.route === "choose-your-player-humatics.html"),
     false,
@@ -632,13 +634,13 @@ test("a missing EHR projection retains its complete ordinary card as one atomic 
   await page.waitForFunction(() => (
     document.querySelectorAll(
       '[data-debrief-list] > [data-formats~="case-brief"]:not([hidden]) [data-card-case-briefs] > .debrief-card__case-brief',
-    ).length === 11
+    ).length === 12
   ));
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.equal(projection.visibleCards, 12);
-  assert.equal(projection.articles.length, 11, "the five-route EHR card remains atomic when one source fails");
-  assert.equal(projection.disclosureCount, 22, "the eleven retained compact accounts should keep both quick scans");
+  assert.equal(projection.visibleCards, 13);
+  assert.equal(projection.articles.length, 12, "the five-route EHR card remains atomic when one source fails");
+  assert.equal(projection.disclosureCount, 24, "the retained compact accounts should keep both quick scans");
   assert.equal(projection.genericFallbackCount, 0);
   assert.equal(projection.linkedHeadingCount, 0);
   const failedEra = projection.eras.find(era => era.card === "catalog-ehr-integration");
@@ -668,7 +670,7 @@ test("a missing EHR projection retains its complete ordinary card as one atomic 
   });
   assert.equal(
     (await page.locator("[data-filter-status]").textContent()).trim(),
-    "11 of 16 summaries are displayed in the catalog. 5 case studies remain available in their catalog cards.",
+    "12 of 17 summaries are displayed in the catalog. 5 case studies remain available in their catalog cards.",
   );
 
   assertTelemetry(telemetry);
@@ -694,9 +696,9 @@ test("Case Brief mode reads every static scan from file URLs without request fai
   await waitForCaseBriefProjection(page);
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.equal(projection.visibleCards, 12);
-  assert.equal(projection.articles.length, 16);
-  assert.equal(projection.disclosureCount, 32);
+  assert.equal(projection.visibleCards, 13);
+  assert.equal(projection.articles.length, 17);
+  assert.equal(projection.disclosureCount, 34);
   await exerciseIndependentDisclosures(
     page,
     '[data-card-case-briefs] > .debrief-card__case-brief[data-case-brief-route="genomic-viewer-replatforming.html"]',
@@ -732,9 +734,9 @@ test("WebKit preserves the Case Brief contract over HTTP and direct-file viewing
     await waitForCaseBriefProjection(page);
 
     const projection = await inspectCaseBriefProjection(page);
-    assert.equal(projection.visibleCards, 12);
-    assert.equal(projection.articles.length, 16);
-    assert.equal(projection.disclosureCount, 32);
+    assert.equal(projection.visibleCards, 13);
+    assert.equal(projection.articles.length, 17);
+    assert.equal(projection.disclosureCount, 34);
     assert.ok(projection.eras.every(era => era.visible && era.overlaps.length === 0));
     await exerciseIndependentDisclosures(
       page,
@@ -823,7 +825,7 @@ test("print reveals every quick-scan body from the collapsed screen state", asyn
       visibleBodies: bodies.filter(body => getComputedStyle(body).display !== "none" && body.getClientRects().length > 0).length,
     };
   }));
-  assert.equal(printState.length, 32);
+  assert.equal(printState.length, 34);
   assert.ok(printState.every(state => state.open === false), "print should preserve the visitor's disclosure state");
   assert.ok(printState.every(state => state.visibleBodies >= 1), "print should reveal every quick-scan body");
   assertTelemetry(telemetry);

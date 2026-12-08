@@ -1,6 +1,6 @@
 # Showcase reading modes
 
-The nineteen catalog card slugs use their card's available width, owned by
+The catalog card slugs use their card's available width, owned by
 `.debrief-catalog__card .project--slug` in `styles/routes/debriefs.css`.
 Floated media then shapes the text's actual line room; the foundation's
 balanced wrapping remains active. The shared `--canvas-heading-measure`
@@ -36,7 +36,7 @@ on the case-study page or in the [compact source](../data/debrief-case-briefs.so
 Quick scans and related media belong to the catalog summary. Full Detail card
 descriptions belong to their individual cards.
 
-`npm run check:debrief-case-briefs` checks all sixteen routes without writing.
+`npm run check:debrief-case-briefs` checks the declared routes without writing.
 The builder compares edits with the last synchronized version recorded in the
 compact source. If two copies contain different revisions of the same summary,
 it names the route and the edited files before writing. Combine the wording you
@@ -62,7 +62,7 @@ attributes, the short doctype, and inline CSS and SVG minification.
 
 ## Verify reading modes
 
-The focused browser contract checks all sixteen compact accounts, thirty-two
+The focused browser contract checks the compact accounts, their
 independent disclosure controls, closed initial state, state-aware labels,
 related media, grouped EHR behavior, accurate status counts, repeated mode
 changes, and the complete-reading action across narrow, responsive-seam, and

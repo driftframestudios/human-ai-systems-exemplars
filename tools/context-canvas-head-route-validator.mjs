@@ -6,6 +6,7 @@ export const CONTEXT_CANVAS_HEAD_ROUTE_CONTRACT_ID =
   "context-canvas.head-route-authority.v1";
 export const CONTEXT_CANVAS_SOURCE_ROOT =
   "context-canvas-project-surface/context-canvas";
+export const EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES = 41;
 export const CONTEXT_CANVAS_404_PATH =
   `${CONTEXT_CANVAS_SOURCE_ROOT}/404.html`;
 export const CONTEXT_CANVAS_RETAINED_EXEMPLAR_PATH =
@@ -720,7 +721,7 @@ function rootCandidates(parsedBlocks) {
 
 export function deriveIndexedContextCanvasPages(
   primaryManifest,
-  { expectedPageCount = 40 } = {},
+  { expectedPageCount = EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES } = {},
 ) {
   const diagnostics = [];
   const source = "deployment/cpanel/primary-route-manifest.json";
@@ -1323,7 +1324,7 @@ export function validateContextCanvasHeadRoutes({
   documents,
   sitemapSource,
   authority: rawAuthority = null,
-  expectedPageCount = 40,
+  expectedPageCount = EXPECTED_CONTEXT_CANVAS_INDEXED_PAGES,
   requireStandingDocuments = true,
 }) {
   const authority = authorityAdapter(rawAuthority);
