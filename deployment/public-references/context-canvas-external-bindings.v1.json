@@ -1730,6 +1730,22 @@
       "selection_basis": "Source for tying release checks to the failure they need to catch."
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_SUPPORTIVE_CHANGE_WRITING_SKILL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/supportive-change-writing/SKILL.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "Writing guidance for explaining what someone can do next."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_PRACTITIONER_PROBE_SKILL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/practitioner-probe/SKILL.md",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "A method for turning an engineering question into a check a reviewer can repeat."
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL",
       "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/.agents/skills/proportionate-writing/SKILL.md",
       "allowed_carriers": ["anchor"],

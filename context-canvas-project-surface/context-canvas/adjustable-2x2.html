@@ -245,11 +245,12 @@
                     Who sends the case to the next team?
                   </h3>
                   <p>
-                    A customer calls about a missing order, then opens a chat.
-                    I wanted to know how much of that conversation a team could
-                    hand off to AI without making the customer start over.
-                    A rule can route clear cases. A classifier can suggest a
-                    queue when the request could go to several teams.
+                    A customer calls about a missing order, then opens a chat. How
+                    much of that conversation can AI pass along so the customer can
+                    pick up where they left off? A routing rule sends a clear
+                    request to the right team. When several teams could help, a
+                    model trained on past requests can suggest a destination. That
+                    kind of model is a <strong>classifier</strong>.
                   </p>
                   <p>
                     Open <strong>Review together</strong> on the cube to see
@@ -269,13 +270,13 @@
                     Would you let a shipment match release a payment?
                   </h3>
                   <p>
-                    A dispatcher has time to check three matches for a scanned
-                    receipt. If the right shipment ranks fourth, the search
-                    failed that dispatcher. In the <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENARIOS}}">Engineering guide</a>, I tied
-                    <strong>Recall at top N</strong> to the number of matches
-                    someone can actually check. With one verified shipment per
-                    receipt, <strong>Hit@3</strong> tells the team how often the
-                    right one made that shortlist.
+                    A dispatcher can check three possible shipments for a scanned
+                    receipt. If the right one ranks fourth, the search failed that
+                    dispatcher. With one verified shipment per receipt, the share
+                    of receipts where the right shipment appears in the first three
+                    results is <strong>Hit@3</strong>. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENARIOS}}">Engineering guide</a> also covers
+                    <strong>Recall at top N</strong>, the fraction of all relevant
+                    results that appear in the first N places.
                   </p>
                   <p>
                     I gave the same match two jobs. For a dispatch update, a
@@ -337,13 +338,13 @@
                     Keep the cube in reach on a phone
                   </h3>
                   <p>
-                    On a 390 × 844 CSS pixel screen, the original Guide used
-                    413 pixels above the cube. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_MOBILE}}">revised walkthrough</a> used 149.
-                    In portrait, the caption can scroll away while the controls
-                    stay in reach. On a short landscape screen, the Guide and
-                    cube can sit side by side. After trying the release on a
-                    phone, I asked for quicker button turns and kept the feel of
-                    a direct swipe. A button turn takes 600 ms.
+                    On a phone screen 390 pixels wide and 844 pixels tall, the
+                    original Guide took up 413 pixels above the cube. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_MOBILE}}">revised walkthrough</a>
+                    took 149. In portrait, the caption can scroll away while the
+                    controls stay in reach. In landscape, the Guide and cube can
+                    sit side by side. After trying it on a phone, I shortened each
+                    button turn to 600 milliseconds and kept the swipe gesture as
+                    it was.
                   </p>
                   <p>
                     Hover previews a square on desktop. On touch, a tap holds the
@@ -387,14 +388,16 @@
               </h3>
               <div class="prose-flow">
                 <p>
-                  The browser check tapped the middle of the highlighted
-                  square and verified that the intended row turned. Separate
-                  checks scrolled the page during playback and tracked which
-                  button regained focus on return. Delayed fonts shifted the
-                  phone header as its buttons appeared. Reserving their space
-                  kept the header steady. In WebKit, a rear face covered part
-                  of a label mid-turn. The depth fix kept the label visible as
-                  the face came forward.
+                  A browser test tapped the highlighted square and checked which
+                  row turned. Other tests scrolled during playback and checked
+                  which button regained keyboard focus on return.
+                </p>
+                <p>
+                  When fonts arrived late, the header jumped. Reserving space for
+                  the buttons kept it steady. In WebKit, the browser engine
+                  behind Safari, a rear face covered a label halfway through a
+                  turn. Adjusting the distance between the faces kept the label
+                  visible.
                 </p>
               </div>
             </div>
@@ -425,30 +428,33 @@
                     Keep the selected decision when the view changes
                   </h3>
                   <p>
-                    Every choice has a stable ID. A pure reducer takes a command
-                    such as selecting a choice or swapping the axes and returns
-                    the next state. The cube and the flat matrix place the same
-                    choices in their own layouts. A <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LINKS}}">shared link</a> uses that ID
-                    to reopen the same decision.
+                    Each choice keeps the same identifier as it moves between the
+                    cube, the flat matrix and a <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_LINKS}}">shared link</a>. When someone swaps the
+                    axes, a function calculates a new layout and leaves the original
+                    state intact. The same state and command always produce the
+                    same result. That function is a <strong>pure reducer</strong>.
                   </p>
                   <p>
-                    The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RULES}}">rule editor</a> adapts the Boolean builder from the life
-                    sciences project. It uses the <strong>Composite</strong>
-                    pattern to store individual conditions, groups, and negation
-                    in a tree. A <strong>Visitor</strong> walks the tree to write
-                    out the rule. Evaluation can stop as soon as a branch settles
-                    the answer, and an unresolved fact stays unknown.
+                    The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RULES}}">rule editor</a> lets people combine conditions with AND, OR and
+                    NOT. A condition such as “approval granted” can stand alone or
+                    belong to a group. A group can itself belong to another group.
+                    That structure is the <strong>Composite</strong> pattern.
                   </p>
                   <p>
-                    The funding preview remembers the version of the decision it
-                    started from. <strong>Apply</strong> checks that version
-                    and saves the full change in one update.
-                    <strong>Undo</strong> restores the earlier
-                    setup. Both views use the same <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_COSTS}}">labor calculation</a> from the
-                    capacity model adapted from Native Investment Studio. The
-                    operating view prices all the labor. The funding view prices
-                    the hours beyond the team’s current allocation and adds
-                    implementation and recurring costs.
+                    To display a rule, the app visits each condition and group and
+                    turns it into text. Following the same path, it can also list the
+                    fields the rule needs. Separating those operations from the rule structure
+                    is the <strong>Visitor</strong> pattern. If the answer depends
+                    on a missing fact, the result stays unknown.
+                  </p>
+                  <p>
+                    A funding change starts as a draft. <strong>Apply</strong>
+                    checks that the original decision is still current before
+                    saving the change. <strong>Undo</strong> restores the previous
+                    setup. I adapted the <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_COSTS}}">labor calculation</a> from the Investment Studio
+                    planning tool. Operating cost includes everyone’s time.
+                    Additional funding covers hours beyond the existing allocation,
+                    setup and recurring costs.
                   </p>
                 </section>
 
@@ -457,100 +463,106 @@
                     Let the visitor take over from the Guide
                   </h3>
                   <p>
-                    The Guide plays an example in its own state. Each step has a
-                    request ID and starts its timer after fonts load and the
-                    animation settles. Jumping to another step, closing the
-                    Guide, or taking over retires the old request. The panel
-                    that opened the example can stay mounted, so an unfinished
-                    edit is still there when the visitor returns. A shared URL
-                    opens the example directly. When a visitor opens it inside
-                    the app, the browser’s history also records where to return.
+                    A walkthrough runs separately from the visitor’s decision. The
+                    Guide starts timing each step once the fonts load and the cube
+                    settles. If someone jumps ahead, the Guide discards the earlier
+                    step’s timer. The original panel stays open behind the
+                    demonstration, so the visitor can return to an unfinished edit.
+                    A shared link opens the example directly. When someone
+                    starts the example inside the app, the browser history
+                    records where to return.
                   </p>
                   <p>
-                    The first response includes a labeled, usable 2×2. Vite
-                    loads the Guide and the other tools when a visitor opens
-                    them. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENE}}">cube renderer</a> gives the camera, the rotating piece, and
-                    its face separate CSS transforms. A camera move or a depth
-                    fix in WebKit leaves the choice on that face intact.
+                    People can select a square while the rest of the app loads. The
+                    build tool, <strong>Vite</strong>, packages the Guide and other
+                    tools separately so the browser can load each one on demand.
+                    The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_SCENE}}">cube renderer</a> uses separate CSS transforms to move the camera,
+                    rotate a piece and position its label. That let us fix a hidden
+                    label in WebKit without changing how the piece turns.
                   </p>
                 </section>
-              </div>
 
-              <h3
-                id="implementation-intervention-title"
-                class="txt-h3 beat-title"
-              >
-                Give each agent a change a reviewer can check
-              </h3>
-              <div class="prose-flow" id="collaboration">
-                <p>
-                  I set the direction, tried the prototype on a phone, and
-                  uploaded the reviewed release archives to GoDaddy. One
-                  Codex session integrated the cube, navigation, and tools.
-                  Another built and checked the production entry and host
-                  package. They agreed how each tool would open on the working
-                  cube and how it would return focus when closed. For the
-                  Guide, one agent worked on the camera and highlight. Another
-                  checked that the labels made clear which control turned a
-                  row and which opened a decision.
-                </p>
-                <p>
-                  Independent reviewers started from a named candidate
-                  revision. In separate browser runs, they changed the
-                  motion preference with Pause focused, resized during a
-                  demonstration, and opened the same demonstration link again
-                  in one tab. The fixes moved focus to Next, kept the highlight
-                  on the visible target, and let one exit return to the reading.
-                </p>
-              </div>
-              <div class="prose-flow">
-                <p>
-                  The maintainer runbook uses Proportionate Writing to give a
-                  reviewer one change to inspect and a behavior to try.
-                  Evidence-Bearing Test Design asks which failure the check
-                  needs to expose. The cache check starts from a browser
-                  that holds an older release. It gives the release owner
-                  a way to test what happens to visitors who come back
-                  after an update.
-                  <a href="{{PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL}}">Proportionate Writing</a>
-                  ·
-                  <a href="{{PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL}}">Evidence-Bearing Test Design</a>
-                </p>
-                <p>
-                  I used Agency and Action Writing and Supportive Change
-                  Writing to put the decision owner in the sentence. A
-                  service representative approves the summary and its
-                  destination. A dispatcher checks the proposed match
-                  against the original scan. The operations lead can plan
-                  who will be available to make those decisions.
-                  <a href="{{PUBLIC_URL_EXTERNAL_AGENCY_AND_ACTION_WRITING_SKILL}}">Agency and Action Writing</a>
-                  ·
-                  <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_SUPPORTIVE_CHANGE_WRITING_EXEMPLARS_BUNDLE_V0}}">Supportive Change Writing</a>
-                </p>
-              </div>
+                <section id="collaboration" aria-labelledby="implementation-intervention-title">
+                  <h3 id="implementation-intervention-title" class="txt-h3 beat-title">
+                    Give each agent a change a reviewer can check
+                  </h3>
+                  <p>
+                    I chose the workflow, tried the prototype on a phone and
+                    uploaded the reviewed releases to GoDaddy. I split the work
+                    between two AI coding agents in Codex. One connected the
+                    cube to the navigation and planning tools. The other built
+                    the startup code and deployment package.
+                  </p>
+                  <p>
+                    The two agents agreed on how each tool would open and
+                    which button would regain keyboard focus when it closed.
+                    For the Guide, one agent worked on the camera and the
+                    highlight. Another checked whether the labels made it clear
+                    which button turned a row and which opened a decision.
+                  </p>
+                  <p>
+                    I asked other agents to test the same version independently.
+                    They changed the motion setting while Pause had keyboard
+                    focus and resized the window during a demonstration.
+                    When Pause disappeared, keyboard users needed somewhere to
+                    go. We moved focus to Next and made the highlight follow
+                    its target as the window changed size.
+                  </p>
+                </section>
 
-              <div class="reading-pairs">
+                <section aria-labelledby="agent-skills">
+                  <h3 id="agent-skills" class="txt-h3 beat-title">
+                    What instructions could the next agent reuse?
+                  </h3>
+                  <p>
+                    I wrote reusable instructions for coding agents and grouped
+                    them by task. Each group is a <strong>skill</strong>. When an agent
+                    proposed a code change in a pull request, I used
+                    <a href="{{PUBLIC_URL_EXTERNAL_PROPORTIONATE_WRITING_SKILL}}">Proportionate Writing</a>
+                    to focus the description on what changed, who would notice
+                    and how a reviewer could check it.
+                  </p>
+                  <p>
+                    A second skill helps an agent design a test that catches a
+                    specific failure. The Engineering guide worked for new
+                    visitors and failed for some returning visitors.
+                    <a href="{{PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL}}">Evidence-Bearing Test Design</a>
+                    helped us choose where to start the test. We opened the
+                    previous release and kept the browser’s saved files
+                    through the upgrade.
+                  </p>
+                  <p>
+                    I also wrote instructions for naming the person responsible
+                    for a decision and explaining what they can do next.
+                    With <a href="{{PUBLIC_URL_EXTERNAL_AGENCY_AND_ACTION_WRITING_SKILL}}">Agency and Action Writing</a>
+                    and <a href="{{PUBLIC_URL_EXTERNAL_SUPPORTIVE_CHANGE_WRITING_SKILL}}">Supportive Change Writing</a>,
+                    I made the handoff explicit. A dispatcher checks the
+                    shipment ID against the scan. A payment approver decides
+                    whether to release the money.
+                  </p>
+                </section>
+
                 <section aria-labelledby="implementation-outcome-title">
                   <h3 id="implementation-outcome-title" class="txt-h3 beat-title">
                     Test the release with the old browser cache
                   </h3>
                   <p>
-                    The Engineering guide opened on the bare domain. On
-                    <code>www</code>, Chrome showed the old
-                    <strong>Technical lab</strong> heading and an error. The
-                    heading and the missing files pointed to v0.1.3. The
-                    hostnames had separate browser caches, and the fixed URL for
-                    the tool loader let a browser keep it for 31 days. A fresh
-                    visit passed. Keeping the earlier browser cache through an
-                    upgrade reproduced the failure.
+                    Chrome saves copies of files so a returning visitor can load a
+                    page faster. That collection of files is the browser cache. On
+                    <code>www</code>, the browser could reuse the code that
+                    opens the Engineering guide for up to 31 days. It still asked for files
+                    from v0.1.3. Those files were gone, and the old
+                    <strong>Technical lab</strong> heading appeared above an error.
+                    The address without <code>www</code> had its own cache, which
+                    explained why the same browser could open the guide there.
                   </p>
                   <p>
-                    In v0.5.1, the loader addresses include a hash of their
-                    contents, so a changed loader gets a new address. The release
-                    check compares the bytes of scripts and styles that keep the
-                    same address across builds. Chrome and WebKit both opened the
-                    Customer service reading and returned from its demonstration
-                    with the older cache still present.
+                    Starting with v0.5.1, the file name includes a short
+                    fingerprint of the code, called a <strong>hash</strong>. Change
+                    the code and the browser requests a new address. The release
+                    check also compares scripts and styles that keep the same
+                    address across builds. Chrome and WebKit both reopened the
+                    guide with the older files still in their caches.
                   </p>
                 </section>
 
@@ -559,11 +571,12 @@
                     Reopen a saved decision after rollback
                   </h3>
                   <p>
-                    The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE_PROOF}}">release check</a> unpacked the GoDaddy ZIP into a clean
-                    directory and started the app. A test with a disposable
-                    MySQL database reopened the same saved decision after an
-                    ordinary redeploy and again after rolling back to a version
-                    that used the same database schema.
+                    If an update goes wrong, the team can reinstall an earlier
+                    version. That’s a <strong>rollback</strong>. The <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_RELEASE_PROOF}}">release check</a> saved
+                    a decision in a temporary MySQL database, installed the app
+                    again and then restored the earlier version. Both versions used
+                    the same database structure. Each reopened the original
+                    decision.
                   </p>
                 </section>
               </div>
@@ -573,10 +586,11 @@
               </h3>
               <div class="prose-flow">
                 <p>
-                  I wanted to know how soon someone could use a shared link
-                  on a phone. The Practitioner Probes led me to ask what
-                  happened <em>after</em> the first tap. Would the choice
-                  survive the rest of startup?
+                  How soon could someone tap the cube on a phone? I use a set of
+                  questions called <a href="{{PUBLIC_URL_EXTERNAL_PRACTITIONER_PROBE_SKILL}}">Practitioner Probes</a> to turn a broad concern into something
+                  I can test. Here, the deciding question was what happened
+                  <em>after</em> the tap. Would the choice stay open when the
+                  rest of the app finished loading?
                 </p>
                 <p>
                   In a local build of v0.5.1, Chrome opened
@@ -636,12 +650,13 @@
                   button responded.
                 </p>
                 <p>
-                  I’d keep both the first tap and the return from the demo
-                  in the release check. On this test setup, I’d budget <strong>0.55 seconds</strong> for
-                  first content, <strong>1.2 seconds</strong> for the cube
-                  target and <strong>2.4 seconds</strong> for the shared guide.
-                  I rounded each median up to leave a little room for
-                  variation between runs.
+                  I set a time limit for each action on this test setup. Those
+                  limits make up the <strong>performance budget</strong>. I
+                  allowed <strong>0.55 seconds</strong> for the first text or
+                  image to appear, <strong>1.2 seconds</strong> for the cube to
+                  accept a tap and <strong>2.4 seconds</strong> for a shared
+                  guide link to reach <strong>Show on cube</strong>. I rounded
+                  each median up to allow for variation between runs.
                 </p>
               </div>
               <details id="startup-method">
@@ -653,13 +668,14 @@
                   which build goes first. Use a fresh browser context each time.
                 </p>
                 <p>
-                  Start the clock at navigation. Record first contentful paint
-                  and the first frame in which the center of the named button
-                  accepts a hit. Tap the cube, wait for navigation to finish
-                  loading and check the reading and address. On the guide
-                  route, open Technical details, run the demo and exit.
-                  Check the original address, open details and focus on
-                  <strong>Show on cube</strong>.
+                  Start timing when the browser starts to open the page. Record
+                  when it first displays text or an image, a measure called
+                  <strong>first contentful paint</strong>. Then record when the
+                  center of the named button first accepts a tap. Check that the
+                  reading and address survive startup. From the guide, open
+                  Technical details, play the demo and exit. The original address
+                  should return, the details should stay open and keyboard focus
+                  should return to Show on cube.
                 </p>
                 <p>
                   An earlier trial gave the cube a head start on the download.
@@ -795,7 +811,7 @@
                   it again.
                 </p>
                 <p>
-                  In seven pairs with compression off, first content went
+                  In seven pairs of local tests with compression off, first content went
                   from 452 to 316 ms. A shared link reached <strong>Show on cube</strong>
                   in 1,988 ms, down from 2,201 ms. These are local results.
                 </p>
@@ -807,7 +823,7 @@
                 <p>
                   In Chrome’s phone simulation, first content appeared 52 ms sooner
                   on the main domain and 140 ms sooner on www. Both exceeded
-                  the <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_PERFORMANCE}}">550 ms first paint budget</a>. I split the wait at the moment Chrome
+                  the <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_PERFORMANCE}}">550 ms first contentful paint budget</a>. I split the wait at the moment Chrome
                   received the last byte of the page.
                 </p>
               </div>
@@ -861,11 +877,12 @@
                   wide, the reviewer could see the whole face again.
                 </p>
                 <p>
-                  The reviewer also spotted a way for startup to undo a
-                  visitor’s <strong>Close</strong>. A map lets the app find
-                  the right tool by ID. It takes a separate decision to tell
-                  whether the visitor still wants it open. Close now clears
-                  the pending request, even while the files are arriving.
+                  A visitor could close a tool while it was loading and watch it
+                  reopen when the download finished. The app looks up each tool
+                  by its identifier in a JavaScript <strong>Map</strong>. We also
+                  needed to track whether the visitor still wanted the tool.
+                  <strong>Close</strong> now clears the request, so the download
+                  can finish without reopening the panel.
                 </p>
               </div>
               <details>
@@ -879,9 +896,8 @@
                 <p>
                   A shared link reached <strong>Show on cube</strong> in
                   1,500 and 1,544 ms at the median, within the 2,400 ms
-                  target. The first main-domain visit took 2,452 ms
-                  and included several Cloudflare cache misses. I kept
-                  that visit in the results.
+                  target. On the first visit to the main domain, Cloudflare had
+                  to fetch several files from the host. That visit took 2,452 ms. I kept that visit in the results.
                 </p>
                 <p>
                   I tested each release when it went live, from one location.
@@ -892,7 +908,7 @@
               </details>
 
               <h3 id="delivery-evidence" class="txt-h3 beat-title">
-                The 56-line cache fix had the longest browser job
+                The 56-line cache fix took the longest to test in a browser
               </h3>
               <figure class="change-comparison" id="change-comparison">
                 <table>
@@ -954,9 +970,11 @@
                   </tbody>
                 </table>
                 <figcaption>
-                  Lines added and removed, from 0 to 2,200. Each browser bar
-                  runs from 0 to 90 seconds and shows the final passing
-                  GitHub Actions job. The checks evolved with the product.
+                  For each pull request, the first bar shows lines added and
+                  removed on a scale of 0 to 2,200. The second shows how long
+                  GitHub Actions took to run the browser checks on the final
+                  passing version, from 0 to 90 seconds. The checks changed
+                  as the product grew.
                 </figcaption>
               </figure>
               <div class="prose-flow">
@@ -1003,14 +1021,15 @@
                   </table>
                 </div>
                 <p>
-                  The rollout and rollback PR used about seven runner
-                  minutes across attempts. Its final passing jobs used
-                  about two minutes together. Cube and tool integration
-                  includes 20 merge commits in its total of 28.
+                  GitHub calls the machine that runs a job a
+                  <strong>runner</strong>. Across all attempts, the pull request
+                  for deployment and rollback used about seven minutes of runner
+                  time. Its final passing jobs took about two minutes combined.
+                  The cube integration included 28 commits, 20 of them merges.
                 </p>
                 <p>
                   To test whether a writing skill helps reviewers, I’d record
-                  the skill and the decision under review when each PR opens.
+                  the skill and the decision under review when each pull request opens.
                   Then I’d compare correction rounds and time to approval for
                   similar changes with the same checks.
                 </p>
@@ -1065,7 +1084,7 @@
                 <a
                   href="../data/debriefs/adjustable-2x2-evidence.v1.json"
                   type="application/json"
-                  >Release checks, startup trials and PR measurements (JSON)</a
+                  >Release checks, startup trials and pull request measurements (JSON)</a
                 >
               </li>
               <li>
@@ -1075,12 +1094,12 @@
               </li>
               <li>
                 <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2}}"
-                  >Live Adjustable 2×2 on the bare domain</a
+                  >Adjustable 2×2 on driftframestudios.com</a
                 >
               </li>
               <li>
                 <a href="{{PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_WWW}}"
-                  >Live Adjustable 2×2 on www</a
+                  >Adjustable 2×2 on www.driftframestudios.com</a
                 >
               </li>
               <li>

@@ -17,6 +17,9 @@
   column-count: 1;
   max-inline-size: 68ch;
 }
+.reading-flow--grouped > .prose-flow + :is(details, .reading-pairs) {
+  margin-block-start: 2rem;
+}
 .reading-pairs {
   display: grid;
   gap: 2rem 4rem;
