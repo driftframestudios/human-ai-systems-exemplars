@@ -51,6 +51,18 @@ test('printed links, Showcase previews and the About Studio work from the built 
     assert.equal(canonical, catalogCanonical, legacy);
   }
 
+  await page.locator('#debrief-filter-case-brief').check();
+  const summary = page.locator('#catalog-adjustable-2x2 .debrief-card__case-brief');
+  await expect(summary).toBeVisible();
+  const design = summary.locator('details[data-case-brief-track="solution"]');
+  await design.locator('summary').click();
+  const decision = design.locator('a').first();
+  await expect(decision).toHaveAttribute('href', '/adjustable-2x2/#solution-debrief-title');
+  await decision.click();
+  await expect(page.locator(':target')).toHaveAttribute('id', 'solution-debrief-title');
+  await page.goBack();
+  await page.locator('#debrief-filter-catalog').check();
+
   const preview = page.locator('[data-debrief-preview]');
   for (const destination of cases) {
     const linkSelector = `a[href="${destination}"]`;
