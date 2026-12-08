@@ -32,6 +32,10 @@
         "checksPerPaidHour": 30,
         "dollarsPerPaidHour": 60,
         "fundedHoursPerMonth": 48,
+        "receiptsCheckedPercent": { "checkExceptions": 15, "checkEveryMatch": 100 },
+        "implementationDollars": 2400,
+        "trainingDollars": 600,
+        "ocrAndMatchingDollarsPerMonth": 480,
         "pilotMonths": 3,
         "currency": "USD"
       },

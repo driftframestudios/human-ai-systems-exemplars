@@ -306,6 +306,22 @@ test("the Adjustable 2×2 case carries locator-safe evidence with a reading dest
   }
   assert.ok(ids.has("database-release-proof") && ids.has("live-engineering-guide"),
     "Controlled release proof and live browser evidence remain separately addressable");
+
+  const freight = collection.records.find(({ id }) => id === "freight-policy");
+  const {
+    receiptsPerMonth, checksPerPaidHour, dollarsPerPaidHour, fundedHoursPerMonth,
+    receiptsCheckedPercent, implementationDollars, trainingDollars,
+    ocrAndMatchingDollarsPerMonth, pilotMonths,
+  } = freight.assumptions;
+  for (const [policy, share] of Object.entries(receiptsCheckedPercent)) {
+    const hours = receiptsPerMonth * share / 100 / checksPerPaidHour;
+    const extraLaborPerMonth = Math.max(0, hours - fundedHoursPerMonth) * dollarsPerPaidHour;
+    assert.deepEqual(freight.results[policy], {
+      checkingHoursPerMonth: Math.round(hours),
+      additionalPilotFundingDollars: Math.round(implementationDollars + trainingDollars +
+        pilotMonths * (extraLaborPerMonth + ocrAndMatchingDollarsPerMonth)),
+    }, `${policy} can be recalculated from the published assumptions`);
+  }
 });
 
 test("every local stylesheet linked by production-selected HTML belongs to the explicit closure", async () => {
