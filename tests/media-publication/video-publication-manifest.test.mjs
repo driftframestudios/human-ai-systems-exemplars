@@ -321,15 +321,22 @@ test("the bounded video manifest binds each carrier to one semantic family and v
   assert.equal(aboutSequence.release.physical_safari_ios, "pending");
   assert.equal(aboutSequence.release.human_page_release, "pending");
 
-  const batchFamilies = manifest.families.filter(
-    (family) => ![
-      "choose-your-player",
-      "about-problem-to-system-sequence",
-      "genomics-plate-history",
-    ].includes(family.semantic_id),
-  );
-  assert.equal(batchFamilies.length, 11);
-  for (const family of batchFamilies) {
+  const octoberReceivers = [
+    "clinical-trial-boolean-builder",
+    "cpg-pharma-conversational-ai",
+    "cpg-pharma-menu-bottleneck",
+    "cross-channel-integration",
+    "genomics-permissions",
+    "genomics-responsive-interface",
+    "genomics-sequencing-process",
+    "genomics-specimen-qa-biomarker",
+    "poda-cpg-pharma",
+    "strategy-canvas-product-leadership",
+    "threadkeeping-cpg-pharma",
+  ];
+  for (const id of octoberReceivers) {
+    const family = manifest.families.find((entry) => entry.semantic_id === id);
+    assert.ok(family, `${id} retains its browser evidence`);
     assert.equal(family.release.local_browser.standing, "observed");
     assert.equal(family.release.local_browser.observed_on, "2026-10-10");
     assert.equal(

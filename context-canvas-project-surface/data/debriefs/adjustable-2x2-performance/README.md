@@ -1,6 +1,30 @@
 # Adjustable 2×2 performance record
 
-[Download the samples and budgets](performance.v1.json). Each live column compares v0.5.2 with v0.5.3 on December 8, 2026. Values are medians in milliseconds. The first three limits began as local regression budgets. The last covers the first guide open with compression.
+[Download the samples and budgets](performance.v1.json).
+
+## Local release comparison for v0.5.4
+
+Each pair alternated production builds under the phone profile below. The first three rows use seven cold visits per build on Node. The guide actions use five sessions per build with gzip. All times are medians in milliseconds.
+
+| Action | v0.5.3 | v0.5.4 | Limit |
+| --- | ---: | ---: | ---: |
+| See the opening choices | 452 | 316 | 550 |
+| Tap Review together | 1,118 | 1,017 | 1,200 |
+| Follow a shared link to Show on cube | 2,201 | 1,988 | 2,400 |
+| Open the guide from Workspace | 376 | 348 | 500 |
+| Reopen it | 31 | 31 | Observe |
+| Switch to Procurement | 12 | 116 | Observe |
+| Return to Customer service | 10 | 12 | Observe |
+
+The opening HTML carries the two stylesheets that previously delayed the first paint. In five additional cold gzip pairs, HTML grew from 4,524 to 19,246 bytes and finished at 101 and 127 ms. First paint moved from 320 to 180 ms. A matching document validator lets the server return 304 on the next visit. Measure both addresses after upload to isolate host and CDN effects.
+
+The compressed shared guide delivered 315,386 and 298,066 bytes through Show on cube. A visitor now gets the menu and one scenario alongside the panel. Switching to a new scenario costs one request. Its twelve topics stay together. For S scenarios and T topics, the build still processes O(S × T) readings. The browser starts with O(S + T) records and retains O(S + K × T) after K distinct scenarios. A map keeps each scenario’s loading state and completed reading under its ID. A late response can fill its own entry while the active route chooses what to display.
+
+Use the scenarioPairs series for this comparison. For switch timings, reopen the guide, tap Next scenario and then Previous scenario. Measure from each click to the first animation frame with the requested question laid out. Check the question and requested files each time. The Node and gzip series keep the uncompressed control separate.
+
+## Live comparison through v0.5.3
+
+Each live column compares v0.5.2 with v0.5.3 on December 8, 2026. Values are medians in milliseconds. The first three limits began as local regression budgets. The last covers the first guide open with compression.
 
 | Visitor action | Main domain | www | Proposed limit |
 | --- | ---: | ---: | ---: |
@@ -26,7 +50,7 @@ The earlier hosted v0.4.0 comparison used three cold visits. First paint fell in
 
 ## Work and memory as the catalog grows
 
-These bounds describe the source in v0.5.3 with fixed-size IDs, typical constant-time keyed access and bounded record sizes. The byte measurements describe files. Heap use and CPU duration require their own measurements.
+These bounds describe the v0.5.3 baseline with fixed-size IDs, typical constant-time keyed access and bounded record sizes. The byte measurements describe files. Heap use and CPU duration require their own measurements.
 
 | Operation | Time and space | Decision |
 | --- | --- | --- |
@@ -36,9 +60,9 @@ These bounds describe the source in v0.5.3 with fixed-size IDs, typical constant
 | Cube readings | For each of P turns, turnReading scans S scenarios, checks up to V variants per match and builds A activity entries. Time is O(P × (S × (1 + V) + A)). Output holds O(P × (S + A)) references and entries, plus O(S) temporary scan space. | If measurements warrant it, index peers by comparison and outcome once. Keep the active scenario and variant as identities. A lookup still has to return the matching peers. |
 | Drawing and export | Drawing cost follows visible faces. Eager descent through four children per level would grow as O(4^D). A snapshot covering W × H pixels takes O(W × H) raster space. A four-byte pixel buffer at 1,800 × 2,040 is about 14.7 MB before encoding. | Keep one active cube and its departing peer. Load export code on demand and allocate pixels only for a requested image. |
 
-## Next loading experiments
+## Loading experiments from v0.5.3
 
-The build inventory uses emitted JavaScript and Node gzip. The content probe serializes each named object separately as compact UTF-8 JSON and gzips it. Compression varies with grouping. Measure any savings in a built candidate.
+The v0.5.3 build inventory uses emitted JavaScript and Node gzip. The content probe serializes each named object separately as compact UTF-8 JSON and gzips it. Compression varies with grouping. Measure any savings in a built candidate.
 
 1. **Split by scenario first.** The 32.7 kB compressed guide panel includes all nine scenarios and twelve topics. Compact scenario data alone measures 19.1 kB compressed, versus 2.4 kB for Customer service and 314 bytes for the menu IDs, areas and actions. Fetch the selected scenario alongside the panel. Keep its topics together so moving from Search to Recall stays immediate. Compare first open and first switch. Rapid switches, Back, Close and Retry must preserve the current selection, focus and report.
 2. **Separate cube prose from setup validation.** Workspace loads the 30.3 kB compressed reading library with the session. It contains setup definitions, shared contracts, scenario faces and tool notes. Load face text for a recognized saved setup, preview or demo. Keep validation available immediately. A peer index can expose names and choices before fetching another scenario’s text.
