@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en" data-initial-view="desk" data-motion="full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <meta name="robots" content="noindex" />
+    <title>Studio Rack — precision control sampler</title>
+    <link rel="stylesheet" href="lab.css" />
+    <script defer src="../../../collaboration/embedded-content-fit.js"></script>
+    <script defer src="lab.js"></script>
+  </head>
+  <body>
+    <main class="shell" data-studio-rack>
+      <header class="mast">
+        <div>
+          <p class="label">Investment Studio · Component lab</p>
+          <h1>Studio Rack</h1>
+          <p class="intro">
+            Change a workshop’s duration with a dial or type the exact time.
+            Compare the draft estimate with the current cost before you apply
+            it.
+          </p>
+        </div>
+        <div class="edition">
+          <div class="tiny-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <strong>Session controls</strong>Lab 0.1.0
+        </div>
+      </header>
+      <nav class="route-rail" aria-label="Studio Rack lab views">
+        <button
+          type="button"
+          class="route"
+          data-view="desk"
+          aria-pressed="true"
+          aria-controls="view-desk"
+        >
+          <span class="index">01</span><span>Session desk</span>
+        </button>
+        <button
+          type="button"
+          class="route"
+          data-view="dials"
+          aria-pressed="false"
+          aria-controls="view-dials"
+        >
+          <span class="index">02</span><span>Dial variations</span>
+        </button>
+        <button
+          type="button"
+          class="route"
+          data-view="change"
+          aria-pressed="false"
+          aria-controls="view-change"
+        >
+          <span class="index">03</span><span>Change faders</span>
+        </button>
+        <button
+          type="button"
+          class="route"
+          data-view="quality"
+          aria-pressed="false"
+          aria-controls="view-quality"
+        >
+          <span class="index">04</span><span>Quality faders</span>
+        </button>
+        <button
+          type="button"
+          class="route"
+          data-view="sequence"
+          aria-pressed="false"
+          aria-controls="view-sequence"
+        >
+          <span class="index">05</span><span>Session sequencer</span>
+        </button>
+        <button
+          type="button"
+          class="route"
+          data-view="support"
+          aria-pressed="false"
+          aria-controls="view-support"
+        >
+          <span class="index">06</span><span>Support pads</span>
+        </button>
+      </nav>
+      <div class="amp">
+        <div class="transport">
+          <div class="transport-group">
+            <span class="version" data-revision>REV 001</span
+            ><span class="patch">Local example</span
+            ><span class="pill" data-history-count>0 saved edits</span
+            ><button type="button" class="btn" data-action="undo" disabled>
+              Undo
+            </button>
+          </div>
+          <div class="transport-group">
+            <label for="motion">Motion</label
+            ><select id="motion">
+              <option value="full">Full-speed</option>
+              <option value="half">Half-speed</option>
+              <option value="off">Off</option></select
+            ><button type="button" class="btn ghost" data-action="reset">
+              Reset example
+            </button>
+          </div>
+        </div>
+        <section
+          class="view"
+          id="view-desk"
+          data-pane="desk"
+          aria-labelledby="desk-title"
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="desk-title" tabindex="-1">Mix one working session.</h2>
+              <p class="light-quiet">
+                A duration proposal and a person’s rate have their own Apply.
+                The accepted reading below follows saved values.
+              </p>
+            </div>
+            <div class="scope-label">
+              AUTHORED EXAMPLE<br />Planning, not elapsed time
+            </div>
+          </div>
+          <div class="field-row" style="margin-bottom: 18px">
+            <div class="field">
+              <label for="desk-session">Inspect a working session</label
+              ><select id="desk-session" data-select-session></select>
+            </div>
+            <button
+              type="button"
+              class="btn dark"
+              data-action="open-editor"
+              hidden
+            >
+              Reopen session controls
+            </button>
+          </div>
+          <div class="desk-layout">
+            <div data-session-slot="desk"></div>
+            <div
+              id="desk-rate"
+              class="module chocolate"
+              data-rate-host="compact"
+            ></div>
+          </div>
+          <dl class="readings" data-session-readings></dl>
+          <div class="note">
+            Close keeps your draft. Cancel edits restores the current values.
+            Undo reverses the last change you applied.
+          </div>
+        </section>
+        <section
+          class="view"
+          id="view-dials"
+          data-pane="dials"
+          aria-labelledby="dials-title"
+          hidden
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="dials-title" tabindex="-1">
+                One quantity. Several receivers.
+              </h2>
+              <p class="light-quiet">
+                These are live views of the same draft. Fixed light and housing
+                stay still; only the pointer turns. Source profiles retain their
+                separate standing.
+              </p>
+            </div>
+            <div class="scope-label">ABSOLUTE TIME<br />RELATIVE MONEY</div>
+          </div>
+          <div class="atlas-grid" data-atlas></div>
+          <div class="module paper" style="margin-top: 16px">
+            <h3>Choose the fitting route.</h3>
+            <div
+              class="scroll-region"
+              role="region"
+              tabindex="0"
+              aria-label="Precision control comparison"
+            >
+              <table class="control-table">
+                <caption>
+                  Same proposal, different interaction meanings
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Receiver</th>
+                    <th scope="col">Tactile input</th>
+                    <th scope="col">Exact / single-point</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Hours & minutes</th>
+                    <td>Absolute 270° arc; 24-hour total ceiling</td>
+                    <td>Whole-number fields; ±1 hour / minute</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Hourly rate</th>
+                    <td>Relative $10 and $5 detents; 12° per step</td>
+                    <td>Cent-preserving amount; ±$1</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Emphasis</th>
+                    <td>0–25 parts, framework-specific channels</td>
+                    <td>Matching component-named fields</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Quality</th>
+                    <td>Five-step settings; separate sigma threshold</td>
+                    <td>Named exact settings; explicit illustration scope</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <details class="exact-settings">
+            <summary>Rehearse unknown input and recovery</summary>
+            <p class="small light-quiet">
+              A blank hourly rate stays unknown until a deliberate entry or rate
+              gesture. Invalid raw spelling stays available for repair.
+            </p>
+            <div class="recovery-tools">
+              <button class="btn" type="button" data-action="unknown-rate">
+                Try unknown rate</button
+              ><button class="btn" type="button" data-action="invalid-time">
+                Try incomplete minutes</button
+              ><button class="btn" type="button" data-action="repair-time">
+                Repair minutes</button
+              ><button class="btn" type="button" data-action="remount">
+                Rehearse owner replacement
+              </button>
+            </div>
+          </details>
+          <div class="note">
+            Source duration fields are 68px with 30px circular faces. This lab
+            preserves those visual faces inside separate 44px hit areas. The
+            receiver spacing is an explicit touch-friendly adaptation.
+          </div>
+        </section>
+        <section
+          class="view"
+          id="view-change"
+          data-pane="change"
+          aria-labelledby="change-title"
+          hidden
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="change-title" tabindex="-1">Make emphasis tangible.</h2>
+              <p class="light-quiet">
+                Change uses gold active fill and a ribbed thumb. Framework
+                components read their strongest associated channel; an
+                adjustment sets those channels together.
+              </p>
+            </div>
+            <div class="scope-label">
+              0–25 PARTS<br />Discussion, not a score
+            </div>
+          </div>
+          <div class="bank-controls">
+            <div class="field">
+              <label for="framework">Selected framework</label
+              ><select id="framework">
+                <option value="adkar">ADKAR</option>
+                <option value="kotter">Kotter / Accelerators</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="lens">Interpretive lens preset</label
+              ><select id="lens">
+                <option value="people">Affected people</option>
+                <option value="executive">Executive value</option>
+                <option value="quality">Quality / safety</option>
+              </select>
+            </div>
+            <button class="btn" type="button" data-action="apply-lens">
+              Use authored preset
+            </button>
+          </div>
+          <div class="fader-bank change" data-change-bank></div>
+          <details class="exact-settings" open>
+            <summary>Choose exact settings</summary>
+            <div class="exact-grid" data-change-exact></div>
+          </details>
+          <details class="exact-settings">
+            <summary>Shared attention values</summary>
+            <p class="small light-quiet">
+              Stored channel identities persist when the framework changes.
+              Incomplete exact entries travel with their channel.
+            </p>
+            <div class="exact-grid" data-shared-exact></div>
+          </details>
+          <div class="feedback" id="change-error"></div>
+          <div class="editor-actions">
+            <button
+              class="btn primary"
+              type="button"
+              data-action="apply-change"
+            >
+              Apply emphasis</button
+            ><button
+              class="btn ghost"
+              type="button"
+              data-action="cancel-change"
+            >
+              Cancel edits</button
+            ><span class="small light-quiet" data-change-reading></span>
+          </div>
+          <div class="note">
+            A framework switch changes the reading; a lens preset deliberately
+            changes the proposal. These settings express authored attention,
+            separate from measured readiness and professional judgment.
+          </div>
+        </section>
+        <section
+          class="view"
+          id="view-quality"
+          data-pane="quality"
+          aria-labelledby="quality-title"
+          hidden
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="quality-title" tabindex="-1">
+                Give review its own instrument.
+              </h2>
+              <p class="light-quiet">
+                Quality keeps its distinct native fader skin. Settings propose a
+                check arrangement; required pads explain why they stay included.
+              </p>
+            </div>
+            <div class="scope-label">
+              AUTHORED SETTINGS<br />Review authority stays human
+            </div>
+          </div>
+          <div class="fader-bank quality" data-quality-bank></div>
+          <div class="quality-bottom">
+            <div class="reference-screen">
+              <span class="label">NORMAL REFERENCE / THRESHOLD</span
+              ><strong data-sigma-reading>±3.0 σ</strong>
+              <p class="small" data-pressure-reading>
+                Authored illustration / wider reference tails
+              </p>
+              <p class="small">
+                The source application owns its full mathematical plot and
+                financial model. This sampler shows the threshold and check
+                arrangement.
+              </p>
+            </div>
+            <div class="module">
+              <div class="module-head">
+                <h3>Checks in this proposal</h3>
+                <span class="pill" data-check-count></span>
+              </div>
+              <div class="quality-pads" data-quality-pads></div>
+            </div>
+          </div>
+          <details class="exact-settings">
+            <summary>Choose exact quality settings</summary>
+            <div class="exact-grid" data-quality-exact></div>
+          </details>
+          <div class="feedback" id="quality-error"></div>
+          <div class="editor-actions">
+            <button
+              class="btn primary"
+              type="button"
+              data-action="apply-quality"
+            >
+              Apply illustration</button
+            ><button
+              class="btn ghost"
+              type="button"
+              data-action="cancel-quality"
+            >
+              Cancel edits
+            </button>
+          </div>
+          <div class="note">
+            Raise Review demand above Balanced: Security and privacy and
+            Independent review remain included with a written lock cue. These
+            are example rules, separate from a receiving organization’s review
+            obligations.
+          </div>
+        </section>
+        <section
+          class="view"
+          id="view-sequence"
+          data-pane="sequence"
+          aria-labelledby="sequence-title"
+          hidden
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="sequence-title" tabindex="-1">
+                Arrange the work, keep its identity.
+              </h2>
+              <p class="light-quiet">
+                Period groups open a closer view. Numbered pads inspect a
+                session; the separate plus appends an occurrence.
+              </p>
+            </div>
+            <div class="scope-label">
+              PLAN / PERIOD / SESSION<br />Independent scopes
+            </div>
+          </div>
+          <div class="scope-rail">
+            <div class="scope-buttons" data-plan-scope></div>
+            <div class="scope-buttons">
+              <button
+                class="btn"
+                type="button"
+                data-action="period-overview"
+                hidden
+              >
+                Plan overview</button
+              ><span class="pill" data-period-reading>All periods</span>
+            </div>
+          </div>
+          <div
+            class="scroll-region"
+            role="region"
+            tabindex="0"
+            aria-label="Period board"
+          >
+            <div class="board" data-board></div>
+          </div>
+          <div
+            class="session-slot sequence-session"
+            data-session-slot="sequence"
+          ></div>
+          <div class="module" style="padding: 14px; margin-top: 16px">
+            <div
+              class="scroll-region"
+              role="region"
+              tabindex="0"
+              aria-label="Session track table"
+            >
+              <table class="track-table" data-tracks></table>
+            </div>
+          </div>
+          <div class="sequence-topics">
+            <span><i class="legend-mark"></i>Within funded time</span
+            ><span><i class="legend-mark extra"></i>Extra investment</span
+            ><span
+              ><i class="legend-mark pause"></i>Paused: planned value
+              retained</span
+            >
+          </div>
+          <div class="note">
+            All plans / New plan creates a separate activity. A loaded plan /
+            Add session appends one occurrence and retains earlier placements.
+            Both accept directly into the same local Undo history.
+          </div>
+        </section>
+        <section
+          class="view"
+          id="view-support"
+          data-pane="support"
+          aria-labelledby="support-title"
+          hidden
+        >
+          <div class="view-header">
+            <div>
+              <h2 id="support-title" tabindex="-1">
+                Selection is not participation.
+              </h2>
+              <p class="light-quiet">
+                Native checkboxes change the person/session relationship
+                directly. Session headings inspect settings. Each person
+                contributes the full selected session duration.
+              </p>
+            </div>
+            <div class="scope-label">
+              WHOLE-SESSION MEMBERSHIP<br />Planned effort and known value
+            </div>
+          </div>
+          <div class="support-tools">
+            <div class="field">
+              <label for="spread-person">Session spread for</label
+              ><select id="spread-person" data-select-person></select>
+            </div>
+            <div>
+              <div class="spread" aria-label="Whole-plan session spread">
+                <button type="button" data-spread="one" aria-pressed="false">
+                  One plan</button
+                ><button type="button" data-spread="half" aria-pressed="false">
+                  Half</button
+                ><button type="button" data-spread="all" aria-pressed="false">
+                  All plans
+                </button>
+              </div>
+              <p class="spread-reading" data-spread-reading></p>
+            </div>
+          </div>
+          <div
+            class="scroll-region"
+            role="region"
+            tabindex="0"
+            aria-label="People by working session participation"
+          >
+            <table class="support-table" data-support></table>
+          </div>
+          <div class="sequence-topics">
+            <span>☑ Included / direct accepted relationship</span
+            ><span>○ Available / add participation</span
+            ><span>Ⅱ Paused / planned time and money retained</span>
+          </div>
+          <dl class="readings support-summary" data-support-readings></dl>
+          <div class="note" data-sole-hint>
+            A session keeps at least one participant. Add another person before
+            removing the final included person. Whole-plan presets preserve
+            sole-participant rows.
+          </div>
+        </section>
+        <div
+          class="receipt"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          data-receipt
+        >
+          <strong>READY</strong> · Select a control. Exact values and accepted
+          history remain separate.
+        </div>
+      </div>
+      <div class="public-boundary">
+        The people, sessions and rates are examples. Reloading the page resets
+        your changes.
+      </div>
+      <footer class="footnotes">
+        <p>
+          Studio Rack / precision dials & faders<br /><span class="quiet"
+            >Investment Studio component lab</span
+          >
+        </p>
+        <p class="mono">
+          Lab 0.1.0<br />Vikrant Varun Kudesia / Driftframe Studios, LLC
+        </p>
+      </footer>
+      <noscript
+        ><p class="no-js">
+          Enable JavaScript to adjust the controls in this example.
+        </p></noscript
+      >
+    </main>
+  </body>
+</html>

@@ -1368,6 +1368,281 @@
         "physical_safari_ios": "pending",
         "human_page_release": "pending"
       }
+    },
+    {
+      "semantic_id": "adjustable-2x2-funding",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Adjustable 2×2",
+      "visitor_page": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+      "visitor_placement": "inside #funding-movie and before #freight-approval",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "e52eee737cd8e0638589c6e25935c455eeab049e70eac369ad000fbde225e3f9"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-funding/v1.0.0/movie.mp4",
+          "object_key": "v1/video/adjustable-2x2-funding/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "e52eee737cd8e0638589c6e25935c455eeab049e70eac369ad000fbde225e3f9",
+          "bytes": 2812737,
+          "width": 1440,
+          "height": 960,
+          "duration_seconds": 12.88,
+          "frame_rate": "25/1",
+          "audio_standing": "verified_silent"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-funding/v1.0.0/poster.webp",
+          "object_key": "v1/video/adjustable-2x2-funding/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "b3ea80e72ba2db93d21e9740154bf133a6e696552d2bae1dcccdbff4bb06a0a9",
+          "bytes": 148078,
+          "width": 1440,
+          "height": 960,
+          "source_master_sha256": "e52eee737cd8e0638589c6e25935c455eeab049e70eac369ad000fbde225e3f9",
+          "timestamp_seconds": 7.04,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 94,
+              "metadata": "none"
+            }
+          },
+          "selection_reason": "The payment policy places staff hours beside the funding gap.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_freight_scenario",
+            "rights_standing": "author_approved_application_capture",
+            "evidence": "planning/media-publication/exercises/adjustable-2x2.md"
+          }
+        }
+      },
+      "accessibility": {
+        "branch": "verified_silent_visual_sequence",
+        "accessible_name": "Who approves a payment?",
+        "figure_caption_id": "funding-caption",
+        "visual_sequence_id": "funding-sequence",
+        "visual_sequence_relationship": "aria-details",
+        "captions_standing": "not_applicable_verified_silent_source",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "adjustable-2x2-match",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Adjustable 2×2",
+      "visitor_page": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+      "visitor_placement": "inside #match-movie and before #phone-guide",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "cb147461c92f9bdb43053cc930d9f88b46317bfa35aba084326519e115fd6b32"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-match/v1.0.0/movie.mp4",
+          "object_key": "v1/video/adjustable-2x2-match/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "cb147461c92f9bdb43053cc930d9f88b46317bfa35aba084326519e115fd6b32",
+          "bytes": 3862422,
+          "width": 1440,
+          "height": 960,
+          "duration_seconds": 13.88,
+          "frame_rate": "25/1",
+          "audio_standing": "verified_silent"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-match/v1.0.0/poster.webp",
+          "object_key": "v1/video/adjustable-2x2-match/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "41e5c7b920a0791d2f50f351eb4a3ae6111cf49271f0b325aa9acb44572c0fb7",
+          "bytes": 108938,
+          "width": 1440,
+          "height": 960,
+          "source_master_sha256": "cb147461c92f9bdb43053cc930d9f88b46317bfa35aba084326519e115fd6b32",
+          "timestamp_seconds": 4.44,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 94,
+              "metadata": "none"
+            }
+          },
+          "selection_reason": "The cube shows which records the dispatcher combines.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_freight_scenario",
+            "rights_standing": "author_approved_application_capture",
+            "evidence": "planning/media-publication/exercises/adjustable-2x2.md"
+          }
+        }
+      },
+      "accessibility": {
+        "branch": "verified_silent_visual_sequence",
+        "accessible_name": "Which shipment matches the receipt?",
+        "figure_caption_id": "match-caption",
+        "visual_sequence_id": "match-sequence",
+        "visual_sequence_relationship": "aria-details",
+        "captions_standing": "not_applicable_verified_silent_source",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "adjustable-2x2-orientation",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Adjustable 2×2",
+      "visitor_page": "context-canvas-project-surface/context-canvas/adjustable-2x2.html",
+      "visitor_placement": "inside #orientation-movie and before #case-brief",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "cb62acb251e0d029f756c71ab92891fa66c6be0381011c58cd7c736a1cf28a15"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-orientation/v1.0.0/movie.mp4",
+          "object_key": "v1/video/adjustable-2x2-orientation/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "cb62acb251e0d029f756c71ab92891fa66c6be0381011c58cd7c736a1cf28a15",
+          "bytes": 4955806,
+          "width": 1440,
+          "height": 960,
+          "duration_seconds": 32.76,
+          "frame_rate": "25/1",
+          "audio_standing": "verified_silent"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/adjustable-2x2-orientation/v1.0.0/poster.webp",
+          "object_key": "v1/video/adjustable-2x2-orientation/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "d753e487ed62d1bccc530388fddc93f2a7c2a233f322f145c4a2ae8a77b7059e",
+          "bytes": 174962,
+          "width": 1440,
+          "height": 960,
+          "source_master_sha256": "cb62acb251e0d029f756c71ab92891fa66c6be0381011c58cd7c736a1cf28a15",
+          "timestamp_seconds": 1.2,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 94,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The front of the cube shows the starting question and the controls for changing it.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_cube_walkthrough",
+            "rights_standing": "author_approved_application_capture",
+            "evidence": "planning/media-publication/exercises/adjustable-2x2.md"
+          }
+        }
+      },
+      "accessibility": {
+        "branch": "verified_silent_visual_sequence",
+        "accessible_name": "How does the cube work?",
+        "figure_caption_id": "orientation-caption",
+        "visual_sequence_id": "orientation-sequence",
+        "visual_sequence_relationship": "aria-details",
+        "captions_standing": "not_applicable_verified_silent_source",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-08",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
     }
   ]
 }

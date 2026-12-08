@@ -9,65 +9,67 @@
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
   <article data-case-brief-source="making-the-work-visible.html">
-    <!-- case-brief-sync 26e62a72d36709a7893fbadeb5376d0d366bf5a18f4c987f58c4ff6adc5ef2ee 6700d2050a2c45bcde88f9f60746548dc752b6fe5a688c717b0f40a3522e9a93 -->
+    <!-- case-brief-sync cc612c18f178b692169fccc745ede480c798028eba6c8a8d0c3df54b56a207f3 57e6c8dfe0d0a8ce992b69361ecf94596bcf9c227efa57e9a885668a4476971e -->
     <h2 data-case-brief-title>Making the Work Visible</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>A project estimate can hide the time people spend together. I wanted teams to see which sessions they share, who picks up the work, and what a change asks of each person.</p>
+    <p data-case-brief-orientation>Could a new AI session pick up a design I’d spent days refining? I gave it my working code and design notes. About 40 minutes later I had a live component lab and a reference page.</p>
     <dl data-case-brief-fields>
-      <div><dt>Situation and stakes</dt><dd>Several teams can depend on one rehearsal. Counting it under each contribution inflates the estimate.</dd></div>
-      <div><dt>Scope and role</dt><dd>I designed the Studio, directed AI agents, and chose which changes to ship. Five colleagues and friends tried it.</dd></div>
-      <div><dt>Challenges</dt><dd>Let someone try a change, visit another chapter, and come back to an unfinished edit.</dd></div>
-      <div><dt>Key decision</dt><dd>Give the accepted plan one owner. Each editor keeps its proposal until the person applies it.</dd></div>
-      <div><dt>Results</dt><dd>Teams can trace a session into the investment estimate, compare an alternative, and undo the change.</dd></div>
-      <div><dt>What this enables</dt><dd>A delivery lead and a finance partner can decide together whether to fund more rehearsal time or change the schedule.</dd></div>
+      <div><dt>Situation and stakes</dt><dd>I wanted to turn a cost calculator into a planning tool without having to explain the design from scratch in every AI session.</dd></div>
+      <div><dt>Scope and role</dt><dd>I designed the Studio, directed the coding agents and reviewed their work. Five colleagues and friends tried it.</dd></div>
+      <div><dt>Challenges</dt><dd>Agents sometimes revived designs I’d set aside and kept revisiting details that wouldn’t change a funding decision.</dd></div>
+      <div><dt>Key decision</dt><dd>I kept working examples, recorded which decisions they replaced and gave each new session a browser test it could repeat.</dd></div>
+      <div><dt>Results</dt><dd>I shipped six connected chapters in 13 days. I estimate I spent about 20 hours on design, direction and review.</dd></div>
+      <div><dt>What this enables</dt><dd>Another developer or agent can compare a proposed change with the original design and rerun the checks that caught earlier mistakes.</dd></div>
     </dl>
-    <p data-case-brief-basis><strong>Basis and limits:</strong> Browser checks covered editing and recovery. Four of the five people who tried the Studio asked how to plan a hybrid session.</p>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> I reused tools and guidance I’d spent more than 3,000 hours building across several projects. The 20 hours cover my work on the Studio.</p>
     <div data-case-brief-detail>
       <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
       <article data-case-brief-track="solution">
         <h4 data-case-brief-track-title>Product design</h4>
         <ol>
-          <li><strong><a href="#solution-debrief-title">Count one rehearsal once.</a></strong> Follow the people who attend and the work each team receives.</li>
-          <li><strong><a href="#solution-bottleneck-title">Choose which sessions change.</a></strong> Edit a single rehearsal or change the defaults for the whole plan.</li>
-          <li><strong><a href="#solution-intervention-title">Change the schedule.</a></strong> Compare the extra time with the money set aside for it.</li>
-          <li><strong><a href="#solution-outcome-title">Find the next handoff.</a></strong> Check who can review an AI draft and when they are available.</li>
-          <li><strong><a href="#solution-repeatability-title">Plan a hybrid rehearsal.</a></strong> See what people asked about rooms, equipment and setup.</li>
+          <li><strong><a href="#solution-debrief-title">The original experiment.</a></strong> How much of the work could I give ChatGPT, and how much of my time would it take?</li>
+          <li><strong><a href="#solution-bottleneck-title">A calculation that could pass for the wrong reason.</a></strong> I checked the same session across teams to catch double counting.</li>
+          <li><strong><a href="#solution-intervention-title">Working examples.</a></strong> I used a simpler version to show the agent which part of the design to keep.</li>
+          <li><strong><a href="#solution-outcome-title">A fresh AI session.</a></strong> One prompt produced a component lab and a design reference.</li>
+          <li><strong><a href="#solution-repeatability-title">What five people noticed.</a></strong> Four asked about hybrid meetings. I’d left location out of the plan.</li>
         </ol>
       </article>
       <article data-case-brief-track="implementation">
         <h4 data-case-brief-track-title>Implementation</h4>
         <ol>
-          <li><strong><a href="#implementation-debrief-title">Keep a proposal separate.</a></strong> Return to unfinished edits and undo an accepted change.</li>
-          <li><strong><a href="#implementation-bottleneck-title">Keep a draft available.</a></strong> Move between chapters and return to the edit you started.</li>
-          <li><strong><a href="#collaboration">Direct the agents.</a></strong> See how working examples and independent checks shaped the result.</li>
-          <li><strong><a href="#implementation-intervention-title">Compare working alternatives.</a></strong> Try a control in another chapter before putting it on the rack.</li>
-          <li><strong><a href="#implementation-repeatability-title">Reuse the design.</a></strong> See how another agent built a working reference from the same files.</li>
+          <li><strong><a href="#implementation-debrief-title">One plan across six chapters.</a></strong> I gave one module responsibility for the version everyone reads.</li>
+          <li><strong><a href="#implementation-bottleneck-title">Interrupted edits.</a></strong> I tested what happened when someone left a draft and came back.</li>
+          <li><strong><a href="#collaboration">Directing AI agents.</a></strong> I recorded which decisions a new session should keep and which it should retire.</li>
+          <li><strong><a href="#implementation-intervention-title">Comparing alternatives.</a></strong> I kept the original and the experiment on separate branches.</li>
+          <li><strong><a href="#implementation-repeatability-title">Reusing the work.</a></strong> The repository links each part of the design to the code and tests behind it.</li>
         </ol>
       </article>
     </div>
     <div data-case-brief-media>
       <h3 data-case-brief-media-heading>Product captures and verification</h3>
       <ul>
+          <li><strong><a href="#component-lab">Studio Rack lab.</a></strong> The working example a new AI session built from my design notes.</li>
+          <li><strong><a href="#studio-gallery-title">Browse the gallery.</a></strong> Compare the original calculator with the six chapters.</li>
           <li><strong><a href="#studio-walkthrough">Watch the plan change.</a></strong> Follow a team from scheduling through release and adoption.</li>
-          <li><strong><a href="#investment-deck">See the allocation.</a></strong> Compare planned work, reserve and options.</li>
-          <li><strong><a href="#effort">Read the delivery record.</a></strong> Compare the time I spent with the activity recorded in GitHub.</li>
+          <li><strong><a href="#investment-deck">Independent estimates.</a></strong> I checked for a change in one estimate leaking into another.</li>
+          <li><strong><a href="#effort">Read the delivery record.</a></strong> Compare estimated hands-on time with the changes recorded in GitHub.</li>
         </ul>
     </div>
   </article>
   <article data-case-brief-source="adjustable-2x2.html">
-    <!-- case-brief-sync 3913d6f0498de4330f98c09c5372bf809f899ccc645bc8257e2bddd5646fc31d 02142ce4571365a8815516cd5b6da8e215529acd30c8ee16c74b997c59978d22 -->
+    <!-- case-brief-sync f74f375fb930cf992d6bbbdac1dbda34d2b44b329cb9053bc07185915380d344 e4746a86e3d05eb82202b000c20102359ee8bb841b2af436a93c652977114ad7 -->
     <h2 data-case-brief-title>Building Adjustable 2×2</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>Organizations want AI to speed up work in the systems people already use. Engineers need to show what they’ll test, who can approve an action, and how staff can handle exceptions.</p>
+    <p data-case-brief-orientation>One AI agent connected the cube to the planning tools. Another built the startup and deployment code. I tested the controls on my phone and measured when the first tap worked in Chrome’s phone emulator.</p>
     <dl data-case-brief-fields>
       <div><dt>Situation and stakes</dt><dd>A support team wants to route a missing order quickly and give the next representative the history they need to act.</dd></div>
-      <div><dt>Scope and role</dt><dd>I directed the product and tried it on a phone. Codex agents built parts of the interface and reproduced failures on the release candidate.</dd></div>
+      <div><dt>Scope and role</dt><dd>Product design, AI-assisted development, mobile testing and performance budgeting.</dd></div>
       <div><dt>Challenges</dt><dd>Keep the selected decision available through a phone gesture, a Guide demonstration, and a browser update.</dd></div>
       <div><dt>Key decision</dt><dd>Give each choice one identity across the cube, flat matrix, and shared link so the team can return to the same decision.</dd></div>
-      <div><dt>Results</dt><dd>On both public addresses, visitors could open the Engineering guide, return from a demonstration, and try a funding change with Undo.</dd></div>
+      <div><dt>Results</dt><dd>Median time to open the Engineering guide from the workspace fell from 381 to 330 ms. The first cube action met its 1.2-second budget.</dd></div>
       <div><dt>What this enables</dt><dd>An engineer can show what the system proposes, and a service lead can decide who checks and approves the handoff.</dd></div>
     </dl>
-    <p data-case-brief-basis><strong>Basis and limits:</strong> The live checks used desktop Chrome and phone-sized WebKit. The startup comparison used two local builds in Chrome phone emulation.</p>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> The timings compare v0.5.3 and v0.5.4 on the live main domain in Chrome phone emulation. First content still took 624 ms against a 550 ms target.</p>
     <div data-case-brief-detail>
       <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
       <article data-case-brief-track="solution">
@@ -75,18 +77,18 @@
         <ol>
           <li><strong><a href="#solution-debrief-title">Route a support request.</a></strong> Compare a routing rule and a classifier. A representative checks the destination before sending the case.</li>
           <li><strong><a href="#solution-bottleneck-title">Decide when a person checks a match.</a></strong> Dispatch routes uncertain matches to a person. Releasing payment calls for a check on every match.</li>
-          <li><strong><a href="#solution-intervention-title">Play a decision on the cube.</a></strong> Pick a step below the cube, then return to the reading that opened the demo.</li>
+          <li><strong><a href="#solution-intervention-title">Following a moving target.</a></strong> I asked the agents to keep the selection visible through a turn and an interruption.</li>
           <li><strong><a href="#solution-outcome-title">Keep the cube in reach on a phone.</a></strong> A visitor can scroll to see the cube while the Guide keeps playing.</li>
-          <li><strong><a href="#solution-repeatability-title">Test the square during its turn.</a></strong> Tap the moving target and check which button regains focus on return.</li>
+          <li><strong><a href="#solution-repeatability-title">Touch and keyboard tests.</a></strong> The browser checks recorded which row turned and where keyboard focus returned.</li>
         </ol>
       </article>
       <article data-case-brief-track="implementation">
         <h4 data-case-brief-track-title>Implementation</h4>
         <ol>
           <li><strong><a href="#implementation-debrief-title">Keep the selected decision.</a></strong> The cube, matrix, and browser link use the same choice ID.</li>
-          <li><strong><a href="#implementation-bottleneck-title">Let the visitor take over.</a></strong> The Guide retires the current step when the visitor changes the decision.</li>
-          <li><strong><a href="#implementation-intervention-title">Give each agent a checkable change.</a></strong> Separate reviewers exercised focus, resizing, and opening the same link again.</li>
-          <li><strong><a href="#implementation-outcome-title">Test with the old browser cache.</a></strong> Changed loader files get new addresses so a returning visitor can open the current Guide.</li>
+          <li><strong><a href="#implementation-bottleneck-title">Interruptions.</a></strong> The Guide stops its timer when someone changes a decision.</li>
+          <li><strong><a href="#implementation-intervention-title">Independent review.</a></strong> Other agents checked keyboard focus, resized the window and reopened shared links.</li>
+          <li><strong><a href="#implementation-outcome-title">Browser cache.</a></strong> I reproduced the Engineering guide failure by keeping the previous release in the browser cache.</li>
           <li><strong><a href="#implementation-repeatability-title">Reopen a saved decision after rollback.</a></strong> The deployment check reopens the same decision after installing the previous app.</li>
         </ol>
       </article>
@@ -94,11 +96,13 @@
     <div data-case-brief-media>
       <h3 data-case-brief-media-heading>Product captures and verification</h3>
       <ul>
+        <li><strong><a href="#orientation-movie">How does the cube work?</a></strong> Turn a row, swap axes and open the Engineering guide.</li>
         <li><strong><a href="#startup-comparison">The first tap.</a></strong> See what happened when someone chose a square while the app was still loading.</li>
         <li><strong><a href="#change-comparison">Reviewing changes.</a></strong> Compare the size of each change with the time its browser job took.</li>
-        <li><strong><a href="#freight-approval">Freight payment on desktop.</a></strong> The cube highlights who approves a match before payment.</li>
+        <li><strong><a href="#match-movie">Match a receipt.</a></strong> Watch the cube send an uncertain match to a dispatcher.</li>
+        <li><strong><a href="#funding-movie">Approve a payment.</a></strong> See how the approval policy changes the staffing estimate.</li>
         <li><strong><a href="#phone-guide">Guide after a phone row turn.</a></strong> The controls stay above and below the cube.</li>
-        <li><strong><a href="#live-verification">Live verification.</a></strong> See what a visitor could open, change, and return to.</li>
+        <li><strong><a href="#live-first-paint">Mobile performance.</a></strong> Compare page rendering and download times against the performance budget.</li>
       </ul>
     </div>
   </article>
