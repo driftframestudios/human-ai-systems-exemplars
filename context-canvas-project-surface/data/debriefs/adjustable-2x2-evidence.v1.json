@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "case": "adjustable-2x2",
+  "evidenceThrough": "2026-12-08",
+  "release": {
+    "version": "0.5.1",
+    "revision": "1044af5610cf4e24d3ac6ffc72497569f30d0904bc3bef2b8511c0bae4c422f8"
+  },
+  "publicReceivers": {
+    "application": "https://driftframestudios.com/",
+    "learningNotes": "https://driftframestudios.com/learn.html",
+    "releaseMarker": "https://driftframestudios.com/release.json",
+    "wwwApplication": "https://www.driftframestudios.com/",
+    "wwwReleaseMarker": "https://www.driftframestudios.com/release.json"
+  },
+  "records": [
+    {
+      "id": "scene-tool-ownership",
+      "caseSection": "implementation-debrief-title",
+      "basis": "shipped-change",
+      "observation": "The independently developed tools attach to the working cube through a shared registration interface. Stable decision IDs let the cube, matrix and browser history refer to the same choice.",
+      "coverage": "The shipped integration establishes the interface and state ownership for the registered views."
+    },
+    {
+      "id": "freight-policy",
+      "caseSection": "solution-bottleneck-title",
+      "basis": "worked-example",
+      "observation": "The dispatch policy sends uncertain freight matches to a person. Releasing payment requires checking and authorizing every match in the example.",
+      "coverage": "Illustrative scenario with editable volume, labor rate and capacity assumptions.",
+      "assumptions": {
+        "receiptsPerMonth": 12000,
+        "checksPerPaidHour": 30,
+        "dollarsPerPaidHour": 60,
+        "fundedHoursPerMonth": 48,
+        "pilotMonths": 3,
+        "currency": "USD"
+      },
+      "results": {
+        "checkExceptions": { "checkingHoursPerMonth": 60, "additionalPilotFundingDollars": 6600 },
+        "checkEveryMatch": { "checkingHoursPerMonth": 400, "additionalPilotFundingDollars": 67800 }
+      }
+    },
+    {
+      "id": "phone-first-use",
+      "caseSection": "solution-outcome-title",
+      "basis": "comparative-browser-check",
+      "observation": "The initial response contains a labeled 2×2. The revised Guide leaves more room above the cube, and its button turns have a separate timing from direct touch.",
+      "coverage": "The Guide heights are measured in browser emulation. The button timing is an authored duration. Physical-phone feedback covered how the controls felt.",
+      "measurement": {
+        "viewportCssPixels": { "width": 390, "height": 844 },
+        "guideHeightCssPixels": { "before": 413, "after": 149 },
+        "buttonTurnMilliseconds": 600
+      }
+    },
+    {
+      "id": "guided-review",
+      "caseSection": "implementation-intervention-title",
+      "basis": "independent-browser-review",
+      "observation": "Separate browser reviews identified focus loss when switching to reduced motion, a spotlight attached to a hidden control after resize, and an extra exit after reopening the same demonstration URL. The shipped fixes preserve a usable destination for each transition.",
+      "coverage": "The review exercised focus, viewport changes and browser history in the guided release."
+    },
+    {
+      "id": "lazy-loader-upgrade",
+      "caseSection": "implementation-outcome-title",
+      "basis": "controlled-upgrade",
+      "observation": "With the old cache intact, the earlier Engineering guide loader requested retired assets. Content-hashed loader addresses let the same upgrade reopen the Customer service example and return from its demonstration.",
+      "coverage": "The reproduced upgrade exercised Chrome and WebKit with the earlier browser cache retained."
+    },
+    {
+      "id": "database-release-proof",
+      "caseSection": "implementation-repeatability-title",
+      "basis": "controlled-release",
+      "observation": "A clean ordinary ZIP reopened a saved decision after redeployment. The previous compatible application opened the same decision after rollback using schema 1.",
+      "coverage": "The disposable MySQL 8.4.13 proof exercised the application and archive lifecycle with controlled database state."
+    },
+    {
+      "id": "live-engineering-guide",
+      "caseSection": "verified-engineering-guide",
+      "basis": "live-browser",
+      "observation": "The Customer service example highlighted Preview an edit on its third decision. Closing the demo restored the original reading, its open disclosure and keyboard focus on Show on cube.",
+      "coverage": "Desktop Chrome and phone-sized WebKit on both public hostnames, including a repeat visit with ordinary browser caching."
+    },
+    {
+      "id": "live-cost-and-funding",
+      "caseSection": "verified-cost-and-funding",
+      "basis": "live-browser",
+      "observation": "Changing funded capacity updated the pilot estimate. Apply accepted the change, Undo restored it, and reloading reopened the funding drawer.",
+      "coverage": "The live check exercised an editable, illustrative funding model on both public hostnames.",
+      "measurement": {
+        "operatingHoursPerMonth": 500,
+        "fundedHoursPerMonth": { "before": 500, "after": 375 },
+        "additionalPilotFundingDollars": { "before": 12000, "after": 49500 },
+        "pilotMonths": 3,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "live-guide",
+      "caseSection": "verified-guide",
+      "basis": "live-browser",
+      "observation": "The Guide showed Plan peak load and turned the row back with the choice retained. Scrolling could coexist with autoplay, the cue followed a landscape resize, and reduced motion moved focus to Next.",
+      "coverage": "The live tools ran on both public hostnames. Touch scrolling was exercised in Chrome emulation, and rotation of the viewport and motion preference were exercised in phone-sized WebKit."
+    }
+  ]
+}

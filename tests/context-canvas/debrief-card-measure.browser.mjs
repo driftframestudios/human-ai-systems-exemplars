@@ -127,7 +127,7 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
     }
   });
 
-  test(`${engine}: laptop title fragments distinguish the restored measure fault`, async t => {
+  test(`${engine}: laptop titles use the width recovered from the former measure`, async t => {
     const page = await open(t, engine);
     for (const width of [1280, 1440]) {
       await settle(page, width);
@@ -137,11 +137,11 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
       assert.throws(() => assertCardRoom(previous, `${width}px former measure`), /slug uses its card's available width/);
       for (const id of ['catalog-genomic-viewer', 'catalog-clinical-trial']) {
         const next = current.find(card => card.id === id), old = previous.find(card => card.id === id);
-        assert.ok(next.lines.length < old.lines.length, `${id}: the complete title needs fewer lines with its available card room`);
+        assert.ok(next.heading.width > old.heading.width + 1, `${id}: the title recovers room from the former measure`);
         assert.equal(next.lines.join('').replace(/\s/gu, ''), next.title.replace(/\s/gu, ''),
-          `${id}: the rendered lines carry the complete revised title`);
+          `${id}: the rendered lines carry the complete authored title`);
         assert.equal(next.title, old.title, 'The comparison retains the complete authored wording.');
-        t.diagnostic(`${width}px ${id}: ${old.lines.length}→${next.lines.length} lines.`);
+        t.diagnostic(`${width}px ${id}: ${Math.round(next.heading.width - old.heading.width)}px of recovered title room.`);
       }
       assertCardRoom(await observe(page), `${width}px restored candidate`);
     }

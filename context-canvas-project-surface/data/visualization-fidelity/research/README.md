@@ -171,5 +171,5 @@ rendered legibility, assistive-technology use, and organizational application
 remain distinct evidence questions.
 
 The asset inventory and production route manifest include the SVG and its
-source companions. The [deployment guide](../../../../deployment/cpanel/README.md)
+source companions. The [deployment guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/deployment/cpanel/README.md)
 owns the hosted receiver and release route.
