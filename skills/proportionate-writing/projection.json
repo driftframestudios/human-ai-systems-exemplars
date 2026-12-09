@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/proportionate-writing/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "proportionate-writing",
+  "description": "Selects the detail and form a reader needs to act, decide, understand, or resume work. Applies when a README, handoff, technical explanation, or other artifact needs a complete and concise route.",
+  "semanticAuthorityRef": "../source/.agents/skills/proportionate-writing/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/23",
+  "contract": {
+    "what": "A reader-centered selection of content, form, and disclosure depth.",
+    "when": [
+      "An artifact needs a fitted amount of context for a particular reader and task."
+    ],
+    "boundaries": [
+      "User intent, source authority, governed terms, and consequential safety, compatibility, and evidence boundaries retain their meaning. Length is an observation rather than a quality target."
+    ],
+    "result": "The reader can complete the intended task, interpret its consequence, and reach deeper material when needed."
+  },
+  "receivingUse": {
+    "job": "An artifact needs a fitted amount of context for a particular reader and task.",
+    "materialResult": "The reader can complete the intended task, interpret its consequence, and reach deeper material when needed.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/proportionate-writing/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}

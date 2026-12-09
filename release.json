@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
-  "releaseTag": "pages-v0.4.0",
-  "sourceRevision": "a5ed640bb0982044d46e6e874867eb8f0e760169",
+  "releaseTag": "pages-v0.5.0",
+  "sourceRevision": "13542f91b1c49f083c5eb4efc891eef24ba655e3",
   "deliveryBase": "https://schemas.radiantnull.com",
   "schemaCatalog": "schema-catalog.json",
   "skillCatalog": "skills/catalog.json"

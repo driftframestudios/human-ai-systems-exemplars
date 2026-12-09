@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/pdf-upload-optimization/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "pdf-upload-optimization",
+  "description": "Produces a size-bounded upload copy of a PDF by measuring and selectively optimizing its image streams. Applies when an upload receiver imposes a byte limit and the PDF must preserve readable evidence, searchable text, metadata, and navigation.",
+  "semanticAuthorityRef": "../source/.agents/skills/pdf-upload-optimization/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/21",
+  "contract": {
+    "what": "A measured, reversible compression pass on an authored or exported PDF.",
+    "when": [
+      "An application portal or another delivery route needs a smaller PDF, or a rebuild unexpectedly expanded a previously usable file."
+    ],
+    "boundaries": [
+      "The master remains the editing and verification source. The receiving portal governs the file limit. Artwork, evidence, document semantics, signatures, forms, and accessibility retain their existing owners. This skill owns the bounded derivative and its local evidence."
+    ],
+    "result": "A separate upload copy within the resolved budget, an observation at the intended reading size, and a record of which assets changed and why."
+  },
+  "receivingUse": {
+    "job": "An application portal or another delivery route needs a smaller PDF, or a rebuild unexpectedly expanded a previously usable file.",
+    "materialResult": "A separate upload copy within the resolved budget, an observation at the intended reading size, and a record of which assets changed and why.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/pdf-upload-optimization/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}
