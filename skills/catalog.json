@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "repository": "human-ai-systems-exemplars",
-  "sourceRevision": "a5ed640bb0982044d46e6e874867eb8f0e760169",
+  "sourceRevision": "13542f91b1c49f083c5eb4efc891eef24ba655e3",
   "schemaRef": "https://schemas.vik.guru/collaboration-skills/0.1.0/collaboration-skill.schema.json",
   "schemaRefRole": "canonical_schema_identity",
   "schemaRetrievalUrl": "https://schemas.radiantnull.com/collaboration-skills/0.1.0/collaboration-skill.schema.json",
@@ -239,7 +239,7 @@
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
           "path": "source/.agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
-          "sha256": "ce916974c08de12b5cb2308a148f5328a1630cfda16e682f0e5b356614788199"
+          "sha256": "294c48287c7331937365ed68097485c9ff0d8e097042a59208eb2410a98729f0"
         },
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/form-and-data-contract.md",
@@ -361,7 +361,7 @@
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
           "path": "source/.agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
-          "sha256": "ce916974c08de12b5cb2308a148f5328a1630cfda16e682f0e5b356614788199"
+          "sha256": "294c48287c7331937365ed68097485c9ff0d8e097042a59208eb2410a98729f0"
         },
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/form-and-data-contract.md",
@@ -560,7 +560,7 @@
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
           "path": "source/.agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
-          "sha256": "ce916974c08de12b5cb2308a148f5328a1630cfda16e682f0e5b356614788199"
+          "sha256": "294c48287c7331937365ed68097485c9ff0d8e097042a59208eb2410a98729f0"
         },
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/form-and-data-contract.md",
@@ -615,6 +615,48 @@
       ]
     },
     {
+      "name": "pdf-delivery-preflight",
+      "title": "PDF delivery preflight",
+      "description": "Checks a final PDF against the recipient's expected identity, navigation, reading conditions, and upload requirements. Applies before handing off a deck, report, or application attachment.",
+      "useWhen": "A final export, compressed derivative, or revision is ready to send.",
+      "produces": "A decision to deliver or repair a specific page, plus any destination or reader experience still awaiting observation.",
+      "publicationStanding": "public_ready",
+      "pagePath": "pdf-delivery-preflight/",
+      "projectionPath": "pdf-delivery-preflight/projection.json",
+      "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/pdf-delivery-preflight/projection.json",
+      "sourcePath": ".agents/skills/pdf-delivery-preflight/SKILL.md",
+      "sourceRoute": "source/.agents/skills/pdf-delivery-preflight/SKILL.md",
+      "sourceSha256": "cec3009b83ccc59fe6d6ce2a7f332650847a563aaf4c604284a7f6b5a63cf9ff",
+      "dependencies": [
+        {
+          "sourcePath": ".agents/skills/pdf-delivery-preflight/references/static-link-check.md",
+          "path": "source/.agents/skills/pdf-delivery-preflight/references/static-link-check.md",
+          "sha256": "64c451bc247c867356d09015bb20565e8905481eb75abf80595c701f52ca5093"
+        }
+      ]
+    },
+    {
+      "name": "pdf-upload-optimization",
+      "title": "PDF upload optimization",
+      "description": "Produces a size-bounded upload copy of a PDF by measuring and selectively optimizing its image streams. Applies when an upload receiver imposes a byte limit and the PDF must preserve readable evidence, searchable text, metadata, and navigation.",
+      "useWhen": "An application portal or another delivery route needs a smaller PDF, or a rebuild unexpectedly expanded a previously usable file.",
+      "produces": "A separate upload copy within the resolved budget, an observation at the intended reading size, and a record of which assets changed and why.",
+      "publicationStanding": "public_ready",
+      "pagePath": "pdf-upload-optimization/",
+      "projectionPath": "pdf-upload-optimization/projection.json",
+      "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/pdf-upload-optimization/projection.json",
+      "sourcePath": ".agents/skills/pdf-upload-optimization/SKILL.md",
+      "sourceRoute": "source/.agents/skills/pdf-upload-optimization/SKILL.md",
+      "sourceSha256": "e5cdade3ad9f390f03931b62b6bcb8d189f8ad769b77e6e688c4b7ed19c4842f",
+      "dependencies": [
+        {
+          "sourcePath": ".agents/skills/pdf-upload-optimization/references/selected-work-exercise.md",
+          "path": "source/.agents/skills/pdf-upload-optimization/references/selected-work-exercise.md",
+          "sha256": "aa1e0efbc8173fa7830307d9b02b3d9db7098f936dc5698ad8a2c85d8ab0acfe"
+        }
+      ]
+    },
+    {
       "name": "practitioner-probe",
       "title": "Practitioner probe",
       "description": "Converts an ambiguous codebase concern, issue, or plausible-but-shallow implementation into a decision-changing technical probe. Applies when mechanism, affected actor, evidence, or instruction yield remains unclear.",
@@ -630,6 +672,37 @@
       "dependencies": []
     },
     {
+      "name": "proportionate-writing",
+      "title": "Proportionate writing",
+      "description": "Selects the detail and form a reader needs to act, decide, understand, or resume work. Applies when a README, handoff, technical explanation, or other artifact needs a complete and concise route.",
+      "useWhen": "An artifact needs a fitted amount of context for a particular reader and task.",
+      "produces": "The reader can complete the intended task, interpret its consequence, and reach deeper material when needed.",
+      "publicationStanding": "public_ready",
+      "pagePath": "proportionate-writing/",
+      "projectionPath": "proportionate-writing/projection.json",
+      "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/proportionate-writing/projection.json",
+      "sourcePath": ".agents/skills/proportionate-writing/SKILL.md",
+      "sourceRoute": "source/.agents/skills/proportionate-writing/SKILL.md",
+      "sourceSha256": "fd6749ae3a4e248ef343a44fb3eda79ebcaa4d2cbe78842e6dfbcfb5f8302970",
+      "dependencies": [
+        {
+          "sourcePath": ".agents/skills/proportionate-writing/references/structure-and-collaboration.md",
+          "path": "source/.agents/skills/proportionate-writing/references/structure-and-collaboration.md",
+          "sha256": "ca8a5c98b76f6fd81c0141acaf0dcd673757a43a736c0f67a2fa2780ddbba6a3"
+        },
+        {
+          "sourcePath": "proportionate-writing-exemplars-bundle-v0.1/README.md",
+          "path": "source/proportionate-writing-exemplars-bundle-v0.1/README.md",
+          "sha256": "825b2ebf0d60e972cf6235e24eb949ec46b39e52e50e9a0e91eb7afb303061db"
+        },
+        {
+          "sourcePath": "proportionate-writing-exemplars-bundle-v0.1/evidence.md",
+          "path": "source/proportionate-writing-exemplars-bundle-v0.1/evidence.md",
+          "sha256": "f6eac93e716ddfb2fd389a83b27aa1394df974450fa3d16e92573e54f2739df6"
+        }
+      ]
+    },
+    {
       "name": "repository-attribution-stewardship",
       "title": "Repository attribution stewardship",
       "description": "Distinguishes and aligns copyright-holder records, citation metadata, contribution credit, copy-local public notices, and bounded machine projections. Applies during repository attribution changes, fork or adaptation guidance, and cold-start attribution orientation. Legal interpretation and rights decisions remain with a named human receiver or qualified counsel.",
@@ -641,7 +714,7 @@
       "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/repository-attribution-stewardship/projection.json",
       "sourcePath": ".agents/skills/repository-attribution-stewardship/SKILL.md",
       "sourceRoute": "source/.agents/skills/repository-attribution-stewardship/SKILL.md",
-      "sourceSha256": "6c13f9a54543e973824bc5ce407ae9fe17f8a07d2ef22dccb532f60685c12dfd",
+      "sourceSha256": "795b8fb37063c339e21ea50eec8ed937a7b80247996fc52bde5d6fff4a6a89ba",
       "dependencies": []
     },
     {
@@ -709,6 +782,42 @@
           "sha256": "a236bdb88e8ceb22ca8f9e102ff5421478095f6a7c98e89c26cf51e5fab4b212"
         }
       ]
+    },
+    {
+      "name": "selected-work-slide-art-direction",
+      "title": "Selected-work slide art direction",
+      "description": "Composes evidence-led selected-work and case-study decks in baseline and editorial variations. Applies when a fixed-layout slide deck needs a coherent visual system while preserving claims, figures, and direct review routes.",
+      "useWhen": "A baseline deck needs a second visual direction, or a small set of case studies needs coherent PDF composition.",
+      "produces": "A separately named proof and, when commissioned, a complete deck with readable text, source-faithful figures, intentional hierarchy, and working link annotations.",
+      "publicationStanding": "public_ready",
+      "pagePath": "selected-work-slide-art-direction/",
+      "projectionPath": "selected-work-slide-art-direction/projection.json",
+      "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/selected-work-slide-art-direction/projection.json",
+      "sourcePath": ".agents/skills/selected-work-slide-art-direction/SKILL.md",
+      "sourceRoute": "source/.agents/skills/selected-work-slide-art-direction/SKILL.md",
+      "sourceSha256": "082007f2212363133ca0afcaaf506c842656fd75b815e301d46d142412fe4f5b",
+      "dependencies": [
+        {
+          "sourcePath": ".agents/skills/selected-work-slide-art-direction/references/editorial-proof.md",
+          "path": "source/.agents/skills/selected-work-slide-art-direction/references/editorial-proof.md",
+          "sha256": "9ae4e0af4b27874cbd5ce57bb7d8010a25aed891fd54a9f86b2df00fc93e1300"
+        }
+      ]
+    },
+    {
+      "name": "semantic-attractor-design",
+      "title": "Semantic attractor design",
+      "description": "Designs and reviews negation-aware guidance using a fitted semantic-attractor ladder. Applies when instructions, collaboration records, or generated language need a direct desired state and faithful boundaries.",
+      "useWhen": "Instructions, prompts, human-facing collaboration records, code-layer guidance, or outputs receive material writing or a user requests negation awareness.",
+      "produces": "The reader sees the desired state, the exact boundary when material, the responsible action and the evidence or next route in the smallest coherent context.",
+      "publicationStanding": "public_ready",
+      "pagePath": "semantic-attractor-design/",
+      "projectionPath": "semantic-attractor-design/projection.json",
+      "projectionRetrievalUrl": "https://schemas.radiantnull.com/skills/semantic-attractor-design/projection.json",
+      "sourcePath": ".agents/skills/semantic-attractor-design/SKILL.md",
+      "sourceRoute": "source/.agents/skills/semantic-attractor-design/SKILL.md",
+      "sourceSha256": "5ebb3de9ef3786a4e0a7ca5de7f62e170e5b85635e02dcf154c562dfbd889e15",
+      "dependencies": []
     },
     {
       "name": "semantic-table-design",
@@ -880,7 +989,7 @@
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
           "path": "source/.agents/skills/data-visualization-foundations/references/evidence-and-source-map.md",
-          "sha256": "ce916974c08de12b5cb2308a148f5328a1630cfda16e682f0e5b356614788199"
+          "sha256": "294c48287c7331937365ed68097485c9ff0d8e097042a59208eb2410a98729f0"
         },
         {
           "sourcePath": ".agents/skills/data-visualization-foundations/references/form-and-data-contract.md",

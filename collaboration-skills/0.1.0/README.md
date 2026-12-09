@@ -34,10 +34,10 @@ The schemas describe structure. Tool authority, publication rights, and executio
 
 ## Version posture
 
-`0.1.0` is the first receiving-use version. This pre-publication settlement changes branch-bound repository locators into repository-local references while preserving the represented contracts. Exact-version schema bytes become immutable after publication. A structural change receives another exact-version directory. Example revisions that change the represented contract also move with a reviewed family version so a cross-platform receiver can rely on the published shape.
+`0.1.0` is the initial receiving-use version. Repository-local references keep source locators portable across working environments. Published exact-version schema bytes remain immutable. A structural change receives another exact-version directory. Example revisions that change the represented contract also move with a reviewed family version so a cross-platform receiver can rely on the published shape.
 
 This version concentrates on typed exchange contracts and collaboration accounts. JSON-LD, a registry, a routing service, a composition graph, a hosted workflow, and compatibility automation remain available as later forms when a material receiver calls for them.
 
 ## Observation posture
 
-The existing repository schema command covers the Prototype Exemplars, Context Canvas, and Collaboration Skills families in one focused surface. It compiles both Collaboration Skills schemas, validates all three representative examples, affirms repository-local references resolve, and keeps hosted delivery identities independent from source-tree routes. Source review, the linked visitor adoption kit, and natural cross-platform use continue to provide the semantic observation surface.
+The existing repository schema command covers the Prototype Exemplars, Context Canvas, and Collaboration Skills families in one focused surface. It compiles the Collaboration Skills schemas, validates representative examples, affirms repository-local references resolve, and keeps hosted delivery identities independent from source-tree routes. Source review, the linked visitor adoption kit, and natural cross-platform use continue to provide the semantic observation surface.

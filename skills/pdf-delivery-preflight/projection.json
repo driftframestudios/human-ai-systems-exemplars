@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/pdf-delivery-preflight/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "pdf-delivery-preflight",
+  "description": "Checks a final PDF against the recipient's expected identity, navigation, reading conditions, and upload requirements. Applies before handing off a deck, report, or application attachment.",
+  "semanticAuthorityRef": "../source/.agents/skills/pdf-delivery-preflight/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/20",
+  "contract": {
+    "what": "Find the mistakes a recipient would encounter when opening the delivered copy, reading a page, or following a promised action.",
+    "when": [
+      "A final export, compressed derivative, or revision is ready to send."
+    ],
+    "boundaries": [
+      "The author supplies expected identity, destinations, and audience access. The operator keeps private documents and locators local. Submission, signing, and publication require their own authority."
+    ],
+    "result": "A decision to deliver or repair a specific page, plus any destination or reader experience still awaiting observation."
+  },
+  "receivingUse": {
+    "job": "A final export, compressed derivative, or revision is ready to send.",
+    "materialResult": "A decision to deliver or repair a specific page, plus any destination or reader experience still awaiting observation.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/pdf-delivery-preflight/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}

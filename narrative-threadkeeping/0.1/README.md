@@ -1,6 +1,6 @@
 # Narrative Architecture and Threadkeeping schema cohort 0.1
 
-This cohort gives four existing prototype contracts stable public retrieval paths while preserving their established identities and source ownership. The Narrative Architecture package owns the reusable meaning of the three Narrative contracts. The Field Guide package owns the reusable meaning of Threadkeeping. Context Canvas owns the checked-in runnable implementations and their source-adjacent projections.
+This cohort gives existing prototype contracts stable public retrieval paths while preserving their established identities and source ownership. The Narrative Architecture package owns the reusable meaning of the Narrative contracts. The Field Guide package owns the reusable meaning of Threadkeeping. Context Canvas owns the checked-in runnable implementations and their source-adjacent projections.
 
 ## Selected contracts
 
@@ -31,9 +31,9 @@ parity for their named releases.
 
 ## Companion resources
 
-Each contract travels with one adjacent JSON-LD context and one representative instance. The standalone Narrative Capsule context intentionally contains a broader vocabulary than the smaller context embedded in its material example; every embedded term remains defined by the standalone context. The other three standalone contexts match their material inline contexts.
+Each contract travels with one adjacent JSON-LD context and one representative instance. The standalone Narrative Capsule context intentionally contains a broader vocabulary than the smaller context embedded in its material example; every embedded term remains defined by the standalone context. The remaining standalone contexts match their material inline contexts.
 
-Three previously selected visual families also publish their existing JSON-LD contexts as companions. Those additions improve semantic discovery while the selected JSON Schema contract count remains unchanged for those families.
+Previously selected visual families also publish their existing JSON-LD contexts as companions. Those additions improve semantic discovery while the selected JSON Schema contracts remain unchanged for those families.
 
 ## Remaining family dispositions
 

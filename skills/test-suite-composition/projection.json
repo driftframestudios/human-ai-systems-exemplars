@@ -5,7 +5,7 @@
   "name": "test-suite-composition",
   "description": "Composes owned checks into explicit, proportionate execution bundles with clear admission, check depth, prerequisites, cost, result meaning, and recovery. Applies when test discovery, selective CI, change-impact routing, shared setup, selective reruns, or cross-runner coordination becomes difficult.",
   "semanticAuthorityRef": "../source/.agents/skills/test-suite-composition/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/28",
+  "sourceRef": "../catalog.json#/skills/33",
   "contract": {
     "what": "A source-owned map and executable composition of existing checks for a named receiving decision.",
     "when": [

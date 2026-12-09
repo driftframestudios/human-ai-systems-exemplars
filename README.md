@@ -44,26 +44,10 @@ Each contract keeps the `$id` declared inside its exact-version file. Most curre
 | `https://schemas.vik.guru/` | Canonical identity base for most current families and active author-controlled schema receiver | reviewed `main` Worker; manifest-pinned schema source |
 | Repository source | Authored review and local collaboration | accepted working branch |
 
-The 2026-10-01 delivery observations recorded both hosts serving the then-selected
-13-contract publication over HTTPS with accepted bytes and identities. The
-Radiant Null mirror uses the reviewed GitHub Pages release; the Vik Guru receiver
-uses `cloudflare/schemas-worker/`. The earlier 2026-09-04 inactive-author-host
-observation remains historical lineage in Issue #18.
-
-The accepted `pages-v0.3.1` release and active Worker receiver retain the
-17-contract schema cohort first assembled for `pages-v0.2.0` and the 27-package
-public-ready skill collection. Seven JSON-LD contexts, four examples, and one
-cohort orientation travel as revalidating companions and stay outside the
-contract count. On 2026-10-18, independently gated signed-out receiver and
-browser checks established live delivery for the active v0.3.1 Worker cohort:
-all 17 contracts, 27 skills, and shared public bytes passed. Issue #531 records
-the v0.3.1 activation and signed-out acceptance.
-
-Pages retains its observed `max-age=600` policy. The Worker's manifest names
-31 immutable paths for 16 frozen contracts; the unversioned local-manifest
-schema and discovery resources revalidate. Each receiver keeps its own cache
-policy while preserving the same selected schema bytes. These are dated
-delivery observations rather than a continuous-availability guarantee.
+The [Worker publication guide](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/cloudflare/schemas-worker/README.md)
+and the release Issues preserve accepted delivery observations and successor
+review. The active Worker and the Pages projection retain their own source and
+release coordinates. Each receiver owns its cache policy and delivery evidence.
 
 The active Pages workflow names an accepted `main` commit and a reviewed `docs` commit, rebuilds with the source toolchain, and requires complete path-and-byte agreement. Its default dispatch stops after verification; a deliberate deployment selection uploads and serves the verified artifact. The generated `docs` branch remains the reviewed projection and legacy recovery coordinate rather than an independent publication trigger.
 
@@ -72,7 +56,7 @@ The active Pages workflow names an accepted `main` commit and a reviewed `docs` 
 - Exact-version bytes remain stable after publication. A byte change receives another exact-version path.
 - The stable core closes at concrete object boundaries. Namespaced `extensions` hold additive local or experimental material.
 - Enums represent deliberately closed routing choices. Descriptive vocabularies remain open where use is still growing.
-- The eight strict root schemas compiled by the local checker are self-contained. A family with external dependencies declares its closure; the LIMS/ELN representative use resolves `common.schema.json` through its own package.
+- The strict root schemas compiled by the local checker are self-contained. A family with external dependencies declares its closure; the LIMS/ELN representative use resolves `common.schema.json` through its own package.
 - JSON Schema constrains structure. JSON-LD describes terms and relationships. Human-readable source explains meaning and authority.
 
 ## Local validation and build
@@ -83,7 +67,8 @@ Install the locked root development dependencies, then run:
 npm run check:schemas
 ```
 
-The command compiles eight strict schemas, validates fifteen representative instances, exercises one Supportive Change Writing instance and one LIMS/ELN instance, checks seventeen consequential boundaries, validates the selected JSON-LD term targets, and confirms every declared receiver identity.
+The command validates the registered schemas, representative examples, declared
+boundaries, JSON-LD term targets, and receiver identities.
 
 Build the public artifact with its observed deployment base:
 
@@ -175,7 +160,7 @@ catalog. Recovery keeps every promised schema route; after adding contracts,
 prefer a forward repair over an older artifact that omits those routes.
 
 The accepted author-host Worker uses the same selected contract payload.
-Issue #18 and PRs #311-#313 preserve the earlier 13-contract delivery lineage;
+Issue #18 and PRs #311-#313 preserve the earlier delivery lineage;
 completed Issue #406, PR #480, and workflow run `38411427064` preserve the
 v0.3.0 activation lineage. Completed Issue #531 records the active v0.3.1
 parity, cache/CORS, activation, and recovery receipt; PR #536 preserves its

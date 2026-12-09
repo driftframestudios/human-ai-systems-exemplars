@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/semantic-attractor-design/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "semantic-attractor-design",
+  "description": "Designs and reviews negation-aware guidance using a fitted semantic-attractor ladder. Applies when instructions, collaboration records, or generated language need a direct desired state and faithful boundaries.",
+  "semanticAuthorityRef": "../source/.agents/skills/semantic-attractor-design/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/29",
+  "contract": {
+    "what": "A meaning-aware polarity and semantic-center pass, from the intended state through exact boundaries and receiving-task observation.",
+    "when": [
+      "Instructions, prompts, human-facing collaboration records, code-layer guidance, or outputs receive material writing or a user requests negation awareness."
+    ],
+    "boundaries": [
+      "Preserve source quotations, governed terms, executable semantics, safety, authorization, privacy, legal and compatibility force, epistemic limits, and actual evidence. The ladder is a fitted authoring heuristic; it supplies neither universal model reliability nor permission to change meaning."
+    ],
+    "result": "The reader sees the desired state, the exact boundary when material, the responsible action and the evidence or next route in the smallest coherent context."
+  },
+  "receivingUse": {
+    "job": "Instructions, prompts, human-facing collaboration records, code-layer guidance, or outputs receive material writing or a user requests negation awareness.",
+    "materialResult": "The reader sees the desired state, the exact boundary when material, the responsible action and the evidence or next route in the smallest coherent context.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/semantic-attractor-design/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}

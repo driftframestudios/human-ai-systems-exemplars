@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/selected-work-slide-art-direction/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "selected-work-slide-art-direction",
+  "description": "Composes evidence-led selected-work and case-study decks in baseline and editorial variations. Applies when a fixed-layout slide deck needs a coherent visual system while preserving claims, figures, and direct review routes.",
+  "semanticAuthorityRef": "../source/.agents/skills/selected-work-slide-art-direction/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/28",
+  "contract": {
+    "what": "A visual system for a short deck that helps a reviewer see the work, understand the contribution, and reach its evidence or demo.",
+    "when": [
+      "A baseline deck needs a second visual direction, or a small set of case studies needs coherent PDF composition."
+    ],
+    "boundaries": [
+      "Accepted copy, attribution, links, image provenance, and measured results retain their source owners. Visual decisions can change scale, placement, pacing, and casing. Substantive claim changes return to the content owner."
+    ],
+    "result": "A separately named proof and, when commissioned, a complete deck with readable text, source-faithful figures, intentional hierarchy, and working link annotations."
+  },
+  "receivingUse": {
+    "job": "A baseline deck needs a second visual direction, or a small set of case studies needs coherent PDF composition.",
+    "materialResult": "A separately named proof and, when commissioned, a complete deck with readable text, source-faithful figures, intentional hierarchy, and working link annotations.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/selected-work-slide-art-direction/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}
