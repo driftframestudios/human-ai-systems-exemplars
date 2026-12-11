@@ -1,0 +1,113 @@
+{
+  "status": "planned",
+  "workingCutSeconds": 80,
+  "proposedBpm": 120,
+  "timeSignature": "4/4",
+  "master": {
+    "width": 1920,
+    "height": 1080,
+    "framesPerSecond": 30
+  },
+  "dropSeconds": 44,
+  "scenes": [
+    {
+      "id": "01",
+      "inSeconds": 0,
+      "outSeconds": 4,
+      "name": "Plate in motion",
+      "source": "Source of Truth Systems",
+      "material": "Record",
+      "action": "Selected well on plate; compact orbit; crop on first axis of motion."
+    },
+    {
+      "id": "02",
+      "inSeconds": 4,
+      "outSeconds": 10,
+      "name": "Choose a role",
+      "source": "Choose Your Player",
+      "material": "Excerpt",
+      "action": "Pick the Field Installation Engineer, pulse Get Ready, land on the warehouse map."
+    },
+    {
+      "id": "03",
+      "inSeconds": 10,
+      "outSeconds": 18,
+      "name": "Assemble the evidence",
+      "source": "Context Assembly + Who To Believe",
+      "material": "Mixed",
+      "action": "Add one actor, isolate a source, then select a directed relationship and hold its detail."
+    },
+    {
+      "id": "04",
+      "inSeconds": 18,
+      "outSeconds": 26,
+      "name": "Check what the measure counts",
+      "source": "Visualization Fidelity Atlas",
+      "material": "Record",
+      "action": "Compare failure labels per 100 by product type, then open the label/flag disagreement view."
+    },
+    {
+      "id": "05",
+      "inSeconds": 26,
+      "outSeconds": 34,
+      "name": "Change the decision diagram",
+      "source": "PODA",
+      "material": "Record",
+      "action": "One input changes, one node resolves, one branch leaves. Hold the revised diagram."
+    },
+    {
+      "id": "06",
+      "inSeconds": 34,
+      "outSeconds": 42,
+      "name": "Make the tradeoff visible",
+      "source": "Strategy Canvas",
+      "material": "Record",
+      "action": "Move one value and expose the earlier line. Hold the changed tradeoff."
+    },
+    {
+      "id": "07",
+      "inSeconds": 42,
+      "outSeconds": 44,
+      "name": "Hold the question",
+      "source": "Who To Believe System Graph",
+      "material": "Record",
+      "action": "Anchor the frame on one node and the incoming or outgoing relation panel."
+    },
+    {
+      "id": "08",
+      "inSeconds": 44,
+      "outSeconds": 54,
+      "name": "Open the history",
+      "source": "Source of Truth Systems",
+      "material": "Record",
+      "action": "Match the graph grid to the selected well; hinge into depth; settle on its history."
+    },
+    {
+      "id": "09",
+      "inSeconds": 54,
+      "outSeconds": 66,
+      "name": "Work through a decision",
+      "source": "Adjustable 2×2",
+      "material": "Mixed",
+      "action": "Apply an example, turn a slice, close up the checkpoint, return to the accepted view."
+    },
+    {
+      "id": "10",
+      "inSeconds": 66,
+      "outSeconds": 74,
+      "name": "Follow the consequence",
+      "source": "Who To Believe + Adjustable 2×2",
+      "material": "Mixed",
+      "action": "Match a review gate across two actual views, then read the resulting choice or receipt."
+    },
+    {
+      "id": "11",
+      "inSeconds": 74,
+      "outSeconds": 80,
+      "name": "Land on the result",
+      "source": "Source of Truth Systems",
+      "material": "Record",
+      "action": "Return to the opening well; fold toward the opening pose; hold on a complete state."
+    }
+  ]
+}

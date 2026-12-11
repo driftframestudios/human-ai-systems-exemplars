@@ -1,0 +1,699 @@
+{
+  "bumper-actor-plus-wide": {
+    "portrait": {
+      "clip": "bumper-actor-plus-portrait"
+    }
+  },
+  "bumper-ledger-minus-wide": {
+    "portrait": {
+      "clip": "bumper-ledger-minus-portrait"
+    }
+  },
+  "bumper-recorded-graph-wide": {
+    "portrait": {
+      "clip": "bumper-recorded-graph-portrait"
+    }
+  },
+  "bumper-actor-color-wide": {
+    "portrait": {
+      "clip": "bumper-actor-color-portrait"
+    }
+  },
+  "bumper-shared-color-wide": {
+    "portrait": {
+      "clip": "bumper-shared-color-portrait"
+    }
+  },
+  "bumper-assembly-filter-wide": {
+    "portrait": {
+      "clip": "bumper-assembly-filter-portrait"
+    }
+  },
+  "art-in-sync-wide": {
+    "portrait": {
+      "clip": "art-in-sync-portrait"
+    }
+  },
+  "color-directed-graph-wide": {
+    "portrait": {
+      "clip": "color-directed-graph-portrait"
+    }
+  },
+  "graph-live-stack-wide": {
+    "portrait": {
+      "clip": "graph-live-stack-portrait"
+    }
+  },
+  "adjustable-cube-encore": {
+    "portrait": {
+      "clip": "adjustable-cube-encore-portrait"
+    }
+  },
+  "studio-investment-rose": {
+    "portrait": {
+      "clip": "studio-investment-rose-portrait"
+    }
+  },
+  "life-plate-encore-hover": {
+    "portrait": {
+      "clip": "life-plate-encore-hover-portrait"
+    }
+  },
+  "life-plate-encore-spring": {
+    "portrait": {
+      "clip": "life-plate-encore-spring-portrait"
+    }
+  },
+  "systems-plate-orbit": {
+    "portrait": {
+      "crop": [
+        1350,
+        1080,
+        260,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-corridor-orbit-continuous": {
+    "portrait": {
+      "crop": [
+        864,
+        1080,
+        510,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-corridor-travel-continuous": {
+    "portrait": {
+      "crop": [
+        864,
+        1080,
+        295,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-guide-intake-to-lanes": {
+    "portrait": {
+      "crop": [
+        1250,
+        992,
+        250,
+        40
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "choose-your-player": {
+    "portrait": {
+      "crop": [
+        1712,
+        930,
+        0,
+        42
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "atlas-machine-failures": {
+    "portrait": {
+      "crop": [
+        1730,
+        1024,
+        88,
+        24
+      ],
+      "background": "0xfffaf0"
+    }
+  },
+  "studio-teams": {
+    "portrait": {
+      "panels": [
+        [
+          480,
+          530,
+          20,
+          45
+        ],
+        [
+          920,
+          474,
+          510,
+          62
+        ]
+      ],
+      "heights": [
+        740,
+        610
+      ],
+      "background": "0x11261f"
+    }
+  },
+  "strategy-canvas": {
+    "portrait": {
+      "crop": [
+        1712,
+        1060,
+        105,
+        8
+      ],
+      "background": "0xfffbf1"
+    }
+  },
+  "studio-dependent-reels": {
+    "portrait": {
+      "panels": [
+        [
+          1340,
+          410,
+          50,
+          54
+        ],
+        [
+          1340,
+          360,
+          50,
+          440
+        ]
+      ],
+      "heights": [
+        680,
+        670
+      ],
+      "background": "0x152920"
+    }
+  },
+  "who-to-believe-handoff": {
+    "portrait": {
+      "panels": [
+        [
+          1120,
+          1000,
+          30,
+          42
+        ],
+        [
+          740,
+          1012,
+          1160,
+          40
+        ]
+      ],
+      "heights": [
+        770,
+        580
+      ],
+      "background": "0xfff1ec"
+    }
+  },
+  "life-plate-history": {
+    "portrait": {
+      "crop": [
+        910,
+        650,
+        380,
+        120
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-corridor-responsive": {
+    "portrait": {
+      "crop": [
+        786,
+        900,
+        408,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-plate-responsive": {
+    "portrait": {
+      "crop": [
+        786,
+        900,
+        408,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-plate-history-responsive": {
+    "portrait": {
+      "crop": [
+        786,
+        900,
+        408,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "adjustable-slice": {
+    "portrait": {
+      "crop": [
+        660,
+        792,
+        430,
+        4
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-cohort-build": {
+    "portrait": {
+      "panels": [
+        [
+          845,
+          295,
+          231,
+          0
+        ],
+        [
+          1150,
+          395,
+          220,
+          277
+        ]
+      ],
+      "heights": [
+        622,
+        728
+      ],
+      "background": "0x101822"
+    }
+  },
+  "life-cohort-presets": {
+    "portrait": {
+      "panels": [
+        [
+          1214,
+          295,
+          0,
+          0
+        ],
+        [
+          1202,
+          396,
+          0,
+          275
+        ]
+      ],
+      "heights": [
+        660,
+        690
+      ],
+      "background": "0x101822"
+    }
+  },
+  "studio-investment-internal": {
+    "portrait": {
+      "panels": [
+        [
+          520,
+          435,
+          368,
+          74
+        ],
+        [
+          525,
+          431,
+          894,
+          74
+        ]
+      ],
+      "heights": [
+        675,
+        675
+      ],
+      "background": "0x18312a"
+    }
+  },
+  "studio-tapes-responsive": {
+    "portrait": {
+      "crop": [
+        680,
+        810,
+        380,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "studio-tape-closeup": {
+    "portrait": {
+      "crop": [
+        805,
+        810,
+        317,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "adjustable-cube-freight": {
+    "portrait": {
+      "crop": [
+        1480,
+        1080,
+        250,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-plate-orbit": {
+    "portrait": {
+      "crop": [
+        1240,
+        880,
+        178,
+        10
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "life-plate-encore-results": {
+    "portrait": {
+      "panels": [
+        [
+          690,
+          580,
+          695,
+          115
+        ],
+        [
+          516,
+          817,
+          1396,
+          100
+        ]
+      ],
+      "heights": [
+        750,
+        600
+      ],
+      "background": "0x101822"
+    }
+  },
+  "life-plate-encore-themes": {
+    "portrait": {
+      "crop": [
+        800,
+        770,
+        570,
+        5
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "art-cells": {
+    "portrait": {
+      "crop": [
+        648,
+        810,
+        355,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "art-chamber": {
+    "portrait": {
+      "crop": [
+        648,
+        810,
+        355,
+        0
+      ],
+      "background": "0x0c1521"
+    }
+  },
+  "studio-rack-dials": {
+    "portrait": {
+      "crop": [
+        944,
+        750,
+        80,
+        33
+      ],
+      "background": "0x112720"
+    }
+  },
+  "studio-add-track": {
+    "portrait": {
+      "panels": [
+        [
+          992,
+          255,
+          267,
+          64
+        ],
+        [
+          995,
+          280,
+          268,
+          510
+        ]
+      ],
+      "heights": [
+        550,
+        800
+      ],
+      "background": "0x112720"
+    }
+  },
+  "poda-four-columns": {
+    "portrait": {
+      "clip": "poda-four-columns-portrait"
+    }
+  },
+  "adjustable-full-orbit": {
+    "portrait": {
+      "clip": "adjustable-full-orbit-portrait"
+    }
+  },
+  "life-corridor-mobile-orbit": {
+    "portrait": {
+      "clip": "life-corridor-mobile-orbit-portrait"
+    }
+  },
+  "studio-coordination-dials": {
+    "portrait": {
+      "clip": "studio-coordination-dials-portrait"
+    }
+  },
+  "studio-coordination-sprints": {
+    "portrait": {
+      "clip": "studio-coordination-sprints-portrait"
+    }
+  },
+  "life-plate-encore-spring-themes": {
+    "portrait": {
+      "clip": "life-plate-encore-spring-themes-portrait"
+    }
+  },
+  "life-plate-encore-pack": {
+    "portrait": {
+      "crop": [
+        1450,
+        1080,
+        120,
+        0
+      ],
+      "background": "0x0A1120"
+    }
+  },
+  "art-process-map-wide": {
+    "portrait": {
+      "clip": "art-process-map-portrait"
+    }
+  },
+  "life-plate-encore-layout-choices": {
+    "desktop": {
+      "crop": [
+        892,
+        502,
+        720,
+        78
+      ],
+      "background": "0x0a1423"
+    },
+    "portrait": {
+      "panels": [
+        [
+          486,
+          56,
+          918,
+          78
+        ],
+        [
+          556,
+          508,
+          718,
+          177
+        ]
+      ],
+      "heights": [
+        140,
+        1210
+      ],
+      "background": "0x0a1423"
+    }
+  },
+  "life-plate-encore-reading-choices": {
+    "desktop": {
+      "crop": [
+        1008,
+        568,
+        644,
+        78
+      ],
+      "background": "0x0a1423"
+    },
+    "portrait": {
+      "clip": "life-plate-encore-reading-choices-portrait"
+    }
+  },
+  "life-corridor-mobile-records": {
+    "portrait": {
+      "clip": "life-corridor-mobile-records-portrait"
+    }
+  },
+  "life-corridor-mobile-clusters": {
+    "portrait": {
+      "clip": "life-corridor-mobile-clusters-portrait"
+    }
+  },
+  "adjustable-workspace-setup": {
+    "portrait": {
+      "panels": [
+        [
+          1760,
+          195,
+          0,
+          0
+        ],
+        [
+          1220,
+          770,
+          270,
+          152
+        ]
+      ],
+      "heights": [
+        195,
+        1155
+      ],
+      "background": "0x0b1423"
+    }
+  },
+  "adjustable-workspace-axes": {
+    "portrait": {
+      "panels": [
+        [
+          425,
+          115,
+          0,
+          820
+        ],
+        [
+          794,
+          792,
+          520,
+          100
+        ]
+      ],
+      "heights": [
+        216,
+        1134
+      ],
+      "background": "0x0b1423"
+    }
+  },
+  "adjustable-workspace-areas": {
+    "portrait": {
+      "panels": [
+        [
+          750,
+          580,
+          570,
+          120
+        ],
+        [
+          370,
+          616,
+          1388,
+          130
+        ]
+      ],
+      "heights": [
+        640,
+        710
+      ],
+      "background": "0xede8dd"
+    }
+  },
+  "adjustable-workspace-themes": {
+    "portrait": {
+      "panels": [
+        [
+          555,
+          184,
+          1200,
+          807
+        ],
+        [
+          804,
+          738,
+          506,
+          123
+        ]
+      ],
+      "heights": [
+        258,
+        1092
+      ],
+      "background": "0x10131b"
+    }
+  },
+  "life-plate-encore-pullback": {
+    "portrait": {
+      "panels": [
+        [
+          1920,
+          1080,
+          0,
+          0
+        ],
+        [
+          1136,
+          784,
+          360,
+          170
+        ]
+      ],
+      "heights": [
+        608,
+        742
+      ],
+      "background": "0x0a1120"
+    }
+  },
+  "life-plate-encore-mobile-pack": {
+    "portrait": {
+      "crop": [
+        688,
+        860,
+        456,
+        20
+      ],
+      "background": "0x08101d"
+    }
+  }
+}

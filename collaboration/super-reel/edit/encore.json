@@ -1,0 +1,494 @@
+{
+  "title": "Super Reel · Encore",
+  "fps": 30,
+  "score": "score-encore.flac",
+  "historyDownbeats": [
+    44,
+    120
+  ],
+  "shots": [
+    {
+      "end": 4,
+      "clip": "systems-plate-orbit",
+      "source": [
+        0.7,
+        3.45
+      ],
+      "action": "Start inside the rotating plate."
+    },
+    {
+      "end": 8,
+      "clip": "life-corridor-orbit-continuous",
+      "source": [
+        0.75,
+        4.75
+      ],
+      "action": "Move continuously along the Corridor."
+    },
+    {
+      "end": 12,
+      "clip": "choose-your-player",
+      "source": [
+        7.7,
+        13.2
+      ],
+      "action": "Enter the warehouse map."
+    },
+    {
+      "end": 17.5,
+      "clip": "graph-live-stack-wide",
+      "source": [
+        0,
+        6.9
+      ],
+      "action": "Inspect linked components and switch from Symfony to Spring."
+    },
+    {
+      "end": 20,
+      "clip": "studio-teams",
+      "source": [
+        0.4,
+        3.8
+      ],
+      "action": "Change team structure."
+    },
+    {
+      "end": 21.6,
+      "clip": "bumper-actor-plus-wide",
+      "source": [
+        0.5,
+        2.15
+      ],
+      "action": "Add actors."
+    },
+    {
+      "end": 23.2,
+      "clip": "bumper-actor-color-wide",
+      "source": [
+        0.5,
+        2.8
+      ],
+      "action": "Hold the actors and change the palette."
+    },
+    {
+      "end": 26.2,
+      "clip": "atlas-machine-failures",
+      "source": [
+        1.05,
+        5.53
+      ],
+      "action": "Compare failure frequency and reconciled flags."
+    },
+    {
+      "end": 34.2,
+      "clip": "poda-four-columns",
+      "source": [
+        0,
+        8
+      ],
+      "action": "Add items and connect all four PODA columns."
+    },
+    {
+      "end": 36.8,
+      "clip": "strategy-canvas",
+      "source": [
+        1.05,
+        5.72
+      ],
+      "action": "Adjust the evidence and recovery measures."
+    },
+    {
+      "end": 40,
+      "clip": "studio-dependent-reels",
+      "source": [
+        0.25,
+        4.4
+      ],
+      "action": "Switch models and faders."
+    },
+    {
+      "end": 43.2,
+      "clip": "who-to-believe-handoff",
+      "source": [
+        0.45,
+        4.45
+      ],
+      "action": "Follow Risk scoring into the queue."
+    },
+    {
+      "end": 46.4,
+      "clip": "life-plate-history",
+      "source": [
+        0,
+        3.2
+      ],
+      "crop": [
+        880,
+        494,
+        440,
+        190
+      ],
+      "action": "C3 opens at 44 seconds. The flat and upright poses share the frame."
+    },
+    {
+      "end": 50,
+      "clip": "life-plate-history",
+      "source": [
+        3.2,
+        6.8
+      ],
+      "action": "Widen to the controls and select C3 result R1."
+    },
+    {
+      "end": 56,
+      "clip": "life-plate-history-responsive",
+      "source": [
+        0.1,
+        6.9
+      ],
+      "action": "Resize and reopen the C3 history in the compact workspace."
+    },
+    {
+      "end": 60,
+      "clip": "adjustable-full-orbit",
+      "source": [
+        0.03,
+        4.95
+      ],
+      "action": "Circle the complete live cube through 360 degrees and settle on the opening faces."
+    },
+    {
+      "end": 61.6,
+      "clip": "bumper-ledger-minus-wide",
+      "source": [
+        0.35,
+        2.15
+      ],
+      "action": "Remove one actor."
+    },
+    {
+      "end": 63.4,
+      "clip": "bumper-shared-color-wide",
+      "source": [
+        0.4,
+        2.75
+      ],
+      "action": "Carry the remaining work into another palette."
+    },
+    {
+      "end": 66,
+      "clip": "life-cohort-presets",
+      "source": [
+        0.5,
+        5.45
+      ],
+      "action": "Swap Boolean rule sets."
+    },
+    {
+      "end": 72,
+      "clip": "life-cohort-build",
+      "source": [
+        0.25,
+        6.75
+      ],
+      "action": "Build and save the QC rule."
+    },
+    {
+      "end": 75,
+      "clip": "life-corridor-travel-continuous",
+      "source": [
+        2,
+        5
+      ],
+      "action": "Travel along the lanes at normal speed."
+    },
+    {
+      "end": 79,
+      "clip": "life-guide-intake-to-lanes",
+      "source": [
+        2.5,
+        6.5
+      ],
+      "action": "Follow the Guide from intake to the overhead workflow."
+    },
+    {
+      "end": 81.5,
+      "clip": "life-corridor-responsive",
+      "source": [
+        0.25,
+        4.45
+      ],
+      "action": "Resize the Corridor."
+    },
+    {
+      "end": 83.5,
+      "clip": "life-corridor-mobile-records",
+      "source": [
+        0,
+        2
+      ],
+      "action": "Tap Sample Intake on the orbit and follow the next two workflow records."
+    },
+    {
+      "end": 86,
+      "clip": "life-plate-responsive",
+      "source": [
+        0.65,
+        5.4
+      ],
+      "action": "Enter the mobile plate."
+    },
+    {
+      "end": 88,
+      "clip": "bumper-assembly-filter-wide",
+      "source": [
+        0.2,
+        2.9
+      ],
+      "action": "Filter the context assembly."
+    },
+    {
+      "end": 91,
+      "clip": "studio-investment-internal",
+      "source": [
+        0.12,
+        3.12
+      ],
+      "action": "Choose Internal on the investment domain dial to open the budget allocation rose."
+    },
+    {
+      "end": 98,
+      "clip": "studio-investment-rose",
+      "source": [
+        0,
+        6.8
+      ],
+      "action": "Move one Investment slider up and down beside its Nightingale rose."
+    },
+    {
+      "end": 100.8,
+      "clip": "studio-tapes-responsive",
+      "source": [
+        0.12,
+        2.92
+      ],
+      "action": "The desktop tape shelf narrows to mobile width."
+    },
+    {
+      "end": 104,
+      "clip": "studio-tape-closeup",
+      "source": [
+        0.15,
+        4.1
+      ],
+      "action": "The selected mobile cassettes rotate into the foreground."
+    },
+    {
+      "end": 107.4,
+      "clip": "adjustable-workspace-setup",
+      "source": [
+        0,
+        3.4
+      ],
+      "action": "Show the actuarial claims setup on the cube and follow it through the three decisions."
+    },
+    {
+      "end": 110,
+      "clip": "adjustable-workspace-axes",
+      "source": [
+        0,
+        2.6
+      ],
+      "action": "Swap Action authority and Recovery effort in the institutional finance workspace."
+    },
+    {
+      "end": 112,
+      "clip": "life-plate-orbit",
+      "source": [
+        3.8,
+        5.9
+      ],
+      "action": "Resolve on the wells and return to the opening silhouette."
+    },
+    {
+      "end": 120.03333333333333,
+      "clip": "life-plate-encore-pullback",
+      "source": [
+        0,
+        8.033333333333331
+      ],
+      "action": "Hover through C3, E10 and B4 while pulling back to the whole Life Sciences workspace."
+    },
+    {
+      "end": 123.4,
+      "clip": "life-plate-encore-spring-themes",
+      "source": [
+        0.8333333333333334,
+        4.2
+      ],
+      "action": "B4 opens in Light on the second drop, switches to High contrast and returns to Dark."
+    },
+    {
+      "end": 125.8,
+      "clip": "life-plate-encore-results",
+      "source": [
+        0.04,
+        2.7
+      ],
+      "action": "Select primary and longitudinal results."
+    },
+    {
+      "end": 127.4,
+      "clip": "art-process-map-wide",
+      "source": [
+        0.1,
+        1.7
+      ],
+      "action": "A wordless process map branches over the moving Cities in Motion artwork."
+    },
+    {
+      "end": 130,
+      "clip": "life-plate-encore-layout-choices",
+      "source": [
+        0,
+        2.6
+      ],
+      "action": "Space the 3D history over time, then spread the stacks with Spacious depth."
+    },
+    {
+      "end": 136,
+      "clip": "life-corridor-mobile-clusters",
+      "source": [
+        0,
+        6
+      ],
+      "action": "On the beat, filter to Wet lab, Dry lab and Interpretation during the orbit and pinch, then show all lanes."
+    },
+    {
+      "end": 137.2,
+      "clip": "art-cells",
+      "source": [
+        0.2,
+        2.65
+      ],
+      "action": "The Small Worlds cell grid turns over."
+    },
+    {
+      "end": 139.6,
+      "clip": "adjustable-workspace-areas",
+      "source": [
+        0,
+        2.4
+      ],
+      "action": "In the freight workspace, select three questions from All areas and watch the cube turn."
+    },
+    {
+      "end": 141.8,
+      "clip": "studio-coordination-dials",
+      "source": [
+        0,
+        2.2
+      ],
+      "action": "Turn the Hours and Minutes dials for Prototype pairing, Session 1."
+    },
+    {
+      "end": 143,
+      "clip": "art-chamber",
+      "source": [
+        0.35,
+        2.4
+      ],
+      "action": "Cloud Chamber marks scatter through blocks of color."
+    },
+    {
+      "end": 145,
+      "clip": "adjustable-workspace-themes",
+      "source": [
+        0,
+        2
+      ],
+      "action": "Move the customer service workspace through Dark, Light and High contrast, then turn a slice."
+    },
+    {
+      "end": 146.6,
+      "clip": "studio-coordination-sprints",
+      "source": [
+        0,
+        1.6
+      ],
+      "action": "Move the session from Sprint 2 to Sprint 3 and back."
+    },
+    {
+      "end": 149.4,
+      "clip": "studio-add-track",
+      "source": [
+        0.18,
+        3.55
+      ],
+      "action": "Add a plan track and place another session."
+    },
+    {
+      "end": 150.6,
+      "clip": "bumper-actor-color-wide",
+      "source": [
+        0.53,
+        2.33
+      ],
+      "action": "Bring back the Actor palette."
+    },
+    {
+      "end": 151.8,
+      "clip": "bumper-shared-color-wide",
+      "source": [
+        0.48,
+        2.33
+      ],
+      "action": "Answer with Shared Context."
+    },
+    {
+      "end": 153,
+      "clip": "bumper-recorded-graph-wide",
+      "source": [
+        1.15,
+        2.95
+      ],
+      "action": "Bring in the supplied directed graph recording."
+    },
+    {
+      "end": 154.6,
+      "clip": "color-directed-graph-wide",
+      "source": [
+        1.64,
+        3.96
+      ],
+      "action": "Match its edges into the animated color treatment."
+    },
+    {
+      "end": 156.2,
+      "clip": "adjustable-cube-encore",
+      "source": [
+        5.62,
+        8.53
+      ],
+      "action": "Quickly separate and rejoin the eight pieces before the held plate close-up."
+    },
+    {
+      "end": 158.5,
+      "clip": "life-plate-encore-reading-choices",
+      "source": [
+        0,
+        1.5
+      ],
+      "action": "Move in close, dim single-result wells and recolor the remaining stacks with the Why lens."
+    },
+    {
+      "end": 160,
+      "clip": "life-plate-encore-mobile-pack",
+      "source": [
+        0,
+        3.2
+      ],
+      "action": "Resize B4 history from desktop to mobile, then fold the history into the flat mobile 3D plate on the final chord."
+    }
+  ]
+}

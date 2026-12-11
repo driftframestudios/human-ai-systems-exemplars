@@ -1,0 +1,33 @@
+{
+  "source": "context-canvas-project-surface/img/plot/v3b2_columns_pale_coral_viewlets.svg",
+  "format": "wide",
+  "frames": 150,
+  "method": "WCAG relative luminance of each active SVG text fill against its opaque painted outline, including both plates of every traveling wipe. Values precede raster encoding and exclude anti-aliased edge pixels.",
+  "minimumContrast": 13.07,
+  "palettes": [
+    {
+      "name": "citron and ink",
+      "ink": "#16213a",
+      "outline": "#fff8da",
+      "contrast": 15
+    },
+    {
+      "name": "mint and vermilion",
+      "ink": "#102626",
+      "outline": "#c9fae9",
+      "contrast": 13.81
+    },
+    {
+      "name": "cobalt and chalk",
+      "ink": "#ffffdf",
+      "outline": "#122a6d",
+      "contrast": 13.07
+    },
+    {
+      "name": "coral and plum",
+      "ink": "#231332",
+      "outline": "#ffe6de",
+      "contrast": 14.56
+    }
+  ]
+}
