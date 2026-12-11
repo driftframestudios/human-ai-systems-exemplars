@@ -1,5 +1,6 @@
 // Replay local sample interactions against a frame-driven browser clock.
 // node scripts/capture-life-encore.mjs /path/to/playwright-core/index.mjs clips corridor|plate
+import '../../../tools/node-runtime-admission.mjs';
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import { mkdir, rename, rm } from "node:fs/promises";

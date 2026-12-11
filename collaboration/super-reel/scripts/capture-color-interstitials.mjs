@@ -2,6 +2,7 @@
  * Run with node from the repository after installing Playwright Chromium. Use ffmpeg on PATH.
  * node collaboration/super-reel/scripts/capture-color-interstitials.mjs [wide|portrait]
  */
+import '../../../tools/node-runtime-admission.mjs';
 import { chromium } from 'playwright';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';

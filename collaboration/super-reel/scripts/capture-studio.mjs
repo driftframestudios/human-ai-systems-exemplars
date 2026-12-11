@@ -1,4 +1,5 @@
 // Run with the repository's Node and Playwright, with a local repository server at STUDIO_ORIGIN.
+import '../../../tools/node-runtime-admission.mjs';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';

@@ -1,3 +1,4 @@
+import '../../../tools/node-runtime-admission.mjs';
 import { chromium } from 'playwright';
 import {createNativeAboutFixture} from '../../../tests/native-investment-studio/browser-fixture.mjs';
 import { readFile,mkdir,writeFile } from 'node:fs/promises';

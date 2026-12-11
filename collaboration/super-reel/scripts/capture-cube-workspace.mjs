@@ -1,4 +1,5 @@
 // Capture the cube's local published workspace to frame-numbered clips.
+import '../../../tools/node-runtime-admission.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';

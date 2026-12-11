@@ -1,6 +1,7 @@
 // Film the production Life Sciences sample with its real React controls.
 // Start its sample server on loopback, then pass the Playwright Core entry and output directory.
 // LIFE_URL=http://127.0.0.1:4613 node scripts/capture-life.mjs /path/to/playwright-core/index.mjs clips [plate|corridor|cohort]
+import '../../../tools/node-runtime-admission.mjs';
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import { mkdir, rename, rm } from "node:fs/promises";

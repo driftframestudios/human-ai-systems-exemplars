@@ -3,6 +3,7 @@
  * graph and selected-node panel into three stacked regions. The compositing pass places the system cursor at the
  * actual pointer coordinates. Run: node collaboration/super-reel/scripts/capture-graph-session.mjs
  */
+import '../../../tools/node-runtime-admission.mjs';
 import { chromium } from 'playwright';
 import { execFileSync, spawn } from 'node:child_process';
 import { readFile, mkdir } from 'node:fs/promises';

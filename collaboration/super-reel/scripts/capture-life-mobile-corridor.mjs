@@ -1,5 +1,6 @@
 // Film one mobile touch sequence and compose both aspect ratios from the same frames.
 // node scripts/capture-life-mobile-corridor.mjs /path/to/playwright-core/index.mjs clips
+import '../../../tools/node-runtime-admission.mjs';
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import { mkdir, rename } from "node:fs/promises";

@@ -2,6 +2,7 @@
  * node collaboration/super-reel/scripts/capture-research.mjs [graph|return|atlas|poda|strategy|cube ...]
  * For the cube, set CUBE_DIST to a built Adjustable 2×2 dist directory.
  */
+import '../../../tools/node-runtime-admission.mjs';
 import { chromium } from 'playwright';
 import { mkdir, readFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';

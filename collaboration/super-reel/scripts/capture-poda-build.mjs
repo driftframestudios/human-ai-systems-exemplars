@@ -1,4 +1,5 @@
 // Record the native PODA form and graph, then film two responsive editorial treatments of its rendered SVG.
+import '../../../tools/node-runtime-admission.mjs';
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';

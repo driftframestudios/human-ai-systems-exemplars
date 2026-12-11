@@ -1,5 +1,6 @@
 // CUBE_DIST=/path/to/dist node scripts/capture-cube-encore.mjs
 // Both crops use the identical browser frames. Frame stepping uses the cube's own Web Animations.
+import '../../../tools/node-runtime-admission.mjs';
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
 import { spawn } from 'node:child_process';
