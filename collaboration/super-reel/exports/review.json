@@ -1,0 +1,62 @@
+[
+  {
+    "file": "super-reel-encore-desktop.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 160.0,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "bytes": 68665776,
+    "sha256": "b43d55ab2cbb77c9c27b7ed6c2efb76e55c63d256a99f0e3d9f6a741325932b0",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.0/movie.mp4"
+  },
+  {
+    "file": "super-reel-encore-portrait.mp4",
+    "width": 1080,
+    "height": 1350,
+    "seconds": 160.0,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "bytes": 53065054,
+    "sha256": "bd1059b90feaf300273a26e5938f6c8c3ddd9acb28e04fdd5d2a7f29080ae7d7",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-encore-portrait/v0.1.0/movie.mp4"
+  },
+  {
+    "file": "super-reel-long.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 112.0,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "bytes": 40552499,
+    "sha256": "14d22a5906cda070b85b088bd0f0b7a2d5ab6e7531223c4da8d5e01b256bbbc3",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-long/v0.1.0/movie.mp4"
+  },
+  {
+    "file": "super-reel-social-desktop.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "bytes": 11983924,
+    "sha256": "2a444c906717079314983039c55562580a97e9c623a0aa20a24c2c669c8816e6",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-social-desktop/v0.1.0/movie.mp4"
+  },
+  {
+    "file": "super-reel-social-portrait.mp4",
+    "width": 1080,
+    "height": 1350,
+    "seconds": 30.0,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "bytes": 10469663,
+    "sha256": "40e11617bae6738149f3c85a38469a3a4d465f4da99bd7f63939c68a90921220",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-social-portrait/v0.1.0/movie.mp4"
+  }
+]
