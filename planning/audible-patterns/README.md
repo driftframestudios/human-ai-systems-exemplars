@@ -42,6 +42,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Which hit goes first?](../../audible-patterns/README.md#which-hit-goes-first) follows two commands through a priority queue. Compare the snare at 57 and 61 seconds. At 64 seconds reverse the arrivals. Can the listener predict which hit will lose its [tape echo](score.md#let-a-tie-switch-the-echo)?
 
+[Who muted the chorus?](../../audible-patterns/README.md#who-muted-the-chorus) puts a shallow copy on a mixer. Trace both pink cables to the lead fader at 15 seconds. Predict what happens when the chorus returns at 25 and 60 seconds. The [synth waltz](score.md#split-the-lead-fader-in-34) keeps the bass in both passes.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -51,7 +53,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Who muted the chorus?** Copy a dictionary of nested mixer settings for a solo. Turn one channel down in the copy, then play the chorus from the original. Compare a shallow copy with replacing the one channel record the solo needs to change. Keep a second channel audible in both versions.
+**Why did the second verse vanish?** Pass a generator of notes to a preview and then to the player. Keep the drums running while the player tries to read the exhausted iterator. Compare creating a fresh generator for each pass with saving a short phrase as a tuple. Which approach can replay the exact take if the source changes?
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
