@@ -58,6 +58,20 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Play the saved revision in 6/8
+
+[Who edited the old take?](../../audible-patterns/README.md#who-edited-the-old-take) uses Velvet at 80 dotted quarters per minute. Each bar has six eighth notes of 250 ms each. Count three plus three. Four bars fill each six-second scene.
+
+[The score](../../audible-patterns/revision_music.py) gives each slot a pitch within the current chord. The tuples in [the take](../../audible-patterns/revisions.py) choose which slots play. The electric piano rolls through the chord tones. The shaker leans back, and the edited notes stay on the grid. A quiet plucked octave helps the bass carry on smaller speakers.
+
+| Compare | Keep fixed | Listen for |
+| --- | --- | --- |
+| 12 and 18 seconds | A♭maj9, Cm9, Fm9, D♭maj9 | The new bass answers on slots four and six. |
+| 24, 30 and 54 seconds | Fm9, D♭maj9, A♭maj9, E♭13sus4 | The unchecked save at 30 seconds loses the bass reply. The checked save at 54 seconds preserves the passage from 24 seconds. |
+| 66 and 72 seconds | The same chorus with an extra layer of strings | Only the melody pickup enters, half a second into each bar. |
+
+The cassette follows the saved revision. The two columns beside it in 4:5 trace recent bass and melody triggers. The center strip responds to the stereo mix. To check the retry, replay the earlier bar with the plain arrangement and compare the same slots.
+
 ## Merge the phrase in seven beats
 
 [Which change survives?](../../audible-patterns/README.md#which-change-survives) groups seven quarter notes into two, two and three. At 120 quarter notes per minute each bar lasts 3.5 seconds. The kick marks the start of each group. Muted strings answer the lead between beats. Each scene plays two bars.

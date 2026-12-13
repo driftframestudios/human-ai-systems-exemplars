@@ -36,6 +36,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Which change survives?](../../audible-patterns/README.md#which-change-survives) gives two edits the same part name and eventually the same beat. Compare the [three endings](score.md#merge-the-phrase-in-seven-beats) at 58, 65 and 72 seconds.
 
+[Who edited the old take?](../../audible-patterns/README.md#who-edited-the-old-take) compares two saves of a melody draft over the [same four bars](score.md#play-the-saved-revision-in-68). At 30 and 54 seconds, listen for the bass on slots four and six. At 72 seconds, listen for the pickup on slot three.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -45,7 +47,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Who edited the old take?** Two editors open the same version of a phrase. One changes the bass line. The other saves a melody against the earlier version. Replay the lost bass line, then compare the expected revision before applying the melody to the current take. Try a 6/8 Velvet arrangement with the bass answering each vocal-like synth phrase.
+**Why did the drums drift?** Let a simulated player spend a few milliseconds preparing each hit. Compare waiting a full beat after every hit with scheduling from a fixed start time. Run both against a steady bass line. Use a 12/8 shuffle and show how the gap grows on two synchronized timelines.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
