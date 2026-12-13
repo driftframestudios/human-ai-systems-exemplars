@@ -2,6 +2,40 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Did the hit land?
+
+A player saves a snare on beat 2, but its reply gets lost. If the caller sends the same command again, will you hear a snare on beat 4?
+
+```sh
+python3 -B -m unittest test_hits
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_hits.py renders
+```
+
+Open `renders/did-the-hit-land.mp4` or `renders/did-the-hit-land-4x5.mp4`. Compare **9.5 seconds** with **25.5 seconds**. Both takes use the same backing track. Watch the right stick and pad 4 if you prefer to follow along silently.
+
+- **0–12 s.** The player pairs the list of sounds with beats 2 and 4 using `zip`. Each `append` takes another spot. A retry adds an extra snare.
+- **12–28 s.** Start over with a dictionary. The command ID `K7` names one request. Its value holds the sound and the assigned beat. A retry returns beat 2 and leaves beat 4 open.
+- **28–36 s.** Reusing `K7` for a clap raises `ValueError`. The snare stays in place. Predict which beat a new command will get.
+- **36–48 s.** `K8` adds the second snare. Even with both spots taken, the player can still answer a retry of `K7`. The lookup runs before the capacity check.
+
+### Try a retry on a full bar
+
+```python
+from hits import add
+
+score = {}
+add(score, "K7", "snare")
+add(score, "K8", "snare")
+print(add(score, "K7", "snare"))  # 2
+print(score)
+```
+
+Change the last sound to `"clap"` and inspect the score after the error. Then try a fresh ID on the full bar. Which check runs first?
+
+Repeating a command leaves the same stored pattern. That property is **idempotency**. The [player](hits.py) models a missing reply by discarding the first return value. One process handles one call at a time and keeps the dictionary in memory. A service that accepts concurrent retries across restarts needs durable coordination between the command record and the effect.
+
+The [camera](hit_picture.py) shows two paths through `add`. Lines 1–6 handle an existing ID. Lines 7–11 handle a new one. The [score](hit_music.py) plays each snapshot twice so you can hear the change and check it against the code.
+
 ## One space left
 
 A and B fill two slots. When C arrives, does the producer wait, drop C or let C push A out? Follow the highlighted Python and predict the first and last answers.
