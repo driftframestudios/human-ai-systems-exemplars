@@ -34,6 +34,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Which notes belong together?](../../audible-patterns/README.md#which-notes-belong-together) plays each track in [five beats](score.md#hear-a-shallow-copy-in-five-beats). Predict which lists still share a chord at 35 seconds. Watch how a later append tests that prediction.
 
+[Which change survives?](../../audible-patterns/README.md#which-change-survives) gives two edits the same part name and eventually the same beat. Compare the [three endings](score.md#merge-the-phrase-in-seven-beats) at 58, 65 and 72 seconds.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -43,7 +45,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Which change survives?** Two musicians submit edits to the same phrase. Compare a dictionary update that replaces an entire part with a merge that keeps edits to different beats. Give both musicians the same beat and choose a conflict rule. Try a seven-beat phrase grouped two, two and three.
+**Who edited the old take?** Two editors open the same version of a phrase. One changes the bass line. The other saves a melody against the earlier version. Replay the lost bass line, then compare the expected revision before applying the melody to the current take. Try a 6/8 Velvet arrangement with the bass answering each vocal-like synth phrase.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

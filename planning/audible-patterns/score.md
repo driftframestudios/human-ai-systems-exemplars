@@ -58,6 +58,14 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Merge the phrase in seven beats
+
+[Which change survives?](../../audible-patterns/README.md#which-change-survives) groups seven quarter notes into two, two and three. At 120 quarter notes per minute each bar lasts 3.5 seconds. The kick marks the start of each group. Muted strings answer the lead between beats. Each scene plays two bars.
+
+Keep the same [backing](../../audible-patterns/change_music.py) under the three choices for beat five. At 58 seconds the second edit wins with G5. At 65 seconds the first wins with C5. At 72 seconds the tuple carries both notes. Compare these moments with the plain piano take. The additional voices enter on the same sample.
+
+[The lesson](../../audible-patterns/changes.py) stores the key order separately from the seven playback slots. Iterating the dictionary gives insertion order. Reading each beat in sequence preserves the rests and puts the notes in time order.
+
 ## Hear a shallow copy in five beats
 
 [Which notes belong together?](../../audible-patterns/README.md#which-notes-belong-together) gives each track a bar of 5/4 at 120 quarter notes per minute. Count three beats for the first chord and two for the second. The records play in turn. The green cables show who uses the first chord and the pink cables show who uses the ending.
