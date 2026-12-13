@@ -12,6 +12,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Who answers first?](../../audible-patterns/README.md#who-answers-first) gives a queue and a stack the same musical phrases. Pause at 36 seconds. D has just arrived. Ask which player takes it next and which letters stay behind. Listen at 38 and 42 seconds to check the prediction.
 
+[One space left](../../audible-patterns/README.md#one-space-left) gives three phrases two slots. Compare the last answer at 16 and 26 seconds, then the first answer at 32 seconds. At 40 seconds, predict what happens when A arrives last.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -21,7 +23,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**One space left.** Keep the same calls and limit the waiting area to two. Show a producer waiting at the edge. Compare the wait with a deliberately dropped call. Keep percussion on an independent clock.
+**Did the hit land?** Save a snare hit and lose the acknowledgement. Replay the same command, then ask for the same pitch on another beat with a new command ID. Can a listener hear which request adds a second hit?
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
