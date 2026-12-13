@@ -22,6 +22,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Whose echo is it?](../../audible-patterns/README.md#whose-echo-is-it) changes the requested ending while the opening stays the same. Compare the final notes at 15 and 31 seconds. At 44 seconds, predict which reply survives when the musician removes one dictionary entry.
 
+[Who gets the next beat?](../../audible-patterns/README.md#who-gets-the-next-beat) gives each active part one note per turn. Compare the shared queue at 12 seconds with round robin at 28. Listen again from 40 seconds for the cost of the earlier horn entrance. Which keyboard note moves back?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -31,7 +33,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Who gets the next beat?** Give a backing player a long queue of requests. Add a short lead phrase from a second player. Compare a shared queue with a rotation between players. How long does the lead wait in each take?
+**Are we going in circles?** A music agent asks a tool to revise a phrase. When the same request comes back, compare the score revision with the last one. Can the agent distinguish a repeated chorus from a stalled edit? Try a small turn budget as a second stopping rule.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

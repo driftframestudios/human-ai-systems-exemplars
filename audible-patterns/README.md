@@ -2,6 +2,42 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Who gets the next beat?
+
+The keyboard part has six notes and the horn part has two. Both are ready when the music starts. Who gets beat two?
+
+```sh
+python3 -B -m unittest test_beat
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_beat.py renders
+```
+
+Open `renders/who-gets-the-next-beat.mp4` or `renders/who-gets-the-next-beat-4x5.mp4`. Play from **12 seconds** and again from **28 seconds**. Each take gives one note half a second. The backing repeats exactly. Listen for the horn’s high E or watch for its gold tile.
+
+| Take | First horn note | Second keyboard note |
+| --- | --- | --- |
+| One shared queue, first in, first out | Beat 7, after 3 seconds | Beat 2 |
+| One turn per active part, round robin | Beat 2, after half a second | Beat 3 |
+
+The [Python scheduler](beat.py) uses a `deque`, a queue that supports adding and removing items at either end. In the first take, `popleft()` takes the next note. In the second, it takes a name from `ready`, then a note from that part’s queue. If the part has another note, `append()` puts its name at the back.
+
+### Give the bell the first turn
+
+At 48 seconds the bell joins. Predict who gets beat four. Then move the bell to the front of the dictionary and try again.
+
+```python
+from beat import rotate
+
+parts = {"Keys": "DABD", "Horn": "ED", "Bell": "BA"}
+for beat, strike in enumerate(rotate(parts), start=1):
+    print(beat, strike.player, strike.note, strike.ready)
+```
+
+Each queue preserves the order of its notes. The dictionary supplies the initial turn order. In the film, the horn finishes on beat five and the bell on six. The keys can take both remaining beats.
+
+A team can use the same rotation to share a worker across queues. Here every turn costs one beat. If one team’s jobs take longer, equal turns can still give that team more worker time. Measure the wait before a job starts and the time it occupies the worker separately.
+
+The [score](beat_music.py) and [stage](beat_picture.py) read the same sequence of strikes. The screen keeps a copy of the ready names after each turn so you can pause and predict the next instrument.
+
 ## Whose echo is it?
 
 Ask for B♭–A♭ with a G♭ ending. Keep the opening and ask for D♭. Why does the echo still land on G♭?
