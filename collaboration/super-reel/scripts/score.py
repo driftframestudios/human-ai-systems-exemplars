@@ -5,15 +5,16 @@ import math
 import subprocess
 import tempfile
 import wave
+from collections.abc import Iterable, Mapping
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 
+from reel_video import probe, staged_file
+from score_cues import BAR, BEAT, BARS, MASTER_SECONDS, Cue, Note, Phrase, phrase, section
+
 RATE = 48000
-BEAT = 0.5
-BAR = 4 * BEAT
-BARS = 56
-REVEAL = 44
 TAU = math.tau
 
 
@@ -38,8 +39,8 @@ def spectrum(reference: Path) -> np.ndarray:
             if (source.getsampwidth(), source.getnchannels()) != (2, 1):
                 raise ValueError(f"{name} needs a mono 16-bit PCM reference WAV")
             rate = source.getframerate()
-            if rate / 2 < 8 * fundamental + 8:
-                raise ValueError(f"{name} needs a higher sample rate to capture the eighth harmonic")
+            if rate / 2 < 8 * fundamental + 8 or rate > 192_000:
+                raise ValueError(f"Resample {name} to 44.1 or 48 kHz for analysis through the eighth harmonic")
             size = round(.18 * rate)
             samples = source.readframes(size)
     except (OSError, EOFError, wave.Error) as exc:
@@ -96,20 +97,17 @@ def bass(note, length):
             )*(1-np.exp(-180*t))*np.exp(-1.8*t)*release(t,.048)
 
 
-def compose(reference):
-    weights = spectrum(reference)
-    total = round(BARS*BAR*RATE)
-    mix = np.zeros((total,2), np.float32)
-    rng = np.random.default_rng(910)
-
-    def put(at, voice, level, pan=0):
-        first = round(at*RATE)
-        n = min(len(voice), total-first)
-        if n <= 0:
-            return
-        angle = (pan+1)*math.pi/4
-        for ch, gain in enumerate((math.cos(angle),math.sin(angle))):
-            mix[first:first+n,ch] += voice[:n]*(level*gain)
+def drums(rng, tail):
+    """Draw the kit before the hats so the seeded noise stays in performance order."""
+    if tail:
+        t = clock(.38)
+        kick = np.sin(TAU*(49*t + 2.7*(1-np.exp(-t*52))))*np.exp(-12*t)*(1-np.exp(-800*t))
+        t = clock(.25)
+        noise = rng.normal(size=t.size)
+        clap = (.24*np.sin(TAU*187*t)*np.exp(-32*t) + .28*np.diff(noise, prepend=0) *
+                (np.exp(-t*27) + .56*np.exp(-np.abs(t-.022)*190)
+                 + .30*np.exp(-np.abs(t-.039)*170))) * release(t, .04)
+        return {"kick": kick, "clap": clap}
 
     k = clock(.28)
     kick = (np.sin(TAU*(48*k + 3.7*(1-np.exp(-k*36))))*np.exp(-16*k)
@@ -118,113 +116,130 @@ def compose(reference):
     noise = rng.normal(size=t.size)
     rim = (.28*np.sin(TAU*194*t)*np.exp(-32*t)+.22*np.sin(TAU*1780*t)*np.exp(-100*t)
            + .30*np.diff(noise,prepend=0)*np.exp(-30*t))*(1-np.exp(-400*t))*release(t,.02)
-    # Short call and answer. MIDI 66 is F-sharp above middle C.
-    melodies = (
-        [(0,66),(.75,70),(1.5,73),(2.75,68)],
-        [(.5,70),(1.25,73),(2.5,75),(3.25,73)],
-        [(0,78),(1.5,73),(2.25,70),(3,68)],
-        [(.5,66),(1.75,63),(3,68)],
-    )
-    for bar in range(BARS):
-        base = BAR*bar
-        vi = (bar//2)%2 == 1
-        if bar >= BARS-2:
-            vi = False
-        root = 39 if vi else 42
-        chord = [54,58,61,63] if vi else [54,58,61,65]
-        chorus = 22 <= bar < 52
-        breath = 20 <= bar < 22
-        closing = bar >= 54
-        # Shift the register and width across the sections.
-        for idx, note in enumerate(chord):
-            for side in (-1,1):
-                put(base,pad(note+(12 if idx==0 and vi else 0), BAR+.13,side),
-                    (.047 if breath or closing else .037), side*(.32+.14*idx))
-        if closing:
-            if bar == 54:
-                for beat, note in [(0,73),(.75,70),(2,66)]:
-                    put(base+beat*BEAT,pluck(note,1.5,weights),.23)
-                put(base,bass(42,1.9),.49)
-            else:
-                put(base,bass(42,1.9),.31)
-                put(base+.03,string(61,1.7,True),.16,.2)
-            continue
-        if breath:
-            if bar == 20:
-                for beat,note in [(0,70),(1,73),(1.75,78)]:
-                    put(base+beat*BEAT,pluck(note,.6,weights),.15,.12)
-            continue
-        drum_gain = .92 if chorus else (.74 if bar > 3 else .52)
-        for beat in range(4):
-            at = base+BEAT*beat
-            put(at,kick,drum_gain)
-            if beat in (1,3):
-                put(at,rim,.63 if chorus else .46,-.09)
-        for step in range(8):
-            length = .12 if step == 7 and bar % 4 == 3 else .055
-            ht = clock(length)
-            hat = np.diff(rng.normal(size=ht.size),prepend=0)*np.exp(-ht*6/length)
-            put(base+step*BEAT/2,hat, (.092 if step%2 else .060)*drum_gain,.27)
-        for beat,note,length in [(0,root,.43),(1.50,root+12,.18),
-                                 (2,root,.39),(3.5,root+7,.21)]:
-            put(base+beat*BEAT+.014,bass(note,length),.53 if chorus else .43)
-        for j in range(8):
-            if j%2==0 and not chorus:
-                continue
-            note = chord[[1,2,0,3,1,2,3,0][j]]+(12 if j%4 in (1,3) else 0)
-            at = base+j*.25+.012
-            guitar = string(note,.40,chorus)
-            put(at,guitar,.23 if j%2 else .13,-.46)
-            put(at+.015,guitar,.12,.54)
-            put(at+.155,guitar,.042,.72)
-        for beat,note in melodies[bar%4]:
-            at = base+beat*BEAT+.008*int(beat%1!=0)
-            pop = pluck(note,.72,weights)
-            put(at,pop,.28 if chorus else .24,.06)
-            put(at+.19,pop,.060,-.51)
-            put(at+.32,pop,.033,.62)
-        if chorus and bar%4 in (2,3):
-            # Wordless, airy upper answer over the muted guitar figure.
-            for j,note in enumerate([73,75,78,82] if bar%4==2 else [80,78,75,73]):
-                at=base+j*.25+1
-                put(at,pluck(note,.45,weights),.13,(-1)**j*.36)
-        if base in (REVEAL,REVEAL+2):
-            for j,note in enumerate([66,70,73,77,78,82]):
-                put(base+j*.125,pluck(note,.55,weights),.18+j*.006,(j-2.5)*.19)
-    mix = np.tanh(1.22*mix)
-    # Hold a pad on the breath and resolve the last bar to the tonic.
-    mix[-RATE:] *= np.linspace(1,0,RATE)[:,None]
+    return {"kick": kick, "rim": rim}
+
+
+def hat(rng, opened, tail):
+    if tail:
+        t = clock(.19 if opened else .06)
+        envelope = np.exp(-t * (28 if opened else 95))
+    else:
+        length = .12 if opened else .055
+        t = clock(length)
+        envelope = np.exp(-t * 6 / length)
+    return np.diff(rng.normal(size=t.size), prepend=0) * envelope
+
+
+def synthesize(note: Note, weights: np.ndarray) -> np.ndarray:
+    pitch, length = note.pitch, note.duration
+    match note.voice:
+        case "pluck":
+            return pluck(pitch, length, weights)
+        case "open" | "muted":
+            return string(pitch, length, note.voice == "open")
+        case "bass":
+            return bass(pitch, length)
+        case "pad":
+            return pad(pitch, length, note.detune)
+        case "pulsing pad":
+            line = pad(pitch, length, note.detune)
+            # The pad recovers between kicks.
+            phase = (np.arange(len(line)) / RATE) % BEAT
+            return line * (.30 + .70 * (1 - np.exp(-phase * 12)))
+    raise ValueError(f"Unknown instrument {note.voice}")
+
+
+def mix_cues(cues: Iterable[Cue], weights: np.ndarray, duration: int, *, tail=False) -> np.ndarray:
+    mix = np.zeros((duration * RATE, 2), np.float32)
+    rng = np.random.default_rng(3481 if tail else 910)
+    kit = drums(rng, tail)
+
+    # An echo can reuse the preceding note. Each mix owns its reference and cache.
+    @lru_cache(maxsize=1)
+    def tone(note):
+        return synthesize(note, weights)
+
+    for cue in cues:
+        if isinstance(cue.sound, Note):
+            voice = tone(cue.sound)
+        elif cue.sound in ("open hat", "closed hat"):
+            voice = hat(rng, cue.sound == "open hat", tail)
+        else:
+            voice = kit[cue.sound]
+        start = round(cue.at * RATE)
+        if not 0 <= start < len(mix):
+            raise ValueError(f"Cue at {cue.at} s is outside the {duration} s score")
+        n = min(len(voice), len(mix) - start)
+        angle = (cue.pan + 1) * math.pi / 4
+        for channel, gain in enumerate((math.cos(angle), math.sin(angle))):
+            mix[start:start+n, channel] += voice[:n] * (cue.level * gain)
+    mix = np.tanh((1.23 if tail else 1.22) * mix)
+    mix[-RATE:] *= np.linspace(1, 0, RATE)[:, None]
     return mix
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("reference",type=Path)
-    parser.add_argument("output",type=Path)
-    args=parser.parse_args()
-    mix=compose(args.reference)
-    args.output.parent.mkdir(parents=True,exist_ok=True)
+def compose(reference: Path, melodies: Mapping[int, Phrase] | None = None) -> np.ndarray:
+    """Override individual verse or chorus bars by zero-based index."""
+    overrides = melodies or {}
+    for bar in overrides:
+        if bar not in range(BARS) or section(bar) not in ("verse", "chorus"):
+            raise ValueError(f"Choose a verse or chorus bar for the melody at bar {bar}")
+    cues = (cue for bar in range(BARS) for cue in phrase(bar, overrides.get(bar)))
+    return mix_cues(cues, spectrum(reference), MASTER_SECONDS)
+
+
+def check_score(path: Path, samples: int):
+    stream = probe(path, "a:0")
+    if (stream["channels"] != 2 or int(stream["sample_rate"]) != RATE
+            or round(float(stream["duration"]) * RATE) != samples):
+        raise ValueError(f"Use {samples / RATE:g} s of stereo audio at {RATE} Hz for {path.name}")
+
+
+def measured_gain(carrier: Path) -> float:
+    """A constant gain preserves the breath and the final cadence."""
+    meter = subprocess.run([
+        "ffmpeg", "-hide_banner", "-nostats", "-i", str(carrier),
+        "-af", "loudnorm=I=-12:TP=-1.3:LRA=9:print_format=json", "-f", "null", "-"
+    ], capture_output=True, text=True, check=True).stderr
+    try:
+        stats, _ = json.JSONDecoder().raw_decode(meter[meter.rfind("{"):])
+        loudness = float(stats["input_i"])
+        peak = float(stats["input_tp"])
+    except (KeyError, TypeError, ValueError) as exc:
+        raise ValueError("Check the FFmpeg loudnorm measurements for the score") from exc
+    if not (math.isfinite(loudness) and math.isfinite(peak)):
+        raise ValueError("Check the score level before applying loudness gain")
+    return min(-12 - loudness, -1.3 - peak)
+
+
+def export(mix: np.ndarray, output: Path, preview_bar: int | None = None):
+    """Trim after measuring the full score so a preview keeps its original gain."""
+    trim = []
+    samples = len(mix)
+    if preview_bar is not None:
+        if preview_bar not in range(BARS):
+            raise ValueError(f"Choose a bar from 0 through {BARS - 1}")
+        output = output.with_stem(f"{output.stem}-bar-{preview_bar}")
+        trim = ["-ss", str(preview_bar * BAR), "-t", str(BAR)]
+        samples = round(BAR * RATE)
     with tempfile.TemporaryDirectory() as tmp:
-        carrier=Path(tmp)/"mix.wav"
-        with wave.open(str(carrier),"wb") as f:
-            f.setparams((2,2,RATE,0,"NONE","not compressed"))
-            f.writeframes((mix*32767).astype('<i2').tobytes())
-        # A constant measured gain preserves the breath and the final cadence.
-        meter=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(carrier),
-            "-af","loudnorm=I=-12:TP=-1.3:LRA=9:print_format=json","-f","null","-"],
-            capture_output=True,text=True,check=True).stderr
-        try:
-            stats, _ = json.JSONDecoder().raw_decode(meter[meter.rfind("{"):])
-            loudness = float(stats["input_i"])
-            peak = float(stats["input_tp"])
-        except (KeyError, TypeError, ValueError) as exc:
-            raise ValueError("Check the FFmpeg loudnorm measurements for the score") from exc
-        if not (math.isfinite(loudness) and math.isfinite(peak)):
-            raise ValueError("Check the score level before applying loudness gain")
-        gain = min(-12 - loudness, -1.3 - peak)
-        subprocess.run(["ffmpeg","-v","error","-y","-i",str(carrier),"-af",f"volume={gain}dB",
-            "-c:a","flac",str(args.output)],check=True)
+        carrier = Path(tmp) / "mix.wav"
+        with wave.open(str(carrier), "wb") as f:
+            f.setparams((2, 2, RATE, 0, "NONE", "not compressed"))
+            f.writeframes((mix * 32767).astype("<i2").tobytes())
+        gain = measured_gain(carrier)
+        with staged_file(output) as stage:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(carrier), *trim,
+                            "-af", f"volume={gain}dB", "-c:a", "flac", str(stage)], check=True)
+            check_score(stage, samples)
+    return output
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("reference", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--preview-bar", type=int, choices=range(BARS), metavar="INDEX",
+                        help="Write a separate clip for a zero-based bar index")
+    args = parser.parse_args()
+    print(export(compose(args.reference), args.output, args.preview_bar))
