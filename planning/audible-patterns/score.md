@@ -58,6 +58,14 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Let a tie switch the echo
+
+[Which hit goes first?](../../audible-patterns/README.md#which-hit-goes-first) plays a half-time dub groove in 4/4 at 120 quarter notes per minute. Count straight through two bars. The snare lands on beats 3 and 7. A muted string doubles the horn over Cm9 and F9. A♭maj9 and G7♭9 lead back toward C minor.
+
+[The queue](../../audible-patterns/ties.py) gives each strike its sound at the instant it plays. A later switch affects the next strike. [The score](../../audible-patterns/tie_music.py) spaces the returns a dotted sixteenth apart. Each 187.5 ms interval spans 9,000 samples at 48 kHz and nine frames at 48 fps. Smooth the noise and lower the pitch a little more on each return.
+
+Play from 56 seconds. The dry hit lands at 57 seconds. At 61 seconds the same backing carries the same hit with its echo. Compare the returns starting at 61.1875 seconds. The second snare in each pass keeps its repeats. On mute, follow the gold number through the queue and the smaller dots after each strike.
+
 ## Keep the bass steady in 12/8
 
 [Why did the drums drift?](../../audible-patterns/README.md#why-did-the-drums-drift) groups twelve eighth notes into four beats. At 96 dotted quarters per minute, a beat lasts 625 ms. At 48 fps that gives each beat 30 frames and each eighth note 10 frames. Count the lights from frames so the fractional milliseconds in each subdivision stay intact.
