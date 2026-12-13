@@ -2,6 +2,39 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Who muted the chorus?
+
+Turn down the melody for a bass solo. Switch back to the original mix. Why is the melody still missing?
+
+```sh
+python3 -B -m unittest test_chorus
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_chorus.py renders
+```
+
+Open `renders/who-muted-the-chorus.mp4` or `renders/who-muted-the-chorus-4x5.mp4`. Append `--plain` to isolate the melody and bass. The full arrangement keeps the drums and chords on a separate backing track.
+
+| Start | Follow the pink cables |
+| --- | --- |
+| 10 s | `solo = chorus.copy()` makes a new outer dictionary. Both mixes still use the same lead settings. |
+| 20 s | Muting the lead in the solo also mutes the chorus. Listen for the missing melody at 25 seconds. |
+| 40 s | [The Python](chorus.py) copies the lead settings before the next edit. The settings have equal values (`==`) and separate identities (`is` returns `False`). |
+| 55 s | Mute the solo lead again. At 60 seconds the melody comes back with the chorus. |
+| 70 s | Compare both edits over the same backing. The extra line at 75 seconds gives the solo its own lead fader. |
+
+### Predict what happens to the bass
+
+```python
+from chorus import new_mix
+
+chorus = new_mix()
+solo = chorus.copy()
+solo["lead"] = solo["lead"].copy()
+solo["bass"]["gain"] = 0
+print(chorus["bass"]["gain"])
+```
+
+The bass settings still share a dictionary, so Python prints `0`. Give the solo its own bass settings before changing the gain. Try the same check with a list of effects inside a channel. A [shallow copy](https://docs.python.org/3/library/copy.html) of that channel will still refer to the original list.
+
 ## Which hit goes first?
 
 Queue two commands for beat 3. One switches on an echo. The other plays the snare. Which sound reaches the listener?

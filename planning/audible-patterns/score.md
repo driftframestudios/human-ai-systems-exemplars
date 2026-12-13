@@ -58,6 +58,14 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Split the lead fader in 3/4
+
+[Who muted the chorus?](../../audible-patterns/README.md#who-muted-the-chorus) plays four bars in five seconds at 144 quarter notes per minute. Each eighth note takes 10,000 samples at 48 kHz and ten frames at 48 fps. The piano roll leaves the melody in outline when its gain drops to zero.
+
+[The arrangement](../../audible-patterns/chorus_music.py) puts the lead, its guitar double and its echoes on one track. A low synth and electric piano carry the bass on another. The drums and chords play underneath both. Listen for Amaj9, Emaj9, C♯m9 and B9 in the chorus. In the last phrase, A major turns to A minor before B9 resolves to E.
+
+[The mixer](../../audible-patterns/chorus.py) saves gains and the result of the identity check when each scene starts. Later edits can change a shared dictionary while the earlier scenes keep their original sound. Compare the chorus at 70 and 75 seconds. Subtracting the first pass from the second before encoding should leave the lead track at the master gain.
+
 ## Let a tie switch the echo
 
 [Which hit goes first?](../../audible-patterns/README.md#which-hit-goes-first) plays a half-time dub groove in 4/4 at 120 quarter notes per minute. Count straight through two bars. The snare lands on beats 3 and 7. A muted string doubles the horn over Cm9 and F9. A♭maj9 and G7♭9 lead back toward C minor.
