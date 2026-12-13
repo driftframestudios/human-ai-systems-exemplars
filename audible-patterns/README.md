@@ -47,7 +47,9 @@ python3 -B -m unittest test_harmony
 uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_harmony.py renders
 ```
 
-Open `renders/the-late-harmony.mp4` or `renders/the-late-harmony-4x5.mp4`. Compare bar 5 in the two takes. Each take starts at bar 1.
+Open `renders/the-late-harmony-shoegaze-glitch.mp4` or `renders/the-late-harmony-shoegaze-glitch-4x5.mp4`. For a sliding bass line, append `--mix acid-trance` to the render command. For the first arrangement, use `--mix original`. Each mix gets its own filenames.
+
+Compare bar 5 in the two takes. Each take starts at bar 1.
 
 | Time | What the player hears |
 | --- | --- |
