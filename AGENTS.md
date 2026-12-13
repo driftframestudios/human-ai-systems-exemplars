@@ -34,6 +34,8 @@ The on-demand workflows live in `.agents/skills/`:
 - `repository-orientation-stewardship` reconciles a root and its nested README graph into source-aware first-receipt, repeat-use, and re-entry routes.
 - `repository-handoff-readiness` prepares an owner-operable repository route through source-responsive capability profiles, a live Issue current front, explicit account boundaries, and one post-handoff collaboration observation.
 - `uv-backed-python-execution` runs repository-declared Python checks through a lock-aware or isolated `uv` environment while preserving the host Python installation.
+- `python-decision-and-data-design` helps an agent choose records and control flow that preserve event order and let the caller replay the original after an edit.
+- `python-media-timing` helps an agent trace a musical cue or camera move through a cut and check its timing in the finished film.
 - `context-canvas-surface-reading` maps a page as visitor surface and design input.
 - `context-canvas-css-ownership` guides CSS ownership, extraction, selector migration, and visual comparison.
 - `context-canvas-visual-verification` selects proportionate initial-state, focused interaction, alternate-media, viewport, and cross-engine evidence for a visitor-surface change.

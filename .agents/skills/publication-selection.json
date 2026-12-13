@@ -286,6 +286,22 @@
       ]
     },
     {
+      "name": "python-decision-and-data-design",
+      "sourcePath": ".agents/skills/python-decision-and-data-design/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+    },
+    {
+      "name": "python-media-timing",
+      "sourcePath": ".agents/skills/python-media-timing/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+    },
+    {
       "name": "relational-execution-review",
       "sourcePath": ".agents/skills/relational-execution-review/SKILL.md",
       "publicationStanding": "public_possible",
