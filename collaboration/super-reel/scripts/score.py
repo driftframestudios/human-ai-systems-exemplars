@@ -1,5 +1,6 @@
 """Write the stereo 120 BPM score. Requires Python 3, NumPy and FFmpeg."""
 import argparse
+import json
 import math
 import subprocess
 import tempfile
@@ -28,17 +29,36 @@ def release(t, seconds):
     return np.minimum(1, np.maximum(0, (len(t) / RATE - t) / seconds))
 
 
-def spectrum(reference):
-    """Measure the supplied pluck's harmonic balance above the C/G drone."""
-    with wave.open(str(reference)) as f:
-        if (f.getsampwidth(), f.getnchannels()) != (2, 1):
-            raise ValueError("Use the supplied mono 16-bit reference WAV")
-        sr = f.getframerate()
-        x = np.frombuffer(f.readframes(round(.18 * sr)), dtype='<i2').astype(float)
-    a = np.abs(np.fft.rfft(x * np.hanning(len(x)), n=32768))
-    freqs = np.fft.rfftfreq(32768, 1/sr)
-    levels = np.array([a[np.abs(freqs - hz(60)*n) < 8].max() for n in range(1,9)])
-    return np.sqrt(levels/levels[0]) * np.exp(-.15*np.arange(len(levels)))
+def spectrum(reference: Path) -> np.ndarray:
+    """Measure the first 180 ms of a pluck against the C4 harmonic series."""
+    name = Path(reference).name
+    fundamental = hz(60)
+    try:
+        with wave.open(str(reference)) as source:
+            if (source.getsampwidth(), source.getnchannels()) != (2, 1):
+                raise ValueError(f"{name} needs a mono 16-bit PCM reference WAV")
+            rate = source.getframerate()
+            if rate / 2 < 8 * fundamental + 8:
+                raise ValueError(f"{name} needs a higher sample rate to capture the eighth harmonic")
+            size = round(.18 * rate)
+            samples = source.readframes(size)
+    except (OSError, EOFError, wave.Error) as exc:
+        raise ValueError(f"Check that {name} is a readable PCM WAV file") from exc
+    if len(samples) != size * 2:
+        raise ValueError(f"Include at least 180 ms of the pluck in {name}")
+
+    x = np.frombuffer(samples, dtype='<i2').astype(float)
+    fft_size = max(32768, size)
+    amplitudes = np.abs(np.fft.rfft(x * np.hanning(size), n=fft_size))
+    freqs = np.fft.rfftfreq(fft_size, 1 / rate)
+    levels = np.array([amplitudes[np.abs(freqs - fundamental * n) < 8].max()
+                       for n in range(1, 9)])
+    if levels[0] <= 0:
+        raise ValueError(f"Start {name} with an audible C4 pluck")
+    weights = np.sqrt(levels / levels[0]) * np.exp(-.15 * np.arange(len(levels)))
+    if not np.isfinite(weights).all():
+        raise ValueError(f"Check the harmonic levels in {name} and record a clear C4 pluck")
+    return weights
 
 
 def pluck(note, length, harmonics):
@@ -77,10 +97,10 @@ def bass(note, length):
 
 
 def compose(reference):
+    weights = spectrum(reference)
     total = round(BARS*BAR*RATE)
     mix = np.zeros((total,2), np.float32)
     rng = np.random.default_rng(910)
-    weights = spectrum(reference)
 
     def put(at, voice, level, pan=0):
         first = round(at*RATE)
@@ -190,12 +210,18 @@ def main():
             f.setparams((2,2,RATE,0,"NONE","not compressed"))
             f.writeframes((mix*32767).astype('<i2').tobytes())
         # A constant measured gain preserves the breath and the final cadence.
-        import json
         meter=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(carrier),
             "-af","loudnorm=I=-12:TP=-1.3:LRA=9:print_format=json","-f","null","-"],
             capture_output=True,text=True,check=True).stderr
-        stats, _ = json.JSONDecoder().raw_decode(meter[meter.rfind("{"):])
-        gain=min(-12-float(stats["input_i"]),-1.3-float(stats["input_tp"]))
+        try:
+            stats, _ = json.JSONDecoder().raw_decode(meter[meter.rfind("{"):])
+            loudness = float(stats["input_i"])
+            peak = float(stats["input_tp"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError("Check the FFmpeg loudnorm measurements for the score") from exc
+        if not (math.isfinite(loudness) and math.isfinite(peak)):
+            raise ValueError("Check the score level before applying loudness gain")
+        gain = min(-12 - loudness, -1.3 - peak)
         subprocess.run(["ffmpeg","-v","error","-y","-i",str(carrier),"-af",f"volume={gain}dB",
             "-c:a","flac",str(args.output)],check=True)
 

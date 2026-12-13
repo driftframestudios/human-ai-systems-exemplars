@@ -9,8 +9,8 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 def encore(reference):
+    weights = spectrum(reference)
     out=np.zeros((48*RATE,2),np.float32)
-    weights=spectrum(reference)
     rng=np.random.default_rng(3481)
     def add(at, voice, level, pan=0):
         i=round(at*RATE); n=min(len(voice),len(out)-i)
@@ -78,6 +78,11 @@ def write(file,data):
 
 
 def main(reference):
+    tail = encore(reference)
+    peak = np.max(np.abs(tail))
+    if not np.isfinite(peak) or peak <= 0:
+        raise ValueError("Check the Encore peak before adjusting its gain")
+    tail *= .87 / peak
     output=ROOT/'exports'
     master=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(output/'super-reel-score.flac'),
         '-f','f32le','-ac','2','-ar',str(RATE),'-']),dtype='<f4').reshape(-1,2)
@@ -91,8 +96,6 @@ def main(reference):
             part[:192]*=np.linspace(0,1,192)[:,None]
         parts.append(part)
     write(output/'score-social.flac',np.concatenate(parts))
-    tail=encore(reference)
-    tail*=.87/np.max(np.abs(tail))
     write(output/'score-encore.flac',np.concatenate([master,tail]))
 
 
