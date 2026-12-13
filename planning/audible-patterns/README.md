@@ -32,6 +32,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Does the order matter?](../../audible-patterns/README.md#does-the-order-matter) reverses two Python calls. Compare the 460 ms and 560 ms inputs in [either meter](score.md#one-grid-two-meters). Ask which input crosses the midpoint after the delay.
 
+[Which notes belong together?](../../audible-patterns/README.md#which-notes-belong-together) plays each track in [five beats](score.md#hear-a-shallow-copy-in-five-beats). Predict which lists still share a chord at 35 seconds. Watch how a later append tests that prediction.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -41,7 +43,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Which notes belong together?** Two tracks share a chord. Take a shallow copy, edit one inner list and listen to the change spill into the other track. Copy just the chord you plan to change, then compare both parts. Try a plucked ostinato in 5/4 grouped three plus two.
+**Which change survives?** Two musicians submit edits to the same phrase. Compare a dictionary update that replaces an entire part with a merge that keeps edits to different beats. Give both musicians the same beat and choose a conflict rule. Try a seven-beat phrase grouped two, two and three.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

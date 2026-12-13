@@ -2,6 +2,25 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Which notes belong together?
+
+Lower E to E-flat in one track. Why do both tracks change? Run [the Python](chords.py) and follow the cables to the lists each track uses.
+
+```sh
+python3 -B -m unittest test_chords
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_chords.py renders
+```
+
+Open `renders/which-notes-belong-together.mp4` or `renders/which-notes-belong-together-4x5.mp4`. Halo plays by default. Append `--plain` to the command for the same notes on electric piano with bass and clicks.
+
+| Start | Follow the Python | Listen for |
+| --- | --- | --- |
+| 15 s | `take = base.copy()` gives each track a separate outer list. Both still point to the same first chord. | Both bars start with C, E, G. At 20 s the middle note drops to E-flat in both bars. |
+| 35 s | `take[0] = take[0].copy()` gives the second track a separate first chord. The lists still compare equal. | At 45 s the same edit leaves E in the first bar and plays E-flat in the second. |
+| 55 s | Predict what `take[1].append(65)` will do. Follow the pink cables. | At 60 s both endings gain F on the last eighth note. |
+
+Try adding `take[1] = take[1].copy()` just before the append in a Python session. Compare `base[1]` with `take[1]`. Which track keeps the shorter ending?
+
 ## Does the order matter?
 
 Move a note to the nearest grid mark, then delay it by 100 milliseconds. Reverse those calls. Will the note always play earlier?
