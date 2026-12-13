@@ -2,6 +2,40 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## What did the average hide?
+
+Listen from **5 seconds** and again from **10 seconds**. In the first take every note trails the click by 60 milliseconds. In the second, one note takes the entire 240 ms. Which beat was it?
+
+```sh
+python3 -B -m unittest test_delays
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_delays.py renders
+```
+
+Open `renders/what-did-the-average-hide.mp4` or `renders/what-did-the-average-hide-4x5.mp4`. Add `--mix nylon` after `renders` for a second melody with nylon strings and hand percussion. The alternate filenames end in `-nylon.mp4` and `-nylon-4x5.mp4`.
+
+The squares mark the clicks. The circles mark the notes. Each block in the chart represents 60 ms. The dashed line marks the mean.
+
+| Listen from | What to try |
+| --- | --- |
+| 20 seconds | Compare the longest wait with the mean. The third note lands 240 ms late. |
+| 30 seconds | Follow the same gap to beat two. The mean and maximum both stay the same. |
+| 40 seconds | Predict which beat `index()` returns when two delays tie. |
+| 45 seconds | Follow `enumerate(delays, 1)` through the phrase. Python keeps beats two and four. |
+
+### Move the wait
+
+Keep the total at 240 ms. Try two different ways to split it. Which beats would you inspect first?
+
+```python
+from statistics import mean
+from delays import peaks
+
+for delays in [(120, 0, 120, 0), (80, 80, 80, 0)]:
+    print(mean(delays), max(delays), peaks(delays))
+```
+
+The [Python lesson](delays.py) preserves each delay’s position in a tuple. The [score](delay_music.py) and [animation](delay_picture.py) read the same start times. For a slow request in a service, keep the request ID and elapsed time together. The mean describes the group. An ID gives you a way to find the trace for an individual wait.
+
 ## Which take wins?
 
 Listen to A at **8 seconds** and B at **12 seconds**. Would you keep the right note a little late or a different note right on the beat?
