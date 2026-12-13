@@ -40,6 +40,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Why did the drums drift?](../../audible-patterns/README.md#why-did-the-drums-drift) plays the [same shuffle](score.md#keep-the-bass-steady-in-128) at 40, 45 and 50 seconds. Follow the gap between bass and snare. When one job runs long, which hit gets back on time?
 
+[Which hit goes first?](../../audible-patterns/README.md#which-hit-goes-first) follows two commands through a priority queue. Compare the snare at 57 and 61 seconds. At 64 seconds reverse the arrivals. Can the listener predict which hit will lose its [tape echo](score.md#let-a-tie-switch-the-echo)?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -49,7 +51,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Which hit goes first?** Queue two changes for the same beat. One switches the snare sound and one plays it. Predict which snare will sound when a Python priority queue breaks ties by name. Try an insertion counter as the second field in each entry and reverse the order of arrival.
+**Who muted the chorus?** Copy a dictionary of nested mixer settings for a solo. Turn one channel down in the copy, then play the chorus from the original. Compare a shallow copy with replacing the one channel record the solo needs to change. Keep a second channel audible in both versions.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

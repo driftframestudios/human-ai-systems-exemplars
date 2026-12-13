@@ -2,6 +2,39 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Which hit goes first?
+
+Queue two commands for beat 3. One switches on an echo. The other plays the snare. Which sound reaches the listener?
+
+```sh
+python3 -B -m unittest test_ties
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_ties.py renders
+```
+
+Open `renders/which-hit-goes-first.mp4` or `renders/which-hit-goes-first-4x5.mp4`. Append `--plain` to hear the bass pulse, kick and snare. Each pass starts with a dry snare. Count beats 1 through 8 across two bars.
+
+| Start | What to listen for |
+| --- | --- |
+| 56 s | [Python](ties.py) compares the tuples by beat, then by action name. On beat 3, `"hit"` sorts before `"switch"`. The snare plays once. |
+| 60 s | Put the arrival number between the beat and the name. The switch arrived first, so the snare echoes. |
+| 64 s | Reverse the arrivals. Beat 3 plays dry again. Beat 7 still echoes. |
+| 72 s | Queue beat 7 first. The heap still gives both beat 3 events priority. |
+
+### Predict the order
+
+Run this in Python. Move the last event to the front. Which pair changes places when you call `by_arrival`?
+
+```python
+from ties import by_arrival, by_name, play
+
+events = [(7, "hit"), (3, "hit"), (3, "switch")]
+for schedule in (by_name, by_arrival):
+    order = list(schedule(events))
+    print(order, play(order))
+```
+
+The lower row shows the order of successive [heap pops](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes). The heap guarantees the smallest item at the root. The rest of its list can be out of order. This example numbers a single batch. For a queue that stays open, keep the counter with the queue so later batches get fresh numbers.
+
 ## Why did the drums drift?
 
 Listen for the last snare in each two-bar phrase. The bass keeps a steady pulse. The [Python loop](drift.py) spends 25 ms preparing each drum hit. When should it start counting the next beat?
