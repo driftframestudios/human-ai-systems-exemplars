@@ -18,6 +18,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [The late harmony](../../audible-patterns/README.md#the-late-harmony) replays one recorded suggestion before and after a key change. Compare bar 5 at 8 and 24 seconds. Pause at 28 seconds. If a new reply arrives on the downbeat it asks to play, does the musician still have time to approve it?
 
+[Where did the ending go?](../../audible-patterns/README.md#where-did-the-ending-go) follows a phrase across a cut and into a tied search result. Compare the ending at 44 seconds with the one at 48. Which edit gave the second pass a chance to pick the right phrase?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -27,7 +29,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Where did the ending go?** Try retrieving a phrase that crosses a boundary between two stored clips. Can the listener tell whether the ending ranked too low or the search never had a complete phrase to return?
+**Whose echo is it?** Try caching a phrase by its opening notes. Change the key and repeat the request. Which inputs should the player include in the cache key to keep the answer in tune?
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

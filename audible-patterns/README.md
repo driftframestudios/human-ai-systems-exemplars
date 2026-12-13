@@ -2,6 +2,42 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Where did the ending go?
+
+Listen for **G B D E**. The player keeps finding **G B E D**. Follow the moving frame along the tape to see which clips Python can search.
+
+```sh
+python3 -B -m unittest test_ending
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_ending.py renders
+```
+
+Open `renders/where-did-the-ending-go.mp4` or `renders/where-did-the-ending-go-4x5.mp4`. Compare the phrases at **44 and 48 seconds**. The backing repeats exactly. Listen for the last note to rise from D to E.
+
+| Time | What Python does |
+| --- | --- |
+| 4–18 s | `tape[6:10]` contains the tune. Cutting every four notes splits it at index 8. Each clip holds only part of the tune or a different ending. |
+| 18–32 s | Moving the start by two keeps the clip width at four. The window reaches index 6 with the entire phrase inside. |
+| 32–40 s | Set intersection counts shared pitches. Both endings score four. Python’s stable sort keeps the earlier clip first in the tie. |
+| 40–52 s | `zip` pairs the clip and the target note by note. With one candidate, the best match has two notes in place. With both, all four can match. |
+
+### Change the cut or change the shortlist?
+
+```python
+from ending import aligned, cut, rank
+
+for hop in (4, 2):
+    ranked = rank(cut(hop))
+    for k in (1, 2):
+        pool = ranked[:k]
+        print(hop, pool, max(pool, key=aligned))
+```
+
+Try a hop of 3. Which starts does `range` visit? Then try a hop of 1. How many extra clips does the search score to find the same tune?
+
+In a document search, **chunking** decides which passages exist as candidates. **Reranking** compares the candidates that reach the second pass. Check whether the answer fits inside a passage, then check whether that passage reached the shortlist. Here the listener knows the exact tune, so the [Python example](ending.py) can compare positions directly. A team evaluating text retrieval needs examples of relevant passages for its questions.
+
+The [music](ending_music.py) and [tape deck](ending_picture.py) read the same sequence of clips. Each letter takes one beat. The highlight follows the sounding note while the next tiles flip into place.
+
 ## The late harmony
 
 A musician changes key while an agent writes a second part. Which notes should the player accept? Follow the mint circle for the lead and the gold star for the harmony.
