@@ -2,6 +2,29 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## When loops split
+
+Which instrument plays the opening note twice in a row? Follow the gold 1 on the reels. The guitar reads a `deque` named `wheel`. The electric piano reads a list named `tape`. Each number identifies a note in the [score](loop_music.py). The bracketed number beside each row gives the index the player reads.
+
+```sh
+python3 -B -m unittest test_loops
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_loops.py renders
+```
+
+Open `renders/when-loops-split.mp4` or `renders/when-loops-split-4x5.mp4`. Both use the [same sequence of notes](loops.py). Each experiment starts at step 0. Each step lasts a quarter of a second.
+
+| Time | What changes |
+| --- | --- |
+| 0–8 s | Both tracks start with the same notes. Index 0 plays note 1. |
+| 8–16 s | The guitar moves its last note to the front with `wheel.rotate(1)` at each new bar. The piano repeats the original phrase. |
+| 16–24 s | The guitar plays the original phrase. The piano adds a note with `tape.append(9)` and reads across bar lines. |
+| 24–44 s | Run both edits together. At step 63 both bells ring. At 64 the guitar repeats note 1 while the piano plays note 2. At 72 the piano brings note 1 back on the downbeat. |
+| 44–48 s | Rebuild both tracks from the original tuple. |
+
+### Hear the wrap
+
+In [compare](loops.py), the deque turns once per new bar. At the end of the eighth bar, note 1 sits in the last slot. The rotation moves it straight to the front. The list keeps its order and the player wraps the index every nine steps. Try replacing `self.elapsed` with `self.slot` in `Step.index` in a scratch copy. Predict whether the piano will ever reach note 9, then run the lesson test.
+
 ## Two parts, one downbeat
 
 Can two instruments start on the same beat? Each turn of the record takes one bar. Follow the guitar circles and the pluck diamonds. At 32 seconds, each pluck moves one eighth note earlier. Watch which lines light up together.
