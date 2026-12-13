@@ -2,6 +2,33 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Why did the drums drift?
+
+Listen for the last snare in each two-bar phrase. The bass keeps a steady pulse. The [Python loop](drift.py) spends 25 ms preparing each drum hit. When should it start counting the next beat?
+
+```sh
+python3 -B -m unittest test_drift
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_drift.py renders
+```
+
+Open `renders/why-did-the-drums-drift.mp4` or `renders/why-did-the-drums-drift-4x5.mp4`. Append `--plain` to the render command to isolate the bass pulse, kick and snare. Each five-second phrase starts its simulated clock at zero.
+
+| Start | What to listen for |
+| --- | --- |
+| 40 s | After each job, `relative` waits a full 625 ms. Seven jobs push the last snare 175 ms behind the bass. |
+| 45 s | `fixed` counts from the first hit. Each job leaves 600 ms to wait. The snare lands with the bass. |
+| 50 s | One job takes 800 ms. The fourth hit plays as soon as it’s ready, 175 ms late. The next job leaves 425 ms to wait. Hit five lands on time. |
+
+### How much time is left for hit four?
+
+Try this in Python. Two long jobs push the third hit to 1400 ms. The fourth hit is due at 1875 ms. How much work can the loop finish in time? Change the last value from 475 to 476 and compare the last two timestamps in each list.
+
+```python
+from drift import fixed
+
+print(fixed([800, 600, 475]))
+```
+
 ## Who edited the old take?
 
 Listen for the bass on slots four and six. Editor A added those notes. Editor B changes the melody from an earlier copy. [Run the Python](revisions.py) to hear what happens when B saves the whole take.
