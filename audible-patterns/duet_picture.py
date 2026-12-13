@@ -8,7 +8,7 @@ import numpy as np
 import skia
 from PIL import Image
 
-from duet import GUITAR, KICK, PLUCKS, RIM, SNARE, earlier, voices
+from duet import GUITAR, PLUCKS, RIM, earlier, voices
 from lesson import RATE, STEP_SAMPLES
 
 INK = 0xFF10162C
@@ -19,34 +19,113 @@ RED = 0xFFFF633A
 MINT = 0xFF4FE5CC
 VIOLET = 0xFFB29BFF
 WHITE = 0xFFFFFCF3
+TRACK_COLORS = {
+    "guitar": RED,
+    "plucks": MINT,
+    "kick": GOLD,
+    "rim": MINT,
+    "snare": VIOLET,
+}
 FPS = 48
 FRAMES_PER_SLOT = STEP_SAMPLES * FPS // RATE
 
-# Bar number, headline, listening prompt, page, sleeve and type.
+# Keep the music in the running header. The headline names the Python operation.
 CHAPTERS = (
     (
         0,
         "Two parts,",
         "one downbeat",
-        "Follow the guitar around one bar.",
+        "A tuple marks where the guitar chords start.",
         CREAM,
         BLUE,
         INK,
     ),
-    (2, "Bossa", "nova", "Three chords. Eight places to play.", GOLD, INK, INK),
-    (4, "Ambient", "trap", "The plucks answer one slot later.", INK, BLUE, CREAM),
-    (6, "Find the", "gaps", "The guitar left slots 1, 4 and 7 open.", BLUE, INK, CREAM),
-    (8, "Keep the", "kick steady", "Listen for the rim between beats.", MINT, INK, INK),
-    (10, "Change the", "backbeat", "The snare lands on beat three.", VIOLET, INK, INK),
-    (12, "Call and", "response", "Each pluck follows a chord.", CREAM, BLUE, INK),
-    (14, "Check both", "parts", "Each if can start a voice.", INK, RED, CREAM),
-    (15, "What if", "they meet?", "Can both voices start at once?", INK, RED, CREAM),
-    (16, "One eighth", "earlier", "Move every pluck back one slot.", GOLD, BLUE, INK),
+    (
+        2,
+        "Check each",
+        "slot",
+        "The loop prints True for each slot in the tuple.",
+        GOLD,
+        INK,
+        INK,
+    ),
+    (
+        4,
+        "Start with",
+        "an empty list",
+        "The loop adds a slot each time a pluck plays.",
+        INK,
+        BLUE,
+        CREAM,
+    ),
+    (
+        6,
+        "Append each",
+        "match",
+        "Watch the list grow at slots 1, 4 and 7.",
+        BLUE,
+        INK,
+        CREAM,
+    ),
+    (
+        8,
+        "Group two",
+        "patterns",
+        "The Bar object stores a tuple for each drum.",
+        MINT,
+        INK,
+        INK,
+    ),
+    (
+        10,
+        "Reuse the",
+        "kick tuple",
+        "Pass the same kick and a new snare to Bar.",
+        VIOLET,
+        INK,
+        INK,
+    ),
+    (
+        12,
+        "Two independent",
+        "checks",
+        "Each if checks a different tuple.",
+        CREAM,
+        BLUE,
+        INK,
+    ),
+    (
+        14,
+        "Collect the",
+        "results",
+        "list() collects each name the generator yields.",
+        INK,
+        RED,
+        CREAM,
+    ),
+    (
+        15,
+        "What if",
+        "both match?",
+        "Which names will appear in the list?",
+        INK,
+        RED,
+        CREAM,
+    ),
+    (
+        16,
+        "Build a new",
+        "tuple",
+        "Subtract one from each pluck’s slot number.",
+        GOLD,
+        BLUE,
+        INK,
+    ),
     (
         18,
-        "Two parts,",
-        "one downbeat",
-        "Both conditions are true at slot 0.",
+        "One slot,",
+        "two sounds",
+        "Both tests pass at slot 0. You hear both sounds.",
         INK,
         BLUE,
         CREAM,
@@ -238,16 +317,174 @@ def wheel(c, x, y, scale, time, bar, step, drums, sleeve):
 
 
 @lru_cache
-def example(bar):
-    if bar < 4:
-        return (f"guitar = {GUITAR}",)
-    if bar < 8:
-        return (f"plucks = {PLUCKS}",)
-    if bar < 12:
-        return (f"kick = {KICK}", f"rim = {RIM}" if bar < 10 else f"snare = {SNARE}")
-    if 16 <= bar < 18:
-        return (*getsource(earlier).strip().splitlines(), "plucks = earlier(plucks)")
-    return tuple(line[4:] for line in getsource(voices).strip().splitlines()[-4:])
+def voice_lines():
+    # Keep the displayed generator in step with edits to the lesson.
+    source = getsource(voices).splitlines()
+    return (source[0], *source[-4:])
+
+
+@lru_cache(maxsize=160)
+def example(bar, b, slot):
+    """Return the inputs, the Python excerpt and its value at this slot."""
+    if b < 4:
+        return (
+            (("guitar", bar.guitar),),
+            ("for slot in range(8):", "    print(slot in guitar)"),
+            str(slot in bar.guitar),
+        )
+    if b < 8:
+        hits = [i for i in range(slot + 1) if i in bar.plucks]
+        return (
+            (("plucks", bar.plucks),),
+            (
+                "hits = []",
+                "for slot in range(8):",
+                "    if slot in plucks:",
+                "        hits.append(slot)",
+            ),
+            f"hits = {hits}",
+        )
+    if b < 12:
+        drum = "rim" if b < 10 else "snare"
+        return (
+            (("kick", bar.kick), (drum, getattr(bar, drum))),
+            (f"bar = Bar(kick=kick, {drum}={drum})", "list(bar.attacks(slot))"),
+            str(list(bar.attacks(slot))),
+        )
+    if 16 <= b < 18:
+        return (
+            (("plucks", PLUCKS),),
+            (*getsource(earlier).strip().splitlines(), "earlier(plucks)"),
+            str(earlier(PLUCKS)),
+        )
+    return (
+        (("guitar", bar.guitar), ("plucks", bar.plucks)),
+        voice_lines(),
+        str(list(voices(slot, bar.guitar, bar.plucks))),
+    )
+
+
+def heading(c, x, y, width, first, second, size, ink):
+    span = font("title", size).measureText(first + " ") + font(
+        "italic", size
+    ).measureText(second)
+    size = int(size * min(1, width / span))
+    text(c, x, y, first, size, ink, "title")
+    text(
+        c,
+        x + font("title", size).measureText(first + " "),
+        y,
+        second,
+        size,
+        ink,
+        "italic",
+    )
+
+
+def assignment(c, x, y, name, row, slot, size, ink, accent):
+    """Locate the current number inside a tuple, including the one-item comma."""
+    value = f"{name} = {row}"
+    f = font("mono", size)
+    text(c, x, y, value, size, ink, "mono")
+    if slot in row:
+        left = x + f.measureText(value[: value.index(str(slot))])
+        rect(
+            c,
+            left - 3,
+            y - size * 0.84,
+            f.measureText(str(slot)) + 6,
+            size,
+            accent if ink == CREAM else INK,
+            5,
+        )
+        text(c, left, y, str(slot), size, INK if ink == CREAM else CREAM, "mono")
+
+
+def code_panel(c, bar, played, b, slot, portrait, x, width, ink):
+    # Hold the last chord's trace while its sound decays.
+    hold = b == 19
+    if hold:
+        slot = 0
+    inputs, lines, result = example(bar, b, slot)
+    shift = 16 <= b < 18
+    generator = 12 <= b < 16 or b >= 18
+    if portrait:
+        y, size = 291, 37
+        line_y, leading = 924, 34
+        code_ink = ink
+        result_y = 1144
+    else:
+        rect(c, x, 290, width, 444, 0xFF19223D if ink == CREAM else INK, 22)
+        x, width = x + 30, width - 60
+        y, size = 346, 33
+        line_y, leading = 421, 40
+        code_ink = CREAM
+        result_y = 702
+        c.drawLine(x, 376, x + width, 376, paint(0xFF59637A, 2))
+        c.drawLine(x, 653, x + width, 653, paint(0xFF59637A, 2))
+    # Keep the assignments apart with either Menlo or DejaVu Sans Mono.
+    total = sum(
+        font("mono", size).measureText(f"{name} = {row}") for name, row in inputs
+    )
+    size = min(size, int(size * (width - 30) / total))
+    for i, (name, row) in enumerate(inputs):
+        left = (
+            x
+            if i == 0
+            else x + width - font("mono", size).measureText(f"{name} = {row}")
+        )
+        assignment(
+            c,
+            left,
+            y,
+            name,
+            row,
+            None if shift else slot,
+            size,
+            code_ink,
+            TRACK_COLORS[name],
+        )
+
+    # Keep the changing values in one place while the playhead moves.
+    if not generator:
+        leading = 40
+        line_y += ((5 if portrait else 6) - len(lines)) * leading / 2
+    for i, line in enumerate(lines):
+        baseline = line_y + i * leading
+        lit = None
+        if 4 <= b < 8 and i >= 2 and slot in played.plucks:
+            lit = MINT
+        if generator and i:
+            if i <= 2 and slot in played.guitar:
+                lit = RED
+            if i >= 3 and slot in played.plucks:
+                lit = MINT
+        if lit:
+            rect(c, x, baseline - 28, 9, 32, lit if code_ink == CREAM else INK, 4)
+        text(
+            c,
+            x + 20,
+            baseline,
+            line,
+            33 if portrait and generator else 37,
+            lit if lit and code_ink == CREAM else code_ink,
+            "mono",
+            width - 20,
+        )
+    label = "New tuple" if shift else "At slot 0" if hold else f"slot = {slot}"
+    if generator:
+        arg = "0" if hold else "slot"
+        text(
+            c,
+            x + 20,
+            1100 if portrait else 632,
+            f"list(voices({arg}, guitar, plucks))",
+            32,
+            0xFFB9C8E8 if code_ink == CREAM else INK,
+            "mono",
+        )
+    text(c, x, result_y, label, 35, code_ink, "mono")
+    text(c, x + width, result_y, result, 37, code_ink, "mono", align=1)
 
 
 def board(c, x, y, width, b, bar, pos):
@@ -306,6 +543,7 @@ def picture(bars, frame, portrait, peaks):
     chapter = next(info for info in reversed(CHAPTERS) if b >= info[0])
     start, first, second, caption, page, sleeve, ink = chapter
     if b >= 18 and not bar.plucks:
+        first, second = "One slot,", "one sound"
         caption = "The first branch takes the slot."
     age = time - start * 2
     c.clear(page)
@@ -344,42 +582,32 @@ def picture(bars, frame, portrait, peaks):
             8 if i in (0, 3) else 2,
         )
     text(c, margin + 60, 70, "Audible Patterns", 32, ink, "title")
-    text(c, margin + width, 69, f"02   /   {b + 1:02} of 20", 26, ink, "mono", align=1)
+    genre = (
+        "Bossa nova"
+        if b < 4
+        else "Ambient trap"
+        if b < 8
+        else "Drums"
+        if b < 12
+        else "Duet"
+    )
+    text(
+        c, margin + width, 69, f"{genre}  /  {b + 1:02} of 20", 25, ink, "mono", align=1
+    )
     c.drawLine(margin, 101, margin + width, 101, paint(ink, 2))
     dx = round(40 * max(0, 1 - age / 0.38) ** 3)
-    if portrait:
-        text(c, margin + dx, 177, first, 76, ink, "title", width - 55)
-        text(c, margin + dx, 250, second, 79, ink, "italic", width - 55)
-        text(c, margin, 309, caption, 33, ink, limit=width)
-    else:
-        text(c, margin - 4 + dx, 268, first, 128, ink, "title", width - 50)
-        text(c, margin - 4 + dx, 397, second, 133, ink, "italic", width - 50)
-        text(c, margin, 494, caption, 42, ink, limit=width)
-    board_y = 1137 if portrait else 813
+    heading(
+        c, margin + dx, 177 if portrait else 196, width - 40, first, second, 75, ink
+    )
+    text(c, margin, 230 if portrait else 253, caption, 35, ink, limit=width)
+    board_y = 1160 if portrait else 813
     if not portrait and b < 12:
-        meter(c, peaks[b], step, margin, 593, width, ink)
-    lines = example(b)
-    if b < 8:
-        lines = (*lines, f"slot = {pos}")
-    code_y = board_y - 48 - 46 * (len(lines) - 1)
-    for i, line in enumerate(lines):
-        if len(lines) == 4:
-            lit = pos in (bar.guitar if i < 2 else bar.plucks)
-            if lit:
-                rect(c, margin, code_y + i * 46 - 31, 12, 35, RED if i < 2 else MINT, 4)
-        else:
-            lit = False
-        color = (RED if i < 2 else MINT) if lit and page == INK else ink
-        text(
-            c,
-            margin + (32 if len(lines) == 4 else 0),
-            code_y + i * 46,
-            line,
-            36 if portrait else 35,
-            color,
-            "mono",
-            width - 12,
-        )
+        c.save()
+        c.translate(margin, 773)
+        c.scale(1, 0.48)
+        meter(c, peaks[b], step, 0, 0, width, ink)
+        c.restore()
+    code_panel(c, bars[b], bar, b, pos, portrait, margin, width, ink)
     board(c, margin, board_y, width, b, bar, pos)
     if not portrait:
         text(c, margin, 1040, "Python   /   120 BPM", 26, ink, "mono")
