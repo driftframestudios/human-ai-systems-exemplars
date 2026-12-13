@@ -8,7 +8,7 @@ import skia
 from PIL import Image
 
 from beat import DUO, TRIO, prepare, shared, turn
-from beat_band import COLORS, musician, sparks
+from beat_band import COLORS, instrument, sparks
 from duet_picture import (
     BLUE,
     CREAM,
@@ -35,7 +35,7 @@ PAGES = {
     "keys": (
         "Who gets the",
         "next beat?",
-        "The keys have six notes ready to play.",
+        "Six keyboard notes are ready.",
         CREAM,
         BLUE,
     ),
@@ -69,7 +69,7 @@ PAGES = {
     ),
     "separate": (
         "One queue",
-        "per player",
+        "per part",
         "Keep the notes in order inside each part.",
         GOLD,
         TEAL,
@@ -77,7 +77,7 @@ PAGES = {
     "predict": (
         "Pass the",
         "turn",
-        "Keys play D and go to the back. Who plays next?",
+        "After D, move Keys to the back. Which part is next?",
         PINK,
         INK,
     ),
@@ -112,14 +112,14 @@ PAGES = {
     "after": (
         "Same notes,",
         "new order",
-        "One turn per active player. Listen for the horn.",
+        "One turn per active part. Listen for the horn.",
         GOLD,
         PURPLE,
     ),
     "bell": (
         "Add a",
         "bell",
-        "Three players are ready. Who gets beat four?",
+        "Three parts are ready. Which gets beat four?",
         PINK,
         INK,
     ),
@@ -131,7 +131,7 @@ PAGES = {
         BLUE,
     ),
     "finish": (
-        "Two players",
+        "Two parts",
         "finish",
         "The horn finishes on five. The bell finishes on six.",
         LIME,
@@ -388,7 +388,7 @@ def stage(c, take, time, beat, phase, level, compact):
             c.scale(scale, scale)
             sparks(c, 0, 0, phase, col)
             c.restore()
-        musician(c, name, x, center, scale, time, active.note if on else None, phase, i)
+        instrument(c, name, x, center, scale, time, active.note if on else None, phase)
         yy = 378 if compact else 759
         rect(c, x - 80, yy - 35, 160, 49, col if on else INK, 22)
         text(c, x, yy, name, 32, INK if on else CREAM, "title", align=0.5)

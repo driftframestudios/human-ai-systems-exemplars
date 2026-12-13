@@ -22,7 +22,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Whose echo is it?](../../audible-patterns/README.md#whose-echo-is-it) changes the requested ending while the opening stays the same. Compare the final notes at 15 and 31 seconds. At 44 seconds, predict which reply survives when the musician removes one dictionary entry.
 
-[Who gets the next beat?](../../audible-patterns/README.md#who-gets-the-next-beat) gives each player one note per turn. Compare the shared queue at 12 seconds with round robin at 28. Listen again from 40 seconds for the cost of the earlier horn entrance. Which keyboard note moves back?
+[Who gets the next beat?](../../audible-patterns/README.md#who-gets-the-next-beat) gives each active part one note per turn. Compare the shared queue at 12 seconds with round robin at 28. Listen again from 40 seconds for the cost of the earlier horn entrance. Which keyboard note moves back?
 
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |

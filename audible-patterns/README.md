@@ -4,7 +4,7 @@ Watch Python play a phrase, predict the next note and change the code to hear yo
 
 ## Who gets the next beat?
 
-The keyboard player queues six notes. The horn player queues two. Both are ready when the music starts. Who gets beat two?
+The keyboard part has six notes and the horn part has two. Both are ready when the music starts. Who gets beat two?
 
 ```sh
 python3 -B -m unittest test_beat
@@ -16,9 +16,9 @@ Open `renders/who-gets-the-next-beat.mp4` or `renders/who-gets-the-next-beat-4x5
 | Take | First horn note | Second keyboard note |
 | --- | --- | --- |
 | One shared queue, first in, first out | Beat 7, after 3 seconds | Beat 2 |
-| One turn per active player, round robin | Beat 2, after half a second | Beat 3 |
+| One turn per active part, round robin | Beat 2, after half a second | Beat 3 |
 
-The [Python scheduler](beat.py) uses a `deque`, a queue that supports adding and removing items at either end. In the first take, `popleft()` takes the next note. In the second, it takes a name from `ready`, then a note from that player’s queue. If the player has another note, `append()` puts their name at the back.
+The [Python scheduler](beat.py) uses a `deque`, a queue that supports adding and removing items at either end. In the first take, `popleft()` takes the next note. In the second, it takes a name from `ready`, then a note from that part’s queue. If the part has another note, `append()` puts its name at the back.
 
 ### Give the bell the first turn
 
@@ -32,11 +32,11 @@ for beat, strike in enumerate(rotate(parts), start=1):
     print(beat, strike.player, strike.note, strike.ready)
 ```
 
-Each player keeps their own notes in order. The dictionary supplies the initial turn order. In the film, the horn finishes on beat five and the bell on six. The keys can take both remaining beats.
+Each queue preserves the order of its notes. The dictionary supplies the initial turn order. In the film, the horn finishes on beat five and the bell on six. The keys can take both remaining beats.
 
 A team can use the same rotation to share a worker across queues. Here every turn costs one beat. If one team’s jobs take longer, equal turns can still give that team more worker time. Measure the wait before a job starts and the time it occupies the worker separately.
 
-The [score](beat_music.py) and [stage](beat_picture.py) read the same sequence of strikes. The screen keeps a copy of the ready names after each turn so you can pause and predict the next player.
+The [score](beat_music.py) and [stage](beat_picture.py) read the same sequence of strikes. The screen keeps a copy of the ready names after each turn so you can pause and predict the next instrument.
 
 ## Whose echo is it?
 
