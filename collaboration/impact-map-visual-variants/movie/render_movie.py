@@ -543,6 +543,11 @@ PROGRESSION = (
 
 
 def current_chord(bar: tuple[str, str | None], sixteenth_step: int) -> str:
+    """Select the second chord at the midpoint of a split bar.
+
+    >>> [current_chord(("C69", "G13sus"), step) for step in (7, 8)]
+    ['C69', 'G13sus']
+    """
     return bar[1] if bar[1] and sixteenth_step >= 8 else bar[0]
 
 
