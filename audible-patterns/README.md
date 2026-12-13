@@ -2,6 +2,39 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Which change survives?
+
+Two edits use the same part name. [Run the lesson](changes.py) to hear which notes survive when Python merges the parts by name, then by beat.
+
+```sh
+python3 -B -m unittest test_changes
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_changes.py renders
+```
+
+Open `renders/which-change-survives.mp4` or `renders/which-change-survives-4x5.mp4`. Add `--plain` to the command to hear the same edits over bass and clicks. Each row covers seven beats. The gold row plays the result.
+
+| Start | Follow the code | Listen for |
+| --- | --- | --- |
+| 21 s | `mix.update(b)` replaces the value at `"lead"`. | A’s notes on beats two and five drop out. |
+| 35 s | `left \| right` combines the inner dictionaries. | All four notes return in beat order. |
+| 49 s | B adds a note after the merge. | The existing result still plays C on beat five. |
+| 56 s | Reverse the operands at 63 seconds. | The value on the right wins. Beat five changes from G to C. |
+| 70 s | Store both pitches in a tuple. | C and G sound together. |
+
+### Try a different collision
+
+```python
+from changes import duet
+
+left = {2: 69, 5: 72}
+right = {2: 76, 7: 74}
+print((left | right)[2])
+print((right | left)[2])
+print(duet(left, right)[2])
+```
+
+The bar now opens with a different choice on beat two. The [score](../planning/audible-patterns/score.md#merge-the-phrase-in-seven-beats) explains how to compare the results against a steady rhythm.
+
 ## Which notes belong together?
 
 Lower E to E-flat in one track. Why do both tracks change? Run [the Python](chords.py) and follow the cables to the lists each track uses.
