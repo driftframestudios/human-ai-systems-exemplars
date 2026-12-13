@@ -1,8 +1,9 @@
 """Cut the supplied drawings in motion. Pass their directory as the first argument."""
 import argparse
-import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from reel_video import Crop, encode, probe
 
 # A portrait camera picks out one participant, one handoff, or one graph region.
 # The wide camera keeps the relationship between neighboring columns.
@@ -22,10 +23,12 @@ def prepare(source_dir, output_dir, spec, portrait):
     width, height = (1080, 1350) if portrait else (1920, 1080)
     fmt = 'portrait' if portrait else 'wide'
     destination = output_dir / f'bumper-{key}-{fmt}.mp4'
-    camera = f'crop={w}:{h}:{x}:{y},scale={width}:{height}:flags=lanczos,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=0.08'
-    subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-ss',str(start),'-i',str(source_dir/(source+'.mp4')),
+    path = source_dir / (source + ".mp4")
+    crop = Crop(width=w, height=h, x=x, y=y).filter(probe(path))
+    camera = f'{crop},scale={width}:{height}:flags=lanczos,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=0.08'
+    encode(destination, '-ss', start, '-i', path,
                     '-frames:v',str(round(duration*30)),'-vf',camera,'-an','-c:v','libx264','-threads','2','-preset','fast','-crf','16',
-                    '-pix_fmt','yuv420p','-movflags','+faststart',str(destination)],check=True)
+                    '-pix_fmt','yuv420p','-movflags','+faststart',seconds=duration)
     return destination.name
 
 if __name__=='__main__':

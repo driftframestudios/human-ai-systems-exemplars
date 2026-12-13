@@ -12,7 +12,7 @@ The storyboard proposed an 80-second cut. The 1:52 edit gave the plate reveal an
 
 ## Rebuild an edition
 
-Install FFmpeg and FFprobe. Ask the production owner for the rendered clips and three score masters named in [the render input list](edit/render-inputs.json). Keep those inputs in the indicated local directories. The input list records each file's SHA-256. The cut and framing manifests set source intervals, crop coordinates and end times.
+Use Python 3.12, FFmpeg and FFprobe. Ask the production owner for the rendered clips and three score masters named in [the render input list](edit/render-inputs.json). Keep those inputs in the indicated local directories. The input list records each file's SHA-256. The cut and framing manifests set source intervals, crop coordinates and end times.
 
 ```sh
 python3 scripts/render_editions.py social portrait
@@ -23,6 +23,37 @@ python3 scripts/render_cut.py
 ```
 
 The [score script](scripts/score_editions.py) uses NumPy and the production owner's pluck reference to regenerate the Social and Encore scores from the original score master. [Score synthesis](scripts/score.py)
+
+Add `--approved` to a render command to compare the selected clips and score with the input inventory. For replacement takes, run the command in a scratch copy of this directory. Successful renders replace their destination. Pass `--cache` with a directory to reuse checked segments across edition renders.
+
+## Try a different melody
+
+From `scripts/`, inspect the scheduled notes on the return at 44 seconds. The bar index starts at zero.
+
+```py
+from score_cues import phrase
+for cue in phrase(22, melody=((0, 63), (0, 69))):
+    print(cue.at, cue.sound)
+```
+
+Both notes enter with the original reveal accent. To hear the change, use the production reference WAV and NumPy. The preview takes its gain from the full arrangement and writes a separate FLAC.
+
+```py
+from pathlib import Path
+from score import compose, export
+mix = compose(Path("pluck.wav"), melodies={22: ((0, 63), (0, 69))})
+export(mix, Path("preview.flac"), preview_bar=22)
+```
+
+Leave out the melody override to replay the original. The Social splice carries the 44-second hit to 20 seconds. Encore brings the drums back at 120 seconds and lands on the final chord at 158 seconds.
+
+Run the local checks from `scripts/` with synthetic clips and audio.
+
+```sh
+uv run --isolated --no-project --python 3.12 --with numpy --with pillow -- python -B -m unittest test_score test_edit
+```
+
+If encoding stops, correct the named input and rerun the command. The writers check temporary files before replacing each destination. If a file replacement itself fails, check both edition files against the inventory before sharing a pair.
 
 ## Record replacement footage
 
