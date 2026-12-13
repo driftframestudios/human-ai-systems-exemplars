@@ -104,6 +104,7 @@ def script(bar, turn):
                     '    await q.put("C")',
                     "",
                     "task = asyncio.create_task(produce())",
+                    "await asyncio.sleep(0)",
                 ),
                 1,
             )
@@ -130,7 +131,9 @@ def script(bar, turn):
                 3,
             )
 
-    if turn.policy is Policy.EVICT:
+    if bar == 6:
+        lines = ("note = q.get_nowait()", "await task")
+    elif turn.policy is Policy.EVICT:
         lines = ("if q:", "    note = q.popleft()", "else:", "    note = None")
     else:
         lines = (

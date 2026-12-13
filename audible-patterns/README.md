@@ -20,7 +20,7 @@ Open `renders/one-space-left.mp4` or `renders/one-space-left-4x5.mp4`. The openi
 | 28–38 s | Appending C to the right of a full `deque(maxlen=2)` removes A from the left. B plays first at 32 seconds. C follows, then a rest. |
 | 38–48 s | The deque starts with B and C. Pause at 40 seconds and predict the order after `append("A")`. |
 
-The [Python rehearsal](space.py) runs the producer and consumer as separate tasks in the waiting take. The player frees a slot before it waits for the producer to finish. [Sound](space_music.py) and [picture](space_picture.py) replay the recorded changes at one bar per step. The two-second bar gives viewers time to read each operation.
+The [Python rehearsal](space.py) runs the producer and consumer as separate tasks in the waiting take. Run the waiting excerpts together inside an async function. On screen, `await asyncio.sleep(0)` gives the producer a turn. The rehearsal uses an event to signal that the producer started. In both, the player frees a slot before `await task` lets the producer finish. [Sound](space_music.py) and [picture](space_picture.py) replay the recorded changes at one bar per step. The two-second bar gives viewers time to read each operation.
 
 ### Try a repeated phrase
 
