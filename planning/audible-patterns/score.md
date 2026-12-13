@@ -58,6 +58,12 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Give the answer its own clock
+
+In [the duet](../../audible-patterns/pair_music.py), accent beats one and four of a five-beat bar at 60 BPM. Play F4 A4 C5 E5 D5 over D minor, B♭, F, C and D minor. Answer each attack half a beat later with A3 D4 C4 B♭3 F3. Schedule that answer separately so it keeps its place even when the lead loses a note.
+
+Keep the sawtooth roots short enough to leave space for the octave jumps. Thin out the drums as the strict check arrives. Bring the arpeggios in at 40 seconds when the last accent returns. At 65 seconds, repeat the backing for each [pairing choice](../../audible-patterns/pairing.py). The first two passes should sound identical. Listen for the answer alone at 75 seconds and the high D at 84 seconds.
+
 ## Keep the drums running through an empty verse
 
 [Why did the second verse vanish?](../../audible-patterns/README.md#why-did-the-second-verse-vanish) gives the preview and player two bars each at 128 BPM in 4/4. [Python](../../audible-patterns/verses.py) finishes each read before the instrument plays the resulting string. A single note lands at the start of a pass. The player fits any remaining notes to the same pattern from its first slot.
