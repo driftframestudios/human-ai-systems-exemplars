@@ -8,6 +8,11 @@ from duet import events
 from lesson import RATE, STEP_SAMPLES
 from music import TAU, clock, hz, tone
 
+# Hold the original master gain across guitar takes so the backing stays level.
+REFERENCE_GAIN = 1.0043295136846773
+FINGER_ROLLOFF_HZ = 1550
+FINGER_ATTACK_SECONDS = 0.007
+
 # Revoice F#maj7 to put C#, A# and E# on top in turn.
 STRINGS = ((54, 58, 65, 73), (53, 54, 61, 70), (54, 58, 61, 77))
 ANSWERS = ((78, 73, 70), (78, 80, 77), (78, 73, 70), (73, 77, 82))
@@ -16,15 +21,20 @@ ANSWERS = ((78, 73, 70), (78, 80, 77), (78, 73, 70), (73, 77, 82))
 @lru_cache(maxsize=64)
 def string(note, ring):
     t = clock(2 if ring else 0.98)
-    # A short pick transient and unequal decay at each partial.
-    phase = TAU * hz(note) * (t + 0.00015 * (1 - np.exp(-95 * t)))
+    # A wider fingertip damps the upper partials most on the high strings.
+    fundamental = hz(note)
+    phase = TAU * fundamental * (t + 0.00015 * (1 - np.exp(-95 * t)))
     signal = sum(
         np.sin(phase * n * (1 + 0.000035 * n * n))
         * (np.sin(0.78 * n) / n)
         * np.exp(-(1.6 + 0.7 * n) * t)
+        / (1 + (fundamental * n / FINGER_ROLLOFF_HZ) ** 2) ** 0.85
         for n in range(1, 13)
     )
-    return signal * np.minimum(t / 0.002, 1) * np.minimum((t[-1] - t) / 0.12, 1)
+    attack = np.sin(np.minimum(t / FINGER_ATTACK_SECONDS, 1) * np.pi / 2) ** 2
+    # Ease the first transient and restore the body as the string rings.
+    body = 1.10 * (1 - 0.12 * np.exp(-32 * t))
+    return signal * attack * body * np.minimum((t[-1] - t) / 0.12, 1)
 
 
 @lru_cache(maxsize=64)
@@ -182,4 +192,4 @@ def mix(bars):
     peak = np.max(np.abs(audio))
     if not np.isfinite(peak) or peak == 0:
         raise ValueError("Check the instrument gains before rendering.")
-    return (audio * (0.86 / peak)).astype(np.float32)
+    return (audio * min(REFERENCE_GAIN, 0.86 / peak)).astype(np.float32)
