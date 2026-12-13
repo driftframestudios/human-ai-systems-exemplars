@@ -2,6 +2,40 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## One space left
+
+A and B fill two slots. When C arrives, does the producer wait, drop C or let C push A out? Follow the highlighted Python and predict the first and last answers.
+
+```sh
+python3 -B -m unittest test_space
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_space.py renders
+```
+
+Open `renders/one-space-left.mp4` or `renders/one-space-left-4x5.mp4`. The opening previews each phrase. The cassette shows its notes. **Playback** records only what the player takes out.
+
+| Time | What to listen for |
+| --- | --- |
+| 8–18 s | The producer waits at `await q.put("C")`. The player takes A at 12 seconds, freeing a slot for C. B plays next and C answers at 16 seconds. |
+| 18–28 s | `put_nowait` raises `asyncio.QueueFull`. This producer drops C. A and B sound the same as before. At 26 seconds the lead rests while the drums continue. |
+| 28–38 s | Appending C to the right of a full `deque(maxlen=2)` removes A from the left. B plays first at 32 seconds. C follows, then a rest. |
+| 38–48 s | The deque starts with B and C. Pause at 40 seconds and predict the order after `append("A")`. |
+
+The [Python rehearsal](space.py) runs the producer and consumer as separate tasks in the waiting take. Run the waiting excerpts together inside an async function. On screen, `await asyncio.sleep(0)` gives the producer a turn. The rehearsal uses an event to signal that the producer started. In both, the player frees a slot before `await task` lets the producer finish. [Sound](space_music.py) and [picture](space_picture.py) replay the recorded changes at one bar per step. The two-second bar gives viewers time to read each operation.
+
+### Try a repeated phrase
+
+Which A survives when the third call enters a full deque?
+
+```python
+import asyncio
+from space import Policy, take
+
+for turn in asyncio.run(take(Policy.EVICT, "ABA")):
+    print(turn.slots, turn.dropped, turn.play)
+```
+
+The first A leaves. The new A takes its place behind B. Each call occupies its own slot.
+
 ## Who answers first?
 
 A rises, B falls and C repeats a note before it drops. Both players receive the same phrases. Which one will play C first?
