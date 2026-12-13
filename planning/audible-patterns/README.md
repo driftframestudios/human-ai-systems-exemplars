@@ -8,6 +8,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Two parts, one downbeat](../../audible-patterns/README.md#two-parts-one-downbeat) moves a pluck onto a guitar chord. Compare two independent conditions with an `elif` chain. Listen at 24 seconds when both approaches agree and at 32 seconds when one drops the answer.
 
+[When loops split](../../audible-patterns/README.md#when-loops-split) compares moving a note with extending a loop. Play from 24 seconds. At 39.75 seconds both players strike note 1. At 40 seconds the guitar repeats it. Ask which note the list player reads next and follow its index across the bar line.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
