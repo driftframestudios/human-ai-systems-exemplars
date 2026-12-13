@@ -2,6 +2,39 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Who answers first?
+
+A rises, B falls and C repeats a note before it drops. Both players receive the same phrases. Which one will play C first?
+
+```sh
+python3 -B -m unittest test_answers
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_answers.py renders
+```
+
+Open `renders/who-answers-first.mp4` for desktop or `renders/who-answers-first-4x5.mp4` for a phone. On each removal, compare the collection in the code with the letters left under **Waiting**. The record shows which phrase came out. Each letter carries its [notes and their timing](answer_music.py) together.
+
+| Time | Follow the Python |
+| --- | --- |
+| 0–8 s | Preview each phrase as `append()` adds its name to the right of both collections. |
+| 8–16 s | The queue uses a `deque`. Its `popleft()` gives A, B, C in arrival order. The empty queue is false in an `if` test, so the player rests. |
+| 16–24 s | The stack uses a list. Its `pop()` gives C, B, A. Listen for the rising notes inside A. |
+| 24–32 s | Replace B with D before loading the players. Both play D in the middle. |
+| 32–44 s | Start fresh with A, B, C. Let one phrase leave each collection, then append D. The stack plays D at 38 seconds. The queue plays it at 42 seconds. |
+| 44–48 s | Compare both playback orders. The queue plays A B C D. The stack plays C D B A. |
+
+### Give the players a different arrival
+
+From this directory, run the [duet](answers.py) with another A arriving late. Predict how long each player keeps the new A waiting.
+
+```python
+from answers import duet
+
+for turn in duet(["A", "B", "C"], arrival="A"):
+    print(turn.queue, turn.stack, turn.left, turn.right)
+```
+
+The stack plays the new A first and the original A last among the remaining calls. Each occurrence occupies its own position. The [camera](answer_picture.py) reads a snapshot from each turn so later edits leave earlier frames intact.
+
 ## When loops split
 
 Which instrument plays the opening note twice in a row? Follow the gold 1 on the reels. The guitar reads a `deque` named `wheel`. The electric piano reads a list named `tape`. Each number identifies a note in the [score](loop_music.py). The bracketed number beside each row gives the index the player reads.

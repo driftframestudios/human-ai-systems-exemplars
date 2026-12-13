@@ -10,6 +10,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [When loops split](../../audible-patterns/README.md#when-loops-split) compares moving a note with extending a loop. Play from 24 seconds. At 39.75 seconds both players strike note 1. At 40 seconds the guitar repeats it. Ask which note the list player reads next and follow its index across the bar line.
 
+[Who answers first?](../../audible-patterns/README.md#who-answers-first) gives a queue and a stack the same musical phrases. Pause at 36 seconds. D has just arrived. Ask which player takes it next and which letters stay behind. Listen at 38 and 42 seconds to check the prediction.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -19,8 +21,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-1. **Who answers first?** Record three calls. Play them from a queue and a stack. Let the listener predict the first answer before showing the removal method. Change the middle call and check which answers stay put.
-2. **One space left.** Keep the same calls and limit the waiting area to two. Show a producer waiting at the edge. Compare the wait with a deliberately dropped call. Keep percussion on an independent clock.
+**One space left.** Keep the same calls and limit the waiting area to two. Show a producer waiting at the edge. Compare the wait with a deliberately dropped call. Keep percussion on an independent clock.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
