@@ -40,6 +40,25 @@ Open `renders/does-the-order-matter.mp4` or `renders/does-the-order-matter-4x5.m
 
 The [arrangements](../planning/audible-patterns/score.md#one-grid-two-meters) share a 250 ms grid. Append `--mix velvet` to the render command for electric piano in 6/8. Add `--plain` to either arrangement for the same motif with keys, bass and clicks. The renderer gives each version a separate filename.
 
+### Play the breakbeat version
+
+Follow the gold hits across the drum grid. The [song](breakbeat_music.py) repeats the same two bars under each pair of calls. Listen for the snare at 12 and 16 seconds, the extra kick at 28 and 32, and the hi-hat fill at 44 and 48.
+
+```sh
+python3 -B -m unittest test_breakbeat
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_breakbeat.py renders
+```
+
+Open `does-the-order-matter-breakbeat.mp4` or its `-4x5` companion in `renders/`. At 56 seconds [the roll](breakbeat.py) starts at 600 ms and calls `delay()` three more times. At 60 seconds the first hit lands at 500 ms. The other hits move with it. Compare the two rolls in a Python session.
+
+```python
+from breakbeat import roll
+from order import delay, snap
+
+print(roll(delay(snap(460))))  # (600, 700, 800, 900)
+print(roll(snap(delay(460))))  # (500, 600, 700, 800)
+```
+
 ### Find the point where the result flips
 
 ```python
