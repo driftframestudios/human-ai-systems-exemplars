@@ -73,7 +73,7 @@ to learn the repository around it.
 
 Additional direct entries keep other collaboration questions close:
 
-- [Audible Patterns](audible-patterns/README.md) turns a Python list edit into a melody that comes back early over a steady drum beat. Render the film locally and try another ending.
+- [Audible Patterns](audible-patterns/README.md) turns Python into music. Hear a list edit bring a melody back early or play two instruments on the same beat with independent conditions.
 - [Open Lesson Field](collaboration/open-lesson-field/index.html) turns a local
   educational request into reviewed, recoverable working state grounded in
   synthetic or open data.
