@@ -24,6 +24,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Who gets the next beat?](../../audible-patterns/README.md#who-gets-the-next-beat) gives each active part one note per turn. Compare the shared queue at 12 seconds with round robin at 28. Listen again from 40 seconds for the cost of the earlier horn entrance. Which keyboard note moves back?
 
+[Are we going in circles?](../../audible-patterns/README.md#are-we-going-in-circles) rotates a four-note phrase. At 16 seconds the original order returns. Compare the two-edit run at 28 seconds with the three-edit run at 40. What should the loop check when the last allowed edit puts E first?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -33,7 +35,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Are we going in circles?** A music agent asks a tool to revise a phrase. When the same request comes back, compare the score revision with the last one. Can the agent distinguish a repeated chorus from a stalled edit? Try a small turn budget as a second stopping rule.
+**Which take wins?** Two rankings favor different performances. One rewards accurate pitches and the other rewards timing. Keep the notes fixed and move a single attack. Can a listener hear why the winner changed? Show the Python score for each take and what happens on a tie.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

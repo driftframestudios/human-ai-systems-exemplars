@@ -2,6 +2,40 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Are we going in circles?
+
+Start with D F A E. Move the first two notes to the end. Can you ever get E D F A that way?
+
+```sh
+python3 -B -m unittest test_circles
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_circles.py renders
+```
+
+Open `renders/are-we-going-in-circles.mp4` or `renders/are-we-going-in-circles-4x5.mp4`. Listen for the first note of each bar. The pointer marks the start of the phrase. The bright pad marks the note playing now.
+
+| Play from | Change | Listen for |
+| --- | --- | --- |
+| 8 seconds | Move two notes per edit | D, then A, then D again at 16 seconds. The whole phrase repeats. |
+| 28 seconds | Move one note per edit, with two edits available | D, then F, then A. The last edit uses up the budget. |
+| 40 seconds | Allow one more edit | E lands on beat one at 52 seconds. The last allowed edit reached the goal. |
+
+### Can you reach E in one edit?
+
+Try a step of three. Then change it to two and give the loop ten edits. Predict how many calls to `rotate` will actually run.
+
+```python
+from circles import START, revise
+
+for check in revise(START, step=3, limit=1):
+    print(check.notes, check.action, check.left)
+```
+
+The [Python loop](circles.py) keeps a set of phrases it has already rotated. The step and goal stay fixed during each run. Seeing the same phrase again means another rotation would repeat an earlier result. A separate list records the order so the [sequencer](circle_picture.py) can show both visits.
+
+In an agent loop, ask what determines the next tool result. If the step can change, include it in the state you compare. If a tool reads changing data, the same arguments can produce a fresh result. Give the run a call limit and check the result of the last call before stopping. This film uses a local Python function for each edit.
+
+The [score](circle_music.py) plays each phrase twice. Replaying a bar uses the recorded notes and costs zero additional edits.
+
 ## Who gets the next beat?
 
 The keyboard part has six notes and the horn part has two. Both are ready when the music starts. Who gets beat two?
