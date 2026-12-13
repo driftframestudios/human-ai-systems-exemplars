@@ -34,6 +34,8 @@ completes the job.
 | [`repository-orientation-stewardship`](repository-orientation-stewardship/README.md) · [contract](repository-orientation-stewardship/SKILL.md) | A root and its nested README routes need one layered first-receipt, repeat-use, and re-entry path | A source-aware orientation graph with practical proof and return routes |
 | [`repository-handoff-readiness`](repository-handoff-readiness/README.md) · [contract](repository-handoff-readiness/SKILL.md) | A repository should become continuable by another owner and authorized AI collaborator | A source-responsive foundation route, current Issue, held decisions, and one next owner action |
 | [`uv-backed-python-execution`](uv-backed-python-execution/README.md) · [contract](uv-backed-python-execution/SKILL.md) | A Python check needs the repository's declared interpreter or isolated dependencies | The named check with runtime coordinates and an evidence boundary |
+| [`python-decision-and-data-design`](python-decision-and-data-design/README.md) · [contract](python-decision-and-data-design/SKILL.md) | Python edits can change order, validation or shared state | A representation that preserves replay and caller intent |
+| [`python-media-timing`](python-media-timing/README.md) · [contract](python-media-timing/SKILL.md) | A musical cue or camera action crosses a cut | An observed cue position with the intended offset |
 
 ### Read and verify visitor surfaces
 
