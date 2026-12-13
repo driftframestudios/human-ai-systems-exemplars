@@ -58,6 +58,14 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Keep the bass steady in 12/8
+
+[Why did the drums drift?](../../audible-patterns/README.md#why-did-the-drums-drift) groups twelve eighth notes into four beats. At 96 dotted quarters per minute, a beat lasts 625 ms. At 48 fps that gives each beat 30 frames and each eighth note 10 frames. Count the lights from frames so the fractional milliseconds in each subdivision stay intact.
+
+The [arrangement](../../audible-patterns/drift_music.py) doubles the bass attack an octave up on electric piano. A reed and muted guitar share the tune. Listen for G major turning to G minor before the return to D. At 40, 45 and 50 seconds, keep the same G and A backing. Move the kick, snare and their shuffle fills together according to the [Python schedule](../../audible-patterns/drift.py).
+
+The two hands count live hits. The gold number on the timeline marks the hit under discussion. Hold its times beside the code for both bars so the viewer can compare them while the hands move.
+
 ## Play the saved revision in 6/8
 
 [Who edited the old take?](../../audible-patterns/README.md#who-edited-the-old-take) uses Velvet at 80 dotted quarters per minute. Each bar has six eighth notes of 250 ms each. Count three plus three. Four bars fill each six-second scene.

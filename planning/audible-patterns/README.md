@@ -38,6 +38,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Who edited the old take?](../../audible-patterns/README.md#who-edited-the-old-take) compares two saves of a melody draft over the [same four bars](score.md#play-the-saved-revision-in-68). At 30 and 54 seconds, listen for the bass on slots four and six. At 72 seconds, listen for the pickup on slot three.
 
+[Why did the drums drift?](../../audible-patterns/README.md#why-did-the-drums-drift) plays the [same shuffle](score.md#keep-the-bass-steady-in-128) at 40, 45 and 50 seconds. Follow the gap between bass and snare. When one job runs long, which hit gets back on time?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -47,7 +49,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Why did the drums drift?** Let a simulated player spend a few milliseconds preparing each hit. Compare waiting a full beat after every hit with scheduling from a fixed start time. Run both against a steady bass line. Use a 12/8 shuffle and show how the gap grows on two synchronized timelines.
+**Which hit goes first?** Queue two changes for the same beat. One switches the snare sound and one plays it. Predict which snare will sound when a Python priority queue breaks ties by name. Try an insertion counter as the second field in each entry and reverse the order of arrival.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
