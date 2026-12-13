@@ -1,0 +1,157 @@
+# Scoring a code change
+
+Give the listener a phrase they can sing back. Keep a pulse under it. When
+the code changes, let the listener hear what happened to the phrase before
+adding a fill or moving the camera.
+
+In [the lesson](../../audible-patterns/lesson.py), the eight-note theme is
+F♯5 C♯5 A♯4 G♯4 F♯4 A♯4 C♯5 E♯5. [The mix](../../audible-patterns/music.py)
+accents the first note by raising its gain. Count from step 0. In the
+seven-note take, the lead returns to F♯5 at step 71 (17.75 seconds). The
+half-time drum pattern starts at step 72. For a listening test, keep the
+original drums and chord rhythm throughout. Can someone tap each return
+of the high F♯?
+
+## Try two solos, a drum switch and a duet
+
+This proposed eight-bar study takes 16 seconds at 120 quarter notes per
+minute in 4/4. Count the eight slots in each bar from 0 through 7. Aim for
+a mix that feels nostalgic in the solos and hopeful when the parts meet.
+
+| Bars | Play | Show |
+| --- | --- | --- |
+| 1–2 | Play short bossa guitar chords on slots 0, 3 and 6. Put C♯5, A♯4 and E♯5 on top of successive F♯maj7 voicings. | Follow the three entries in order. |
+| 3–4 | Hold a low D♯. Answer with high trap plucks F♯5, C♯5 and A♯4 on 1, 4 and 7. | Follow the second phrase as each pluck comes due. |
+| 5–6 | Keep D♯ and add a quiet quarter-note kick. Play rim and shaker for one bar, then snare on beat 3 and rolling hats for one bar. | Hold on the drum selection. Compare the two patterns against identical beat marks. |
+| 7–8 | Combine the kick, shaker and half-time snare. Bring both phrases back. Give the bass to D♯ alone. | Show both branches on the same playhead. Mark the first answer on slot 1. |
+
+The duet spells **D♯m9**. F♯maj7 supplies F♯ A♯ C♯ E♯ above D♯.
+Keep the guitar in the middle register under its top line. If the parts blur,
+shorten the chords or thin the hats. Mute each part in turn and listen for
+the space where its answer belonged.
+
+## Nine arrangements to audition
+
+These are starting points for separate takes. BPM counts quarter notes in
+simple meters and dotted quarters in 6/8 and 12/8. For a shared passage,
+arrange both parts at one tempo. F♯ major and D♯ natural minor share seven
+notes. Try changing the bass first to hear the shift in focus.
+
+### Bossa nova · 2/4 or 4/4 · 124–132 BPM
+
+Build a nylon guitar or electric piano vamp around F♯maj7. Repeat the
+syncopated figure above, then take the bridge to Bmaj7 and G♯m7. Leave a
+beat of space in the bass. Slide through C♯7(♯5) back to F♯maj9 for the tag.
+Keep the shaker steady as a Composite repeats a phrase.
+
+### Deep or ambient trap · 4/4 · 120–140 BPM, felt at 60–70
+
+Start with a pad. Answer D♯m9 plucks with a sliding 808 bass and a snare
+on 3. As a bounded queue fills, tighten a hat roll from sixteenths to
+thirty-seconds. Cut the drums for one beat, land the sub on the next
+downbeat, then strip back to the pad.
+
+### Lo-fi chillhop · swung 4/4 · 75–85 BPM
+
+Fade from tape hiss into a soft kick and bell-like G♯m7 electric piano.
+Delay each offbeat eighth. Answer on F♯maj7 with a ninth above
+the chord. Close the low-pass filter for a loop back or pitch down into a
+tape stop. Swap swing and quantization decorators and listen for the late notes.
+
+### Dream pop or shoegaze · 4/4 or 6/8 · 100–120 BPM
+
+Pick B D♯ F♯ A♯ through a chorus effect. Double the line an octave up
+as a Visitor reaches a second branch. Open into a full chorus on F♯maj7,
+swell through the bridge and leave a long reverb tail. The E♯ in F♯maj7
+raises the fourth of B major for a moment.
+
+### UK garage or 2-step · 4/4 · 128–134 BPM
+
+Slice a D♯ minor hook into short answers over shuffled hats. Keep snares on
+2 and 4. Let the groove state skip a kick and place the next one offbeat.
+Break down to F♯ major stabs, leave a bar empty and bring the bass back.
+Try a rewind when the phrase index resets.
+
+### Neo-soul · 4/4 or 12/8 · 80–95 BPM
+
+Hold a C♯ bass under a C♯ Mixolydian call that leans on B natural. Play
+the keys just behind the beat. Walk the bass up chromatically into a fuller
+F♯ major chorus. Keep the rimshots and keyboard sound fixed as two melody
+strategies answer the call on successive turnarounds.
+
+### Synthwave or retrowave · 4/4 · 105–124 BPM
+
+Loop D♯ F♯ A♯ C♯ in sixteenths over octave bass. Build a snare roll and
+open the filter into Bmaj7 and C♯ major. Let a Factory supply a detuned saw
+lead, wide pads and gated snare for the chorus. Duck the pads on each kick.
+End on the original arpeggio.
+
+### Post-rock or ambient guitar · 4/4, 6/8 or 5/4 · 70–110 BPM
+
+Over F♯, raise the fourth from B to **B♯** for F♯ Lydian. Keep E♯.
+Swell through F♯ G♯ B♯ C♯ on clean guitar. Queue the figure to return two
+bars later under a higher line. Build to a peak, then cut back to a single
+delayed chime.
+
+### Dub or dub techno · 4/4 · 115–126 BPM
+
+Strike a short G♯ minor chord offbeat, then answer in D♯ minor over deep
+bass. Have an Observer send just the last chord to a tape echo. Mute bass
+and kick, let the echoes decay through spring reverb, then bring the groove
+back. Unsubscribe and repeat to hear the dry ending.
+
+## Keep the count audible
+
+- At 120 BPM in 4/4 a beat lasts 500 ms, an eighth 250 ms and a sixteenth
+  125 ms. Here half-time puts the snare on beat 3 once per bar. The tempo stays
+  fixed. For double-time, double the rate of the backbeat.
+- For compound time, group eighths in threes. **6/8 has two** dotted-quarter
+  beats and **12/8 has four**. Match a dotted quarter to the old quarter and
+  two bars of 6/8 or one of 12/8 fit a bar of 4/4.
+- For a meter change, move the downbeat. Try 5/4 grouped 3 + 2 or 7/8 grouped
+  2 + 2 + 3. For a polyrhythm, space three hits evenly against four in the
+  same span. For polymeter, give two parts their own recurring bar accents.
+  In the lesson the melody cycles every seven eighths over eight steady slots.
+  Their starts meet again after 56 steps, at the return to eight notes.
+- At a new tempo, compute each onset from its absolute beat offset within the
+  section. Add `beats * 60 / BPM` seconds to the section start. Round that
+  position separately to a sample and a frame. The lesson's 12,000 samples
+  and six frames per eighth are exact at 120 BPM, 48 kHz and 24 fps. At
+  124 BPM, repeating a rounded step would drift.
+
+## Give one control a sound
+
+The current `tone()` shapes a phase-modulated sine and a fading upper
+partial with an attack, exponential decay and final fade. For another
+voice, compare the same phrase at matched loudness.
+
+| Source | What to listen for |
+| --- | --- |
+| Sine or triangle | A sine has one frequency. A triangle adds odd harmonics whose amplitudes fall as 1/n² for harmonic number n. Try both on the bass. |
+| Sawtooth | Odd and even harmonics fall as 1/n. Open a low-pass filter to bring out the lead. |
+| Square or pulse | A square wave at 50% duty cycle has only odd harmonics. Vary the pulse width away from 50% to introduce even harmonics and change the tone. |
+| White or pink noise | White noise has equal power per hertz, pink per octave. Shape a short burst for a hat or fade it in for a riser. |
+
+These are ideal spectra. Band-limit bright oscillators to keep harmonics
+above half the sample rate from folding back as false pitches. Detune two voices
+by +5 and −5 cents and listen for beating. Check the sum in mono for cancellation.
+When pitch glides, advance phase by `2 * pi * frequency / sample_rate` radians per
+sample so the wave continues smoothly.
+
+**Shape a note.** An ADSR envelope rises during attack, decays to a sustain
+level while the key stays down and releases from its current level at key-up.
+Try a pluck with 5 ms attack, 100 ms decay, 0.1 sustain and 60 ms release.
+For a swell try 400 ms, 250 ms, 0.8 and 800 ms. Give the filter a shorter
+envelope to soften the tone while the note still rings.
+
+**Show the control.** Use a stream of numbers like a control voltage. For
+a queue with positive capacity, set `x = depth / capacity`. Sweep a low-pass
+cutoff from 500 to 4,000 Hz with `500 * 2 ** (3 * x)`. Smooth the steps
+over 10 ms and show the depth beside the cutoff. For one octave of
+pitch movement, use `base_hz * 2 ** x`. Try a low-frequency oscillator
+(LFO) at 0.2 Hz on pan or 5 Hz on pitch for vibrato. Test each separately.
+
+Play the encoded passage with the picture hidden. Ask where the change
+happened. Replay with sound muted and ask which operation caused it. If the
+answers diverge, check the cue, its audible attack and the adjacent frames
+before changing the arrangement.

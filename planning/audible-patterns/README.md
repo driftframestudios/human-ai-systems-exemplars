@@ -1,0 +1,28 @@
+# Plan an Audible Patterns film
+
+Start with a prediction. Which note will play next? Which voice will wait? What will someone hear twice if a retry goes wrong? Make the difference audible against a steady reference and visible with the sound off.
+
+## Start with the first film
+
+[One note early](../../audible-patterns/README.md) compares two edits that leave a variable with seven notes. Only one changes the list the player reads. Play the eighth note at 9.75 seconds and again at 17.75 seconds. A listener can identify the early return before the snare pattern changes. Try the alternate ending in the lesson before extending the renderer.
+
+| You want to | Start here | Leave the next editor |
+| --- | --- | --- |
+| Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
+| Choose a groove or a transition | [Score and synthesis](score.md) | A named phrase, pulse, accents and one parameter to vary |
+| Move between code, instruments and the beat | [Camera and timing](production.md) | A source operation, a sound and the adjacent frames where the action lands |
+| Try a second musician or a local model | [Rehearsal rules](production.md#let-another-player-answer) | A bounded proposal, an audible preview and a way back to the accepted take |
+
+## Pick the next cut
+
+1. **Who answers first?** Record three calls. Play them from a queue and a stack. Let the listener predict the first answer before showing the removal method. Change the middle call and check which answers stay put.
+2. **One space left.** Keep the same calls and limit the waiting area to two. Show a producer waiting at the edge. Compare the wait with a deliberately dropped call. Keep percussion on an independent clock.
+3. **Two parts, one downbeat.** Try the [eight-bar duet](score.md#try-two-solos-a-drum-switch-and-a-duet). Show a drum choice in isolation, then bring the two sources together. A viewer should be able to say which layer changed and which kept time.
+
+Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
+
+## Hand off a lesson
+
+Keep the reviewed source revision, license and notices, a synthetic input, the ordered cues, the intended musical offset, the camera framing and a replay command together. A second implementation should reproduce the counterexample as well as the original. Keep source recordings and generated masters with their owner. Share a cleared excerpt only through the [media publication route](../media-publication/README.md).
+
+Use [Python decisions and data](../../.agents/skills/python-decision-and-data-design/SKILL.md) for ownership and replay. Use [media timing](../../.agents/skills/python-media-timing/SKILL.md) to follow an onset through a trim. The [planning index](../README.md) leads back to other projects.
