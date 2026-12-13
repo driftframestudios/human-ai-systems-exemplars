@@ -2,6 +2,40 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Which take wins?
+
+Listen to A at **8 seconds** and B at **12 seconds**. Would you keep the right note a little late or a different note right on the beat?
+
+```sh
+python3 -B -m unittest test_takes
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_takes.py renders
+```
+
+Open `renders/which-take-wins.mp4` or `renders/which-take-wins-4x5.mp4`. The inner diamonds mark the target. The outer circles show the take you hear. Each slot lasts a quarter second.
+
+| Play from | What changes | Result |
+| --- | --- | --- |
+| 32 seconds | Give each pitch match two points and each timing match one. | A leads 11 to 10. |
+| 36 seconds | Swap the weights. The audio repeats exactly. | B leads 11 to 10. |
+| 44 seconds | Give each match one point. | Both score 7. Python keeps both names. |
+| 52 seconds | Give timing double weight again. At 56 seconds, move A’s C from slot 5 to slot 4. | A gains two points and wins 12 to 11. |
+
+### Try your own scoring rule
+
+What happens if you give timing all the weight? Predict the result once with the original A and once with the earlier C.
+
+```python
+from takes import A, FIXED, leaders, totals
+
+for take in (A, FIXED):
+    points = totals(0, 1, take)
+    print(points, leaders(points))
+```
+
+The [Python scorer](takes.py) compares the notes in order. It pairs the third pitch with the third pitch, then checks their start slots separately. With `zip(strict=True)`, a missing note raises an error instead of silently shortening the comparison.
+
+The [record and tiles](take_picture.py) and the [music](take_music.py) use the same note and slot tuples. The score measures exact agreement with that grid. If you like the syncopation in A, try making its rhythm the target. Which take would you keep then?
+
 ## Are we going in circles?
 
 Start with D F A E. Move the first two notes to the end. Can you ever get E D F A that way?
