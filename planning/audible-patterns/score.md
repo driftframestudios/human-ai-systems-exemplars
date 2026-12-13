@@ -68,6 +68,12 @@ At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The
 
 [Halo in 5/4](../../audible-patterns/chord_music.py) layers a plucked octave over the reed and keys. Leave E and E-flat out of the pad so the lead supplies the third. The kick accents beats one and four. A high string answers between the slower notes. Keep the backing fixed across each edit. Use the plain take to check the last eighth against the preceding rest in the earlier version.
 
+## Put the delay on the drums
+
+For [the breakbeat cut](../../audible-patterns/README.md#play-the-breakbeat-version), give the hook its own clock. The bass and keys move from B minor to G, then D to A. E minor and F♯ minor lead into a new section. Reuse the same two-bar phrase when the calls trade places. Keep the pitched instruments at a fixed gain so moving the kick changes only the drum part.
+
+[The hit list](../../audible-patterns/breakbeat.py) drives both the drum audio and the moving grid. Retain simultaneous hits. At 32.5 seconds the extra kick and the snare share a timestamp. The gold hits follow Python. The colored hits keep the groove.
+
 ## One grid, two meters
 
 [Does the order matter?](../../audible-patterns/README.md#does-the-order-matter) keeps the edited note centered and gives the accompaniment most of the stereo width. Choose a sound by listening for the second note against the click. The [arrangements](../../audible-patterns/arrangements.py) carry the motifs and voicings. The [mixer](../../audible-patterns/order_music.py) turns them into sound.
