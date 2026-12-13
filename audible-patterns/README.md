@@ -2,6 +2,41 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## The late harmony
+
+A musician changes key while an agent writes a second part. Which notes should the player accept? Follow the mint circle for the lead and the gold star for the harmony.
+
+```sh
+python3 -B -m unittest test_harmony
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_harmony.py renders
+```
+
+Open `renders/the-late-harmony.mp4` or `renders/the-late-harmony-4x5.mp4`. Compare bar 5 in the two takes. Each take starts at bar 1.
+
+| Time | What the player hears |
+| --- | --- |
+| 8 s | C and E together. The musician approved a harmony for version 7 before bar 5 began. |
+| 24 s | D alone. The same reply refers to version 7. The musician has saved the new key as version 8. |
+| 32 s | The lead continues alone. The new reply matches version 8 and arrives exactly as bar 9 starts. The player has already locked that bar. |
+| 40 s | D and F sharp together. The next reply arrives two bars early. The musician approves it for bar 13. |
+
+### Change the key after approval
+
+Run this from the lesson directory. Predict the second result before you try it.
+
+```python
+from harmony import Lead, cue, enter, suggest
+
+lead = Lead(7, "C")
+queued = cue(lead, suggest(lead, 5), 4, approved=True)
+print(enter(lead, queued, 5)[:2])
+print(enter(Lead(8, "D"), queued, 5))
+```
+
+The first call gives you the first two harmony pitches as MIDI note numbers, `(64, 67)`. The second returns an empty tuple. The musician approved the part for the old score. Checking the version again at playback protects the later edit.
+
+The [Python lesson](harmony.py) simulates the agent locally. `suggest` moves each melody note two steps up the scale and records the source version in a frozen data class. The [animation](harmony_picture.py) and [music](harmony_music.py) read the same bar decisions. You can change the arrival time and hear the effect without waiting for a model.
+
 ## Did the hit land?
 
 A player saves a snare on beat 2, but its reply gets lost. If the caller sends the same command again, will you hear a snare on beat 4?

@@ -16,6 +16,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Did the hit land?](../../audible-patterns/README.md#did-the-hit-land) compares a list append with a retry keyed by command ID. Listen for beat 4 at 9.5 and 25.5 seconds. At 37.5 seconds a new ID puts a snare there on purpose.
 
+[The late harmony](../../audible-patterns/README.md#the-late-harmony) replays one recorded suggestion before and after a key change. Compare bar 5 at 8 and 24 seconds. Pause at 28 seconds. If a new reply arrives on the downbeat it asks to play, does the musician still have time to approve it?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -25,7 +27,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**The late harmony.** A musician changes key while an arranger prepares a harmony. Try the same recorded suggestion before and after the edit. Which version will the player hear on the next bar?
+**Where did the ending go?** Try retrieving a phrase that crosses a boundary between two stored clips. Can the listener tell whether the ending ranked too low or the search never had a complete phrase to return?
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
