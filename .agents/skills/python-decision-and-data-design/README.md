@@ -8,4 +8,6 @@ An editor wants to hear the opening keyboard phrase a whole tone higher. The dru
 
 Keep the notes in order and [replace the opening scene in a preview](references/motif.md). The first keyboard note moves from MIDI pitch 64 to 66. The drum keeps its original position. Replay the accepted arrangement and the keyboard starts at 64 again.
 
+When a second reader gets an empty phrase, [check who consumed the input](references/replay.md). Decide whether playback should follow a later edit or repeat the preview.
+
 [Repository skills](../README.md)

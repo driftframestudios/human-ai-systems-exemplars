@@ -39,6 +39,10 @@ A camera can establish the subject before a hit. A reveal can start within a sho
 
 Check stereo levels and finite values where gain changes. Separate matching source bytes from matching decoded content. Equal stream durations can coexist with a misplaced cue.
 
+### Check the missing part
+
+When the backing continues through a missing note, compare the affected part against the same backing. Check that a neighboring part still plays and a deliberate edit moves the expected cue. See [an exhausted verse and a changed ending](references/cues.md#listen-for-an-absent-part).
+
 ## Operating sequence
 
 1. Pick the visible action, audible cue and accepted offset. Read [Cue examples](references/cues.md) for a jump edit, a one-frame offset or a silent image sequence.
