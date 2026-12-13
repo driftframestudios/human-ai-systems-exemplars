@@ -101,7 +101,7 @@ def code(take):
     if scene == "opening":
         return (f'notes = "{START}"', "for note in notes:", "    print(note)"), 2
     if scene == "goal":
-        return (f'goal = "{GOAL}"', f'notes = "{START}"', "print(notes == goal)"), 2
+        return (f'GOAL = "{GOAL}"', f'notes = "{START}"', "print(notes == GOAL)"), 2
     if scene == "slice":
         return (
             f'notes = "{START}"',
@@ -121,10 +121,8 @@ def code(take):
             f'print("{notes}" in seen)',
         ), 3 if scene == "back" else 2
     if scene in ("stop", "limit", "land"):
-        lines = getsource(decide).splitlines()[1:-1]
-        return tuple(line[4:] for line in lines), {"land": 1, "stop": 3, "limit": 5}[
-            scene
-        ]
+        lines = tuple(getsource(decide).splitlines())
+        return lines, lines.index(f'        return "{take.current.action}"')
     if scene in ("single", "reset"):
         return (
             f'notes = "{notes}"',
@@ -180,7 +178,7 @@ def readout(c, x, y, w, h, take, beat):
     value = now.notes
     if take.scene == "goal":
         value = str(now.notes == GOAL)
-        label = "notes == goal"
+        label = "notes == GOAL"
     elif take.scene == "slice":
         value = now.notes[2:] if beat < 4 else now.notes[:2]
         label = "notes[step:]" if beat < 4 else "notes[:step]"
@@ -353,8 +351,9 @@ def picture(takes, frame, portrait, level):
     heading(c, x, 150 if portrait else 181, width, a, b, 75, INK)
     text(c, x, 201 if portrait else 246, caption, 36, INK, limit=width)
     if portrait:
-        editor(c, x, 745, width, 381, take, beat)
-        readout(c, x, 1142, width, 180, take, beat)
+        extra = 44 if take.scene in ("stop", "limit", "land") else 0
+        editor(c, x, 745, width, 381 + extra, take, beat)
+        readout(c, x, 1142 + extra, width, 180 - extra, take, beat)
         rect(c, 0, 220, 1080, 507, enamel)
         c.translate(0, 220)
         c.clipRect(skia.Rect.MakeXYWH(0, 0, 1080, 507))
