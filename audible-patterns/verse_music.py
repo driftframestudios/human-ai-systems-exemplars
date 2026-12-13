@@ -5,7 +5,7 @@ from functools import lru_cache
 import numpy as np
 
 from breakbeat_music import kit
-from duet_music import bass, string
+from duet_music import string
 from lesson import RATE
 from loop_music import keys
 from music import TAU, clock, hz
@@ -69,12 +69,22 @@ def melody(phrase, plain):
 
 
 @lru_cache
-def sub(note):
-    """Pitch dive into a saturated sustained 808."""
-    t = clock(1.13)
-    phase = TAU * (hz(note) * t + 1.34 * (1 - np.exp(-62 * t)))
-    y = np.tanh(1.8 * np.sin(phase) + 0.38 * np.sin(2 * phase)) * np.exp(-1.65 * t)
-    return y * np.minimum(1, t / 0.007) * np.minimum(1, (t[-1] - t) / 0.15)
+def saw_bass(note, steps):
+    """Hold pitch steady while the upper harmonics close down after the attack."""
+    t = np.arange(round(steps * STEP)) / RATE
+    phase = TAU * hz(note) * t
+    cutoff = 3 + 10 * np.exp(-18 * t)
+    saw = sum(np.sin(n * phase) / (n * (1 + (n / cutoff) ** 4)) for n in range(1, 21))
+    envelope = np.minimum(t / 0.006, 1) * np.minimum((t[-1] - t) / 0.038, 1)
+    return (0.74 * saw + 0.32 * np.sin(phase)) * envelope * np.exp(-1.35 * t)
+
+
+# Sixteenth offset, semitones above the chord root, gate in sixteenths.
+SKIP = ((0, 0, 2.7), (3.15, 7, 1.4), (5.15, 12, 1.35), (7, 0, 0.82))
+HALF = ((0, 0, 5.25), (6, 7, 1.65))
+OFFBEAT = ((1.5, 0, 1.9), (4.5, 0, 1.15), (6, 12, 1.5))
+BREAK = ((0, 0, 1.8), (2.5, 12, 1.3), (4, 7, 1.5), (6.5, 0, 1.4))
+BASS_LINES = {"air": HALF, "turn": HALF, "lift": OFFBEAT, "close": BREAK}
 
 
 @lru_cache
@@ -99,12 +109,14 @@ def backing(section, plain):
                 add(bus, start, bloom(n, side), 0.033, side * 0.76)
             if section in ("lift", "close"):
                 add(bus, start + 2.12 + 0.047 * j, string(n, False), 0.073, side * 0.46)
-        if section in ("air", "turn"):
-            add(bus, start, sub(root), 0.18)
-            add(bus, start + 4.5, keys(root + 12), 0.095)
-        else:
-            add(bus, start, bass(root, 0.47), 0.225)
-            add(bus, start + 5.12, bass(root + (7 if i % 2 else 12), 0.31, -3), 0.163)
+        for offset, interval, gate in BASS_LINES.get(section, SKIP):
+            note = root + interval
+            add(
+                bus,
+                start + offset,
+                saw_bass(note, gate),
+                0.213 if not interval else 0.157,
+            )
     if section in ("air", "turn"):
         kicks = (0, 6, 14, 16, 19, 26.5)
         snares = (8, 24)

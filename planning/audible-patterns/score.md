@@ -62,7 +62,7 @@ At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The
 
 [Why did the second verse vanish?](../../audible-patterns/README.md#why-did-the-second-verse-vanish) gives the preview and player two bars each at 128 BPM in 4/4. [Python](../../audible-patterns/verses.py) finishes each read before the instrument plays the resulting string. A single note lands at the start of a pass. The player fits any remaining notes to the same pattern from its first slot.
 
-[The score](../../audible-patterns/verse_music.py) starts with a swung garage beat. At 15 seconds, a low pitch slide and half-time trap rhythm leave room for A and C. The kick moves to every quarter note at 52.5 seconds. Keep this backing fixed through the ending change. At 75 seconds, the breakbeat continues even when the generator runs out. At 82.5 seconds, both readers get the saved phrase.
+[The score](../../audible-patterns/verse_music.py) starts with a swung garage beat. A filtered sawtooth bass jumps from root to fifth to octave. At 15 seconds, longer bass notes and a half-time trap rhythm leave room for A and C. The kick moves to every quarter note at 52.5 seconds. Keep this backing fixed through the ending change. At 75 seconds, the breakbeat continues even when the generator runs out. At 82.5 seconds, both readers get the saved phrase.
 
 At 48 kHz each sixteenth lasts 5,625 samples. The final attack lands 26 sixteenths into a pass. Compare [the mallet and the score](../../.agents/skills/python-media-timing/references/cues.md#listen-for-an-absent-part) at the first frame after that attack. Accompaniment can hide a lost melody in a whole-mix check.
 
