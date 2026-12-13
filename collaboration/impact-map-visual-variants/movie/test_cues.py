@@ -3,38 +3,50 @@
 import doctest
 import json
 import unittest
+from dataclasses import replace
 from pathlib import Path
-from unittest.mock import patch
 
 import movie_clock
-import render_movie as narrative
-import render_style_cycle_movie as style
+import narrative_score as narrative
+import score_events
+import style_score as style
 
 
 def load_tests(loader, tests, pattern):
-    for module in (movie_clock, narrative):
+    for module in (movie_clock, score_events):
         tests.addTests(doctest.DocTestSuite(module))
     return tests
 
 
 class CueTest(unittest.TestCase):
-    def test_brush_leads_the_first_handoff(self):
-        for module, mix, brush, compose, pickup in (
-            (narrative, "StereoMix", "brush_wave", narrative.generate_soundtrack, 3.0),
-            (style, "Mix", "brush", style.generate_score, 4.25),
-        ):
-            with (
-                self.subTest(film=module.__name__),
-                patch.object(module, mix),
-                patch.object(module, brush) as sound,
-            ):
-                recording = compose()
-                first = next(
-                    call
-                    for call in recording.add.call_args_list
-                    if call.args[0] is sound.return_value
-                )
-                self.assertEqual(first.args[1], pickup)
+    def test_transpose_one_motif_and_replay_the_accepted_score(self):
+        scenes = narrative.SCENES
+        original = list(narrative.score())
+        changed = list(narrative.score((replace(scenes[0], transpose=2), *scenes[1:])))
+
+        def first(events, voice):
+            return next(event for event in events if event.voice == voice)
+
+        self.assertEqual(first(original, "brush").at, 3)
+        self.assertEqual(first(changed, "keys").pitch, 66)
+        self.assertEqual(first(original, "keys").pitch, 64)
+        self.assertEqual(
+            [e for e in changed if e.voice != "keys"],
+            [e for e in original if e.voice != "keys"],
+        )
+        self.assertEqual(list(narrative.score()), original)
+
+    def test_style_pickup_and_bass_wrap_in_a_short_arrangement(self):
+        def replay():
+            return list(style.score((0, 5), style.PROGRESSION[:3]))
+
+        cues = replay()
+        self.assertEqual(next(e.at for e in cues if e.voice == "brush"), 4.25)
+        self.assertEqual(next(e.pitch for e in reversed(cues) if e.voice == "bass"), 30)
+        self.assertEqual(
+            [e for e in cues if e.voice == "keys"],
+            [e for e in replay() if e.voice == "keys"],
+        )
 
     def test_drum_hits_and_cut_points_have_distinct_positions(self):
         edits = Path(__file__).resolve().parents[2] / "super-reel" / "edit"
