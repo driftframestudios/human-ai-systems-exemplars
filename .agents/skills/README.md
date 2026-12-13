@@ -36,6 +36,7 @@ completes the job.
 | [`uv-backed-python-execution`](uv-backed-python-execution/README.md) · [contract](uv-backed-python-execution/SKILL.md) | A Python check needs the repository's declared interpreter or isolated dependencies | The named check with runtime coordinates and an evidence boundary |
 | [`python-decision-and-data-design`](python-decision-and-data-design/README.md) · [contract](python-decision-and-data-design/SKILL.md) | Python edits can change order, validation or shared state | A representation that preserves replay and caller intent |
 | [`python-media-timing`](python-media-timing/README.md) · [contract](python-media-timing/SKILL.md) | A musical cue or camera action crosses a cut | An observed cue position with the intended offset |
+| [`audition-a-palette`](audition-a-palette/README.md) · [contract](audition-a-palette/SKILL.md) | Instruments or effects could hide a programming cue | An audible edit and a plain reference in the same meter |
 
 ### Read and verify visitor surfaces
 

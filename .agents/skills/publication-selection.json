@@ -38,6 +38,14 @@
       "dependencies": []
     },
     {
+      "name": "audition-a-palette",
+      "sourcePath": ".agents/skills/audition-a-palette/SKILL.md",
+      "publicationStanding": "public_possible",
+      "sourceAvailability": "repository_only",
+      "dependencies": [],
+      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+    },
+    {
       "name": "bounded-support-routing",
       "sourcePath": ".agents/skills/bounded-support-routing/SKILL.md",
       "publicationStanding": "public_ready",
