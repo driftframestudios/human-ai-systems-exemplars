@@ -2,6 +2,38 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Why did the second verse vanish?
+
+The preview plays the melody. The player gets an empty string. Follow the highlighted Python line to see who read the notes first.
+
+```sh
+python3 -B -m unittest test_verses
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_verses.py renders
+```
+
+Open `renders/why-did-the-second-verse-vanish.mp4` or `renders/why-did-the-second-verse-vanish-4x5.mp4`. Append `--plain` to isolate the mallets and drum pulse. Each pass plays the string that Python produced. An empty string leaves the drums playing alone in the plain mix.
+
+| Start | What to listen for |
+| --- | --- |
+| 0 s | The preview reads the entire generator. At 3.75 seconds the player has no notes left. |
+| 15 s | Each call to `next()` takes one note. The preview gets A. The player gets C. |
+| 30 s | Calling `iter()` on a generator returns that same generator at its current position. |
+| 37.5 s | A new generator reads the list from the beginning. At 45 seconds, try the same approach with a shared iterator as the input. |
+| 60 s | Change the ending after preview. A fresh pass reads F. At 67.5 seconds the saved tuple keeps A through the same edit. |
+
+### Which version should the player hear?
+
+Try both calls with a new list. Each changes the last note in its input.
+
+```python
+from verses import live_edit, saved_edit
+
+print(live_edit(list("ACDA")))   # ('ACDA', 'ACDF')
+print(saved_edit(list("ACDA")))  # ('ACDA', 'ACDA')
+```
+
+Use [a new traversal](verses.py) when the latest edit should play. Save the short phrase before preview when the player needs the same take. Here the tuple holds strings. For mutable notes, [decide which fields to preserve](../.agents/skills/python-decision-and-data-design/references/replay.md).
+
 ## Who muted the chorus?
 
 Turn down the melody for a bass solo. Switch back to the original mix. Why is the melody still missing?

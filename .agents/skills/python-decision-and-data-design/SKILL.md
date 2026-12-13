@@ -29,6 +29,10 @@ Find the input, its first consumer and the effect that costs time or changes sta
 
 Pair fields that move together. A pattern of step and strength pairs can move a note without losing its accent. Keep the timing unit in the field name when seconds, samples and beats meet. Use a typed dictionary to describe an external mapping and validate its actual values before allocating, encoding or writing. Type annotations describe expectations. For costly inputs, follow [bounded representation admission](https://github.com/driftframestudios/gist-registry/blob/main/.agents/skills/bounded-representation-admission/SKILL.md). A parser can distinguish zero from omission, reject a non-finite value and name the field to fix.
 
+### Decide what the next reader should receive
+
+For a preview and a second pass, choose the remaining items, the latest input or the exact take. Trace the input all the way to its owner. A fresh generator can wrap a spent iterator. Try one partial read and one source edit using [the replay check](references/replay.md).
+
 ### Choose control flow by the relationship
 
 A stable key can select a value. A closed choice can use a direct branch. Independent contributions can all apply, so schedule each in turn. Give priority an explicit order. Use a state transition when a previous action changes which action is legal. Keep resource acquisition and release beside the owner of the effect.

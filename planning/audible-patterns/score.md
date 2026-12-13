@@ -58,6 +58,14 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Keep the drums running through an empty verse
+
+[Why did the second verse vanish?](../../audible-patterns/README.md#why-did-the-second-verse-vanish) gives the preview and player two bars each at 128 BPM in 4/4. [Python](../../audible-patterns/verses.py) finishes each read before the instrument plays the resulting string. A single note lands at the start of a pass. The player fits any remaining notes to the same pattern from its first slot.
+
+[The score](../../audible-patterns/verse_music.py) starts with a swung garage beat. At 15 seconds, a low pitch slide and half-time trap rhythm leave room for A and C. The kick moves to every quarter note at 52.5 seconds. Keep this backing fixed through the ending change. At 75 seconds, the breakbeat continues even when the generator runs out. At 82.5 seconds, both readers get the saved phrase.
+
+At 48 kHz each sixteenth lasts 5,625 samples. The final attack lands 26 sixteenths into a pass. Compare [the mallet and the score](../../.agents/skills/python-media-timing/references/cues.md#listen-for-an-absent-part) at the first frame after that attack. Accompaniment can hide a lost melody in a whole-mix check.
+
 ## Split the lead fader in 3/4
 
 [Who muted the chorus?](../../audible-patterns/README.md#who-muted-the-chorus) plays four bars in five seconds at 144 quarter notes per minute. Each eighth note takes 10,000 samples at 48 kHz and ten frames at 48 fps. The piano roll leaves the melody in outline when its gain drops to zero.

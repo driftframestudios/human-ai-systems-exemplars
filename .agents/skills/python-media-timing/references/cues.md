@@ -15,3 +15,11 @@ In [Encore](../../../../collaboration/super-reel/edit/encore.json), the downbeat
 ## A silent transition
 
 In the [About sequence](../../../../collaboration/impact-map-visual-variants/movie/about-style-cycle-sequence.json), each 160 ms relay image lasts 16 GIF centiseconds or four video frames at 25 fps. The pair takes 320 ms. A shift from four frames apiece to five and three leaves total duration unchanged. Decode the last hold as well as the transition. A poster confirms framing alone.
+
+## Listen for an absent part
+
+In [the verse lesson](../../../../audible-patterns/README.md#why-did-the-second-verse-vanish) the first preview and player use the same drums. Subtract the player from the preview before encoding. The difference should contain the mallet part at master gain. Match timing, fades and effects before subtracting. After lossy encoding, check for the intended sound against the residual noise.
+
+The later edit changes the last A to F. In each pass the attack starts at sample 146250, or 3.046875 seconds. At 48 fps it falls between frames 146 and 147. Check both frames and the pitch after the attack. The player reads F from a fresh list traversal and A from the saved take. A whole-mix timing check could pass in both cases even if the wrong note played.
+
+Check that the measurement covers both candidate pitches before interpreting a peak. In the verse comparison a search ending at 600 Hz picked up A4 in the backing and missed the lead at F5. Compare the plain take and the full arrangement around 440 and 698 Hz. Keep the edited ending as a positive control.
