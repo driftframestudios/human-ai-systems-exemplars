@@ -16,6 +16,8 @@ def run(*args):
 def inspect(path):
     data = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)))
     video = next((stream for stream in data["streams"] if stream["codec_type"] == "video"), None)
+    if path.suffix.lower() == ".mp4" and video is None:
+        raise ValueError(f"{path.name} needs a video stream for the contact sheet")
     return {
         "name": path.name,
         "seconds": round(float(data["format"]["duration"]), 3),

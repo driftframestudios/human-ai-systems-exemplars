@@ -11,7 +11,7 @@ import pypdfium2 as pdfium
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import DecodedStreamObject, NameObject
 
-ROOT = Path(__file__).resolve().parents[1]
+from reel_video import ROOT, staged_video
 
 
 def fields(path, page=0):
@@ -22,6 +22,7 @@ def fields(path, page=0):
 
 
 def render_frame(appearances, keys, camera):
+    """The camera origin and extent are PDF page units before rasterization."""
     x,y,w,h = camera
     writer = PdfWriter()
     p = writer.add_blank_page(width=w,height=h)
@@ -57,9 +58,9 @@ def world_states():
 
 def encode(name, data, program, camera):
     dest=ROOT/'clips'/f'art-{name}.mp4'
-    with subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24',
+    with staged_video(dest) as stage, subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24',
         '-s','1440x810','-r','30','-i','pipe:0','-an','-c:v','libx264','-preset','fast',
-        '-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',str(dest)],stdin=subprocess.PIPE) as proc:
+        '-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',str(stage)],stdin=subprocess.PIPE) as proc:
         for keys,repeats in program:
             pixels=render_frame(data,keys,camera)
             for _ in range(repeats):
@@ -114,9 +115,9 @@ def process_map(appearances, portrait):
 
     source = ROOT/'clips'/f"art-process-map-{'portrait' if portrait else 'wide'}.mp4"
     backdrop = Image.new('RGB', size, '#0b1929')
-    with subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24',
+    with staged_video(source, 80/30) as stage, subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24',
         '-s',f'{width}x{height}','-r','30','-i','pipe:0','-an','-c:v','libx264','-preset','fast',
-        '-crf','17','-pix_fmt','yuv420p','-movflags','+faststart',str(source)],stdin=subprocess.PIPE) as proc:
+        '-crf','17','-pix_fmt','yuv420p','-movflags','+faststart',str(stage)],stdin=subprocess.PIPE) as proc:
         for n in range(40):
             key=f'f_0_{n}'
             rect,body=appearances[key]

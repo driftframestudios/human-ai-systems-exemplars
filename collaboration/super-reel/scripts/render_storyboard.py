@@ -23,28 +23,35 @@ def main():
     parser.add_argument("references", type=Path, help="Folder of numbered 01.png, 02.png, … stills")
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    scenes = json.loads(args.timeline.read_text())["scenes"]
+    timeline = json.loads(args.timeline.read_text())
+    scenes = timeline["scenes"]
     previous_end = 0
     for scene in scenes:
         if scene["inSeconds"] != previous_end or scene["outSeconds"] <= previous_end:
             raise ValueError(f"Scene {scene['id']} is outside the contiguous edit.")
         previous_end = scene["outSeconds"]
 
+    duration = timeline["workingCutSeconds"]
+    drop = timeline["dropSeconds"]
+    if previous_end != duration or not 0 <= drop < duration:
+        raise ValueError("Check workingCutSeconds and dropSeconds against the planned scenes.")
+
     columns, width, height, gap = 3, 412, 286, 18
     rows = (len(scenes) + columns - 1) // columns
     canvas = Image.new("RGB", (2 * gap + columns * width + (columns - 1) * gap, 118 + rows * (height + gap)), "#101827")
     draw = ImageDraw.Draw(canvas)
     add_text(draw, (gap, 14), "Super Reel", 38, "#f4efe3")
-    add_text(draw, (gap + 2, 67), "80-second working cut   /   Reference stills for planned shots", 21, "#9be4d6")
+    add_text(draw, (gap + 2, 67), f"{duration:g}-second working cut   /   Reference stills for planned shots", 21, "#9be4d6")
 
     for index, scene in enumerate(scenes):
         col, row = index % columns, index // columns
         left, top = gap + col * (width + gap), 112 + row * (height + gap)
-        accent = "#f4dc86" if scene["id"] == "08" else "#9be4d6"
+        marked = scene["inSeconds"] <= drop < scene["outSeconds"]
+        accent = "#f4dc86" if marked else "#9be4d6"
         draw.rounded_rectangle((left, top, left + width, top + height), radius=12, fill="#1b2840")
         heading = clock(scene["inSeconds"]) + " to " + clock(scene["outSeconds"])
         add_text(draw, (left + 14, top + 10), heading, 17, accent)
-        if scene["id"] == "08":
+        if marked:
             add_text(draw, (left + 245, top + 10), "DRUMS RETURN", 15, accent)
         ref = args.references / (scene["id"] + ".png")
         with Image.open(ref) as original:
