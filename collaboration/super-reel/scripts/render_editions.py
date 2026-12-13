@@ -19,6 +19,7 @@ class Segment:
     graph: str
     frames: int
     keep: int
+    size: tuple[int, int]
 
 
 def frame_graph(shot, layout, info, width, height, duration, *, long_cut=False):
@@ -58,6 +59,9 @@ def frame_graph(shot, layout, info, width, height, duration, *, long_cut=False):
         if (not isinstance(heights, list) or len(heights) != 2
                 or any(type(h) is not int or h <= 0 for h in heights) or sum(heights) != height):
             raise ValueError(f"heights needs two positive pixel heights totaling {height}")
+        # yuv420p rounds each odd panel down. Align the seam, then allocate the remaining rows.
+        seam = max(2, heights[0] - heights[0] % 2)
+        heights = (seam, height - seam)
         graph += ",split=2[a][b];"
         for tag, box, h in zip("ab", panels, heights, strict=True):
             graph += f"[{tag}]" + crop(box) + fit(h) + f"[{tag}1];"
@@ -132,7 +136,7 @@ def plan(edit, framing, format_name, *, approved=False, long_cut=False):
             graph = frame_graph(shot, layout, info, *SIZES[format_name], (whole-start)/FPS, long_cut=long_cut)
         except (ValueError, TypeError, AttributeError, OverflowError) as exc:
             raise ValueError(f"Shot {index} ({key}) in {format_name}: {exc}") from exc
-        segments.append(Segment(path, digest, graph, whole-start, stop-start))
+        segments.append(Segment(path, digest, graph, whole-start, stop-start, SIZES[format_name]))
         start = stop
     score = ROOT/"exports"/filename("super-reel-score.flac" if long_cut else edit.get("score"))
     if abs(float(inspect(score, "a:0")[0]["duration"]) - start/FPS) > .001:
@@ -140,18 +144,18 @@ def plan(edit, framing, format_name, *, approved=False, long_cut=False):
     return segments, score, start/FPS
 
 
-def cached(cache, source, identity, frames, options):
+def cached(cache, source, identity, frames, size, options):
     key = hashlib.sha256(repr((identity, frames, options)).encode()).hexdigest()
     target = cache / f"{key}.mp4"
     if target.is_file():
         try:
-            check_video(target, frames/FPS)
+            check_video(target, frames/FPS, size=size)
             subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(target),
                             "-map", "0:v:0", "-f", "null", "-"], check=True)
             return target
         except (ValueError, subprocess.CalledProcessError):
             pass  # Regenerate a damaged segment from its checked source.
-    encode(target, "-i", source, *options, seconds=frames/FPS)
+    encode(target, "-i", source, *options, seconds=frames/FPS, size=size)
     return target
 
 
@@ -160,10 +164,10 @@ def conform(segment: Segment, cache: Path, *, long_cut=False) -> Path:
     options = ("-filter_complex", segment.graph, "-map", "[out]", "-an", "-frames:v", segment.frames,
                "-c:v", "libx264", *threads, "-preset", "fast", "-crf", 17, "-colorspace", "bt709",
                "-color_primaries", "bt709", "-color_trc", "bt709", "-video_track_timescale", 30000)
-    whole = cached(cache, segment.source, segment.digest, segment.frames, options)
+    whole = cached(cache, segment.source, segment.digest, segment.frames, segment.size, options)
     if segment.keep == segment.frames:
         return whole
-    return cached(cache, whole, whole.stem, segment.keep, ("-frames:v", segment.keep, "-c:v", "copy", "-an"))
+    return cached(cache, whole, whole.stem, segment.keep, segment.size, ("-frames:v", segment.keep, "-c:v", "copy", "-an"))
 
 
 def render_edit(manifest, dest, format_name, cache, *, approved=False, long_cut=False):
@@ -183,7 +187,7 @@ def render_edit(manifest, dest, format_name, cache, *, approved=False, long_cut=
                "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", "volume=-2dB",
                "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart",
                "-metadata", f"title={title}", "-metadata", "artist=Driftframe Studios",
-               seconds=seconds, audio=True)
+               seconds=seconds, audio=True, size=SIZES[format_name])
     print(dest)
 
 

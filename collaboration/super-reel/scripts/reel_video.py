@@ -52,9 +52,11 @@ class Crop:
         return f"crop={self.width}:{self.height}:{self.x}:{self.y}"
 
 
-def check_video(path: Path, seconds=None, audio=False):
+def check_video(path: Path, seconds=None, audio=False, *, size=None, tolerance=.002):
     info = probe(path)
-    if seconds is not None and abs(float(info["duration"]) - seconds) > .002:
+    if size and (info["width"], info["height"]) != size:
+        raise ValueError(f"{path.name} expected {size[0]} × {size[1]} pixels")
+    if seconds is not None and abs(float(info["duration"]) - seconds) > tolerance:
         raise ValueError(f"{path.name} expected {seconds:g} s of video")
     if audio and abs(float(probe(path, "a:0")["duration"]) - seconds) > 1/FPS:
         raise ValueError(f"{path.name} needs a score matching the picture duration")
@@ -78,12 +80,12 @@ def staged_file(target: Path):
 
 
 @contextmanager
-def staged_video(target: Path, seconds=None, *, audio=False):
+def staged_video(target: Path, seconds=None, *, audio=False, size=None, tolerance=.002):
     with staged_file(target) as stage:
         yield stage
-        check_video(stage, seconds, audio)
+        check_video(stage, seconds, audio, size=size, tolerance=tolerance)
 
 
-def encode(target, *args, seconds=None, audio=False):
-    with staged_video(target, seconds, audio=audio) as stage:
+def encode(target, *args, seconds=None, audio=False, size=None, tolerance=.002):
+    with staged_video(target, seconds, audio=audio, size=size, tolerance=tolerance) as stage:
         subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, args), str(stage)], check=True)

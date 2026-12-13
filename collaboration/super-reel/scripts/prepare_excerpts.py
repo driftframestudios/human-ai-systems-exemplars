@@ -1,9 +1,10 @@
 """Prepare existing source movies for the cut. Filenames match edit/long-cut.json."""
 import argparse
+import math
 import shutil
 from pathlib import Path
 
-from reel_video import Crop, encode, probe, sha256, staged_video
+from reel_video import Crop, FPS, encode, probe, sha256, staged_video
 
 CLIPS = Path(__file__).resolve().parents[1] / "clips"
 BUMPERS = (
@@ -15,9 +16,14 @@ PLAYER_SHA = "2779052c3ae4db7b2b66739e50d58957784c56f16682acd95cfc1ac476e79d71"
 
 
 def excerpt(source, name, start, duration, crop, scale=""):
-    filters = crop.filter(probe(source)) + scale
+    info = probe(source)
+    if not (math.isfinite(start) and math.isfinite(duration) and start >= 0 and duration > 0
+            and start + duration <= float(info["duration"]) + .002):
+        raise ValueError(f"{source.name} must contain the requested {start:g} s + {duration:g} s excerpt")
+    filters = crop.filter(info) + scale
     encode(CLIPS/name, "-ss", start, "-i", source, "-t", duration, "-vf", filters,
-           "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-movflags", "+faststart")
+           "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-movflags", "+faststart",
+           seconds=duration, tolerance=1/FPS)
 
 
 def copy_clip(source, destination):

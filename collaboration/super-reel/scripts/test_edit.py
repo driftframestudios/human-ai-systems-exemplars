@@ -8,7 +8,8 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from reel_video import staged_video
+from prepare_excerpts import excerpt
+from reel_video import Crop, probe, staged_video
 from render_editions import conform, plan
 
 
@@ -32,6 +33,29 @@ class EditChecks(unittest.TestCase):
         self.assertEqual(camera("dials", 500, 27, True, (1440, 900)), (212, 178, 788, 898))
         with self.assertRaisesRegex(ValueError, "dials frame"):
             camera("dials", 500, 27, True, (1440, 720))
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "Needs FFmpeg and FFprobe")
+    def test_odd_panels_keep_the_canvas_and_short_source_preserves_it(self):
+        with TemporaryDirectory() as tmp, patch("render_editions.ROOT", Path(tmp)):
+            root = Path(tmp)
+            (root/"clips").mkdir()
+            (root/"exports").mkdir()
+            take = root/"clips"/"scene.mp4"
+            subprocess.run([
+                "ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=red:size=128x72:rate=30:duration=0.2",
+                "-f", "lavfi", "-i", "sine=duration=0.2", "-map", "0:v", str(take),
+                "-map", "1:a", str(root/"exports"/"tone.flac")
+            ], check=True)
+            layout = {"panels": [[64, 72, 0, 0], [64, 72, 64, 0]], "heights": [195, 1155]}
+            shot = {"clip": "scene", "source": [0, .2], "end": .2, "portrait": layout}
+            edit = {"fps": 30, "score": "tone.flac", "shots": [shot]}
+            segments, _, _ = plan(edit, {}, "portrait")
+            result = conform(segments[0], root)
+            info = probe(result)
+            self.assertEqual((info["width"], info["height"]), (1080, 1350))
+            with patch("prepare_excerpts.CLIPS", root), self.assertRaisesRegex(ValueError, "excerpt"):
+                excerpt(take, result.name, 0, 5, Crop(128, 72, 0, 0))
+            self.assertEqual(probe(result), info)
 
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "Needs FFmpeg and FFprobe")
     def test_replacement_take_and_interruption(self):
