@@ -58,6 +58,16 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## Hear a shallow copy in five beats
+
+[Which notes belong together?](../../audible-patterns/README.md#which-notes-belong-together) gives each track a bar of 5/4 at 120 quarter notes per minute. Count three beats for the first chord and two for the second. The records play in turn. The green cables show who uses the first chord and the pink cables show who uses the ending.
+
+- At 20.5 and 23 seconds both tracks play E-flat. At 45.5 seconds the first plays E. At 48 seconds the second answers with E-flat.
+- At 62.25 and 64.75 seconds listen for F. Appending MIDI note 65 fills the last eighth of each bar.
+- [Capture the references](../../audible-patterns/chords.py) while the lists are live. Record the result of `is` before freezing each track as tuples. Those snapshots let the film replay an earlier edit after the next one changes a list.
+
+[Halo in 5/4](../../audible-patterns/chord_music.py) layers a plucked octave over the reed and keys. Leave E and E-flat out of the pad so the lead supplies the third. The kick accents beats one and four. A high string answers between the slower notes. Keep the backing fixed across each edit. Use the plain take to check the last eighth against the preceding rest in the earlier version.
+
 ## One grid, two meters
 
 [Does the order matter?](../../audible-patterns/README.md#does-the-order-matter) keeps the edited note centered and gives the accompaniment most of the stereo width. Choose a sound by listening for the second note against the click. The [arrangements](../../audible-patterns/arrangements.py) carry the motifs and voicings. The [mixer](../../audible-patterns/order_music.py) turns them into sound.
