@@ -1,5 +1,6 @@
 """The cassette and six-slot sequencer always play the accepted snapshot."""
 
+from functools import lru_cache
 from inspect import getsource
 from math import exp, pi, sin
 
@@ -16,6 +17,7 @@ from duet_picture import (
     RED,
     WHITE,
     disc,
+    font,
     heading,
     paint,
     polygon,
@@ -173,6 +175,17 @@ def labels(s, original):
     return ("Draft bass", str(draft.bass), "Saved bass", str(live.bass))
 
 
+@lru_cache(maxsize=128)
+def code_size(source, width, maximum):
+    """Fit the whole panel together so Python indent levels stay aligned."""
+    size = maximum
+    while size > 1 and any(
+        font("mono", size).measureText(line) > width for line in source.splitlines()
+    ):
+        size -= 1
+    return size
+
+
 def editor(c, s, i, total, portrait, elapsed, original):
     a, b, hint, paper, enamel = TITLES[s.name]
     c.clear(paper)
@@ -203,6 +216,7 @@ def editor(c, s, i, total, portrait, elapsed, original):
     if s.name == "open" and elapsed >= SCENE / 3:
         focus = 4 + (elapsed >= 2 * SCENE / 3)
     step = min(71, (h - 30) / len(lines))
+    size = code_size(source, w - 46, min(46, int(0.78 * step)))
     for j, line in enumerate(lines):
         cy = y + h / 2 + step * (j - (len(lines) - 1) / 2)
         hot = j == focus % len(lines)
@@ -213,10 +227,9 @@ def editor(c, s, i, total, portrait, elapsed, original):
             x + 23,
             cy + 12,
             line,
-            min(46, int(0.78 * step)),
+            size,
             INK if hot else WHITE,
             "mono",
-            w - 46,
         )
     lab = labels(s, original)
     yy, hh = (582, 118) if portrait else (741, 207)
