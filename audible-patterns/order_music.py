@@ -16,6 +16,7 @@ MS = RATE // 1000
 LISTEN = (0, 1, 2, "open")
 LIFT = (2, 3, 5, "lift")
 TURN = (4, 2, 3, "lift")
+CLOSE = (3, 7, 7, "close")
 BEDS = {
     "raw": LISTEN,
     "snap": LISTEN,
@@ -31,8 +32,8 @@ BEDS = {
     "second": LIFT,
     "cross": LIFT,
     "difference": (4, 3, 6, "thin"),
-    "return": (6, 5, 1, "rise"),
-    "finish": (3, 7, 7, "close"),
+    "return": CLOSE,
+    "finish": CLOSE,
 }
 
 
