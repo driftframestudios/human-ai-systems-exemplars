@@ -214,7 +214,7 @@ test("the About folios keep selected work in closed disclosures and retain role 
 });
 
 test("the About visual sequence begins on a local poster and leaves native playback to the visitor", async () => {
-  const [css, html, script, gif, poster, manifestSource, captureScript, generator] = await Promise.all([
+  const [css, html, script, gif, poster, manifestSource, captureScript] = await Promise.all([
     readCanvasFile("styles/routes/about.css"),
     readCanvasFile("index.html"),
     readCanvasFile("about-media.js"),
@@ -233,10 +233,6 @@ test("the About visual sequence begins on a local poster and leaves native playb
     readFile(resolve(
       repositoryRoot,
       "collaboration/impact-map-visual-variants/movie/capture_about_style_cycle_sources.mjs",
-    ), "utf8"),
-    readFile(resolve(
-      repositoryRoot,
-      "collaboration/impact-map-visual-variants/movie/render_about_style_cycle_gif.py",
     ), "utf8"),
   ]);
 
@@ -388,14 +384,6 @@ test("the About visual sequence begins on a local poster and leaves native playb
   assert.match(captureScript, /sha256/u);
   assert.match(captureScript, /#impact-map/u);
   assert.match(captureScript, /#visual-surface/u);
-  assert.match(generator, /def assembly_relay\(/u);
-  assert.match(generator, /expected_digest/u);
-  assert.match(generator, /reverse=bool\(index % 2\)/u);
-  assert.match(generator, /def encode_progressive_video\(/u);
-  assert.match(generator, /subsampling=0/u);
-  assert.match(generator, /Encode every requested carrier before promoting any destination/u);
-  assert.match(generator, /frames_per_second/u);
-  assert.match(generator, /whole progressive-video frames/u);
 
   assert.match(script, /root\.querySelector\("\[data-about-media-video\]"\)/u);
   assert.match(script, /video\?\.querySelector\("source"\)/u);

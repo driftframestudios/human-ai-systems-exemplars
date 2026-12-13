@@ -7,34 +7,25 @@ import argparse
 import bisect
 import math
 import random
-import subprocess
 import tempfile
-import time
 from array import array
-from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
-import av
 from PIL import Image, ImageDraw
 
+from capture_stills import Scene, capture_stills
+from movie_writer import Profile, write_movie
+from narrative_score import DURATION, SCENE_STARTS, TRANSITION_SECONDS, score
+from score_events import Note
 
 WIDTH = 1920
 HEIGHT = 1080
 FPS = 30
 SAMPLE_RATE = 48_000
-BPM = 120
-BEAT_SECONDS = 60 / BPM
-SCENE_BEATS = (8, 10, 8, 8, 8, 8, 10, 10, 10)
-SCENE_STARTS = tuple(
-    sum(SCENE_BEATS[:index]) * BEAT_SECONDS for index in range(len(SCENE_BEATS))
-)
-DURATION = sum(SCENE_BEATS) * BEAT_SECONDS
 TOTAL_FRAMES = round(DURATION * FPS)
-TRANSITION_SECONDS = 2 * BEAT_SECONDS
 MASK_STEPS = 29
 BACKGROUND = Image.new("RGB", (WIDTH, HEIGHT), "#fbfaf7")
-CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 
 
 MOVIE_CSS = """
@@ -122,64 +113,12 @@ def prepare_frame_html(source: Path, target: Path, frame_index: int) -> None:
 
 
 def render_keyframes(source: Path, build_dir: Path) -> list[Path]:
-    if not CHROME.exists():
-        raise RuntimeError(f"Chrome was not found at {CHROME}")
-
-    keyframes: list[Path] = []
-
-    for frame_index in range(len(SCENE_BEATS)):
-        profile = build_dir / f"chrome-profile-{frame_index + 1:02d}"
-        profile.mkdir(parents=True, exist_ok=True)
-        html_path = build_dir / f"scene-{frame_index + 1:02d}.html"
-        png_path = build_dir / f"scene-{frame_index + 1:02d}.png"
-        prepare_frame_html(source, html_path, frame_index)
-        command = [
-            str(CHROME),
-            "--headless=new",
-            "--disable-gpu",
-            "--disable-background-networking",
-            "--disable-component-update",
-            "--disable-extensions",
-            "--disable-sync",
-            "--hide-scrollbars",
-            "--no-default-browser-check",
-            "--no-first-run",
-            "--run-all-compositor-stages-before-draw",
-            "--virtual-time-budget=900",
-            "--window-size=1920,1080",
-            "--force-device-scale-factor=1",
-            f"--user-data-dir={profile}",
-            f"--screenshot={png_path}",
-            html_path.as_uri(),
-        ]
-        process = subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        captured = False
-        for _ in range(120):
-            if png_path.exists() and png_path.stat().st_size > 0:
-                time.sleep(0.2)
-                captured = True
-                break
-            if process.poll() is not None:
-                break
-            time.sleep(0.1)
-        if process.poll() is None:
-            process.terminate()
-            try:
-                process.wait(timeout=2)
-            except subprocess.TimeoutExpired:
-                process.kill()
-                process.wait(timeout=2)
-        if not captured:
-            raise RuntimeError(f"Chrome could not render scene {frame_index + 1}.")
-        with Image.open(png_path) as rendered:
-            if rendered.size != (WIDTH, HEIGHT):
-                raise RuntimeError(
-                    f"Scene {frame_index + 1} rendered at {rendered.size}, expected {(WIDTH, HEIGHT)}."
-                )
-        keyframes.append(png_path)
-        print(f"Rendered scene {frame_index + 1:02d} / {len(SCENE_BEATS):02d}")
-
-    return keyframes
+    scenes = {}
+    for index in range(len(SCENE_STARTS)):
+        name = f"scene-{index + 1:02d}"
+        prepare_frame_html(source, build_dir / f"{name}.html", index)
+        scenes[name] = Scene("narrative", "warm", frame=index)
+    return list(capture_stills(build_dir, scenes, (WIDTH, HEIGHT)).values())
 
 
 def quantized_progress(progress: float) -> float:
@@ -312,7 +251,7 @@ def midi_frequency(midi_note: int) -> float:
     return 440.0 * 2 ** ((midi_note - 69) / 12)
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def guitar_wave(midi_note: int) -> array:
     duration = 0.72
     count = round(SAMPLE_RATE * duration)
@@ -332,7 +271,7 @@ def guitar_wave(midi_note: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def bass_wave(midi_note: int) -> array:
     duration = 0.58
     count = round(SAMPLE_RATE * duration)
@@ -349,7 +288,7 @@ def bass_wave(midi_note: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def electric_piano_wave(midi_note: int) -> array:
     duration = 1.16
     count = round(SAMPLE_RATE * duration)
@@ -365,7 +304,7 @@ def electric_piano_wave(midi_note: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def glass_wave(midi_note: int) -> array:
     duration = 0.8
     count = round(SAMPLE_RATE * duration)
@@ -382,7 +321,7 @@ def glass_wave(midi_note: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def shaker_wave(variation: int) -> array:
     duration = 0.055
     count = round(SAMPLE_RATE * duration)
@@ -399,7 +338,7 @@ def shaker_wave(variation: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def rim_wave(variation: int) -> array:
     duration = 0.09
     count = round(SAMPLE_RATE * duration)
@@ -413,7 +352,7 @@ def rim_wave(variation: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def surdo_wave(variation: int) -> array:
     duration = 0.34
     count = round(SAMPLE_RATE * duration)
@@ -427,7 +366,7 @@ def surdo_wave(variation: int) -> array:
     return output
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def brush_wave(variation: int) -> array:
     duration = TRANSITION_SECONDS
     count = round(SAMPLE_RATE * duration)
@@ -502,193 +441,24 @@ class StereoMix:
             self.right[index] *= gain
 
 
-CHORDS = {
-    "C69": ((52, 57, 62, 67), 36),
-    "G13": ((53, 59, 64, 69), 31),
-    "G13sus": ((53, 57, 60, 64), 31),
-    "Em9": ((55, 62, 66, 71), 40),
-    "A7sus": ((55, 62, 64, 69), 33),
-    "A7b9": ((55, 61, 64, 70), 33),
-    "Dm9": ((53, 60, 64, 69), 38),
-    "Cmaj9": ((52, 59, 62, 67), 36),
-    "A13": ((55, 61, 66, 71), 33),
-    "Fmaj9": ((57, 64, 67, 72), 41),
-    "Fm6": ((56, 60, 62, 65), 41),
-    "C/G": ((48, 55, 60, 64), 31),
-}
-
-
-PROGRESSION = (
-    ("C69", None),
-    ("C69", "G13sus"),
-    ("Em9", None),
-    ("A7sus", "A7b9"),
-    ("Dm9", None),
-    ("G13", None),
-    ("Cmaj9", None),
-    ("A13", None),
-    ("Dm9", None),
-    ("G13", None),
-    ("Fmaj9", None),
-    ("Fm6", "G13sus"),
-    ("Em9", None),
-    ("A13", None),
-    ("Dm9", "G13"),
-    ("C69", "A7b9"),
-    ("Dm9", "G13"),
-    ("Fmaj9", "Fm6"),
-    ("C/G", "G13sus"),
-    ("C69", None),
-)
-
-
-def current_chord(bar: tuple[str, str | None], sixteenth_step: int) -> str:
-    """Select the second chord at the midpoint of a split bar.
-
-    >>> [current_chord(("C69", "G13sus"), step) for step in (7, 8)]
-    ['C69', 'G13sus']
-    """
-    return bar[1] if bar[1] and sixteenth_step >= 8 else bar[0]
-
-
-def generate_soundtrack() -> StereoMix:
+def generate_soundtrack(events=None) -> StereoMix:
+    """Mix a preview or the default score. Cached samples are read-only inputs."""
+    voices = {"guitar": guitar_wave, "bass": bass_wave, "keys": electric_piano_wave,
+              "glass": glass_wave, "rim": rim_wave, "brush": brush_wave,
+              "surdo": surdo_wave, "shaker": shaker_wave}
     mix = StereoMix()
-    bar_seconds = 4 * BEAT_SECONDS
-    sixteenth = bar_seconds / 16
-    guitar_steps = (0, 3, 6, 10, 13)
-    guitar_strengths = (0.86, 0.54, 0.68, 0.9, 0.59)
-
-    for bar_index, bar in enumerate(PROGRESSION):
-        bar_start = bar_index * bar_seconds
-        dynamics = 0.75 if bar_index < 2 else (1.0 if 12 <= bar_index <= 17 else 0.9)
-
-        for hit_index, step in enumerate(guitar_steps):
-            chord_name = current_chord(bar, step)
-            notes, _ = CHORDS[chord_name]
-            start = bar_start + step * sixteenth
-            for note_index, midi_note in enumerate(notes):
-                mix.add(
-                    guitar_wave(midi_note),
-                    start + note_index * 0.0045,
-                    0.073 * guitar_strengths[hit_index] * dynamics,
-                    -0.2 + note_index * 0.035,
-                )
-
-        first_name = bar[0]
-        second_name = bar[1] or first_name
-        first_root = CHORDS[first_name][1]
-        second_root = CHORDS[second_name][1]
-        mix.add(bass_wave(first_root), bar_start, 0.2 * dynamics, -0.05)
-        mix.add(bass_wave(second_root + 7), bar_start + 2 * BEAT_SECONDS, 0.145 * dynamics, -0.04)
-        next_root = CHORDS[PROGRESSION[(bar_index + 1) % len(PROGRESSION)][0]][1]
-        mix.add(bass_wave(next_root - 1), bar_start + 15 * sixteenth, 0.07 * dynamics, -0.03)
-
-        for step in range(16):
-            swing = 0.014 if step % 2 else 0.0
-            shaker_gain = (0.032 if step % 2 == 0 else 0.021) * dynamics
-            mix.add(
-                shaker_wave((bar_index * 16 + step) % 9),
-                bar_start + step * sixteenth + swing,
-                shaker_gain,
-                0.34,
-            )
-
-        rim_steps = (3, 6, 10, 13) if bar_index % 2 == 0 else (2, 7, 10, 14)
-        for hit_index, step in enumerate(rim_steps):
-            mix.add(rim_wave((bar_index + hit_index) % 5), bar_start + step * sixteenth, 0.092 * dynamics, 0.2)
-
-        mix.add(surdo_wave(bar_index % 3), bar_start, 0.135 * dynamics, -0.12)
-        mix.add(surdo_wave((bar_index + 1) % 3), bar_start + 8 * sixteenth, 0.095 * dynamics, -0.1)
-
-    motif_notes = (64, 67, 69, 74, 72)
-    motif_offsets = (0.0, 0.47, 0.96, 1.51, 2.1)
-    for scene_index, scene_start in enumerate(SCENE_STARTS):
-        if scene_index == 0:
-            start = 1.0
-        else:
-            start = scene_start + 0.55
-        transpose = (0, 0, 2, 0, -2, 0, 0, 2, 0)[scene_index]
-        scene_gain = 0.045 if scene_index < 2 else (0.057 if scene_index < 7 else 0.066)
-        for note_index, (midi_note, offset) in enumerate(zip(motif_notes, motif_offsets)):
-            mix.add(
-                electric_piano_wave(midi_note + transpose),
-                start + offset,
-                scene_gain * (1.0 if note_index in (0, 3) else 0.78),
-                0.15,
-            )
-
-    for transition_index, boundary in enumerate(SCENE_STARTS[1:]):
-        transition_start = boundary - TRANSITION_SECONDS
-        pan = -0.45 if transition_index % 2 == 0 else 0.45
-        mix.add(brush_wave(transition_index), transition_start, 0.052, pan)
-        chime_note = 79 + (transition_index % 4) * 2
-        mix.add(glass_wave(chime_note), boundary - 0.03, 0.072, -pan * 0.55)
-
-    cadence_start = SCENE_STARTS[-1] + 2.65
-    for index, midi_note in enumerate((67, 69, 72, 74, 76)):
-        mix.add(glass_wave(midi_note), cadence_start + index * 0.19, 0.046, -0.18 + index * 0.09)
-
+    for event in score() if events is None else events:
+        key = event.pitch if isinstance(event, Note) else event.variation
+        mix.add(voices[event.voice](key), event.at, event.gain, event.pan)
     mix.finish()
-    print("Synthesized 20-bar bossa-nova score")
     return mix
 
 
-def pcm_bytes(mix: StereoMix, start: int, sample_count: int) -> bytes:
-    interleaved = array("h")
-    end = min(mix.sample_count, start + sample_count)
-    for index in range(start, end):
-        left = round(clamp(mix.left[index], -1.0, 1.0) * 32767)
-        right = round(clamp(mix.right[index], -1.0, 1.0) * 32767)
-        interleaved.append(left)
-        interleaved.append(right)
-    return interleaved.tobytes()
-
-
 def encode_movie(stills: list[Image.Image], mix: StereoMix, output: Path) -> None:
-    output.parent.mkdir(parents=True, exist_ok=True)
-    container = av.open(str(output), "w")
-    container.metadata["title"] = "Impact Map — Narrative Movie"
-    container.metadata["artist"] = "Driftframe Studios"
-    container.metadata["comment"] = "Programmatic visual transitions and synthesized score"
-
-    video_stream = container.add_stream("libx264", rate=FPS)
-    video_stream.width = WIDTH
-    video_stream.height = HEIGHT
-    video_stream.pix_fmt = "yuv420p"
-    video_stream.bit_rate = 8_000_000
-    video_stream.options = {"crf": "18", "preset": "medium"}
-
-    audio_stream = container.add_stream("aac", rate=SAMPLE_RATE)
-    audio_stream.bit_rate = 192_000
-    audio_stream.codec_context.layout = "stereo"
-
-    samples_per_frame = SAMPLE_RATE // FPS
-    for frame_index in range(TOTAL_FRAMES):
-        image = movie_frame(stills, frame_index)
-        video_frame = av.VideoFrame.from_image(image)
-        video_frame.pts = frame_index
-        video_frame.time_base = Fraction(1, FPS)
-        for packet in video_stream.encode(video_frame):
-            container.mux(packet)
-
-        audio_start = frame_index * samples_per_frame
-        audio_frame = av.AudioFrame(format="s16", layout="stereo", samples=samples_per_frame)
-        audio_frame.sample_rate = SAMPLE_RATE
-        audio_frame.pts = audio_start
-        audio_frame.time_base = Fraction(1, SAMPLE_RATE)
-        audio_frame.planes[0].update(pcm_bytes(mix, audio_start, samples_per_frame))
-        for packet in audio_stream.encode(audio_frame):
-            container.mux(packet)
-
-        if frame_index % (FPS * 5) == 0:
-            print(f"Encoded {frame_index / FPS:04.0f}s / {DURATION:.0f}s")
-
-    for packet in video_stream.encode():
-        container.mux(packet)
-    for packet in audio_stream.encode():
-        container.mux(packet)
-    container.close()
-    print(f"Wrote {output}")
+    profile = Profile("Impact Map — Narrative Movie", 8_000_000, 192_000,
+                      "Programmatic visual transitions and synthesized score",
+                      (WIDTH, HEIGHT), FPS, SAMPLE_RATE)
+    write_movie(output, profile, TOTAL_FRAMES, lambda i: movie_frame(stills, i), mix.left, mix.right)
 
 
 def parse_args() -> argparse.Namespace:

@@ -6,37 +6,32 @@ from __future__ import annotations
 import argparse
 import bisect
 import math
+import os
 import random
-import subprocess
 import tempfile
-import time
 from array import array
 from dataclasses import dataclass
-from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
-import av
 from PIL import Image, ImageDraw, ImageFont
 
+from capture_stills import Scene, capture_stills
+from movie_writer import Profile, write_movie
+from score_events import Note
+from style_score import DURATION, RNG_SEED, TRANSITION, score
 
 WIDTH = 1920
 HEIGHT = 1080
 FPS = 30
 SAMPLE_RATE = 48_000
-BPM = 96
-BEAT = 60 / BPM
-BAR = 4 * BEAT
-DURATION = 28 * BAR
 TOTAL_FRAMES = round(DURATION * FPS)
-TRANSITION = 0.75
-CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 BACKGROUND = "#f7f3e8"
 INK = "#17203e"
 GOLD = "#c49a45"
-FONT_BOLD = Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf")
-FONT_MONO = Path("/System/Library/Fonts/SFNSMono.ttf")
-RNG_SEED = 0xB055A
+FONT_MONO = Path(os.environ.get("IMPACT_MONO_FONT", "/System/Library/Fonts/SFNSMono.ttf"))
+if "IMPACT_MONO_FONT" not in os.environ and not FONT_MONO.exists():
+    FONT_MONO = Path("DejaVuSansMono.ttf")
 
 
 @dataclass(frozen=True)
@@ -230,6 +225,7 @@ SHOTS = (
 )
 
 
+NARRATIVE_FRAME = 6
 RENDERS = {
     "warm-full": ("warm", "speckles", "branch", ""),
     "cobalt-full": ("cobalt", "drafting", "branch", ""),
@@ -237,7 +233,7 @@ RENDERS = {
     "lanes-full": ("lanes", "topography", "branch", ""),
     "vellum-full": ("vellum", "none", "branch", ""),
     "pop-full": ("pop", "quintile", "branch", ""),
-    "pop-narrative": ("pop", "none", "narrative", "setNarrativeFrame(6);"),
+    "pop-narrative": ("pop", "none", "narrative", f"setNarrativeFrame({NARRATIVE_FRAME});"),
     "pop-axo-ai": (
         "pop",
         "none",
@@ -287,7 +283,10 @@ def smoothstep(value: float) -> float:
 
 
 def font(path: Path, size: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(path), size=size)
+    try:
+        return ImageFont.truetype(str(path), size=size)
+    except OSError as error:
+        raise ValueError("Set IMPACT_MONO_FONT to a readable monospace font and retry.") from error
 
 
 def prepare_html(source: Path, target: Path, render_name: str) -> None:
@@ -306,56 +305,14 @@ def prepare_html(source: Path, target: Path, render_name: str) -> None:
 
 
 def render_sources(source: Path, build: Path) -> dict[str, Path]:
-    if not CHROME.exists():
-        raise RuntimeError(f"Chrome was not found at {CHROME}")
-    rendered: dict[str, Path] = {}
-    for index, render_name in enumerate(RENDERS):
-        html_path = build / f"{render_name}.html"
-        png_path = build / f"{render_name}.png"
-        profile = build / f"chrome-{index:02d}"
-        profile.mkdir(parents=True, exist_ok=True)
-        prepare_html(source, html_path, render_name)
-        command = [
-            str(CHROME),
-            "--headless=new",
-            "--disable-gpu",
-            "--disable-background-networking",
-            "--disable-component-update",
-            "--disable-extensions",
-            "--disable-sync",
-            "--hide-scrollbars",
-            "--no-default-browser-check",
-            "--no-first-run",
-            "--run-all-compositor-stages-before-draw",
-            "--virtual-time-budget=900",
-            "--window-size=1920,1080",
-            "--force-device-scale-factor=1",
-            f"--user-data-dir={profile}",
-            f"--screenshot={png_path}",
-            html_path.as_uri(),
-        ]
-        process = subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        captured = False
-        for _ in range(120):
-            if png_path.exists() and png_path.stat().st_size:
-                time.sleep(0.2)
-                captured = True
-                break
-            if process.poll() is not None:
-                break
-            time.sleep(0.1)
-        if process.poll() is None:
-            process.terminate()
-            try:
-                process.wait(timeout=2)
-            except subprocess.TimeoutExpired:
-                process.kill()
-                process.wait(timeout=2)
-        if not captured:
-            raise RuntimeError(f"Chrome could not render {render_name}")
-        rendered[render_name] = png_path
-        print(f"Rendered source {index + 1:02d} / {len(RENDERS):02d} · {render_name}")
-    return rendered
+    font(FONT_MONO, 26)
+    scenes = {}
+    for name, (variant, pattern, view, _) in RENDERS.items():
+        prepare_html(source, build / f"{name}.html", name)
+        scenes[name] = Scene(
+            view, variant, frame=NARRATIVE_FRAME if view == "narrative" else None, pattern=pattern
+        )
+    return capture_stills(build, scenes, (WIDTH, HEIGHT))
 
 
 def crop_camera(source: Image.Image, shot: Shot, progress: float) -> Image.Image:
@@ -571,10 +528,26 @@ def dry_mask(progress: float, seed: int) -> Image.Image:
     return mask
 
 
+def shot_starts(shots: tuple[Shot, ...]) -> tuple[float, ...]:
+    """Validate the camera timeline once, before capture and composition."""
+    previous_end = 0.
+    for shot in shots:
+        if shot.render not in RENDERS:
+            raise ValueError(f"Choose a known render for {shot.name}")
+        if shot.start != previous_end or not math.isfinite(shot.end) or shot.end <= shot.start:
+            raise ValueError(f"Start {shot.name} at {previous_end} s and give it positive duration")
+        previous_end = shot.end
+    if previous_end != DURATION:
+        raise ValueError(f"Match the score length of {DURATION} s")
+    return tuple(shot.start for shot in shots)
+
+
+STARTS = shot_starts(SHOTS)
+
+
 def compose_frame(sources: dict[str, Image.Image], frame_index: int) -> Image.Image:
     now = frame_index / FPS
-    starts = [shot.start for shot in SHOTS]
-    shot_index = max(0, bisect.bisect_right(starts, now) - 1)
+    shot_index = max(0, bisect.bisect_right(STARTS, now) - 1)
     shot = SHOTS[shot_index]
     local = now - shot.start
     progress = clamp(local / (shot.end - shot.start))
@@ -587,13 +560,23 @@ def compose_frame(sources: dict[str, Image.Image], frame_index: int) -> Image.Im
         previous_image = crop_camera(sources[previous.render], previous, 1.0)
         draw_overlay(previous_image, previous, previous.end - previous.start - local)
         draw_banner(previous_image, previous, previous.end - previous.start - local)
-        mask = wet_mask(local / TRANSITION, 3000 + shot_index) if shot_index % 2 else dry_mask(local / TRANSITION, 5000 + shot_index)
+        mask = (
+            wet_mask(local / TRANSITION, 3000 + shot_index)
+            if shot_index % 2
+            else dry_mask(local / TRANSITION, 5000 + shot_index)
+        )
         image = Image.composite(image, previous_image, mask)
 
     if now < 0.55:
-        image = Image.blend(Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND), image, smoothstep(now / 0.55))
+        image = Image.blend(
+            Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND), image, smoothstep(now / 0.55)
+        )
     if now > DURATION - 0.75:
-        image = Image.blend(image, Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND), smoothstep((now - (DURATION - 0.75)) / 0.7))
+        image = Image.blend(
+            image,
+            Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND),
+            smoothstep((now - (DURATION - 0.75)) / 0.7),
+        )
     return image
 
 
@@ -601,7 +584,7 @@ def midi_frequency(note: int) -> float:
     return 440 * 2 ** ((note - 69) / 12)
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def guitar(note: int) -> array:
     count = round(0.7 * SAMPLE_RATE)
     out = array("f", [0]) * count
@@ -610,11 +593,20 @@ def guitar(note: int) -> array:
         t = i / SAMPLE_RATE
         env = min(1, t / 0.008) * math.exp(-5.2 * t / 0.7)
         phase = 2 * math.pi * freq * t
-        out[i] = env * (math.sin(phase) + 0.42*math.sin(2*phase+.2) + 0.2*math.sin(3*phase+.41) + 0.1*math.sin(4*phase+.76)) * 0.5
+        out[i] = (
+            env
+            * (
+                math.sin(phase)
+                + 0.42 * math.sin(2 * phase + 0.2)
+                + 0.2 * math.sin(3 * phase + 0.41)
+                + 0.1 * math.sin(4 * phase + 0.76)
+            )
+            * 0.5
+        )
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def rhodes(note: int) -> array:
     count = round(1.05 * SAMPLE_RATE)
     out = array("f", [0]) * count
@@ -624,11 +616,16 @@ def rhodes(note: int) -> array:
         env = min(1, t / 0.014) * math.exp(-3.8 * t / 1.05)
         p = 2 * math.pi * freq * t
         trem = 0.94 + 0.06 * math.sin(2 * math.pi * 5.1 * t)
-        out[i] = (math.sin(p) + 0.22 * math.sin(2.01*p + 1.6*math.sin(.503*p))) * env * trem * 0.62
+        out[i] = (
+            (math.sin(p) + 0.22 * math.sin(2.01 * p + 1.6 * math.sin(0.503 * p)))
+            * env
+            * trem
+            * 0.62
+        )
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def upright_bass(note: int, variation: int) -> array:
     duration = 0.92
     count = round(duration * SAMPLE_RATE)
@@ -636,7 +633,10 @@ def upright_bass(note: int, variation: int) -> array:
     delay = max(2, round(SAMPLE_RATE / freq))
     rng = random.Random(RNG_SEED + note * 97 + variation)
     ring = [rng.uniform(-1, 1) for _ in range(delay)]
-    smoothed = [0.18*ring[(i-1)%delay] + 0.64*ring[i] + 0.18*ring[(i+1)%delay] for i in range(delay)]
+    smoothed = [
+        0.18 * ring[(i - 1) % delay] + 0.64 * ring[i] + 0.18 * ring[(i + 1) % delay]
+        for i in range(delay)
+    ]
     ring = smoothed
     out = array("f", [0]) * count
     index = 0
@@ -648,20 +648,24 @@ def upright_bass(note: int, variation: int) -> array:
         index = (index + 1) % delay
         attack = min(1, t / 0.01)
         release = math.exp(-2.2 * t / duration)
-        finger = rng.uniform(-1, 1) * math.exp(-240*t) * 0.16
-        body = current * 0.68 + 0.2*math.sin(2*math.pi*freq*t) + 0.07*math.sin(4*math.pi*freq*t)
+        finger = rng.uniform(-1, 1) * math.exp(-240 * t) * 0.16
+        body = (
+            current * 0.68
+            + 0.2 * math.sin(2 * math.pi * freq * t)
+            + 0.07 * math.sin(4 * math.pi * freq * t)
+        )
         out[i] = math.tanh((body + finger) * 1.25) * attack * release
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def hat(kind: int, variation: int) -> array:
     durations = (0.04, 0.08, 0.16)
     duration = durations[kind]
     count = round(duration * SAMPLE_RATE)
     rng = random.Random(RNG_SEED + 8000 + kind * 1000 + variation)
     out = array("f", [0]) * count
-    phases = [rng.random()*math.tau for _ in range(5)]
+    phases = [rng.random() * math.tau for _ in range(5)]
     freqs = (6100, 7730, 9960, 12200, 14100)
     low = 0.0
     for i in range(count):
@@ -669,154 +673,207 @@ def hat(kind: int, variation: int) -> array:
         white = rng.uniform(-1, 1)
         low = low * 0.82 + white * 0.18
         high = white - low
-        metal = sum(math.sin(math.tau*f*t + phase) for f,phase in zip(freqs,phases)) / 5
+        metal = (
+            sum(math.sin(math.tau * f * t + phase) for f, phase in zip(freqs, phases))
+            / 5
+        )
         env = min(1, t / 0.0008) * math.exp(-(8.5 if kind == 0 else 5.5) * t / duration)
-        out[i] = (0.68*high + 0.32*metal) * env * (0.45 if kind == 0 else 0.34)
+        out[i] = (0.68 * high + 0.32 * metal) * env * (0.45 if kind == 0 else 0.34)
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def rim(variation: int) -> array:
     count = round(0.08 * SAMPLE_RATE)
     rng = random.Random(RNG_SEED + 12000 + variation)
     out = array("f", [0]) * count
     for i in range(count):
-        t=i/SAMPLE_RATE; env=math.exp(-11*t/.08)
-        out[i]=(0.34*math.sin(math.tau*1710*t)+0.22*math.sin(math.tau*2480*t)+rng.uniform(-1,1)*.12)*env
+        t = i / SAMPLE_RATE
+        env = math.exp(-11 * t / 0.08)
+        out[i] = (
+            0.34 * math.sin(math.tau * 1710 * t)
+            + 0.22 * math.sin(math.tau * 2480 * t)
+            + rng.uniform(-1, 1) * 0.12
+        ) * env
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def surdo(variation: int) -> array:
-    count=round(.32*SAMPLE_RATE); out=array("f",[0])*count
+    count = round(0.32 * SAMPLE_RATE)
+    out = array("f", [0]) * count
     for i in range(count):
-        t=i/SAMPLE_RATE; freq=88-30*clamp(t/.32); env=min(1,t/.007)*math.exp(-5*t/.32)
-        out[i]=(math.sin(math.tau*freq*t)+.14*math.sin(math.tau*freq*2*t))*env*.75
+        t = i / SAMPLE_RATE
+        freq = 88 - 30 * clamp(t / 0.32)
+        env = min(1, t / 0.007) * math.exp(-5 * t / 0.32)
+        out[i] = (
+            (math.sin(math.tau * freq * t) + 0.14 * math.sin(math.tau * freq * 2 * t))
+            * env
+            * 0.75
+        )
     return out
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def brush(variation: int) -> array:
-    count=round(.72*SAMPLE_RATE); rng=random.Random(RNG_SEED+16000+variation); out=array("f",[0])*count; low=0.0
+    count = round(0.72 * SAMPLE_RATE)
+    rng = random.Random(RNG_SEED + 16000 + variation)
+    out = array("f", [0]) * count
+    low = 0.0
     for i in range(count):
-        t=i/SAMPLE_RATE; white=rng.uniform(-1,1); low=.84*low+.16*white
-        out[i]=(white-low)*(math.sin(math.pi*t/.72)**1.5)*.24
+        t = i / SAMPLE_RATE
+        white = rng.uniform(-1, 1)
+        low = 0.84 * low + 0.16 * white
+        out[i] = (white - low) * (math.sin(math.pi * t / 0.72) ** 1.5) * 0.24
     return out
 
 
 class Mix:
     def __init__(self) -> None:
-        self.count=round(DURATION*SAMPLE_RATE)
-        self.left=array("f",[0])*self.count
-        self.right=array("f",[0])*self.count
-        self.bass_send=array("f",[0])*self.count
+        self.count = round(DURATION * SAMPLE_RATE)
+        self.left = array("f", [0]) * self.count
+        self.right = array("f", [0]) * self.count
+        self.bass_send = array("f", [0]) * self.count
 
-    def add(self,wave:array,start:float,gain:float,pan:float=0,bass_send:float=0) -> None:
-        origin=max(0,round(start*SAMPLE_RATE)); end=min(self.count,origin+len(wave)); angle=(clamp(pan,-1,1)+1)*math.pi/4
-        gl=gain*math.cos(angle); gr=gain*math.sin(angle)
-        for target,sample in zip(range(origin,end),wave):
-            self.left[target]+=sample*gl; self.right[target]+=sample*gr
-            if bass_send: self.bass_send[target]+=sample*gain*bass_send
+    def add(
+        self,
+        wave: array,
+        start: float,
+        gain: float,
+        pan: float = 0,
+        bass_send: float = 0,
+    ) -> None:
+        origin = max(0, round(start * SAMPLE_RATE))
+        end = min(self.count, origin + len(wave))
+        angle = (clamp(pan, -1, 1) + 1) * math.pi / 4
+        gl = gain * math.cos(angle)
+        gr = gain * math.sin(angle)
+        for target, sample in zip(range(origin, end), wave):
+            self.left[target] += sample * gl
+            self.right[target] += sample * gr
+            if bass_send:
+                self.bass_send[target] += sample * gain * bass_send
 
     def moss_reverb(self) -> None:
-        delays=(2777,4217,6011,9283); buffers=[[0.0]*d for d in delays]; indices=[0]*4; states=[0.0]*4
+        delays = (2777, 4217, 6011, 9283)
+        buffers = [[0.0] * d for d in delays]
+        indices = [0] * 4
+        states = [0.0] * 4
         for i in range(self.count):
-            returns=[buffers[j][indices[j]] for j in range(4)]
-            wet_l=(returns[0]+returns[2])*0.075; wet_r=(returns[1]+returns[3])*0.075
-            highpass=0.0 if i==0 else self.bass_send[i]-.965*self.bass_send[i-1]
-            inputs=(returns[0]+returns[1]+returns[2]+returns[3], returns[0]-returns[1]+returns[2]-returns[3], returns[0]+returns[1]-returns[2]-returns[3], returns[0]-returns[1]-returns[2]+returns[3])
+            returns = [buffers[j][indices[j]] for j in range(4)]
+            wet_l = (returns[0] + returns[2]) * 0.075
+            wet_r = (returns[1] + returns[3]) * 0.075
+            highpass = (
+                0.0 if i == 0 else self.bass_send[i] - 0.965 * self.bass_send[i - 1]
+            )
+            inputs = (
+                returns[0] + returns[1] + returns[2] + returns[3],
+                returns[0] - returns[1] + returns[2] - returns[3],
+                returns[0] + returns[1] - returns[2] - returns[3],
+                returns[0] - returns[1] - returns[2] + returns[3],
+            )
             for j in range(4):
-                states[j]=.86*states[j]+.14*math.tanh(inputs[j]*.5)
-                buffers[j][indices[j]]=highpass*.24 + states[j]*.61
-                indices[j]=(indices[j]+1)%delays[j]
-            self.left[i]+=wet_l*(1+.03*math.sin(math.tau*.071*i/SAMPLE_RATE))
-            self.right[i]+=wet_r*(1+.03*math.sin(math.tau*.103*i/SAMPLE_RATE))
+                states[j] = 0.86 * states[j] + 0.14 * math.tanh(inputs[j] * 0.5)
+                buffers[j][indices[j]] = highpass * 0.24 + states[j] * 0.61
+                indices[j] = (indices[j] + 1) % delays[j]
+            self.left[i] += wet_l * (
+                1 + 0.03 * math.sin(math.tau * 0.071 * i / SAMPLE_RATE)
+            )
+            self.right[i] += wet_r * (
+                1 + 0.03 * math.sin(math.tau * 0.103 * i / SAMPLE_RATE)
+            )
 
     def finish(self) -> None:
-        self.moss_reverb(); fade_in=round(.45*SAMPLE_RATE); fade_out=round(1.5*SAMPLE_RATE); ss=0.0; peak=0.0
+        self.moss_reverb()
+        fade_in = round(0.45 * SAMPLE_RATE)
+        fade_out = round(1.5 * SAMPLE_RATE)
+        ss = 0.0
+        peak = 0.0
         for i in range(self.count):
-            fade=min(1,i/fade_in,(self.count-i-1)/fade_out)
-            l=math.tanh(self.left[i]*1.35)*fade; r=math.tanh(self.right[i]*1.35)*fade
-            self.left[i]=l; self.right[i]=r; ss+=l*l+r*r; peak=max(peak,abs(l),abs(r))
-        rms=math.sqrt(ss/(self.count*2)) or 1; gain=min(.78/max(peak,1e-9),.095/rms)
-        for i in range(self.count): self.left[i]*=gain; self.right[i]*=gain
-
-
-CHORDS={
-"G69":((47,52,57,62),31),"D13sus":((48,55,59,64),38),"D13":((48,54,59,64),38),"Gmaj9":((47,54,57,62),31),"Gmaj9/B":((47,54,57,62),35),"Bm9":((50,57,61,66),35),"E13":((50,56,61,66),40),"Am9":((55,59,60,64),33),"B7#9":((45,50,63,66),35),"Em9":((55,62,66,71),40),"A13":((55,61,66,71),33),"F#7alt":((52,55,58,61),30),"Cm9":((51,58,62,67),36),"F13":((51,57,62,67),29),"Bbm9":((49,56,60,65),34),"Eb13":((49,55,60,65),39),"D13b9":((48,54,59,63),38),"E13b9":((50,56,61,65),40)}
-
-PROGRESSION=(("G69",None),("D13sus","D13"),("Gmaj9",None),("Bm9","E13"),("Am9",None),("D13",None),("Gmaj9/B",None),("B7#9",None),("Em9",None),("A13",None),("Am9",None),("D13",None),("Gmaj9",None),("F#7alt",None),("Bm9",None),("E13",None),("Am9",None),("D13",None),("Cm9",None),("F13",None),("Bbm9",None),("Eb13","D13b9"),("Gmaj9",None),("E13b9",None),("Am9",None),("D13",None),("Gmaj9/B","D13sus"),("G69",None))
+            fade = min(1, i / fade_in, (self.count - i - 1) / fade_out)
+            l = math.tanh(self.left[i] * 1.35) * fade
+            r = math.tanh(self.right[i] * 1.35) * fade
+            self.left[i] = l
+            self.right[i] = r
+            ss += l * l + r * r
+            peak = max(peak, abs(l), abs(r))
+        rms = math.sqrt(ss / (self.count * 2)) or 1
+        gain = min(0.78 / max(peak, 1e-9), 0.095 / rms)
+        for i in range(self.count):
+            self.left[i] *= gain
+            self.right[i] *= gain
 
 
 def generate_score() -> Mix:
-    mix=Mix(); sixteenth=BAR/16; rng=random.Random(RNG_SEED)
-    for bar_index,chord_pair in enumerate(PROGRESSION):
-        bar_start=bar_index*BAR; guitar_steps=(0,3,6,10,13) if bar_index%2==0 else (0,3,7,10,14)
-        for step in guitar_steps:
-            chord_name=chord_pair[1] if chord_pair[1] and step>=8 else chord_pair[0]; notes,_=CHORDS[chord_name]
-            for n,note in enumerate(notes): mix.add(guitar(note),bar_start+step*sixteenth+n*.0045,.062,-.2+n*.035)
-        root=CHORDS[chord_pair[0]][1]; next_root=CHORDS[PROGRESSION[(bar_index+1)%28][0]][1]
-        for idx,(note,step,gain) in enumerate(((root,0,.19),(root+7,7,.13),(root+12,12,.11),(next_root-1,15,.065))):
-            mix.add(upright_bass(note,bar_index*4+idx),bar_start+step*sixteenth+.009,.9*gain,-.04,bass_send=.24)
-        for step in range(16):
-            mix.add(hat(0,(bar_index*16+step)%31),bar_start+step*sixteenth+(.011 if step%2 else 0),.026,-.28+.56*((step%4)/3))
-            if (bar_index*17+step*11)%7 in (0,1,4):
-                mix.add(hat(1,(bar_index*19+step)%29),bar_start+(step+.5)*sixteenth,.022,(-.65 if (step+bar_index)%2 else .65))
-        if bar_index%2==0: mix.add(hat(2,bar_index%17),bar_start+15*sixteenth,.02,.52)
-        for step in ((3,6,10,13) if bar_index%2==0 else (2,7,10,14)):
-            mix.add(rim((bar_index+step)%7),bar_start+step*sixteenth,.075,.18)
-        mix.add(surdo(bar_index%3),bar_start,.11,-.12); mix.add(surdo((bar_index+1)%3),bar_start+8*sixteenth,.075,-.1)
-        if bar_index>=2:
-            motif=(71,69,70,71,74,72,69,67); offsets=(1,2.5,5,6.5,9,10.5,13,14.5)
-            for note,step in zip(motif,offsets):
-                if rng.random()>.32: mix.add(rhodes(note+(2 if 22<=bar_index<26 else 0)),bar_start+step*sixteenth,.035,.18)
-    for transition_index,shot in enumerate(SHOTS[1:]):
-        start=shot.start-TRANSITION
-        mix.add(brush(transition_index),start,.045,-.4 if transition_index%2 else .4)
-        for glint in range(5): mix.add(hat(1,(transition_index*5+glint)%29),shot.start-.31+glint*.055,.036,-.65+glint*.325)
-    mix.finish(); print("Synthesized 28-bar Mosslight Bossa score"); return mix
+    mix = Mix()
+    pitched = {"guitar": guitar, "keys": rhodes}
+    percussion = {"rim": rim, "surdo": surdo, "brush": brush}
+    for event in score(STARTS):
+        if isinstance(event, Note):
+            if event.voice == "bass":
+                wave = upright_bass(event.pitch, event.variation)
+            else:
+                wave = pitched[event.voice](event.pitch)
+            mix.add(wave, event.at, event.gain, event.pan, event.bass_send)
+        else:
+            if event.voice == "hat":
+                wave = hat(event.kind, event.variation)
+            else:
+                wave = percussion[event.voice](event.variation)
+            mix.add(wave, event.at, event.gain, event.pan)
+    mix.finish()
+    return mix
 
 
-def pcm_bytes(mix:Mix,start:int,count:int)->bytes:
-    values=array("h")
-    for i in range(start,min(mix.count,start+count)):
-        values.append(round(clamp(mix.left[i],-1,1)*32767)); values.append(round(clamp(mix.right[i],-1,1)*32767))
-    return values.tobytes()
+def encode(sources: dict[str, Image.Image], mix: Mix, output: Path) -> None:
+    profile = Profile(
+        "Impact Map — Style Cycle and Collaboration Vignettes",
+        9_000_000,
+        256_000,
+        size=(WIDTH, HEIGHT),
+        fps=FPS,
+        sample_rate=SAMPLE_RATE,
+    )
+    write_movie(
+        output,
+        profile,
+        TOTAL_FRAMES,
+        lambda i: compose_frame(sources, i),
+        mix.left,
+        mix.right,
+    )
 
 
-def encode(sources:dict[str,Image.Image],mix:Mix,output:Path)->None:
-    output.parent.mkdir(parents=True,exist_ok=True); container=av.open(str(output),"w")
-    container.metadata["title"]="Impact Map — Style Cycle and Collaboration Vignettes"; container.metadata["artist"]="Driftframe Studios"
-    video=container.add_stream("libx264",rate=FPS); video.width=WIDTH; video.height=HEIGHT; video.pix_fmt="yuv420p"; video.bit_rate=9_000_000; video.options={"crf":"18","preset":"medium"}
-    audio=container.add_stream("aac",rate=SAMPLE_RATE); audio.bit_rate=256_000; audio.codec_context.layout="stereo"; samples_per_frame=SAMPLE_RATE//FPS
-    for frame_index in range(TOTAL_FRAMES):
-        frame=av.VideoFrame.from_image(compose_frame(sources,frame_index)); frame.pts=frame_index; frame.time_base=Fraction(1,FPS)
-        for packet in video.encode(frame): container.mux(packet)
-        start=frame_index*samples_per_frame; af=av.AudioFrame(format="s16",layout="stereo",samples=samples_per_frame); af.sample_rate=SAMPLE_RATE; af.pts=start; af.time_base=Fraction(1,SAMPLE_RATE); af.planes[0].update(pcm_bytes(mix,start,samples_per_frame))
-        for packet in audio.encode(af): container.mux(packet)
-        if frame_index%(FPS*5)==0: print(f"Encoded {frame_index/FPS:04.0f}s / {DURATION:.0f}s")
-    for packet in video.encode(): container.mux(packet)
-    for packet in audio.encode(): container.mux(packet)
-    container.close(); print(f"Wrote {output}")
-
-
-def parse_args()->argparse.Namespace:
-    here=Path(__file__).resolve().parent; parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source",type=Path,default=here.parent/"index.html"); parser.add_argument("--output",type=Path,default=here/"impact-map-style-cycle-movie.mp4"); parser.add_argument("--keep-build",action="store_true")
+def parse_args() -> argparse.Namespace:
+    here = Path(__file__).resolve().parent
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, default=here.parent / "index.html")
+    parser.add_argument(
+        "--output", type=Path, default=here / "impact-map-style-cycle-movie.mp4"
+    )
+    parser.add_argument("--keep-build", action="store_true")
     return parser.parse_args()
 
 
-def run(args:argparse.Namespace,build:Path)->None:
-    paths=render_sources(args.source.resolve(),build); sources={name:Image.open(path).convert("RGB") for name,path in paths.items()}; score=generate_score(); encode(sources,score,args.output.resolve())
+def run(args: argparse.Namespace, build: Path) -> None:
+    paths = render_sources(args.source.resolve(), build)
+    sources = {name: Image.open(path).convert("RGB") for name, path in paths.items()}
+    score = generate_score()
+    encode(sources, score, args.output.resolve())
 
 
-def main()->None:
-    args=parse_args()
-    if not args.source.exists(): raise SystemExit(f"Source file not found: {args.source}")
+def main() -> None:
+    args = parse_args()
+    if not args.source.exists():
+        raise SystemExit(f"Source file not found: {args.source}")
     if args.keep_build:
-        build=Path(tempfile.mkdtemp(prefix="impact-map-style-cycle-")); print(f"Keeping render materials at {build}"); run(args,build)
+        build = Path(tempfile.mkdtemp(prefix="impact-map-style-cycle-"))
+        print(f"Keeping render materials at {build}")
+        run(args, build)
     else:
-        with tempfile.TemporaryDirectory(prefix="impact-map-style-cycle-") as temporary: run(args,Path(temporary))
+        with tempfile.TemporaryDirectory(prefix="impact-map-style-cycle-") as temporary:
+            run(args, Path(temporary))
 
 
-if __name__=="__main__": main()
+if __name__ == "__main__":
+    main()
