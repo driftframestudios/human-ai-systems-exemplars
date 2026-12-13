@@ -749,6 +749,7 @@ test("the private selection ledger classifies the complete repository skill fami
   }
   assert.deepEqual(possibleNames, [
     "agency-and-action-writing",
+    "audition-a-palette",
     "citation-atlas-selection",
     "design-token-pipeline-stewardship",
     "python-decision-and-data-design",
