@@ -2,6 +2,37 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Does the order matter?
+
+Move a note to the nearest grid mark, then delay it by 100 milliseconds. Reverse those calls. Will the note always play earlier?
+
+```sh
+python3 -B -m unittest test_order
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_order.py renders
+```
+
+Open `renders/does-the-order-matter.mp4` or `renders/does-the-order-matter-4x5.mp4`. The gold dot marks the second note. Read the rack from left to right on desktop and from top to bottom in 4:5.
+
+| Listen for | Halo · 4/4 | Velvet · 6/8 |
+| --- | --- | --- |
+| Start at 460 ms. The swap moves the note from 600 to 500 ms. | 12 and 16 s | 13.5 and 18 s |
+| Follow each return value through the tuple of functions. | 28 and 32 s | 31.5 and 36 s |
+| Start at 560 ms. The same swap moves the note from 600 to 750 ms. | 44 and 48 s | 49.5 and 54 s |
+
+The [arrangements](../planning/audible-patterns/score.md#one-grid-two-meters) share a 250 ms grid. Append `--mix velvet` to the render command for electric piano in 6/8. Add `--plain` to either arrangement for the same motif with keys, bass and clicks. The renderer gives each version a separate filename.
+
+### Find the point where the result flips
+
+```python
+from order import delay, snap, trace
+
+for start in (524, 525):
+    print(trace(start, (snap, delay)))
+    print(trace(start, (delay, snap)))
+```
+
+The [Python loop](order.py) passes each return value to the next function. Delay first and the two inputs become 624 and 625. The second lands exactly halfway between 500 and 750. Our rule rounds ties to the later mark.
+
 ## What did the average hide?
 
 Listen from **5 seconds** and again from **10 seconds**. In the first take every note trails the click by 60 milliseconds. In the second, one note takes the entire 240 ms. Which beat was it?

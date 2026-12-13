@@ -30,6 +30,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [What did the average hide?](../../audible-patterns/README.md#what-did-the-average-hide) gives four notes a shared delay budget. Listen from 5 and 10 seconds in either [arrangement](score.md#play-the-same-delay-pattern-in-two-arrangements). At 40 seconds, ask which late beat a first-match lookup would miss.
 
+[Does the order matter?](../../audible-patterns/README.md#does-the-order-matter) reverses two Python calls. Compare the 460 ms and 560 ms inputs in [either meter](score.md#one-grid-two-meters). Ask which input crosses the midpoint after the delay.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -39,7 +41,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Does the order matter?** Snap a note to a time grid and then add a small delay. Reverse the order of those calls. Give each operation its own Python function. Which version keeps the delay? Try a different meter and let the listener hear the grid before introducing either edit.
+**Which notes belong together?** Two tracks share a chord. Take a shallow copy, edit one inner list and listen to the change spill into the other track. Copy just the chord you plan to change, then compare both parts. Try a plucked ostinato in 5/4 grouped three plus two.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

@@ -58,6 +58,22 @@ To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `da
 
 At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
 
+## One grid, two meters
+
+[Does the order matter?](../../audible-patterns/README.md#does-the-order-matter) keeps the edited note centered and gives the accompaniment most of the stereo width. Choose a sound by listening for the second note against the click. The [arrangements](../../audible-patterns/arrangements.py) carry the motifs and voicings. The [mixer](../../audible-patterns/order_music.py) turns them into sound.
+
+| Choice | Pulse and motif | Sound and harmony |
+| --- | --- | --- |
+| Halo, the pilot default | 4/4 at 120 quarter notes per minute. F♯4 E5 A4 B4 A4. | A half-time snare, detuned pads and a short synthesized reed with vowel-like harmonics. Dadd9 alternates with A/C♯ at the opening. Bm7(add11) and Gmaj9 back the first swap. |
+| Velvet | 6/8 at 80 dotted quarters per minute. E♭4 C5 G4 F4. | Electric piano, muted strings and a loose shaker. A♭maj9, Cm9 and Fm9 open the phrase. D♭maj9 resolves to A♭6/9 at the close. |
+| Plain, available in either meter | Keep the chosen motif, pitch register and timing. | The existing electric piano, bass and click carry the comparison. Use this take to check an onset that feels buried. |
+
+**What to keep across future scores.** Start with a soft attack, one clear melody and a pulse a listener can tap. Give the chords more space than the edited note. Keep the timing cue dry. Audition one effect at a time before choosing a default.
+
+**What to vary.** Halo changes the strength of individual harmonics four or eight times per second. Kick events briefly lower the backing gain. Two delayed copies of the accompaniment trade sides. Velvet groups the same eighth notes in threes and puts the shaker’s second subdivision 57.5% of the way through each eighth. The click and the edited note keep their written times. The voices use synthesis throughout.
+
+**Replay the comparison.** Two bars of Halo take four seconds. Three bars of Velvet take four and a half. Listen within the same meter to judge a timing edit. Use [audition-a-palette](../../.agents/skills/audition-a-palette/SKILL.md) to compare a fuller mix with its plain version. Keep the plain version available when a listener prefers it.
+
 ## Nine arrangements to audition
 
 These are starting points for separate takes. BPM counts quarter notes in
