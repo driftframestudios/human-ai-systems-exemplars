@@ -20,6 +20,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Where did the ending go?](../../audible-patterns/README.md#where-did-the-ending-go) follows a phrase across a cut and into a tied search result. Compare the ending at 44 seconds with the one at 48. Which edit gave the second pass a chance to pick the right phrase?
 
+[Whose echo is it?](../../audible-patterns/README.md#whose-echo-is-it) changes the requested ending while the opening stays the same. Compare the final notes at 15 and 31 seconds. At 44 seconds, predict which reply survives when the musician removes one dictionary entry.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -29,7 +31,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Whose echo is it?** Try caching a phrase by its opening notes. Change the key and repeat the request. Which inputs should the player include in the cache key to keep the answer in tune?
+**Who gets the next beat?** Give a backing player a long queue of requests. Add a short lead phrase from a second player. Compare a shared queue with a rotation between players. How long does the lead wait in each take?
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

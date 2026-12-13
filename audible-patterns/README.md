@@ -2,6 +2,47 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Whose echo is it?
+
+Ask for B♭–A♭ with a G♭ ending. Keep the opening and ask for D♭. Why does the echo still land on G♭?
+
+```sh
+python3 -B -m unittest test_echo
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_echo.py renders
+```
+
+Open `renders/whose-echo-is-it.mp4` or `renders/whose-echo-is-it-4x5.mp4`. Compare the replies at **15 and 31 seconds**. The music behind them repeats exactly. The mint speaker plays the call. The gold speaker plays the result of the lookup.
+
+| Time | What to follow in Python |
+| --- | --- |
+| 0–12 s | The dictionary saves a phrase under `("Bb", "Ab")`. A second request finds the saved value. That’s a cache hit. |
+| 12–20 s | The musician changes the requested ending. The opening still matches, so Python returns the earlier G♭. |
+| 20–36 s | Start a fresh dictionary. The tuple `(call, home)` includes the requested ending. D♭ now gets its own entry. |
+| 36–48 s | Switch between the replies. Then `pop` removes the G♭ entry. D♭ still plays from the cache. |
+| 48–64 s | The next request for G♭ misses. The player builds that reply again and can reuse either ending. |
+
+### Try a third ending
+
+The [film](echo.py) passes the dictionary key separately so you can see the mistake. In a reusable function, build the key beside the lookup so callers supply the musical inputs once.
+
+```python
+from echo import echo
+
+cache = {}
+
+def answer(call, home):
+    return echo(cache, (call, home), call, home)
+
+call = ("Bb", "Ab")
+for home in ("Gb", "Db", "Eb", "Gb"):
+    print(answer(call, home))
+print(cache)
+```
+
+Try `cache.pop((call, "Db"))` and inspect the remaining keys. The example stores note names. If you cache rendered audio, a change to the instrument or tempo can also change the result. Include those inputs in the key when the recording depends on them.
+
+The [score](echo_music.py) moves from reversed guitar swells into a sequenced bass line. The [speaker animation](echo_picture.py) reads the same note times as the mixer. See the [chord progressions](../planning/audible-patterns/score.md#compare-two-echoes-in-g-flat-major) to try another arrangement.
+
 ## Where did the ending go?
 
 Listen for **G B D E**. The player keeps finding **G B E D**. Follow the moving frame along the tape to see which clips Python can search.

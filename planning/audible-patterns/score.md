@@ -32,6 +32,19 @@ Keep the guitar in the middle register under its top line. If the parts blur,
 shorten the chords or thin the hats. Mute each part in turn and listen for
 the space where its answer belonged.
 
+## Compare two echoes in G flat major
+
+Play [Whose echo is it?](../../audible-patterns/README.md#whose-echo-is-it) from 12 seconds and again from 28. Each passage gives the same accompaniment to a request for D♭. The [arrangement](../../audible-patterns/echo_music.py) restarts the drum noise and synth envelopes so only the ending changes.
+
+| Listen from | Progression | Arrangement |
+| --- | --- | --- |
+| 0 s | G♭ – D♭ – E♭m – C♭ | Hold each chord for a bar. Reverse the guitar and repeat a short grain before the reply. |
+| 8 s | E♭m7 – A♭m7 – D♭7 – G♭maj7 | Move through vi7, ii7, V7 and Imaj7 in half bars. Keep the upper notes close as the bass moves. |
+| 12 s | E♭m – C♭ – G♭ – D♭ | Drive the comparison with four kicks per bar. Hold the last chord under the requested note. |
+| 36 s | G♭maj7 – C♭m7 – F♭maj7 – G♭maj7 | Borrow the minor iv7 and flat VIImaj7. Return to the same chords at 60 seconds and leave the last reply open over the guitar. |
+
+The synthesizer uses MIDI pitches. C♭ sounds like B and F♭ sounds like E here. The flat spellings show how the chords relate to G♭.
+
 ## Nine arrangements to audition
 
 These are starting points for separate takes. BPM counts quarter notes in
