@@ -2,6 +2,45 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Who edited the old take?
+
+Listen for the bass on slots four and six. Editor A added those notes. Editor B changes the melody from an earlier copy. [Run the Python](revisions.py) to hear what happens when B saves the whole take.
+
+```sh
+python3 -B -m unittest test_revisions
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_revisions.py renders
+```
+
+Open `renders/who-edited-the-old-take.mp4` or `renders/who-edited-the-old-take-4x5.mp4`. Append `--plain` to hear the same changes with bass, piano and clicks. The cassette plays the saved take. The Python panel shows the draft under discussion.
+
+| Start | What changes |
+| --- | --- |
+| 18 s | A saves the new bass line as revision 2. |
+| 30 s | B saves the old bass with the new melody. The revision number goes up and A’s two extra notes disappear. This is a lost update. |
+| 42 s | Replay from revision 2. Both editors can work independently. At save time, Python checks whether the draft started from the current revision. This is optimistic concurrency. |
+| 54 s | The draft started at revision 1. The save returns `False`. A’s bass plays and B still has the draft. |
+| 72 s | The original and current melodies matched, so B could carry just the melody edit onto revision 2. The save succeeds and both parts play. |
+| 78 s | Another submission of that draft finds revision 3. The saved take stays intact. |
+
+### Try a competing melody
+
+Run these lines from `audible-patterns/`. Both editors changed the same part this time.
+
+```python
+from dataclasses import replace
+from revisions import Deck, Take, reapply, save
+
+first = Take(1, (1,), (2, 5))
+deck = Deck(first)
+draft = replace(first, lead=(2, 3, 5))
+save(deck, replace(first, lead=(3, 6)))
+reapply(first, deck.live, draft)
+```
+
+The final call raises `ValueError("Compare melodies")`. Compare the two melodies before choosing which one to keep. A fresh revision check at save time also catches an edit that arrived while you were choosing.
+
+The [lock](revisions.py) covers the comparison and replacement for callers using the same deck in one Python process. The film replays a specific order of edits. The [score](../planning/audible-patterns/score.md#play-the-saved-revision-in-68) uses the accepted snapshots to recreate that order.
+
 ## Which change survives?
 
 Two edits use the same part name. [Run the lesson](changes.py) to hear which notes survive when Python merges the parts by name, then by beat.
