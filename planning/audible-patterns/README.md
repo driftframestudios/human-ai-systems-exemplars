@@ -28,6 +28,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Which take wins?](../../audible-patterns/README.md#which-take-wins) scores pitch and timing separately. Compare 32 and 36 seconds. The same music earns a different ranking. At 56 seconds the scoring rule stays fixed and one note moves. Ask which side of the comparison changed each time.
 
+[What did the average hide?](../../audible-patterns/README.md#what-did-the-average-hide) gives four notes a shared delay budget. Listen from 5 and 10 seconds in either [arrangement](score.md#play-the-same-delay-pattern-in-two-arrangements). At 40 seconds, ask which late beat a first-match lookup would miss.
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -37,7 +39,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**What did the average hide?** Delay four notes by 60 milliseconds each. Then put the entire 240 milliseconds on one note. Both takes have the same mean delay. Can a listener find the late note? Use Python to compare the mean, the longest delay and the beat where it happened.
+**Does the order matter?** Snap a note to a time grid and then add a small delay. Reverse the order of those calls. Give each operation its own Python function. Which version keeps the delay? Try a different meter and let the listener hear the grid before introducing either edit.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 

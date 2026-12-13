@@ -45,6 +45,19 @@ Play [Whose echo is it?](../../audible-patterns/README.md#whose-echo-is-it) from
 
 The synthesizer uses MIDI pitches. C♭ sounds like B and F♭ sounds like E here. The flat spellings show how the chords relate to G♭.
 
+## Play the same delay pattern in two arrangements
+
+[What did the average hide?](../../audible-patterns/README.md#what-did-the-average-hide) runs at 96 BPM. Keep the click, the four delays and the picture cues fixed when switching ensembles. Listen within one arrangement to isolate the timing change. Switching arrangements changes the melody, harmony, rhythm and timbre together.
+
+| Arrangement | Four-note motif | First listening comparison | Later change |
+| --- | --- | --- | --- |
+| Dub | E4 B4 D5 F♯4 | Em9 → Cmaj7(♯11), with bass and offbeat chord echoes | Dmaj9 → A6/9 under double-time breaks, then Gmaj9 → E9 |
+| Nylon | G4 D5 A4 B4 | G6/9 → Bm7, with guitar accents grouped 3 + 3 + 2 across eight eighth notes | Cmaj9 → Cm6/9, then F13 → Gmaj9 |
+
+To try a new motif, copy a [mix](../../audible-patterns/delay_music.py) with `dataclasses.replace`. Keep four MIDI pitches and preserve the ensemble. The chord rows put the bass first. Register a new mix name in `MIXES` to render a separate pair of files.
+
+At 10 seconds the second example begins. Beat three falls at 11.250 seconds. The note starts at 11.490 seconds, sample 551520 at 48 kHz. The first frame at or after that instant is frame 552 at 48 fps, counting from zero. Compare it with frame 551. At 30 seconds the same delay moves to beat two.
+
 ## Nine arrangements to audition
 
 These are starting points for separate takes. BPM counts quarter notes in
