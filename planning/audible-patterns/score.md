@@ -14,7 +14,9 @@ of the high F♯?
 
 ## Try two solos, a drum switch and a duet
 
-This proposed eight-bar study takes 16 seconds at 120 quarter notes per
+[Two parts, one downbeat](../../audible-patterns/README.md#two-parts-one-downbeat) stretches this sketch to 20 bars. Each solo gets four bars, the kits get two bars each and the duet gets four bars of alternating entries. The bass moves through D♯, B, F♯ and C♯ under the duet. At bar 17 the plucks move back one slot. Hold that rhythm for three bars and let the last chord ring through bar 20. At 48 fps the camera has 12 frames per eighth note.
+
+The original eight-bar study takes 16 seconds at 120 quarter notes per
 minute in 4/4. Count the eight slots in each bar from 0 through 7. Aim for
 a mix that feels nostalgic in the solos and hopeful when the parts meet.
 

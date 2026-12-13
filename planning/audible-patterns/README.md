@@ -2,9 +2,11 @@
 
 Start with a prediction. Which note will play next? Which voice will wait? What will someone hear twice if a retry goes wrong? Make the difference audible against a steady reference and visible with the sound off.
 
-## Start with the first film
+## Replay the films
 
 [One note early](../../audible-patterns/README.md) compares two edits that leave a variable with seven notes. Only one changes the list the player reads. Play the eighth note at 9.75 seconds and again at 17.75 seconds. A listener can identify the early return before the snare pattern changes. Try the alternate ending in the lesson before extending the renderer.
+
+[Two parts, one downbeat](../../audible-patterns/README.md#two-parts-one-downbeat) moves a pluck onto a guitar chord. Compare two independent conditions with an `elif` chain. Listen at 24 seconds when both approaches agree and at 32 seconds when one drops the answer.
 
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
@@ -17,7 +19,6 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 1. **Who answers first?** Record three calls. Play them from a queue and a stack. Let the listener predict the first answer before showing the removal method. Change the middle call and check which answers stay put.
 2. **One space left.** Keep the same calls and limit the waiting area to two. Show a producer waiting at the edge. Compare the wait with a deliberately dropped call. Keep percussion on an independent clock.
-3. **Two parts, one downbeat.** Try the [eight-bar duet](score.md#try-two-solos-a-drum-switch-and-a-duet). Show a drum choice in isolation, then bring the two sources together. A viewer should be able to say which layer changed and which kept time.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
