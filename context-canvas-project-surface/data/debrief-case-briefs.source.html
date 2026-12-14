@@ -8,6 +8,53 @@
 <!-- Edit a summary in the Showcase catalog, its case study, or this compact file. Run npm run build:debrief-case-briefs to synchronize the readings. The build maintains each case-brief-sync comment. -->
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
+  <article data-case-brief-source="code-to-score.html">
+    <!-- case-brief-sync dad4c383a6eb2be05cf50f1bcd3e7515c26ab1d113bc243795b70fc258275514 9f001c1f32772a3abd18cd5aa361e1db5ec36876cd92915b0e6a9ec678d98bc1 -->
+    <h2 data-case-brief-title>Building Code to Score</h2>
+    <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
+    <p data-case-brief-orientation>I used a two-second bar of music to find out how much time I could give a local AI arranger. Both runners missed an entrance on a cold start.</p>
+    <dl data-case-brief-fields>
+      <div><dt>Situation and stakes</dt><dd>An AI reply can arrive after the beat or after I’ve changed the music. I wanted to keep playing through both.</dd></div>
+      <div><dt>Scope and role</dt><dd>I wrote the musical briefs, directed coding agents, chose the instrument sounds and reviewed the comparisons.</dd></div>
+      <div><dt>Challenges</dt><dd>The first search result lost a note I’d asked for. A slow database write kept a cancelled preview alive.</dd></div>
+      <div><dt>Key decision</dt><dd>I separated the playing score from the proposed edit. The musician decides what to keep.</dd></div>
+      <div><dt>Results</dt><dd>I turned 23 films into material for an editable studio and cut its offline archive from 139 MB to about 53 MB.</dd></div>
+      <div><dt>What this enables</dt><dd>A musician can change the code, hear the result and compare a written part with a local model’s proposal.</dd></div>
+    </dl>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> I measured twelve local model choices on one laptop. The deadline film uses recorded inputs so I can vary one arrival by a millisecond.</p>
+    <div data-case-brief-detail>
+      <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
+      <article data-case-brief-track="solution">
+        <h4 data-case-brief-track-title>Product design</h4>
+        <ol>
+          <li><strong><a href="#solution-debrief-title">The original films.</a></strong> I wanted to edit a note and hear the band play my part.</li>
+          <li><strong><a href="#solution-bottleneck-title">Instrument sounds.</a></strong> I softened the guitar and gave the Python more room on screen.</li>
+          <li><strong><a href="#solution-intervention-title">Reviewing a take.</a></strong> I kept the player running while the arranger worked.</li>
+          <li><strong><a href="#solution-outcome-title">Local inference.</a></strong> I timed the same requests with the model unloaded and ready.</li>
+          <li><strong><a href="#solution-repeatability-title">Listening tests.</a></strong> I separated a valid model reply from a musical preference.</li>
+        </ol>
+      </article>
+      <article data-case-brief-track="implementation">
+        <h4 data-case-brief-track-title>Implementation</h4>
+        <ol>
+          <li><strong><a href="#implementation-debrief-title">Phrase search.</a></strong> I checked whether the first result kept the pickup.</li>
+          <li><strong><a href="#implementation-bottleneck-title">Context and permissions.</a></strong> I limited the source bars the model could choose.</li>
+          <li><strong><a href="#implementation-intervention-title">Orchestration.</a></strong> A busy database revealed a cancellation race.</li>
+          <li><strong><a href="#implementation-outcome-title">Independent review.</a></strong> A second agent changed one value in an executable example.</li>
+          <li><strong><a href="#implementation-repeatability-title">Streaming.</a></strong> I compared the notes that survive a missed deadline.</li>
+        </ol>
+      </article>
+    </div>
+    <div data-case-brief-media>
+      <h3 data-case-brief-media-heading>Music and measurements</h3>
+      <ul>
+          <li><strong><a href="#code-to-score-tour">Four edits.</a></strong> Hear the effects of changing a tuple, a slice, an operation and an index.</li>
+          <li><strong><a href="#trial">Model timings.</a></strong> Compare three requests on two local runners.</li>
+          <li><strong><a href="#code-to-score-deadline">One millisecond.</a></strong> Listen for the missing fourth note.</li>
+          <li><strong><a href="#size">Download sizes.</a></strong> Compare the players before and after sharing sounds.</li>
+      </ul>
+    </div>
+  </article>
   <article data-case-brief-source="making-the-work-visible.html">
     <!-- case-brief-sync cc612c18f178b692169fccc745ede480c798028eba6c8a8d0c3df54b56a207f3 57e6c8dfe0d0a8ce992b69361ecf94596bcf9c227efa57e9a885668a4476971e -->
     <h2 data-case-brief-title>Making the Work Visible</h2>

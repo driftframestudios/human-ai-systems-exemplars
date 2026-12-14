@@ -1,4 +1,4 @@
-/* These two articles share a dedicated stylesheet so an earlier cached copy of
+/* These articles share a dedicated stylesheet so an earlier cached copy of
    the general reading styles can still display the columns, lab and figures. */
 /* The caption paints outside the table grid. Give it the same surface as the figure. */
 .debrief-reading .change-comparison {
@@ -58,7 +58,7 @@
   .change-comparison td svg rect { fill: CanvasText; }
 }
 
-/* Making the Work Visible and Adjustable 2×2 pair complete sections between full-width figures. */
+/* Keep each heading with its paragraphs between full-width figures. */
 .reading-flow--grouped {
   container: grouped-reading / inline-size;
 }
@@ -76,6 +76,7 @@
 }
 .reading-pairs > section {
   position: relative;
+  min-inline-size: 0;
   max-inline-size: 68ch;
 }
 .reading-pairs .beat-title {
@@ -316,4 +317,45 @@
     padding-block: .75rem;
     break-inside: avoid;
   }
+}
+
+.debrief-reading pre.studio-example {
+  padding: clamp(.75rem, 2vw, 1.5rem);
+  margin: 1.25rem 0;
+  max-inline-size: 100%;
+  overflow: auto;
+  background: #0b1531;
+  color: #fff9da;
+  border-inline-start: .3rem solid #54dcc6;
+  line-height: 1.55;
+}
+.debrief-reading pre.studio-example code {
+  color: inherit;
+  background: transparent;
+  font-size: clamp(.875rem, 1.2vw, 1.125rem);
+  padding: 0;
+  white-space: pre;
+}
+
+.cobalt-operating-field .story-visual figcaption strong { color: inherit; }
+:is(#trial, #size) table {
+  table-layout: auto;
+  min-inline-size: 0;
+  inline-size: 100%;
+}
+:is(#trial, #size) tr > :first-child {
+  inline-size: auto;
+  min-inline-size: 0;
+}
+:is(#trial, #size) .table-scroll { scrollbar-gutter: auto; }
+:is(#trial, #size) caption { inline-size: auto; }
+@container grouped-reading (max-width: 34rem) {
+  :is(#trial, #size) :is(th, td) {
+    padding-inline: .2rem;
+    font-size: .875rem;
+    overflow-wrap: normal;
+  }
+}
+@media screen and (max-width: 23rem) {
+  :is(#trial, #size) { margin-inline: -.5rem; inline-size: calc(100% + 1rem); }
 }

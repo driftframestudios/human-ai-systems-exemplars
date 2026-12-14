@@ -46,6 +46,8 @@ export const derivativeProfiles = Object.freeze({
       id: "catalog-card",
       paths: Object.freeze([
         ...rightsBearingCards,
+        "code-to-score/tour.webp",
+        "code-to-score/deadline.webp",
         "making-the-work-visible/operations-rehearsal.webp",
         "adjustable-2x2/customer-service.webp",
         "adjustable-2x2/freight-desktop.webp",

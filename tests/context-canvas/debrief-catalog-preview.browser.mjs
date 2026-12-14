@@ -17,6 +17,7 @@ const localRoute = resolve(
   import.meta.dirname,
   "../../context-canvas-project-surface/context-canvas/debriefs.html",
 );
+const featuredStudies = ["code-to-score.html", "making-the-work-visible.html", "adjustable-2x2.html"];
 const expectedCaseBriefFields = [
   "Situation and stakes",
   "Scope and role",
@@ -290,6 +291,11 @@ for (const width of [390, 1440]) {
 
     await page.goto(`${server.origin}${route}`, { waitUntil: "load" });
 
+    const studio = await focusPreview(page, "#catalog-code-to-score");
+    assert.deepEqual(studio.actual, studio.expected);
+    assert.notEqual(studio.actual.srcset, await page.locator("#catalog-code-to-score .project__upfront").getAttribute("srcset"),
+      "The studio preview shows the timing example alongside the tour card");
+
     const responsive = await focusPreview(page, "#catalog-genomic-viewer");
     assert.deepEqual(responsive.actual, responsive.expected);
     const facts = page.locator("[data-preview-entry] .debrief-preview-facts");
@@ -319,7 +325,7 @@ for (const width of [390, 1440]) {
     assert.ok(restored.actual.srcset, "a later WebP preview restores responsive candidates");
     assert.ok(restored.actual.width && restored.actual.height, "a later WebP preview restores intrinsic geometry");
 
-    for (const state of [responsive, whoToBelieve, fallback, restored]) {
+    for (const state of [studio, responsive, whoToBelieve, fallback, restored]) {
       assert.ok(state.geometry.figureLeft >= -1, "the preview stays inside the leading viewport edge");
       assert.ok(
         state.geometry.figureRight <= state.geometry.viewportWidth + 1,
@@ -400,7 +406,7 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
     await waitForCaseBriefProjection(page);
 
     const projection = await inspectCaseBriefProjection(page);
-    assert.deepEqual(projection.articles.slice(0, 2).map(article => article.route), ["making-the-work-visible.html", "adjustable-2x2.html"]);
+    assert.deepEqual(projection.articles.slice(0, featuredStudies.length).map(article => article.route), featuredStudies);
     assert.equal(projection.articles.length, await page.locator("template[data-case-brief-projection]").count());
     assert.equal(projection.disclosureCount, projection.articles.length * 2, "each compact account should expose two independent quick scans");
     assert.equal(projection.genericFallbackCount, 0, "the catalog synthesizes no generic brief fallback");
@@ -495,7 +501,10 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
       await retained.evaluate(node => node.removeAttribute("data-test-cycle-identity"));
     }
 
-    assert.match(await page.locator("[data-filter-status]").textContent(), /^Showing 18 summaries across 14 catalog cases/u);
+    assert.equal(
+      (await page.locator("[data-filter-status]").textContent()).trim(),
+      `Showing ${projection.articles.length} summaries across ${projection.visibleCards} catalog cases.`,
+    );
     assertTelemetry(telemetry);
   });
 }
@@ -503,7 +512,7 @@ for (const width of [320, 390, 736, 737, 768, 1024, 1440]) {
 test("a Showcase summary leads to the same case study and fields", async t => {
   const page = await browser.newPage();
   t.after(() => page.close());
-  for (const study of ["making-the-work-visible.html", "adjustable-2x2.html", "genomic-viewer-replatforming.html"]) {
+  for (const study of [...featuredStudies, "genomic-viewer-replatforming.html"]) {
     await page.goto(server.origin + route);
     await chooseCaseBriefMode(page);
     const brief = page.locator(`[data-case-brief-route="${study}"]`);
@@ -638,7 +647,7 @@ test("a missing EHR projection retains its complete ordinary card as one atomic 
   ));
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.deepEqual(projection.articles.slice(0, 2).map(article => article.route), ["making-the-work-visible.html", "adjustable-2x2.html"]);
+  assert.deepEqual(projection.articles.slice(0, featuredStudies.length).map(article => article.route), featuredStudies);
   assert.equal(projection.articles.length, projection.visibleCards - 1, "the five-route EHR card remains atomic when one source fails");
   assert.equal(projection.disclosureCount, projection.articles.length * 2, "the retained compact accounts should keep both quick scans");
   assert.equal(projection.genericFallbackCount, 0);
@@ -670,7 +679,8 @@ test("a missing EHR projection retains its complete ordinary card as one atomic 
   });
   assert.equal(
     (await page.locator("[data-filter-status]").textContent()).trim(),
-    "13 of 18 summaries are displayed in the catalog. 5 case studies remain available in their catalog cards.",
+    `${projection.articles.length} of ${projection.articles.length + expectedEhrRoutes.length} summaries are displayed in the catalog. ` +
+      `${expectedEhrRoutes.length} case studies remain available in their catalog cards.`,
   );
 
   assertTelemetry(telemetry);
@@ -696,7 +706,7 @@ test("Case Brief mode reads every static scan from file URLs without request fai
   await waitForCaseBriefProjection(page);
 
   const projection = await inspectCaseBriefProjection(page);
-  assert.deepEqual(projection.articles.slice(0, 2).map(article => article.route), ["making-the-work-visible.html", "adjustable-2x2.html"]);
+  assert.deepEqual(projection.articles.slice(0, featuredStudies.length).map(article => article.route), featuredStudies);
   assert.equal(projection.articles.length, await page.locator("template[data-case-brief-projection]").count());
   assert.equal(projection.disclosureCount, projection.articles.length * 2);
   await exerciseIndependentDisclosures(
@@ -734,7 +744,7 @@ test("WebKit preserves the Case Brief contract over HTTP and direct-file viewing
     await waitForCaseBriefProjection(page);
 
     const projection = await inspectCaseBriefProjection(page);
-    assert.deepEqual(projection.articles.slice(0, 2).map(article => article.route), ["making-the-work-visible.html", "adjustable-2x2.html"]);
+    assert.deepEqual(projection.articles.slice(0, featuredStudies.length).map(article => article.route), featuredStudies);
     assert.equal(projection.articles.length, await page.locator("template[data-case-brief-projection]").count());
     assert.equal(projection.disclosureCount, projection.articles.length * 2);
     assert.ok(projection.eras.every(era => era.visible && era.overlaps.length === 0));
