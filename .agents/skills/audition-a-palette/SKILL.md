@@ -29,6 +29,23 @@ Save the two input states and replay their outputs against the same backing. Hol
 
 Keep the same motif and voicing order for a timbre comparison. Treat a new key, chord sequence or groove as a separate arrangement. A preference between two complete arrangements leaves several possible causes.
 
+## Follow an arpeggio through the mix
+
+An arpeggio plays the notes of a chord in sequence. In the [Super Reel score](../../../collaboration/super-reel/scripts/score_cues.py), the dance figure revisits a pitch before it reaches the highest chord tone. Predict the fourth pluck. From `collaboration/super-reel/scripts`, run this with Python.
+
+```python
+from score_cues import Note, dance_bar
+
+direct = [c for c in dance_bar(0)
+          if isinstance(c.sound, Note) and c.sound.voice == "pluck"
+          and c.level > 0.1]
+print([(round(c.at - direct[0].at, 3), c.sound.pitch) for c in direct[:5]])
+```
+
+Expect `[(0.0, 66), (0.125, 70), (0.25, 73), (0.375, 70), (0.5, 77)]`. This mix puts each direct pluck above 0.1 and its echo at 0.046. Check that assumption again after a level edit. A repeated pitch can be a written note or an echo.
+
+In a scratch copy, change only the fourth degree from 1 to 3. The fourth note moves to 77 while the fifth stays at 77. Compare both versions dry, then restore the echo. If a change disappears in the mix, listen to the attack and the preceding tail separately. Restore the degree and replay the original.
+
 ## Rehearse and recover
 
 Use [the order lesson](../../../audible-patterns/README.md#does-the-order-matter) for a short example. In Halo, the second note moves from 600 ms to 500 ms within the bar. Replay the pair with `--plain`. Check the changed note and an unchanged neighbor in both versions. Use [media timing](../python-media-timing/SKILL.md) for the decoded frame and sample boundaries.
