@@ -26,6 +26,12 @@ assert "".join(take) == "ACDA"
 
 The second generator still reads from the exhausted source. Follow the [iterator protocol](https://docs.python.org/3/library/stdtypes.html#iterator-types) through wrappers. For a reusable container, [give each traversal its own iterator](https://treyhunner.com/2018/06/how-to-make-an-iterator-in-python/). For a changing file or query, identify which revision the reader should open.
 
+## Check what the receiver already did
+
+Pair unequal inputs and inspect what reached the receiver before the error. [Strict zip](https://peps.python.org/pep-0618/) checks as the caller iterates. In [the duet](../../../../audible-patterns/README.md#why-did-the-duet-end-early), four notes reach the player before the fifth request raises `ValueError`. A test that checks only the exception misses those notes.
+
+For a small finite batch that must pass the length check before delivery, build `tuple(zip(left, right, strict=True))` first. This stores each pair and consumes the inputs. Delivery itself can still fail partway through. For a stream, decide which partial deliveries the receiver can accept and where it can resume.
+
 ## Check the lifetime and cost
 
 - A tuple retains one reference per item. Freeze the fields that must survive later edits. Mutable children stay shared. See [the mixer example](../../../../audible-patterns/README.md#who-muted-the-chorus).

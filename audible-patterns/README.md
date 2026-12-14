@@ -2,6 +2,36 @@
 
 Watch Python play a phrase, predict the next note and change the code to hear your prediction. Run the commands from `audible-patterns/` with Python 3.12. The lesson tests use the standard library. [uv](https://docs.astral.sh/uv/) prepares an isolated environment for each render.
 
+## Why did the duet end early?
+
+Listen for the high D on beat five. Remove one accent and the lead stops at E. The second instrument answers on all five beats. Follow the notes and accents down to the calls Python makes to `play()`.
+
+```sh
+python3 -B -m unittest test_pairing
+uv run --isolated --no-project --python 3.12 --with numpy==2.5.5 --with pillow==11.3.0 --with av==19.1.0 --with skia-python==144.1 -- python render_pairing.py renders
+```
+
+Open `renders/why-did-the-duet-end-early.mp4` or the `-4x5` cut. Add `--plain` after `renders` to hear just the keys and reed. The [Python on screen](pairing.py) records each call to `play()`. The [mix](pair_music.py) plays those calls back one beat apart.
+
+| Start | What reaches the lead |
+| --- | --- |
+| 65 s | Ordinary `zip` yields four complete pairs and stops. |
+| 70 s | `strict=True` yields the same four pairs. Asking for the fifth raises `ValueError`. The first four calls still stand. |
+| 75 s | Building a tuple from the strict iterator catches the mismatch before the first call. The answering part plays alone. |
+| 80 s | The loop follows the notes. `next(levels, 1)` gives D a soft accent when the accents run out. |
+
+Try adding a sixth accent. Which version reports it?
+
+```python
+from pairing import checked, defaults, record
+
+for method in (checked, defaults):
+    take = record(method, "FACED", (2, 1, 1, 2, 1, 2))
+    print(take.notes, take.mismatch)
+```
+
+Use [strict pairing](https://docs.python.org/3/library/functions.html#zip) when every note needs exactly one accent. For a short score, you can afford to store the pairs before committing to a take. When accents are optional, let the notes set the length. The sixth accent stays unused. [zip_longest](https://docs.python.org/3/library/itertools.html#itertools.zip_longest) would produce a sixth pair with a placeholder for the note.
+
 ## Why did the second verse vanish?
 
 The preview plays the melody. The player gets an empty string. Follow the highlighted Python line to see who read the notes first.

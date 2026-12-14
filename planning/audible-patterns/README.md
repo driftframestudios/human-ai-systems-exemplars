@@ -46,6 +46,8 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 [Why did the second verse vanish?](../../audible-patterns/README.md#why-did-the-second-verse-vanish) sends a generator through a preview and a player. Listen to the [mallet line](score.md#keep-the-drums-running-through-an-empty-verse) at 60 and 67.5 seconds. The last note in the list changes both times. Which player hears the edit?
 
+[Why did the duet end early?](../../audible-patterns/README.md#why-did-the-duet-end-early) plays the same four notes at 65 and 70 seconds. [Follow the answer](score.md#give-the-answer-its-own-clock) at 75 seconds. Which line moved the error ahead of the first call to `play()`?
+
 | You want to | Start here | Leave the next editor |
 | --- | --- | --- |
 | Teach one Python behavior | [Patterns and counterexamples](patterns.md) | A prediction, an edit and an observation that distinguishes it from a plausible mistake |
@@ -55,7 +57,7 @@ Start with a prediction. Which note will play next? Which voice will wait? What 
 
 ## Pick the next cut
 
-**Why did the duet end early?** Pair a melody with a shorter list of accents. Listen for the last note when Python uses ordinary `zip`. Try `strict=True` to catch an incomplete score, then choose a default accent for a part where the shorter list was intentional. Decide whether to validate the whole phrase before the first sound plays.
+**Who changed the tempo?** Save a callback for each tempo in a loop. Play them after the loop finishes. Predict which tempo each callback reads, then capture the current value with a default argument. Keep a steady click under both takes.
 
 Film one comparison at a time. Preserve a plain take when adding a flourish. Ask a fresh listener to point to the first difference and a silent viewer to name its cause. If both miss it, simplify the arrangement or hold the shot longer. Decide whether the lesson needs another take before building a new tool.
 
