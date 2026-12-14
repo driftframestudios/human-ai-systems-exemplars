@@ -81,6 +81,24 @@
       "selection_basis": "The primary route manifest projects this structured-head image at the production origin."
     },
     {
+      "token": "PUBLIC_URL_ASSET_CODE_TO_SCORE_TOUR",
+      "authority_class": "asset",
+      "role": "primary_asset",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour.webp",
+        "media_type": "image/webp"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/img/debriefs/code-to-score/tour.webp",
+      "allowed_carriers": [
+        "jsonld",
+        "open_graph_image",
+        "twitter_image"
+      ],
+      "selection_basis": "The tour shows the studio in the case study’s social preview and structured data."
+    },
+    {
       "token": "PUBLIC_URL_ASSET_COLLABORATION_SKILL_AFFORDANCE_FIELD",
       "authority_class": "asset",
       "role": "primary_asset",
@@ -1048,6 +1066,39 @@
         "jsonld"
       ],
       "selection_basis": "The primary page route and authored structured-data fragment establish this complete public identifier."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/code-to-score.html"
+      },
+      "fragment": null,
+      "expected_url": "https://vik.guru/code-to-score.html",
+      "allowed_carriers": [
+        "canonical",
+        "jsonld",
+        "open_graph_url",
+        "sitemap"
+      ],
+      "selection_basis": "The Showcase case study uses the indexed route in the primary route manifest."
+    },
+    {
+      "token": "PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF_ARTICLE",
+      "authority_class": "page",
+      "role": "primary_retrieval",
+      "owner": {
+        "type": "primary_route_manifest",
+        "source_path": "context-canvas-project-surface/context-canvas/code-to-score.html"
+      },
+      "fragment": "article",
+      "expected_url": "https://vik.guru/code-to-score.html#article",
+      "allowed_carriers": [
+        "jsonld"
+      ],
+      "selection_basis": "The case study uses the article fragment as its structured-data identity."
     },
     {
       "token": "PUBLIC_URL_PAGE_COLLABORATION_SKILLS",

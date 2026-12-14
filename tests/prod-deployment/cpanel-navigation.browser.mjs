@@ -8,7 +8,7 @@ import { browserLaunchOptions, startStaticServer } from '../../tools/core-archit
 
 const catalog = '/showcase/';
 const catalogCanonical = 'https://vik.guru/showcase/';
-const cases = ['/making-the-work-visible/', '/adjustable-2x2/', '/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
+const cases = ['/code-to-score/', '/making-the-work-visible/', '/adjustable-2x2/', '/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
 
 test('printed links, Showcase previews and the About Studio work from the built cPanel root', async t => {
   const root = path.resolve(process.argv[2] ?? '.prod-projection-build/primary-public');
@@ -52,7 +52,7 @@ test('printed links, Showcase previews and the About Studio work from the built 
   }
 
   const rail = page.locator('nav[aria-label="Catalog entries"] a');
-  for (const [index, id] of ['catalog-making-the-work-visible', 'catalog-adjustable-2x2'].entries()) {
+  for (const [index, id] of ['catalog-code-to-score', 'catalog-making-the-work-visible', 'catalog-adjustable-2x2'].entries()) {
     const card = page.locator('[data-debrief-list] > li').nth(index);
     await expect(card).toHaveAttribute('id', id);
     await expect(rail.nth(index)).toHaveAttribute('href', '#' + id);

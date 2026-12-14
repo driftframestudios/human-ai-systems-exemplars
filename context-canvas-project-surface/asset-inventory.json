@@ -4,6 +4,35 @@
   "scope": "primary_and_iframe_selected_images",
   "families": [
     {
+      "id": "context-canvas.debrief-media.code-to-score",
+      "selector": {
+        "prefix": "context-canvas-project-surface/img/debriefs/code-to-score/"
+      },
+      "semantic_owner": "Building Code to Score",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "Compare the guitar and pluck patterns, then see how a late message leaves a rest in the score.",
+          "accessibility_text_owner": "The case study figures, Showcase card and catalog preview."
+        }
+      ],
+      "build_consumers": [
+        "production_projection",
+        "public_reference_materializer"
+      ],
+      "public_path_standing": {
+        "standing": "source_root_relative_path_preserved",
+        "source_root": "context-canvas-project-surface"
+      },
+      "source_relationship": {
+        "standing": "accepted_generated_asset",
+        "provenance_owner_path": "context-canvas-project-surface/context-canvas/code-to-score.html",
+        "lineage_standing": "The Code to Score tour supplies both 1920 × 1080 captures. Rings shows the plucks one step earlier. Stream shows the final message arriving at 3,401 ms."
+      },
+      "recovery_condition": "Capture Take B in Rings and Stream, then regenerate the smaller WebP images.",
+      "semantic_authority_path": "context-canvas-project-surface/context-canvas/code-to-score.html"
+    },
+    {
       "id": "context-canvas.debrief-media.making-the-work-visible",
       "selector": {
         "prefix": "context-canvas-project-surface/img/debriefs/making-the-work-visible/"
@@ -655,6 +684,26 @@
   ],
   "variant_groups": [
     {
+      "id": "code-to-score-tour",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/code-to-score/tour.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/tour-480.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/tour-960.webp"
+      ],
+      "profile_standing": "The Showcase card uses 480w and 960w images from the 1920w capture.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the Showcase card at both widths."
+    },
+    {
+      "id": "code-to-score-deadline",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/code-to-score/deadline.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/deadline-480.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/deadline-960.webp"
+      ],
+      "profile_standing": "The catalog preview uses 480w and 960w images from the 1920w capture.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the catalog preview at both widths."
+    },
+    {
       "id": "investment-studio-archive-browser-notes",
       "members": [
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes.webp",
@@ -1091,6 +1140,78 @@
     }
   ],
   "overrides": [
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour-480.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.tour.width-480",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "Compare the pluck positions with the guitar on the two rings.",
+          "accessibility_text_owner": "The Code to Score Showcase card."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-480-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the Showcase card at both widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour-960.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.tour.width-960",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "Compare the pluck positions with the guitar on the two rings.",
+          "accessibility_text_owner": "The Code to Score Showcase card."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the Showcase card at both widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline-480.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.deadline.width-480",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See which note arrived too late to play.",
+          "accessibility_text_owner": "The Code to Score catalog preview."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-480-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the catalog preview at both widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline-960.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.deadline.width-960",
+      "roles": [
+        {
+          "id": "catalog_orientation",
+          "visitor_job": "See which note arrived too late to play.",
+          "accessibility_text_owner": "The Code to Score catalog preview."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-catalog-card-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and check the catalog preview at both widths."
+    },
     {
       "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",
       "semantic_key": "context-canvas.debrief-media.adjustable-2x2.freight-desktop.width-480",
