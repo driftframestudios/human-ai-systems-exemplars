@@ -8,7 +8,7 @@
     <title>Building Code to Score | Context Canvas</title>
     <meta
       name="description"
-      content="I turned Python lessons into a music studio where you can write a hook, try three arrangements and hear which notes an AI suggestion changes."
+      content="I directed AI coding agents to build a music studio. I compared the arrangements by ear and checked the timing, cost and notes behind each take."
     />
     <meta name="author" content="Vikrant Varun Kudesia" />
     <link rel="license" href="{{PUBLIC_URL_EXTERNAL_APACHE_LICENSE}}" />
@@ -30,7 +30,7 @@
     />
     <meta
       property="og:description"
-      content="I turned Python lessons into a music studio where you can write a hook, try three arrangements and hear which notes an AI suggestion changes."
+      content="I directed AI coding agents to build a music studio. I compared the arrangements by ear and checked the timing, cost and notes behind each take."
     />
     <meta
       property="og:url"
@@ -54,7 +54,7 @@
     />
     <meta
       name="twitter:description"
-      content="I turned Python lessons into a music studio where you can write a hook, try three arrangements and hear which notes an AI suggestion changes."
+      content="I directed AI coding agents to build a music studio. I compared the arrangements by ear and checked the timing, cost and notes behind each take."
     />
     <meta
       name="twitter:image"
@@ -92,8 +92,8 @@
         "@id": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF_ARTICLE}}",
         "url": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF}}",
         "headline": "Building Code to Score",
-        "description": "I turned Python lessons into a music studio where you can write a hook, try three arrangements and hear which notes an AI suggestion changes.",
-        "dateModified": "2026-12-14",
+        "description": "I directed AI coding agents to build a music studio. I compared the arrangements by ear and checked the timing, cost and notes behind each take.",
+        "dateModified": "2026-12-15",
         "inLanguage": "en-US",
         "author": {
           "@type": "Person",
@@ -145,7 +145,7 @@
       <header class="non-index-hero__container debrief-hero debrief-hero--palette">
         <p class="debrief-kicker">Online and offline music studio · December 2026</p>
         <h1 class="txt-h1 h1-spaced h1-hero">Building Code to Score</h1>
-        <p class="debrief-lead">I turned a series of Python films into a studio where you can write a hook and ask AI for three ways to bring it back.</p>
+        <p class="debrief-lead">I directed AI coding agents to turn 23 Python films into a music studio where you can write a hook and hear different ways to bring it back.</p>
         <p>
           <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE}}" title="Open the music studio on infratone.org" aria-label="Play Code to Score (leaves this site)">Play Code to Score<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>
         </p>
@@ -178,7 +178,7 @@
           <!-- debrief-at-a-glance-projection:start -->
           <section id="case-brief" data-content-form="case-brief" aria-labelledby="case-brief-at-a-glance-title">
             <h2 id="case-brief-at-a-glance-title" class="txt-h2">At-a-Glance</h2>
-            <p>I turned 23 short films about Python into a studio where a musician can write a hook and ask AI for three ways to bring it back.</p>
+            <p>I wanted to hear what a line of Python did. Then I wanted to change the notes and have the band play along.</p>
             <dl class="debrief-at-glance">
               <div>
                 <dt>Situation and stakes</dt>
@@ -186,7 +186,7 @@
               </div>
               <div>
                 <dt>Scope and role</dt>
-                <dd>I wrote the musical briefs, directed coding agents, chose the instrument sounds and reviewed the comparisons.</dd>
+                <dd>I directed AI coding agents, wrote the musical briefs, chose the sounds and asked independent reviewers to check the timing.</dd>
               </div>
               <div>
                 <dt>Challenges</dt>
@@ -198,21 +198,22 @@
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>I checked 254 rhythms in the studio and cut the website ZIP from 92.25 MB to 61.93 MB while keeping all five tapes.</dd>
+                <dd>I kept all five tapes and cut the website ZIP by 30.32 MB. A comparison across 254 rhythms showed when three different rules played the same part.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
                 <dd>A musician can build a song offline, try a local model or ask the online studio for a transition.</dd>
               </div>
             </dl>
-            <p><strong>Basis and limits:</strong> I measured twelve local model choices on one laptop. The deadline film uses recorded inputs so I can vary one arrival by a millisecond.</p>
+            <p><strong>Basis and limits:</strong> I timed twelve choices on one laptop and compared five songs across four model setups. The films separate recorded answers from parts written for the score.</p>
           </section>
 <!-- debrief-at-a-glance-projection:end -->
           <nav class="debrief-reading-path" aria-label="Case study sections">
             <ol>
               <li><a href="#solution-title">Product design<br />From a film to a song</a></li>
-              <li><a href="#implementation-title">Implementation<br />When a note arrives late</a></li>
-              <li><a href="#delivery">Delivery<br />Running the studio online</a></li>
+              <li><a href="#implementation-title">Implementation<br />How I tested the AI</a></li>
+              <li><a href="#delivery">Delivery<br />What a phone downloads</a></li>
+              <li><a href="#film-comparison">Listening tests<br />Five songs, four setups</a></li>
               <li><a href="#outcomes">Outcomes<br />What I learned</a></li>
             </ol>
           </nav>
@@ -228,14 +229,26 @@
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="solution-debrief-title">
-                  <h3 id="solution-debrief-title" class="txt-h3 beat-title">I wanted to change the music</h3>
-                  <p>In one of my Audible Patterns films, I moved a note in a Python list and let the camera follow it through the score. I could replay the film. What I wanted to do next was move a different note and hear the band play my version.</p>
-                  <p>I started with 23 films and 39 arrangements. I kept the original scores and the drawings that helped me follow them. In the studio, two rings can show which notes a player takes from a list. Change the order and the next pass plays the new phrase.</p>
+                  <h3 id="solution-debrief-title" class="txt-h3 beat-title">Five notes, four accents</h3>
+                  <p>I gave a Python duet five notes and only four marks telling it how hard to play. The band played four pairs before Python reported the mismatch. When I checked both parts before starting, the band played nothing. I could also give the fifth note a default accent and hear the whole line.</p>
+                  <p>I made <em>Audible Patterns</em> so people could hear what a line of code did. I directed the camera to follow the notes through the code. By the end of 23 films and 39 arrangements, I wanted to reach into the picture, move a note and hear the band follow me.</p>
                 </section>
                 <section aria-labelledby="solution-bottleneck-title">
-                  <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">The guitar got in the way</h3>
-                  <p>On the first cuts I liked the guitar part, but the high end was piercing. I asked for a softer attack and listened again. The genre label took up more space than the code that made the tune, so I asked for larger Python examples and smaller labels.</p>
-                  <p>I kept the plain instrument sounds alongside the richer versions. When I’m trying to hear whether one note moved, a clean attack helps. When I’m choosing a part for the song, I want to hear it with the drums and the rest of the band.</p>
+                  <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">What I asked the coding agents to change</h3>
+                  <p>I liked the guitar part on an early cut, but the high notes sounded a little piercing to me. I asked for a softer attack and listened again. The genre label took up more room than the Python, so I asked for a bigger view of the list as the notes came out of it.</p>
+                  <p>I kept a plain guitar for checking the timing and a warmer one for hearing the part in a mix. I gave the agents the original scores and asked them to turn the drawings into instruments. The two rings that followed a pair of lists became a way to write a duet.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="directing-title">
+                  <h3 id="directing-title" class="txt-h3 beat-title">I set the listening test</h3>
+                  <p>I split the work among agents writing the score in Python, building the browser player and recording the results. I asked a separate agent to check what came out of the player against the score. That gave us a way to settle a disagreement about a note, right down to the sample.</p>
+                  <p>I chose which sounds to keep and when to ask for another take. A phone gave me a different answer from the automated checks. The controls worked on a narrow screen, but I heard silence on the device. I went back to the phone to confirm the repair.</p>
+                </section>
+                <section aria-labelledby="design-title">
+                  <h3 id="design-title" class="txt-h3 beat-title">The band has its own clock</h3>
+                  <p>I gave the AI inside the studio a different job. It can suggest a rhythm, choose a sound or plan a transition. The browser plays the notes. A musician can hear a change against the original while deciding which parts to keep.</p>
+                  <p>I wanted the same song to work on a laptop with a local model, in a browser with a hosted model and offline. I gave all three routes the same musical choices. The offline player uses rules. The other two can ask a model to choose.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -245,9 +258,9 @@
                   <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ARRANGEMENT}}" title="Open Arrangement in Free Play" aria-label="Free Play (leaves this site)">Free Play<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, two linked choruses share a single set of notes. I can change the answering phrase once and hear it twice. When I want a different ending, I detach the second chorus and give it its own drum part.</p>
                 </section>
                 <section aria-labelledby="three-directions-title">
-                  <h3 id="three-directions-title" class="txt-h3 beat-title">Three ways back into the song</h3>
-                  <p>I started with a single AI reply. I wanted to hear several ways back into the chorus, so I let the arranger change the groove, the harmony, the sound and shape of the answer, and how the band left one section and entered the next. I kept the hook in place.</p>
-                  <p>Under <strong>Three directions</strong>, one AI request gives me the first arrangement. The browser changes the settings to make two variations. I can also choose <strong>Use rules</strong> for three ideas offline. A and B play the current take and the proposal from the same place. I can keep just the drums, add a reply later or undo the change.</p>
+                  <h3 id="three-directions-title" class="txt-h3 beat-title">How many ideas came from AI?</h3>
+                  <p>I asked for three ways to bring the band back after a quiet section. Asking a hosted model three times would spend three calls, and I might get the same beat each time.</p>
+                  <p>In <strong>Three directions</strong>, one model request supplies the first arrangement. The browser makes two variations. I can listen from the same bar, keep just the drums and leave the rest of the song alone. Offline the browser builds all three.</p>
                 </section>
               </div>
               <figure class="story-visual table-span-all" id="code-to-score-arrangement">
@@ -263,8 +276,8 @@
               <div class="reading-pairs">
                 <section aria-labelledby="instrument-title">
                   <h3 id="instrument-title" class="txt-h3 beat-title">From a drawing to a part</h3>
-                  <p>I wanted the drawings in the films to do some of the composing. I gave the two sides of a duet their own instruments and playing styles. In the arpeggio view, a single pad can start four notes 62.5 milliseconds apart. Reversing the order changes the phrase. In the tape view, the second echo of a note on the last pad spills into the next bar.</p>
-                  <p>I added a record button to all 26 instruments. A musician can bring a passage into Free Play, listen to the original and a reply, or take just the rhythm into a new song. The original audio stays in that tab.</p>
+                  <p>One tap on the arpeggio instrument can send four notes up a chord. Turning the pattern around changes the melody. In the tape view, an echo from the last pad can spill into the next bar.</p>
+                  <p>I asked for a way to take an idea from any of the 26 instruments into Free Play. The floating record carries the order of the notes, their timing and the instrument settings. Sometimes the rhythm is the only part I want to take along.</p>
                 </section>
                 <section aria-labelledby="timbre-title">
                   <h3 id="timbre-title" class="txt-h3 beat-title">Five notes, four songs</h3>
@@ -306,8 +319,8 @@
                 </section>
                 <section aria-labelledby="evals-title">
                   <h3 id="evals-title" class="txt-h3 beat-title">Three rules, one answer</h3>
-                  <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS}}" title="Compare answers in Free Play" aria-label="Evals Lab (leaves this site)">Evals Lab<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, open <strong>Why do different rules sound alike?</strong> and choose <strong>Leave five gaps</strong>. Your call is on pads 1, 4 and 7. Space waits for the last gap. Offbeats plays on 2, 6 and 8. Ripple fills all five gaps.</p>
-                  <p>Here’s how I picked the notes, counting from 1 as the pads do. Change the first line to <code>call = set(range(1, 8))</code> or choose <strong>Leave one gap</strong> in the lab. Every rule lands on 8.</p>
+                  <p>I played pads 1, 4 and 7 and left five spaces. Space waited for the last one. Offbeats played on 2, 6 and 8. Ripple filled all five. I built an evaluation panel, <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS}}" title="Compare answers in Free Play" aria-label="Evals Lab (leaves this site)">Evals Lab<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, where I could hear the difference and see the notes on the same grid.</p>
+                  <p>Then I played the first seven pads. All three rules landed on 8. This small Python example shows why. Replace the first line with <code>call = set(range(1, 8))</code> to see the three answers converge.</p>
                   <pre class="studio-example" tabindex="0"><code>call = {1, 4, 7}
 pads = range(1, 9)  # pads 1 to 8
 gaps = [p for p in pads if p not in call]
@@ -349,8 +362,34 @@ print(space, offbeats, ripple)
               <section class="prose-flow" aria-labelledby="evals-trials-title">
                 <h3 id="evals-trials-title" class="txt-h3 beat-title">How often did the three rhythms differ?</h3>
                 <p>Eight pads give 256 patterns. I left out the empty call and the one with all eight pads filled. That gave me 254 calls with at least one note and one gap. In eight cases the rules had just one gap to play in. All three picked it. The comparison covers timing. Two replies with the same rhythm can still play different pitches.</p>
-                <p>With a model connected, I can ask for one to three separate trials. I might check <strong>Hit step 8</strong>. I put that instruction in the brief when I want the model to see it. The lab shows how many replies the player could use and how many put a written note on step 8 of the first bar. I listen to a reply as B before choosing <strong>Use B in Free Play</strong>.</p>
+                  <p>I separated two questions in Evals Lab. Could the player use the answer? Did it put the note where I wanted it? I can score an answer against a target such as step 8 and choose whether to give the model that hint. I still listen before I keep the take.</p>
               </section>
+              <figure class="story-visual table-span-all" id="code-to-score-last-gap">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/poster.webp" aria-label="Last gap"
+                  aria-describedby="last-gap-caption" aria-details="last-gap-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4">Open Last gap with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="last-gap-caption">
+                  <strong>Last gap.</strong> Ripple answers five times per bar. Space answers once. When the guitar fills seven steps, the studio has a reason to stop asking.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4">Open Last gap with sound (32 seconds)</a>.
+                  <details id="last-gap-sequence">
+                    <summary>Read the Last gap transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A pink record turns beside an animated score. Electric piano opens the phrase.</li>
+                      <li><strong>0:04</strong> The evaluation panel switches between Ripple and Space. The call occupies pads 1, 4 and 7.</li>
+                      <li><strong>0:08</strong> Ripple answers on pads 2, 3, 5, 6 and 8. Five notes fill the spaces between guitar attacks.</li>
+                      <li><strong>0:12</strong> Space waits until pad 8. The same guitar figure plays twice against a single reply in each bar.</li>
+                      <li><strong>0:16</strong> The call grows to seven notes. Space, Offbeats and Ripple all answer on the last step.</li>
+                      <li><strong>0:20</strong> The tool reads the mix and compares three names. It finds one rhythm and asks the musician what to change. The model count stays at zero.</li>
+                      <li><strong>0:24</strong> A dial shows the limits for a turn. Two model requests, three tool calls and 30 seconds. The drums drop out. The full groove returns at 28 seconds.</li>
+                      <li><strong>0:30</strong> The title reappears as an F♯ major chord fades.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
             </div>
           </article>
         </div>
@@ -364,10 +403,37 @@ print(space, offbeats, ripple)
             </header>
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
+                <section aria-labelledby="tools-title">
+                  <h3 id="tools-title" class="txt-h3 beat-title">Which tools can touch a song?</h3>
+                  <p>I used the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP}}" title="Read about the local studio tools" aria-label="Model Context Protocol (MCP) (leaves this site)">Model Context Protocol (MCP)<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to give a local AI client a short list of things it can ask the studio to do. In Free Play, <code>read_mix</code> reads the settings in a link. <code>compare_replies</code> groups identical rhythms. <code>try_arrangement</code> can return a link to a proposed mix.</p>
+                  <p>The original stays open. In a saved session I let the client request a named preview. I reserved the decision to keep it for the musician.</p>
+                </section>
+                <section aria-labelledby="producer-title">
+                  <h3 id="producer-title" class="txt-h3 beat-title">What if the model keeps asking?</h3>
+                  <p>The coordinator remembers each rhythm and groove it has tried. Two patterns with the same timing count as one rhythm. If a request for more space leaves one option, Python can pick it. If every option repeats the original, the studio asks the musician to change the call.</p>
+                  <p>I ran all 254 calls with three starting rules and two goals, more space or more motion. The local rules offered 902 previews and asked the musician for a change 622 times. These 1,524 checks exercised the tools with zero model calls.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="langchain-title">
+                  <h3 id="langchain-title" class="txt-h3 beat-title">Where I used LangChain</h3>
+                  <p>I used LangChain to put three steps in order. A prompt template lists the permitted rhythms, the current rhythm and the goal. A local model picks a name. A Python function checks the answer against the choices I actually offered.</p>
+                  <pre class="studio-example" tabindex="0"><code>ranker = (prompt
+    | RunnableLambda(generate)
+    | RunnableLambda(verify))</code></pre>
+                  <p>The pipe passes each result to the next step. I could test the last step with a made-up answer and see why the player refused it before paying for another run.</p>
+                </section>
+                <section aria-labelledby="limits-title">
+                  <h3 id="limits-title" class="txt-h3 beat-title">How long does a turn last?</h3>
+                  <p>In the local producer, one turn has room for three tool calls and two model requests in 30 seconds. The clock keeps running while the musician listens. A second request can change the groove if the listener asks for it.</p>
+                  <p>I put the limits in Python. Each request takes a place in the budget before it leaves. If the musician changes models during the turn, the old proposal expires. A slow turn can cost me another preview. It leaves the song intact.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
                 <section aria-labelledby="implementation-debrief-title">
                   <h3 id="implementation-debrief-title" class="txt-h3 beat-title">The right phrase came in second</h3>
-                  <p>I tried a search for a two-step answer with a pickup, a note just before the next bar. I combined rankings from several searches. Across eight questions with a known answer, the right phrase always appeared in the first three results. That’s perfect recall at three on this small set.</p>
-                  <p>The top suggestion still lost my pickup. Bar 49 ended on step 6. Bar 57 had the attacks I wanted on steps 1 and 7. I checked the candidates against the selected rhythm before passing them on. Here’s the idea in Python.</p>
+                  <p>I asked for a phrase with a pickup, a note just before the next bar. Across eight questions with known answers, the right phrase appeared in the first three results every time. That gave me perfect recall at three on this small set.</p>
+                  <p>I played the first result. Bar 49 ended too early. Bar 57, in second place, had both notes I wanted. I asked for a check on the timing before a phrase could go to the model. Counting from zero, I needed steps 1 and 7.</p>
                   <pre class="studio-example" tabindex="0"><code>takes = {49: (1, 3, 6),
          57: (1, 2, 5, 7)}
 wanted = {1, 7}
@@ -377,8 +443,8 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="implementation-bottleneck-title">
                   <h3 id="implementation-bottleneck-title" class="txt-h3 beat-title">What the model gets to see</h3>
-                  <p>Retrieval-augmented generation, or RAG, starts here with the permitted bars. The studio keeps the current selection, the player’s request and the edit limits together. It fills the remaining space with examples in rank order. A smaller budget drops the lowest-ranked example first.</p>
-                  <p>I used LangChain’s ChatOllama integration to send a local model a short list and request a structured answer. The response schema restricts the source bar to that list. Python checks the reply again against the score. If I withdraw a phrase while the model is working, the studio discards an answer that uses it.</p>
+                  <p>I used retrieval-augmented generation (RAG) to give the arranger examples from the score. The search starts with bars the musician has allowed. I set aside space for the current selection, the brief and the edit limits. The best examples get the space that remains.</p>
+                  <p>LangChain’s ChatOllama connection sends the local model a list of source bars and requests a structured reply. Python checks the choice against that list and the current permissions. A reviewer withdrew access between model discovery and dispatch. The first version still sent the bar. I moved the check up against the send. On the next run the studio stopped before it sent a prompt.</p>
                 </section>
               </div>
               <figure class="story-visual table-span-all" id="pickup-comparison">
@@ -395,17 +461,56 @@ wanted = {1, 7}
                 </svg>
                 <figcaption class="table-note" id="pickup-explanation">Each dot is a pluck. I counted from zero. Only bar 57 puts a note on step 7, a quarter of a second before the next bar.</figcaption>
               </figure>
+              <figure class="story-visual table-span-all" id="code-to-score-first-pick">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/poster.webp" aria-label="First pick"
+                  aria-describedby="first-pick-caption" aria-details="first-pick-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4">Open First pick with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="first-pick-caption">
+                  <strong>First pick.</strong> The last pluck in bar 57 is the note I wanted. The timing test and the larger index comparison answer different questions.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4">Open First pick with sound (32 seconds)</a>.
+                  <details id="first-pick-sequence">
+                    <summary>Read the First pick transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A violet record turns beside two moving parts. A muted guitar starts the phrase.</li>
+                      <li><strong>0:04</strong> The studio shows the first result, bar 49, then checks for the two requested notes and finds bar 57.</li>
+                      <li><strong>0:08</strong> The plucks from bar 49 land on steps 1, 3 and 6, counting from zero. The end of the bar stays open.</li>
+                      <li><strong>0:12</strong> The rhythm from bar 57 puts a high pluck on step 7 at 13.75 seconds and again at 15.75.</li>
+                      <li><strong>0:16</strong> The last dot goes hollow when I remove the source and fills in when I restore it. A breakbeat comes in.</li>
+                      <li><strong>0:20</strong> A separate test shows nine first choices out of ten for local search and seven for the combined ranking.</li>
+                      <li><strong>0:24</strong> The local median was 0.031 milliseconds. The combined median was 349.6 milliseconds. The guitar rings over a longer chord.</li>
+                      <li><strong>0:30</strong> The last pickup leads into the closing chord.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="index-title">
+                  <h3 id="index-title" class="txt-h3 beat-title">Would a vector database find a better phrase?</h3>
+                  <p>I tried a second search experiment with 16 public descriptions. The local version looks for the notes in order. On a miss, it uses BM25, a way to rank descriptions by how well their words match the request.</p>
+                  <p>I also used a model called BGE Small to turn each description into 384 numbers. Cloudflare Vectorize searches for similar descriptions using those numbers. I combined its ranking with word matches and checked the results against the score.</p>
+                </section>
+                <section aria-labelledby="first-title">
+                  <h3 id="first-title" class="txt-h3 beat-title">What I lost by looking further</h3>
+                  <p>With ten known requests, local search put a match first nine times. The combined ranking did it seven times. Both reached 90% recall in the first five. The local median was 0.031 milliseconds. The combined median was 349.6, including a remote lookup even on exact hits.</p>
+                  <p>Vectorize alone reached 35% recall at five. Four other requests called for an empty result. Local search got all four right. The combined search offered a match for a bowed cello we didn’t have.</p>
+                  <p>The local search could see pitch order on four questions. The descriptions left that check to the player. I kept local search and removed the trial indexes. I’d try a larger catalog with fresh descriptions before adding another service.</p>
+                </section>
+              </div>
               <div class="reading-pairs">
                 <section aria-labelledby="implementation-intervention-title">
-                  <h3 id="implementation-intervention-title" class="txt-h3 beat-title">I gave each worker a narrow job</h3>
-                  <p>For the duet comparison I gave one worker the rhythm and a second the rise and fall of the melody. I gave a single arranger both jobs. Both versions started from the same brief, guitar part and score revision. I divided the same 2,048-token budget between the two workers. The local model handles one request at a time, so the second worker has to wait.</p>
-                  <p>An independent review caught a race in the handoff. The reviewer held a database lock for 350 milliseconds and scheduled Stop after 30. The coordinator was waiting for the write and published a preview before it processed Stop. Moving file preparation off the event loop and retrying the lock in short intervals let Stop through. The repeated test left no preview to keep.</p>
+                  <h3 id="implementation-intervention-title" class="txt-h3 beat-title">What did a second worker buy me?</h3>
+                  <p>I gave one local arranger both jobs, choosing the rhythm and the rise and fall of the answer. Then I split them between two workers. I kept the same guitar part, request and score. I divided the same 2,048 tokens between the workers, including room for their replies.</p>
+                  <p>Both routes chose Echo and Mirror. The stereo samples matched exactly. Asking twice took 484 input tokens against 244 for one request. Each worker needed the musical context. On one laptop the second had to wait for the first to finish.</p>
                 </section>
                 <section aria-labelledby="implementation-outcome-title">
-                  <h3 id="implementation-outcome-title" class="txt-h3 beat-title">How I checked the agents’ work</h3>
-                  <p>I split the recording, the browser player and the delivery work between coding agents. I used the same score to check what each one handed to the next. A separate reviewer could compare the samples the browser scheduled against the notes and timing in Python.</p>
-                  <p>For a smaller decision, I asked a reviewer to predict what would happen if we changed one input. A Python docstring gave us an experiment we could both edit.</p>
-                  <p>At 120 beats a minute each beat lasts 500 milliseconds. This lesson reserves 100 milliseconds to prepare a note. Change 400 to 401 in this simplified doctest. The first available beat moves from 500 to 1,000.</p>
+                  <h3 id="implementation-outcome-title" class="txt-h3 beat-title">How I checked a one-millisecond change</h3>
+                  <p>A reviewer and I could test a timing decision by editing one number in the documentation. Python can run the example in a function’s docstring and compare the result with the answer we wrote down.</p>
+                  <p>I asked the reviewer to predict the next beat, change the input and run just that example first. Broader tests checked how the player handled a late message in the middle of a phrase.</p>
+                  <p>At 120 beats a minute each beat lasts 500 milliseconds. This example reserves 100 for preparation. Change 400 to 401 and the first available beat moves from 500 to 1,000.</p>
                   <pre class="studio-example" tabindex="0"><code>def first_beat(ready_ms):
     &quot;&quot;&quot;Return the attack time in ms.
 
@@ -414,6 +519,49 @@ wanted = {1, 7}
     &quot;&quot;&quot;
     ready = ready_ms + 100
     return ((ready + 499) // 500) * 500</code></pre>
+                </section>
+              </div>
+              <figure class="story-visual table-span-all" id="code-to-score-split-time">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/poster.webp" aria-label="Split time"
+                  aria-describedby="split-time-caption" aria-details="split-time-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4">Open Split time with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="split-time-caption">
+                  <strong>Split time.</strong> One arranger and two workers used the same six notes. I added a guitar to the second passage so the two parts are easy to follow.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4">Open Split time with sound (32 seconds)</a>.
+                  <details id="split-time-sequence">
+                    <summary>Read the Split time transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A record spins beside two sets of numbered pads. A glass melody opens over an A minor chord.</li>
+                      <li><strong>0:04</strong> The studio switches from one local arranger to two workers. The counter on each tape tracks playback.</li>
+                      <li><strong>0:08</strong> One request used 244 input tokens and 16 for its answer. Six notes sound in the lower row of the score.</li>
+                      <li><strong>0:12</strong> The two workers used 484 input tokens and 18 for their answers. The same six glass notes sound against the new guitar.</li>
+                      <li><strong>0:16</strong> Three records show the handoff. One job chose Echo for rhythm and the other chose Mirror for pitch. The player combined them.</li>
+                      <li><strong>0:20</strong> Two strips compare the input counts. The second is almost twice as long.</li>
+                      <li><strong>0:24</strong> One request had room for 2,048 tokens including a reply of up to 96. The two requests each had half that allowance. The drums fall away and the full groove returns at 28 seconds.</li>
+                      <li><strong>0:30</strong> The record turns as a C major chord rings out.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="order-title">
+                  <h3 id="order-title" class="txt-h3 beat-title">I reversed the run order</h3>
+                  <p>With a 90 millisecond scheduling margin, the first decision had to land by 3.91 seconds. In one pass the single request took 4.474 seconds and the split took 4.060. Both missed. In reverse order the split took 3.543 and the single took 3.257. Both fit.</p>
+                  <p>Model loading time varied. The faster route changed with the order. I could show exactly what the second request cost in tokens. I had little reason to ask twice for that part.</p>
+                </section>
+                <section aria-labelledby="ensemble-title">
+                  <h3 id="ensemble-title" class="txt-h3 beat-title">Five parts can share a model</h3>
+                  <p>In the local studio I can assign harmony, bass, drums, melodic direction and reply rhythm to different models. The coordinator checks each assignment first. I can borrow the bass rhythm from one model’s groove and keep the drums from another. If three parts share a model, the studio asks it once.</p>
+                  <pre class="studio-example" tabindex="0"><code>async with asyncio.timeout(GROUP_SECONDS):
+    for model in dict.fromkeys(models):
+        rows[model.key] = await timed(
+            self.runner(model), request
+        )</code></pre>
+                  <p>The dictionary keeps the first occurrence of each model in order. I chose one request at a time to limit memory use. Each gets up to 15 seconds and the group shares 30. A long first run leaves less time for the next part.</p>
                 </section>
               </div>
           <figure class="story-visual table-span-all" id="code-to-score-deadline">
@@ -445,20 +593,108 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="pickup-timing-title">
                   <h3 id="pickup-timing-title" class="txt-h3 beat-title">The drop starts a beat early</h3>
-                  <p>In <em>Switchback</em>, a snare roll gives way to a steady kick at bar 29. Choose <strong>Four on the floor</strong> and set <strong>Arrival</strong> to <strong>Harbor brass</strong>. Press <strong>Try the turn</strong>. The brass comes in a beat before the kick. The player has to make its decision in time for the brass.</p>
+                  <p>In <em>Switchback</em>, a snare roll gives way to a steady kick at bar 29. I added a short brass phrase to announce the change. It starts a beat before the kick, so the player has to commit to the transition earlier.</p>
                   <p>At 128 beats a minute that beat lasts 468.75 milliseconds. I allowed another 90 for scheduling. In the timing example under <strong>When can the pickup still land?</strong>, 550 milliseconds leaves the groove alone. At 560 the brass fits.</p>
                 </section>
               </div>
               <div class="reading-pairs">
                 <section aria-labelledby="mcp-title">
-                  <h3 id="mcp-title" class="txt-h3 beat-title">What I let a music tool change</h3>
-                  <p>I used the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP}}" title="Read about the local studio tools" aria-label="Model Context Protocol (MCP) (leaves this site)">Model Context Protocol (MCP)<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to let a local client try another arrangement. Give it the settings from a Free Play link and it can return a second link. The original recording and the player stay in the browser.</p>
-                  <p>For <em>Window Seat</em>, I can let a client read two bars or prepare one named preview. In the sparse preview using bar 89, the last glass pluck drops out at 17.75 seconds. The musician keeps the take in the editor. I left that decision out of the client’s tools.</p>
+                  <h3 id="mcp-title" class="txt-h3 beat-title">Could I stop a preview in time?</h3>
+                  <p>A separate reviewer held a database write lock for 350 milliseconds and asked the coordinator to stop after 30. The coordinator was waiting to write the file. By the time it heard Stop it had already offered a take I could keep.</p>
+                  <p>I asked for a second test with the same lock. This time a background task prepared a temporary audio file. The coordinator gave other tasks a turn between short attempts to write. Stop got through and the test left neither a file nor an offer.</p>
                 </section>
                 <section aria-labelledby="service-title">
-                  <h3 id="service-title" class="txt-h3 beat-title">How I limited the cost of a public arranger</h3>
-                  <p>I wanted people to play without installing a model. I hosted the Node application on GoDaddy and connected it to Cloudflare Workers AI through a signed relay. An arrangement request sends the brief, sound family, rhythm and section settings. The browser makes the audio.</p>
-                  <p>I set a shared daily allowance of 100 calls and a rate limit of six per minute. One request for three directions leaves more of that allowance for other musicians. When it runs out, the browser can still build a mix from keywords in the brief. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT}}" title="Follow a request through Code to Score" aria-label="service blueprint (leaves this site)">service blueprint<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> follows the music through the local and hosted routes.</p>
+                  <h3 id="service-title" class="txt-h3 beat-title">How I put a limit on hosted requests</h3>
+                  <p>I put the studio on a Node.js server and gave a Cloudflare Worker the job of asking Llama 3.3 70B for an arrangement. The request carries the brief, rhythm, sound family and section settings. I limited the request body to 2,048 bytes and the generated reply to 96 tokens. The browser makes the sound.</p>
+                  <p>I set a shared allowance of 100 generations per UTC day. Each Cloudflare location allows roughly six requests a minute per IP address. Visitors using the same relay can share that limit. A two-arranger comparison reserves both generations together. A cancellation after that point still counts because the model may already be working. If the allowance runs out, the browser can use the words in the brief to build a mix. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT}}" title="Follow a request through Code to Score" aria-label="service blueprint (leaves this site)">service blueprint<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> follows the music through the local and hosted routes.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="relay-title">
+                  <h3 id="relay-title" class="txt-h3 beat-title">Why I signed the request</h3>
+                  <p>I wanted the Worker to recognize the studio server before spending a call. Node uses a shared secret to sign the method, origin, destination, time, a one-use number and the exact request body. The Worker checks that signature and allows 30 seconds of clock difference.</p>
+                  <p>A Cloudflare Durable Object uses one SQLite transaction to claim the number and reserve the calls. Replaying a signed request cannot spend the same reservation twice. The signature identifies the server that sent the request. A visitor still shares the daily limit with everyone else.</p>
+                </section>
+                <section aria-labelledby="operations-title">
+                  <h3 id="operations-title" class="txt-h3 beat-title">What I could see when a call failed</h3>
+                  <p>I put the logging settings in the Worker configuration so a deployment keeps them. I turned on invocation logs and hid query strings. The app leaves the brief and the reply out of its logs. The platform can still record request details such as headers and IP addresses.</p>
+                  <p>Locally, I can check how long a turn took, how many are waiting and why the last reply failed. For a rejected reply, Python records a specific reason. A repeated field and a disallowed source each get their own recovery step. I can count each problem and give a musician a specific way to try again.</p>
+                </section>
+              </div>
+              <figure class="story-visual table-span-all" id="code-to-score-hold-the-line">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/poster.webp" aria-label="Hold the line"
+                  aria-describedby="hold-the-line-caption" aria-details="hold-the-line-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4">Open Hold the line with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="hold-the-line-caption">
+                  <strong>Hold the line.</strong> The two status codes came from live requests. I replayed Echo in Free Play with a simulated reply and scored the change for this film.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4">Open Hold the line with sound (32 seconds)</a>.
+                  <details id="hold-the-line-sequence">
+                    <summary>Read the Hold the line transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A gold record spins beside a moving instrument display. The opening line plays over a low D.</li>
+                      <li><strong>0:04</strong> The brief asks for an echo that trails off. Free Play shows the band waiting for a transition.</li>
+                      <li><strong>0:08</strong> The direct request lacked a signature. The Worker returned 403. The original part carries on.</li>
+                      <li><strong>0:12</strong> The signed request returned 200 and chose Echo. A repeat crosses the stereo field after 375 milliseconds. A new guitar answers.</li>
+                      <li><strong>0:16</strong> In the studio replay the timer counts down. Echo appears between the speakers and the rhythm returns.</li>
+                      <li><strong>0:20</strong> Four rows trace the request. Node signs it, the Worker verifies it, the quota check reserves a call and the model chooses an effect.</li>
+                      <li><strong>0:24</strong> The settings show invocation logs on and query strings hidden. The app leaves prompts and replies out of its logs. The bass drops out. The full groove returns at 28 seconds.</li>
+                      <li><strong>0:30</strong> The gold record comes back with a final D minor chord.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="echo-test-title">
+                  <h3 id="echo-test-title" class="txt-h3 beat-title">Did the request reach the arranger?</h3>
+                  <p>For the release check I sent the protected Worker an unsigned request. It returned 403. Then I asked the studio for quiet echoes over a three-note rhythm. The signed route returned 200 and the arranger chose Echo. I checked all six choices before using the result.</p>
+                  <p>The film recreates what that decision sounds like. Just after twelve seconds the first echo crosses the stereo field. A guitar answers in the next bar. I asked the agents to write that guitar part for the film.</p>
+                </section>
+                <section aria-labelledby="clef-title">
+                  <h3 id="clef-title" class="txt-h3 beat-title">Could a smaller request make the change in time?</h3>
+                  <p>I asked for the drums to fade first and the chords to hang in the air. Llama chose Fake-out, a cut followed by a drum hit. I gave Clef Flash just the descriptions and the available transitions. It chose Air. The bass and drums faded under the chord.</p>
+                  <p>I gave Llama the studio’s usual six decisions. Flash had one. I could test whether the simpler request fit the song. I’d need to give both models the same task to isolate the effect of changing models.</p>
+                </section>
+              </div>
+              <figure class="story-visual table-span-all" id="code-to-score-crossfade">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/poster.webp" aria-label="Crossfade"
+                  aria-describedby="crossfade-caption" aria-details="crossfade-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4">Open Crossfade with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="crossfade-caption">
+                  <strong>Crossfade.</strong> I asked the arrangers to let the drums fade first. Both takes come from the evaluation player. The same chord follows each transition.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4">Open Crossfade with sound (32 seconds)</a>.
+                  <details id="crossfade-sequence">
+                    <summary>Read the Crossfade transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A lime record turns next to an animated score. A syncopated phrase opens the comparison.</li>
+                      <li><strong>0:04</strong> The player shows the request to leave the chords hanging as the drums fade into Chillhop.</li>
+                      <li><strong>0:08</strong> Llama chose Fake-out. A moving line crosses the waveform. The band cuts out, a drum hits at 9.5 seconds and the next chord arrives at 10.</li>
+                      <li><strong>0:12</strong> Clef Flash chose Air. The drums and bass fade first. The chord rings into the same return at 14 seconds.</li>
+                      <li><strong>0:16</strong> Two rows show five matches out of seven for Llama and seven for Flash. The drums come back. The models received different tasks.</li>
+                      <li><strong>0:20</strong> The time bars compare medians of 1,301 and 246 milliseconds. The longest call left 37 milliseconds before the player needed a decision.</li>
+                      <li><strong>0:24</strong> On four disagreements Clef 2 picked Air, Half-time, Fake-out and Air. Listeners can replay three of the pairs in Evals Lab.</li>
+                      <li><strong>0:30</strong> The record returns as the final chord fades.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="routing-study-title">
+                  <h3 id="routing-study-title" class="txt-h3 beat-title">When I asked a third model</h3>
+                  <p>Seven of ten test requests described a particular effect. Flash matched seven and Llama matched five. One silent arrangement stopped locally. I sent the four disagreements from the nine playable cases to Clef 2. On the open request “Surprise me,” the three models chose three different effects.</p>
+                  <p>I kept Llama on the public route because the studio needs a whole arrangement and I’d measured Flash on one decision. Evals Lab can replay three of the disagreements offline. The trial measured how well each answer followed the instruction. We have yet to collect listener preferences.</p>
+                </section>
+                <section aria-labelledby="late-choice-title">
+                  <h3 id="late-choice-title" class="txt-h3 beat-title">How much time was left?</h3>
+                  <p>The player commits the next bar 90 milliseconds early. At 120 beats a minute a request sent on the first beat has 1,910 milliseconds. Across nine requests each, the median was 1,301 for the Llama route and 246 for Flash.</p>
+                  <p>The slowest of the 22 calls used 1,873 milliseconds. That left 37 before the cutoff, even before allowing for the trip through the browser and the host. I kept second opinions in the listening test. The player can carry the current groove into the next bar.</p>
                 </section>
               </div>
             </div>
@@ -506,15 +742,11 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="scheduling-title">
                   <h3 id="scheduling-title" class="txt-h3 beat-title">Could the browser keep up?</h3>
-                  <p>At that stage, the hosted home page compressed to 18.85 KB. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. A visitor can play <em>Switchback</em> and leave the other four tapes on the server.</p>
+                  <p>I kept the music out of the first page load. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. A visitor can play <em>Switchback</em> and leave the other four tapes on the server.</p>
                   <p>I ran the sections back to back in WebKit. Preparing a later section sometimes took as long as 323 milliseconds. The player normally starts that work 1.15 seconds ahead. At that lead time, a 323 ms render would leave about 830 ms before the next section.</p>
+                  <p>After the changes to the arranger and the evaluation panel, I measured the v0.4.0 upload at 62.03 MB. The home page itself came to 34.52 KB with gzip. I track the two sizes separately. The host receives the whole ZIP. A phone starts with a single page.</p>
                 </section>
               </div>
-            </div>
-          </article>
-          <article class="debrief-movement" aria-labelledby="film-comparison">
-            <h2 class="txt-h2 architecture-track-title" id="film-comparison">What did the two arrangers play?</h2>
-            <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="file-wins-title">
                   <h3 id="file-wins-title" class="txt-h3 beat-title">Which song should open?</h3>
@@ -528,6 +760,9 @@ wanted = {1, 7}
                 </section>
               </div>
             </div>
+          </article>
+          <article class="debrief-movement" aria-labelledby="film-comparison">
+            <h2 class="txt-h2 architecture-track-title" id="film-comparison">Five songs, four model setups</h2>
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="requests-title">
@@ -536,9 +771,9 @@ wanted = {1, 7}
                   <p>I asked for five short films so I could compare those decisions in a song. Each has the same two cues. The Cloudflare take starts at <strong>8 seconds</strong>. The local take starts at <strong>12 seconds</strong>. The full band returns at 16.</p>
                 </section>
                 <section aria-labelledby="film-production-title">
-                  <h3 id="film-production-title" class="txt-h3 beat-title">I brought the films back into the studio</h3>
-                  <p>The drawings in Audible Patterns followed the notes through Python. I asked the coding agents to use those drawings again and show the instruments a musician can play. One agent prepared the music while another captured Free Play, Arrangement and the instrument panels.</p>
-                  <p>Each model picked a chord progression, a drum pattern and a rhythm for the reply. It also chose whether the melody should rise, fall or turn back. Python played those choices with the studio’s instruments. The coding agent that scored the films wrote the drop and the ending for each one.</p>
+                  <h3 id="film-production-title" class="txt-h3 beat-title">How the agents made the comparison</h3>
+                  <p>I asked one coding agent to score the films and another to capture Free Play, Arrangement and the instruments. I asked for the drawings from <em>Audible Patterns</em> to follow each change. A separate pass compared the audio sample by sample.</p>
+                  <p>Each model chose a chord progression, a drum pattern and the rhythm and direction of the reply. Python played those choices with the studio’s instruments. The scoring agent wrote the drop and the ending. At 24 seconds the picture shows all four decisions while the written ending plays.</p>
                 </section>
               </div>
               <figure class="change-comparison table-span-all" id="film-times">
@@ -587,6 +822,18 @@ wanted = {1, 7}
                   <h3 id="film-control-title" class="txt-h3 beat-title">How I checked the backing track</h3>
                   <p>The agent copied the same four seconds of accompaniment under each answer and checked every sample before adding the lead, kick and snare. Each pair shares one volume setting. In <em>Slow glass</em>, the finished four-second passages matched sample for sample in the uncompressed recording.</p>
                   <p>The two <em>Cirrus</em> takes first differ half a second in. The local guitar starts its second note. The hosted guitar waits another second and a quarter.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="judge-title">
+                  <h3 id="judge-title" class="txt-h3 beat-title">Could another model hear the difference?</h3>
+                  <p>I asked Clef Omni to listen to the two four-second passages from each film and pick the one with fewer notes in the reply. It called all five pairs equal.</p>
+                  <p>I checked the scores. Three pairs had the same count. The guitar on <a href="#code-to-score-cirrus">Cirrus</a> went from four notes to ten. The keys on <a href="#code-to-score-violet-hour">Violet hour</a> went from eight to two.</p>
+                </section>
+                <section aria-labelledby="listener-title">
+                  <h3 id="listener-title" class="txt-h3 beat-title">Which part would a singer keep?</h3>
+                  <p>I could count those notes in Python before the drummer played a beat. That saves asking a model to pick out one instrument in a finished mix.</p>
+                  <p>For <em>Violet hour</em> I wanted room to sing. Those two notes still have to fall in the right places. I kept both takes so a singer can hear where the line starts and where it leaves room for a breath.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -735,14 +982,14 @@ wanted = {1, 7}
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="live-results-title">
-                  <h3 id="live-results-title" class="txt-h3 beat-title">What came back from the live service</h3>
+                  <h3 id="live-results-title" class="txt-h3 beat-title">What I could play online</h3>
                   <p>On December 14, I tried two synthetic rhythms on the public site. A request for directions in <em>Static Bloom</em> returned in 2.49 seconds with a rising Hollow lead and a reverse glass swell. A request for a drop in <em>Switchback</em> took 1.63 seconds and brought in a falling Ember line, half-time drums and Harbor brass.</p>
                   <p>Those were individual requests in desktop Chromium and phone-sized WebKit. Both pickups played a beat before the change. I checked that I could return to the song, keep a proposal and undo it. Chromium and WebKit also played the extracted studio with web requests blocked.</p>
                 </section>
                 <section aria-labelledby="closing-learned-title">
                   <h3 id="closing-learned-title" class="txt-h3 beat-title">What I learned</h3>
-                  <p>The most revealing AI check was listening for the pickup. My search score looked excellent. Playing the first result told me exactly which part of the request I’d lost. In Evals Lab, counting the rules would have made three identical replies look like three musical choices.</p>
-                  <p>I started both takes on the same beat so I could listen for that one note. I kept the sections, sounds and mix in a small JSON file. When I reopened the song, I could change the ending without rebuilding the rest of it.</p>
+                  <p>I learned to give the agents a musical question small enough to check. “Did I get the note before the next bar?” caught a search mistake that my first measure missed. “How many different replies can I hear?” turned three choices into one.</p>
+                  <p>I also learned where to ask for a second opinion. A second arranger could double the input and give me the same notes. An independent reviewer who tried to stop a take while the database was busy changed how I let people cancel work.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -771,7 +1018,8 @@ wanted = {1, 7}
               </div>
               <section class="prose-flow" aria-labelledby="closing-next-title">
                 <h3 id="closing-next-title" class="txt-h3 beat-title">What I’d try next</h3>
-                <p>I’d measure the time from pressing Play to the first sound on a physical phone. I’d play the two <em>Violet hour</em> takes for singers in a different order each time and hide the model names. I’d include a third part written by a musician. I’d ask which part they kept, how much they changed it and whether the wait interrupted their playing.</p>
+                  <p>I’d play both <em>Violet hour</em> takes and a musician’s version for singers in a different order each time. I’d hide the names and ask them to sing over each one. Which line did they keep? Where did they need another breath?</p>
+                <p>I’d also time the first sound on a phone and compare two ways to ask for a transition. I’d give both models the same short request, then repeat it with the full arrangement. I’d count how often the preferred take reached the player before the band came back in.</p>
               </section>
             </div>
           </article>

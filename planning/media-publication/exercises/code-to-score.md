@@ -26,3 +26,19 @@ The five MP4s use 1,280 × 720 frames at 24 fps and 48 kHz stereo. FFmpeg measur
 The public R2 route checks matched the SHA-256 digests of all five movies, five posters and five English caption files. Each movie answered a byte-range request with 206, an out-of-range request with 416 and a conditional request with 304.
 
 I used the local article at the site’s origin in headless Chromium and WebKit. Both browsers fetched the 15 public files and played each film muted at a 390-pixel viewport. I checked the active English cue after seeking into the sections at 8, 12 and 24 seconds, then expanded each seven-step transcript. Separate layout checks covered 320, 390, 768 and 1,440 pixels. The timing chart fit at every width. The owner will review the page before publication. Physical iPhone playback remains a separate check.
+
+## Five engineering comparisons, December 15, 2026
+
+I used the v0.4.0 studio for the screen captures. Each film pairs two four-second passages at 8 and 12 seconds. The score and captions follow the music. The timing of a screen edit in a film is independent of the time a model took to respond.
+
+| Film | What changed | True peak (dBTP) |
+| --- | --- | ---: |
+| Split time | Both local routes returned the same glass part. The second pass adds a guitar written for the film. | −3.0 |
+| Hold the line | The live checks returned 403 and 200. I used a simulated reply in Free Play to show the Echo choice and scored a 375 ms repeat. | −2.5 |
+| Last gap | Ripple fills five gaps. Space uses one. A call that takes seven steps gives all three rules the same ending. | −3.3 |
+| First pick | I played two Window Seat excerpts. The second has a pickup at 13.75 and 15.75 seconds. The index comparison uses a separate set of queries. | −3.7 |
+| Crossfade | The browser played Llama’s Fake-out and Clef Flash’s Air from the saved evaluation. Both transitions lead into the same chord. | −2.3 |
+
+The five 32-second masters use 1280 × 720 H.264 at 24 fps and 48 kHz stereo AAC. Each measured −14.0 LUFS integrated after encoding. The WebP posters come from the one-second frame. Each film has nine English music cues and a transcript that describes the picture and sound.
+
+I verified the five movies, posters and caption files against the public route and checked range requests. A local copy of the article played the live files in Chromium and WebKit. Seeking to the passages at 8, 12 and 24 seconds activated the expected captions. I checked the 45 cues separately in both engines. The offline review also included the earlier seven films. Browser playback checks ran muted. The article awaits a separate release and a physical phone check.

@@ -2343,6 +2343,506 @@
         "physical_safari_ios": "pending",
         "human_page_release": "pending"
       }
+    },
+    {
+      "semantic_id": "code-to-score-split-time",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Code to Score",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-split-time",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b",
+          "bytes": 3163629,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "e12748f7e758f31c228e563461d299f7563b2af473c97cea3d4695098ac3ddd3",
+          "bytes": 62686,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The numbered pads introduce a split between two musical parts.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/captions.en.vtt",
+          "bytes": 658,
+          "sha256": "2d713f536cde96a8ec997ada4995b34c4541c415057150baf5bd5d00b18526c5"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Split time",
+        "figure_caption_id": "split-time-caption",
+        "transcript_id": "split-time-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-hold-the-line",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Code to Score",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-hold-the-line",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8",
+          "bytes": 3880109,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "6f918e2ac7295aad1b4b2a036939f6475956a6e59a35c8831b7a605f62bbc0c3",
+          "bytes": 67604,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "A gold record and a swinging delay introduce the echo test.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt",
+          "bytes": 626,
+          "sha256": "f849b4aaa9fe675a032621d6d5687d2da87b713a5144a24ed31c384771352095"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Hold the line",
+        "figure_caption_id": "hold-the-line-caption",
+        "transcript_id": "hold-the-line-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-last-gap",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Code to Score",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-last-gap",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a",
+          "bytes": 3989312,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "a072a981de7a6faa27e163b2d18253d2213eb5b34bae77995580eed6d7c2857b",
+          "bytes": 62050,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The moving score and pink record introduce the remaining space in a bar.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/captions.en.vtt",
+          "bytes": 634,
+          "sha256": "aafce6eb4f9a058fb3a3a99dffcd5f1c390d471268a47f4ef19850a57e83b2ca"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Last gap",
+        "figure_caption_id": "last-gap-caption",
+        "transcript_id": "last-gap-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-first-pick",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Code to Score",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-first-pick",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119",
+          "bytes": 3453756,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "f4435f03305a736c31d8bdffc320ad096bdaa3b69f19f8088780db52665970f7",
+          "bytes": 70026,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The plucks sit beside the record that names the search comparison.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/captions.en.vtt",
+          "bytes": 642,
+          "sha256": "8d375d3f4307055856063bb16487423a4f8d69ecb5bca41b40c7751bd95963b1"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "First pick",
+        "figure_caption_id": "first-pick-caption",
+        "transcript_id": "first-pick-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-crossfade",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Building Code to Score",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-crossfade",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18",
+          "bytes": 3083908,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "84b8c2725e3ab7d670cad16994e9e02844acf4caa0de791a4a49e754a17ca353",
+          "bytes": 74602,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The green sleeve identifies the two ways to finish a phrase.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/captions.en.vtt",
+          "bytes": 648,
+          "sha256": "3ca90cda10fbca08c2c536c29ea317370b719bfc2b351a3298dad73a7013ffc6"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Crossfade",
+        "figure_caption_id": "crossfade-caption",
+        "transcript_id": "crossfade-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
     }
   ]
 }

@@ -9,19 +9,19 @@
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
   <article data-case-brief-source="code-to-score.html">
-    <!-- case-brief-sync 45d95273a047a34bc1cf053572fc9b6b4e1bd073ad3055c06980e5c0fd7aa293 449871cf624aed2bb57e47372e64bf8c8885eb0c9636fd3e9c9d1c0c9501c196 -->
+    <!-- case-brief-sync 276a616d83ac0cab4ec4ec3ac1d2d91c2a9aa236d6b677098e8c56e77e908963 6b44757cc4e83c1b48a1c4ea9dae7b6f2a146786aed330ef9c0178945d6dcb08 -->
     <h2 data-case-brief-title>Building Code to Score</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>I turned 23 short films about Python into a studio where a musician can write a hook and ask AI for three ways to bring it back.</p>
+    <p data-case-brief-orientation>I wanted to hear what a line of Python did. Then I wanted to change the notes and have the band play along.</p>
     <dl data-case-brief-fields>
       <div><dt>Situation and stakes</dt><dd>A model can take longer to answer than a band takes to play a bar. I wanted to keep the music going while I waited.</dd></div>
-      <div><dt>Scope and role</dt><dd>I wrote the musical briefs, directed coding agents, chose the instrument sounds and reviewed the comparisons.</dd></div>
+      <div><dt>Scope and role</dt><dd>I directed AI coding agents, wrote the musical briefs, chose the sounds and asked independent reviewers to check the timing.</dd></div>
       <div><dt>Challenges</dt><dd>My best search result lost a note I’d asked for. Three different rules could play exactly the same rhythm.</dd></div>
       <div><dt>Key decision</dt><dd>I gave the browser the job of playing on time. The model proposes an arrangement. The musician can listen to it before changing the song.</dd></div>
-      <div><dt>Results</dt><dd>I checked 254 rhythms in the studio and cut the website ZIP from 92.25 MB to 61.93 MB while keeping all five tapes.</dd></div>
+      <div><dt>Results</dt><dd>I kept all five tapes and cut the website ZIP by 30.32 MB. A comparison across 254 rhythms showed when three different rules played the same part.</dd></div>
       <div><dt>What this enables</dt><dd>A musician can build a song offline, try a local model or ask the online studio for a transition.</dd></div>
     </dl>
-    <p data-case-brief-basis><strong>Basis and limits:</strong> I measured twelve local model choices on one laptop. The deadline film uses recorded inputs so I can vary one arrival by a millisecond.</p>
+    <p data-case-brief-basis><strong>Basis and limits:</strong> I timed twelve choices on one laptop and compared five songs across four model setups. The films separate recorded answers from parts written for the score.</p>
     <div data-case-brief-detail>
       <h3 data-case-brief-tracks-heading>Solution and implementation quick scan</h3>
       <article data-case-brief-track="solution">
@@ -39,8 +39,8 @@
         <ol>
           <li><strong><a href="#implementation-debrief-title">Phrase search.</a></strong> I checked whether the first result kept the pickup.</li>
           <li><strong><a href="#implementation-bottleneck-title">Context and permissions.</a></strong> I limited the source bars the model could choose.</li>
-          <li><strong><a href="#implementation-intervention-title">Orchestration.</a></strong> A busy database revealed a cancellation race.</li>
-          <li><strong><a href="#implementation-outcome-title">Independent review.</a></strong> A second agent changed one value in an executable example.</li>
+          <li><strong><a href="#implementation-intervention-title">Orchestration.</a></strong> I measured the extra tokens a second request used to play the same six notes.</li>
+          <li><strong><a href="#implementation-outcome-title">Independent review.</a></strong> I asked a reviewer to predict the effect of changing one millisecond.</li>
           <li><strong><a href="#implementation-repeatability-title">Streaming.</a></strong> I compared the notes that survive a missed deadline.</li>
         </ol>
       </article>
@@ -52,6 +52,9 @@
           <li><strong><a href="#trial">Model timings.</a></strong> Compare three requests on two local runners.</li>
           <li><strong><a href="#code-to-score-deadline">One millisecond.</a></strong> Listen for the missing fourth note.</li>
           <li><strong><a href="#size">Download sizes.</a></strong> See where I saved 30.32 MB in the website ZIP.</li>
+        <li><strong><a href="#code-to-score-hold-the-line">Signed requests.</a></strong> Follow an echo from the server to the speakers.</li>
+        <li><strong><a href="#code-to-score-crossfade">Transition choices.</a></strong> Hear how Llama and Clef Flash ended the same bar.</li>
+        <li><strong><a href="#film-comparison">Five songs.</a></strong> Compare the phrasing, beat and gaps in each take.</li>
       </ul>
     </div>
   </article>
