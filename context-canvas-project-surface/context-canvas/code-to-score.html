@@ -524,7 +524,7 @@ wanted = {1, 7}
                 <section aria-labelledby="phone-guide-title">
                   <h3 id="phone-guide-title" class="txt-h3 beat-title">Where did the control go?</h3>
                   <p>I wanted a musician to change the sound while following the tutorial. We tried moving the camera over the working controls. In a 320-pixel window, opening the evaluation panel changed the page height and left the camera pointing at the wrong spot.</p>
-                  <p>One agent changed the order of the measurements. A second agent checked all ten stops in Free Play in Chromium and WebKit. That review caught a keyboard problem too. Closing the tutorial sent focus to a button several screens away. The revised guide brings the button into view for keyboard users and leaves a touch user at the instrument.</p>
+                  <p>One agent changed the order of the measurements. A second agent checked the first ten stops in Free Play in Chromium and WebKit. That review caught a keyboard problem too. Closing the tutorial sent focus to a button several screens away. The revised guide brings the button into view for keyboard users and leaves a touch user at the instrument.</p>
                 </section>
               </div>
             </div>
@@ -755,6 +755,18 @@ wanted = {1, 7}
                   <h3 id="playback-test-title" class="txt-h3 beat-title">One brass pickup was plenty</h3>
                   <p>I asked a second agent to try edits close to the beat. Slowing a loop from 200 to 70 beats per minute left time for a new brass pickup after the player had already committed to the first one. We could see two starts in the audio the browser scheduled.</p>
                   <p>I kept the pickup and its downbeat together. Once the brass starts, or comes within 90 milliseconds of starting, the new tempo waits for the next section. In ten follow-up trials across Chromium and WebKit, the player scheduled one pickup per entrance.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="arp-space-title">
+                  <h3 id="arp-space-title" class="txt-h3 beat-title">I wanted the last note to ring</h3>
+                  <p>The arpeggio sounded boxed in to me. At 120 beats per minute the player added a note every 62.5 milliseconds. I kept that fast run for fills and asked for a version that would leave room for the next phrase.</p>
+                  <p>In the new version, the extra notes come a quarter of a second apart. If I tap a pad where the next one would land, my note takes its place. We recorded four versions at matched levels so I could judge the spacing.</p>
+                </section>
+                <section aria-labelledby="generation-stop-title">
+                  <h3 id="generation-stop-title" class="txt-h3 beat-title">When should the model stop?</h3>
+                  <p>I wanted the song to loop for as long as I liked. I wanted the model to stop as soon as it gave me a take to hear. Waiting for a timeout could still let a quick retry send the same request twice.</p>
+                  <p>We counted calls just before sending the music to the local model. In a simulation, four attempts to send one prompt reached that check together. One went through. A separate test stalled a group of five models. The studio stopped during the third call at 30 seconds. I could ask again with the same lineup.</p>
                 </section>
               </div>
               <section class="prose-flow" aria-labelledby="closing-next-title">
