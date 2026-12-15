@@ -14,6 +14,7 @@ const publicSelectors = new Map([
   ['kindlight.ai/', ['?scene=plate', '?scene=plate&plate=history', '?scene=corridor',
     '?section=sources', '?section=requirements', '?section=biomarkers', '?section=cohort', '?section=profile', '?section=qc', '?section=specimens']],
   ['fhir.epic.com/Specifications', ['?api=10304']],
+  ['infratone.org/freeplay', ['#arrangement', '#evals']],
   ['support.google.com/googleplay/android-developer/answer/12053285', ['?hl=en']],
   ['www.ncei.noaa.gov/access/metadata/landing-page/bin/iso', ['?id=gov.noaa.ncdc%3AC00861']],
   ['fetch.spec.whatwg.org/', ['#http-new-header-syntax']],

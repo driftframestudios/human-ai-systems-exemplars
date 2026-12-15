@@ -12,7 +12,7 @@
       "roles": [
         {
           "id": "live_product_capture",
-          "visitor_job": "Compare the guitar and pluck patterns, then see how a late message leaves a rest in the score.",
+          "visitor_job": "Compare guitar and pluck patterns, find the rest left by a late message, follow a song section and compare two replies to one call.",
           "accessibility_text_owner": "The case study figures, Showcase card and catalog preview."
         }
       ],
@@ -27,9 +27,9 @@
       "source_relationship": {
         "standing": "accepted_generated_asset",
         "provenance_owner_path": "context-canvas-project-surface/context-canvas/code-to-score.html",
-        "lineage_standing": "The Code to Score tour supplies both 1920 × 1080 captures. Rings shows the plucks one step earlier. Stream shows the final message arriving at 3,401 ms."
+        "lineage_standing": "The Code to Score tour supplies two 1920 × 1080 captures. Rings shows the plucks one step earlier. Stream shows the final message arriving at 3,401 ms. The two 2400 px captures come from the offline Second Wind studio. Arrangement shows bar 40 of Switchback. Evals Lab shows Offbeats and Ripple matching on step 8."
       },
-      "recovery_condition": "Capture Take B in Rings and Stream, then regenerate the smaller WebP images.",
+      "recovery_condition": "Capture Take B in Rings and Stream. In Free Play, select Switchback, loop the selection and seek to bar 40. In Evals Lab, leave one gap and compare Offbeats with Ripple. Capture both views at twice the display resolution and regenerate the smaller WebP images.",
       "semantic_authority_path": "context-canvas-project-surface/context-canvas/code-to-score.html"
     },
     {
@@ -704,6 +704,26 @@
       "recovery_condition": "Run npm run build:debrief-image-derivatives and check the catalog preview at both widths."
     },
     {
+      "id": "code-to-score-arrangement",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/code-to-score/arrangement.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-960.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-1920.webp"
+      ],
+      "profile_standing": "The case study offers 960w and 1920w images and the full 2400w capture.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
+    },
+    {
+      "id": "code-to-score-evals-lab",
+      "members": [
+        "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-960.webp",
+        "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-1920.webp"
+      ],
+      "profile_standing": "The case study offers 960w and 1920w images and the full 2400w capture.",
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
+    },
+    {
       "id": "investment-studio-archive-browser-notes",
       "members": [
         "context-canvas-project-surface/img/debriefs/making-the-work-visible/archive/browser-notes.webp",
@@ -1211,6 +1231,78 @@
         "profile": "debrief-catalog-card-width-960-q82-method6-sharp-yuv-metadata-none"
       },
       "recovery_condition": "Run npm run build:debrief-image-derivatives and check the catalog preview at both widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-960.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.arrangement.width-960",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "Find the selected section in the full song and inspect its length.",
+          "accessibility_text_owner": "The Code to Score case study figure and caption."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-webp-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-1920.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.arrangement.width-1920",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "Find the selected section in the full song and inspect its length.",
+          "accessibility_text_owner": "The Code to Score case study figure and caption."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-webp-width-1920-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-960.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.evals-lab.width-960",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "See why different rules give the same rhythm with one gap.",
+          "accessibility_text_owner": "The Code to Score case study figure and caption."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-webp-width-960-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-1920.webp",
+      "semantic_key": "context-canvas.debrief-media.code-to-score.evals-lab.width-1920",
+      "roles": [
+        {
+          "id": "live_product_capture",
+          "visitor_job": "See why different rules give the same rhythm with one gap.",
+          "accessibility_text_owner": "The Code to Score case study figure and caption."
+        }
+      ],
+      "source_relationship": {
+        "standing": "generated_derivative",
+        "canonical_source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab.webp",
+        "generator_path": "tools/generate-debrief-image-derivatives.mjs",
+        "profile": "debrief-webp-width-1920-q82-method6-sharp-yuv-metadata-none"
+      },
+      "recovery_condition": "Run npm run build:debrief-image-derivatives and inspect the case study at narrow and wide widths."
     },
     {
       "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/freight-desktop-480.webp",

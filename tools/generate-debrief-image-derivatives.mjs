@@ -34,6 +34,7 @@ export const derivativeProfiles = Object.freeze({
       directories: Object.freeze([
         "boolean-building-blocks",
         "choose-your-player",
+        "code-to-score",
         "queue-secretly-status-machine",
         "sample-noone-could-find",
         "who-to-believe",

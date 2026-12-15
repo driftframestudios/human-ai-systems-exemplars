@@ -1912,6 +1912,48 @@
       "url": "https://www.nature.com/articles/s41562-024-02024-1",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Source for When combinations of humans and AI are useful in Making the Work Visible."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE",
+      "url": "https://infratone.org/",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Open the playable studio from Building Code to Score."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ARRANGEMENT",
+      "url": "https://infratone.org/freeplay#arrangement",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Select a tape and edit its sections in the Arrangement view of Free Play."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS",
+      "url": "https://infratone.org/freeplay#evals",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare two answers to the same call in the Evals Lab view of Free Play."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM",
+      "url": "https://infratone.org/stream",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Replay the note timing experiment in the Code to Score stream player."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL",
+      "url": "https://infratone.org/planning/local-model-trial",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the local model trial behind the Code to Score timing results."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP",
+      "url": "https://infratone.org/score/stdio",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the Code to Score example of the Model Context Protocol over standard input and output."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT",
+      "url": "https://infratone.org/planning/ai-systems-service-blueprint",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Trace a proposal through the Code to Score service blueprint."
     }
   ]
 }
