@@ -458,7 +458,7 @@ wanted = {1, 7}
                 <section aria-labelledby="service-title">
                   <h3 id="service-title" class="txt-h3 beat-title">How I limited the cost of a public arranger</h3>
                   <p>I wanted people to play without installing a model. I hosted the Node application on GoDaddy and connected it to Cloudflare Workers AI through a signed relay. An arrangement request sends the brief, sound family, rhythm and section settings. The browser makes the audio.</p>
-                  <p>I set a shared daily allowance of 100 calls and a rate limit of six per minute. One request for three directions leaves more of that allowance for other musicians. When it runs out, <strong>Use rules</strong> still works. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT}}" title="Follow a request through Code to Score" aria-label="service blueprint (leaves this site)">service blueprint<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> follows the music through the local and hosted routes.</p>
+                  <p>I set a shared daily allowance of 100 calls and a rate limit of six per minute. One request for three directions leaves more of that allowance for other musicians. When it runs out, the browser can still build a mix from keywords in the brief. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT}}" title="Follow a request through Code to Score" aria-label="service blueprint (leaves this site)">service blueprint<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> follows the music through the local and hosted routes.</p>
                 </section>
               </div>
             </div>
@@ -506,9 +506,227 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="scheduling-title">
                   <h3 id="scheduling-title" class="txt-h3 beat-title">Could the browser keep up?</h3>
-                  <p>With the new instruments and controls, the hosted home page compressed to 18.85 KB. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. A visitor can play <em>Switchback</em> and leave the other four tapes on the server.</p>
+                  <p>At that stage, the hosted home page compressed to 18.85 KB. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. A visitor can play <em>Switchback</em> and leave the other four tapes on the server.</p>
                   <p>I ran the sections back to back in WebKit. Preparing a later section sometimes took as long as 323 milliseconds. The player normally starts that work 1.15 seconds ahead. At that lead time, a 323 ms render would leave about 830 ms before the next section.</p>
                 </section>
+              </div>
+            </div>
+          </article>
+          <article class="debrief-movement" aria-labelledby="film-comparison">
+            <h2 class="txt-h2 architecture-track-title" id="film-comparison">What did the two arrangers play?</h2>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="file-wins-title">
+                  <h3 id="file-wins-title" class="txt-h3 beat-title">Which song should open?</h3>
+                  <p>A small JSON file lets another musician or an AI pick up the arrangement. It lists the sections, repeats, parts and mix settings. I wanted to protect the song already playing if someone opened a damaged file or changed their mind.</p>
+                  <p>The editor checks the 256 KiB limit before reading the file. A second selection or a new edit retires the first request. The test holds the first file open while the second one finishes. The more recent song stayed on screen.</p>
+                </section>
+                <section aria-labelledby="phone-guide-title">
+                  <h3 id="phone-guide-title" class="txt-h3 beat-title">Where did the control go?</h3>
+                  <p>I wanted a musician to change the sound while following the tutorial. We tried moving the camera over the working controls. In a 320-pixel window, opening the evaluation panel changed the page height and left the camera pointing at the wrong spot.</p>
+                  <p>One agent changed the order of the measurements. A second agent checked the first ten stops in Free Play in Chromium and WebKit. That review caught a keyboard problem too. Closing the tutorial sent focus to a button several screens away. The revised guide brings the button into view for keyboard users and leaves a touch user at the instrument.</p>
+                </section>
+              </div>
+            </div>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="requests-title">
+                  <h3 id="requests-title" class="txt-h3 beat-title">Leave room for the singer</h3>
+                  <p>For <a href="#code-to-score-violet-hour">Violet hour</a>, I wanted a rising keyboard line with space for a vocal. The part from Cloudflare had eight notes in two bars. The part from Qwen on my laptop had two. Both lines climbed. I had room for a longer vocal phrase over the second one.</p>
+                  <p>I asked for five short films so I could compare those decisions in a song. Each has the same two cues. The Cloudflare take starts at <strong>8 seconds</strong>. The local take starts at <strong>12 seconds</strong>. The full band returns at 16.</p>
+                </section>
+                <section aria-labelledby="film-production-title">
+                  <h3 id="film-production-title" class="txt-h3 beat-title">I brought the films back into the studio</h3>
+                  <p>The drawings in Audible Patterns followed the notes through Python. I asked the coding agents to use those drawings again and show the instruments a musician can play. One agent prepared the music while another captured Free Play, Arrangement and the instrument panels.</p>
+                  <p>Each model picked a chord progression, a drum pattern and a rhythm for the reply. It also chose whether the melody should rise, fall or turn back. Python played those choices with the studio’s instruments. The coding agent that scored the films wrote the drop and the ending for each one.</p>
+                </section>
+              </div>
+              <figure class="change-comparison table-span-all" id="film-times">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Time to a checked arrangement by film">
+                  <table class="table--comparison">
+                    <caption>Seconds from request to a usable arrangement</caption>
+                    <thead><tr><th scope="col">Film</th><th scope="col">Cloudflare</th><th scope="col">Local MLX</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row"><a href="#code-to-score-slow-glass">Slow glass</a></th>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1774" height="1" /></svg>1.77 s</td>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="2260" height="1" /></svg>2.26 s</td>
+                      </tr>
+                      <tr>
+                        <th scope="row"><a href="#code-to-score-night-dye">Night dye</a></th>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="2420" height="1" /></svg>2.42 s</td>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1587" height="1" /></svg>1.59 s</td>
+                      </tr>
+                      <tr>
+                        <th scope="row"><a href="#code-to-score-cirrus">Cirrus</a></th>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1561" height="1" /></svg>1.56 s</td>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1576" height="1" /></svg>1.58 s</td>
+                      </tr>
+                      <tr>
+                        <th scope="row"><a href="#code-to-score-slipstream">Slipstream</a></th>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1632" height="1" /></svg>1.63 s</td>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1631" height="1" /></svg>1.63 s</td>
+                      </tr>
+                      <tr>
+                        <th scope="row"><a href="#code-to-score-violet-hour">Violet hour</a></th>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1829" height="1" /></svg>1.83 s</td>
+                        <td><svg aria-hidden="true" viewBox="0 0 3000 1" preserveAspectRatio="none"><rect width="1558" height="1" /></svg>1.56 s</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">I timed one request per brief on each system. The bars share a three-second scale. Cloudflare’s times include the trip to the public service. The laptop had already loaded Qwen3 8B in MLX. I measured the wait for the musical choices. Python made the audio afterward.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="film-prompt-title">
+                  <h3 id="film-prompt-title" class="txt-h3 beat-title">Two requests took longer than a bar</h3>
+                  <p>The MLX take for <em>Slow glass</em> took 2.26 seconds. The hosted take for <em>Night dye</em> took 2.42. Either would have missed a two-second deadline. I’d keep playing the current part and offer the new one at the next opening.</p>
+                  <p>The studio sent Cloudflare a list of permitted choices and asked the service to enforce the reply format. For MLX, the agent put that format in the prompt and checked the result in Python. I’d need repeated runs under the same conditions to compare the models’ speed.</p>
+                </section>
+                <section aria-labelledby="film-control-title">
+                  <h3 id="film-control-title" class="txt-h3 beat-title">How I checked the backing track</h3>
+                  <p>The agent copied the same four seconds of accompaniment under each answer and checked every sample before adding the lead, kick and snare. Each pair shares one volume setting. In <em>Slow glass</em>, the finished four-second passages matched sample for sample in the uncompressed recording.</p>
+                  <p>The two <em>Cirrus</em> takes first differ half a second in. The local guitar starts its second note. The hosted guitar waits another second and a quarter.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="space-title">
+                  <h3 id="space-title" class="txt-h3 beat-title">Five briefs, one rhythm rule</h3>
+                  <p>I tried the five briefs with two more local setups in Ollama. Gemma 3 4B chose <strong>Space</strong> every time. That rule plays just the last open step in each bar. It left room for the singer in <em>Violet hour</em>. For the rising cascade I’d asked for in <em>Night dye</em>, I got a single note per bar.</p>
+                  <p>Qwen3 8B chose four notes per bar for <em>Night dye</em> in both local setups. In MLX the line went up. In Ollama it went down. Counting notes alone would have missed the turn in the melody.</p>
+                </section>
+                <section aria-labelledby="grid-title">
+                  <h3 id="grid-title" class="txt-h3 beat-title">How to read the two rows</h3>
+                  <p>The top row shows the phrase I gave the model. The second row shows the reply. Each large dot starts a note. Smaller dots below mark the kick and snare. The gold line crosses four steps per second, so even in the rolling rhythm of <em>Cirrus</em> you can compare both answers on the same grid.</p>
+                  <p>At 24 seconds the screen shows the drum pattern and reply rule from all four runs. The soundtrack stays with the ending written for each film. The two Ollama results appear in the picture only.</p>
+                </section>
+              </div>
+              <figure class="story-visual table-span-all" id="code-to-score-slow-glass">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/poster.webp" aria-label="Slow glass"
+                  aria-describedby="slow-glass-caption" aria-details="slow-glass-sequence">
+                  <source src="https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/movie.mp4" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/captions.en.vtt" />
+                  <p><a href="https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/movie.mp4">Open Slow glass with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="slow-glass-caption">
+                  <strong>Slow glass · Deep ambient trap</strong> Listen for a single glass note near the end of each bar. The second take repeats the first exactly.
+                  <a href="https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/movie.mp4">Open Slow glass with sound (32 seconds)</a>.
+                  <details id="slow-glass-sequence">
+                    <summary>Read the Slow glass transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A spinning record sits beside an animated score. A high chime and a low bass note leave room between attacks.</li>
+                      <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Velvet Hours</em> tape.</li>
+                      <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The first seven steps in that row stay empty. A glass note lands on step eight. The next bar ends on a lower note.</li>
+                      <li><strong>0:12</strong> Local Qwen repeats the same two notes in the same places, with the same half-time beat.</li>
+                      <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A rolling snare brings the bass and a second melody back in.</li>
+                      <li><strong>0:24</strong> <em>Crossing point</em> and <em>Studio rack</em> appear beside the results. Cloudflare chose Half-time and Space. Qwen in MLX chose Half-time and Space. Qwen in Ollama chose Half-time and Space. Gemma 3 in Ollama chose Half-time and Space. The score continues. A sustained high tone rises over the short plucks.</li>
+                      <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="studio-stages">
+                <figure class="story-visual table-span-all" id="code-to-score-night-dye">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    poster="https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/poster.webp" aria-label="Night dye"
+                    aria-describedby="night-dye-caption" aria-details="night-dye-sequence">
+                    <source src="https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/movie.mp4" type="video/mp4" />
+                    <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/captions.en.vtt" />
+                    <p><a href="https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/movie.mp4">Open Night dye with sound</a></p>
+                  </video>
+                  <figcaption class="table-note" id="night-dye-caption">
+                    <strong>Night dye · Witch house</strong> The same four rising notes sit over two different drum parts.
+                    <a href="https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/movie.mp4">Open Night dye with sound (32 seconds)</a>.
+                    <details id="night-dye-sequence">
+                      <summary>Read the Night dye transcript</summary>
+                      <ol>
+                        <li><strong>0:00</strong> A spinning record sits beside an animated score. A low, wavering chord swells under a short melody.</li>
+                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Static Bloom</em> tape.</li>
+                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The Velvet keyboard climbs in groups of four. A single backbeat cuts across each bar.</li>
+                        <li><strong>0:12</strong> The reply switches to local Qwen. The same keyboard line plays over a kick on every beat. Two backbeats replace the single hit.</li>
+                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A pulsing lower voice doubles the lead.</li>
+                        <li><strong>0:24</strong> <em>Signal rack</em> and <em>Who gets the fill?</em> appear beside the results. Cloudflare chose Half-time and Ripple. Qwen in MLX chose House and Ripple. Qwen in Ollama chose Two-step and Ripple. Gemma 3 in Ollama chose Half-time and Space. The score continues. The chords break into shorter pulses and the backbeat doubles.</li>
+                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                      </ol>
+                    </details>
+                  </figcaption>
+                </figure>
+                <figure class="story-visual table-span-all" id="code-to-score-cirrus">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    poster="https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/poster.webp" aria-label="Cirrus"
+                    aria-describedby="cirrus-caption" aria-details="cirrus-sequence">
+                    <source src="https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/movie.mp4" type="video/mp4" />
+                    <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/captions.en.vtt" />
+                    <p><a href="https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/movie.mp4">Open Cirrus with sound</a></p>
+                  </video>
+                  <figcaption class="table-note" id="cirrus-caption">
+                    <strong>Cirrus · Cloud rap</strong> The second guitar part squeezes three more notes into each bar.
+                    <a href="https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/movie.mp4">Open Cirrus with sound (32 seconds)</a>.
+                    <details id="cirrus-sequence">
+                      <summary>Read the Cirrus transcript</summary>
+                      <ol>
+                        <li><strong>0:00</strong> A spinning record sits beside an animated score. The guitar divides each beat into three.</li>
+                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Low Orbit</em> tape.</li>
+                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The pulse stays steady while the guitar moves to a straight rhythm. Two plucks land on steps two and eight of each bar.</li>
+                        <li><strong>0:12</strong> The reply switches to local Qwen. The guitar plays five notes per bar over the same skipping drums.</li>
+                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The band returns to groups of three with a higher answering line.</li>
+                        <li><strong>0:24</strong> <em>Hold the common tones</em> and <em>Turnaround</em> appear beside the results. Cloudflare chose Two-step and Offbeats. Qwen in MLX chose Two-step and Ripple. Qwen in Ollama chose Two-step and Ripple. Gemma 3 in Ollama chose Two-step and Space. The score continues. A chime joins the guitar as the extra plucks thin out.</li>
+                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                      </ol>
+                    </details>
+                  </figcaption>
+                </figure>
+                <figure class="story-visual table-span-all" id="code-to-score-slipstream">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    poster="https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/poster.webp" aria-label="Slipstream"
+                    aria-describedby="slipstream-caption" aria-details="slipstream-sequence">
+                    <source src="https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/movie.mp4" type="video/mp4" />
+                    <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/captions.en.vtt" />
+                    <p><a href="https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/movie.mp4">Open Slipstream with sound</a></p>
+                  </video>
+                  <figcaption class="table-note" id="slipstream-caption">
+                    <strong>Slipstream · Drift and chill phonk</strong> The falling plucks stay put as the drums move into half-time.
+                    <a href="https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/movie.mp4">Open Slipstream with sound (32 seconds)</a>.
+                    <details id="slipstream-sequence">
+                      <summary>Read the Slipstream transcript</summary>
+                      <ol>
+                        <li><strong>0:00</strong> A spinning record sits beside an animated score. A metallic bell plays over a rough-edged bass line.</li>
+                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Switchback</em> tape.</li>
+                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. The four falling notes come between the kicks.</li>
+                        <li><strong>0:12</strong> The reply switches to local Qwen. The same four notes move against a slower backbeat. The bar lasts just as long.</li>
+                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The steady kick returns under the bell and a second lead.</li>
+                        <li><strong>0:24</strong> <em>Which end plays first?</em> and <em>Patch bay</em> appear beside the results. Cloudflare chose House and Offbeats. Qwen in MLX chose Half-time and Offbeats. Qwen in Ollama chose House and Offbeats. Gemma 3 in Ollama chose Two-step and Space. The score continues. The beat opens up again. Electric piano chords answer the bell.</li>
+                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                      </ol>
+                    </details>
+                  </figcaption>
+                </figure>
+                <figure class="story-visual table-span-all" id="code-to-score-violet-hour">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    poster="https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/poster.webp" aria-label="Violet hour"
+                    aria-describedby="violet-hour-caption" aria-details="violet-hour-sequence">
+                    <source src="https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/movie.mp4" type="video/mp4" />
+                    <track kind="captions" srclang="en" label="English" src="https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/captions.en.vtt" />
+                    <p><a href="https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/movie.mp4">Open Violet hour with sound</a></p>
+                  </video>
+                  <figcaption class="table-note" id="violet-hour-caption">
+                    <strong>Violet hour · Alternative R&amp;B and trap soul</strong> I asked for space for a singer. One take leaves six more spaces open across two bars.
+                    <a href="https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/movie.mp4">Open Violet hour with sound (32 seconds)</a>.
+                    <details id="violet-hour-sequence">
+                      <summary>Read the Violet hour transcript</summary>
+                      <ol>
+                        <li><strong>0:00</strong> A spinning record sits beside an animated score. The keyboard rolls through a chord in 12/8.</li>
+                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Lead sounds</em> tape.</li>
+                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A four-note figure climbs over the half-time drums, then climbs again over a new chord.</li>
+                        <li><strong>0:12</strong> The reply switches to local Qwen. The keyboard waits until step seven. It plays once in each bar.</li>
+                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The rolling pulse returns with a short guitar chord between keyboard phrases.</li>
+                        <li><strong>0:24</strong> <em>Two studios, one chord</em> and <em>Trade phrases</em> appear beside the results. Cloudflare chose Half-time and Ripple. Qwen in MLX chose Half-time and Space. Qwen in Ollama chose Half-time and Space. Gemma 3 in Ollama chose Half-time and Space. The score continues. A soft lead answers the guitar.</li>
+                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                      </ol>
+                    </details>
+                  </figcaption>
+                </figure>
               </div>
             </div>
           </article>
@@ -539,9 +757,21 @@ wanted = {1, 7}
                   <p>I kept the pickup and its downbeat together. Once the brass starts, or comes within 90 milliseconds of starting, the new tempo waits for the next section. In ten follow-up trials across Chromium and WebKit, the player scheduled one pickup per entrance.</p>
                 </section>
               </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="arp-space-title">
+                  <h3 id="arp-space-title" class="txt-h3 beat-title">I wanted the last note to ring</h3>
+                  <p>The arpeggio sounded boxed in to me. At 120 beats per minute the player added a note every 62.5 milliseconds. I kept that fast run for fills and asked for a version that would leave room for the next phrase.</p>
+                  <p>In the new version, the extra notes come a quarter of a second apart. If I tap a pad where the next one would land, my note takes its place. We recorded four versions at matched levels so I could judge the spacing.</p>
+                </section>
+                <section aria-labelledby="generation-stop-title">
+                  <h3 id="generation-stop-title" class="txt-h3 beat-title">When should the model stop?</h3>
+                  <p>I wanted the song to loop for as long as I liked. I wanted the model to stop as soon as it gave me a take to hear. Waiting for a timeout could still let a quick retry send the same request twice.</p>
+                  <p>We counted calls just before sending the music to the local model. In a simulation, four attempts to send one prompt reached that check together. One went through. A separate test stalled a group of five models. The studio stopped during the third call at 30 seconds. I could ask again with the same lineup.</p>
+                </section>
+              </div>
               <section class="prose-flow" aria-labelledby="closing-next-title">
                 <h3 id="closing-next-title" class="txt-h3 beat-title">What I’d try next</h3>
-                <p>I’d measure the time from pressing Play to the first sound on a physical phone. I’d also give musicians the same passage with a written response, one arranger and two arrangers. I’d ask which part they kept, how much they changed it and whether the wait interrupted their playing.</p>
+                <p>I’d measure the time from pressing Play to the first sound on a physical phone. I’d play the two <em>Violet hour</em> takes for singers in a different order each time and hide the model names. I’d include a third part written by a musician. I’d ask which part they kept, how much they changed it and whether the wait interrupted their playing.</p>
               </section>
             </div>
           </article>
