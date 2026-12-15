@@ -9,17 +9,17 @@
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
   <article data-case-brief-source="code-to-score.html">
-    <!-- case-brief-sync dad4c383a6eb2be05cf50f1bcd3e7515c26ab1d113bc243795b70fc258275514 9f001c1f32772a3abd18cd5aa361e1db5ec36876cd92915b0e6a9ec678d98bc1 -->
+    <!-- case-brief-sync 45d95273a047a34bc1cf053572fc9b6b4e1bd073ad3055c06980e5c0fd7aa293 449871cf624aed2bb57e47372e64bf8c8885eb0c9636fd3e9c9d1c0c9501c196 -->
     <h2 data-case-brief-title>Building Code to Score</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
-    <p data-case-brief-orientation>I used a two-second bar of music to find out how much time I could give a local AI arranger. Both runners missed an entrance on a cold start.</p>
+    <p data-case-brief-orientation>I turned 23 short films about Python into a studio where a musician can write a hook and ask AI for three ways to bring it back.</p>
     <dl data-case-brief-fields>
-      <div><dt>Situation and stakes</dt><dd>An AI reply can arrive after the beat or after I’ve changed the music. I wanted to keep playing through both.</dd></div>
+      <div><dt>Situation and stakes</dt><dd>A model can take longer to answer than a band takes to play a bar. I wanted to keep the music going while I waited.</dd></div>
       <div><dt>Scope and role</dt><dd>I wrote the musical briefs, directed coding agents, chose the instrument sounds and reviewed the comparisons.</dd></div>
-      <div><dt>Challenges</dt><dd>The first search result lost a note I’d asked for. A slow database write kept a cancelled preview alive.</dd></div>
-      <div><dt>Key decision</dt><dd>I separated the playing score from the proposed edit. The musician decides what to keep.</dd></div>
-      <div><dt>Results</dt><dd>I turned 23 films into material for an editable studio and cut its offline archive from 139 MB to about 53 MB.</dd></div>
-      <div><dt>What this enables</dt><dd>A musician can change the code, hear the result and compare a written part with a local model’s proposal.</dd></div>
+      <div><dt>Challenges</dt><dd>My best search result lost a note I’d asked for. Three different rules could play exactly the same rhythm.</dd></div>
+      <div><dt>Key decision</dt><dd>I gave the browser the job of playing on time. The model proposes an arrangement. The musician can listen to it before changing the song.</dd></div>
+      <div><dt>Results</dt><dd>I checked 254 rhythms in the studio and cut the website ZIP from 92.25 MB to 61.93 MB while keeping all five tapes.</dd></div>
+      <div><dt>What this enables</dt><dd>A musician can build a song offline, try a local model or ask the online studio for a transition.</dd></div>
     </dl>
     <p data-case-brief-basis><strong>Basis and limits:</strong> I measured twelve local model choices on one laptop. The deadline film uses recorded inputs so I can vary one arrival by a millisecond.</p>
     <div data-case-brief-detail>
@@ -28,10 +28,10 @@
         <h4 data-case-brief-track-title>Product design</h4>
         <ol>
           <li><strong><a href="#solution-debrief-title">The original films.</a></strong> I wanted to edit a note and hear the band play my part.</li>
-          <li><strong><a href="#solution-bottleneck-title">Instrument sounds.</a></strong> I softened the guitar and gave the Python more room on screen.</li>
+          <li><strong><a href="#arrangement-title">Songwriting.</a></strong> I made it possible to change one chorus or every repeat.</li>
           <li><strong><a href="#solution-intervention-title">Reviewing a take.</a></strong> I kept the player running while the arranger worked.</li>
           <li><strong><a href="#solution-outcome-title">Local inference.</a></strong> I timed the same requests with the model unloaded and ready.</li>
-          <li><strong><a href="#solution-repeatability-title">Listening tests.</a></strong> I separated a valid model reply from a musical preference.</li>
+          <li><strong><a href="#evals-title">Evals Lab.</a></strong> I checked how many rhythms three rules could actually produce.</li>
         </ol>
       </article>
       <article data-case-brief-track="implementation">
@@ -51,7 +51,7 @@
           <li><strong><a href="#code-to-score-tour">Four edits.</a></strong> Hear the effects of changing a tuple, a slice, an operation and an index.</li>
           <li><strong><a href="#trial">Model timings.</a></strong> Compare three requests on two local runners.</li>
           <li><strong><a href="#code-to-score-deadline">One millisecond.</a></strong> Listen for the missing fourth note.</li>
-          <li><strong><a href="#size">Download sizes.</a></strong> Compare the players before and after sharing sounds.</li>
+          <li><strong><a href="#size">Download sizes.</a></strong> See where I saved 30.32 MB in the website ZIP.</li>
       </ul>
     </div>
   </article>

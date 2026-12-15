@@ -1432,6 +1432,26 @@ test('external selections retain their declared carriers and reject build overri
   }), { code: 'PUBLIC_REFERENCE_EXTERNAL_OVERRIDE' });
 });
 
+test('Code to Score anchors preserve both Free Play sections and the supporting readings', async () => {
+  const external = await loadExternalReferenceBinding();
+  const routes = new Map([
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE', '/'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ARRANGEMENT', '/freeplay#arrangement'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS', '/freeplay#evals'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM', '/stream'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL', '/planning/local-model-trial'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP', '/score/stdio'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT', '/planning/ai-systems-service-blueprint'],
+  ]);
+  const page = 'context-canvas/code-to-score.html';
+  const source = await readFile(join(PUBLIC_REFERENCE_SOURCE, page), 'utf8');
+  const { keys } = inspectPublicReferenceHtml(source, page, null, null, external.destinations);
+  for (const [key, path] of routes) {
+    assert.ok(keys.has(key), key);
+    assert.equal(external.destinations.get(key), 'https://infratone.org' + path);
+  }
+});
+
 test('external binding requires exact keys, public destinations and distinct tokens', () => {
   const binding = {
     $schema: './context-canvas-external-bindings.schema.json',
@@ -1454,6 +1474,8 @@ test('external binding requires exact keys, public destinations and distinct tok
     'https://other.example/?section=profile', 'https://kindlight.ai/other?section=profile',
     'https://kindlight.ai/?section=other', 'https://kindlight.ai/?section=profile&extra=value',
     'https://kindlight.ai/?section=profile#private', 'https://tc39.es/ecma262/#unreviewed',
+    'https://infratone.org/freeplay#unreviewed', 'https://infratone.org/stream#arrangement',
+    'https://other.example/freeplay#evals', 'https://infratone.org/freeplay?extra=1#evals',
     'https://fhir.epic.com/Specifications?api=anything', 'https://example.org/?', 'https://example.org/#']) {
     assert.throws(() => parse({ ...binding, bindings: [{ ...binding.bindings[0], url }] }), /normalized public HTTPS/);
   }
