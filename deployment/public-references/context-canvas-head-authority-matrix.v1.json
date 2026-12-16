@@ -9,7 +9,7 @@
     "indexed_page_count": 43
   },
   "authority_receipts": {
-    "public_route_binding_sha256": "48a1a72b61242e75dcd5270b44e6fbf41cfa705a9cdf1bef8b7a9eed75d049f8",
+    "public_route_binding_sha256": "bdeb7152daa80350773febfec2ecefb3e0aad5f939f82792db03b28095982a3c",
     "registry_binding_sha256": "a713b963b32297bf7ade42b4158e4d7411fc2efee80eb2355e0d64f9dada0a6a",
     "occurrence_sha256": "af2f0ab25a4e11c2265559bd280122b96165d5f55caf2d1e738b18da1fde497d"
   },

@@ -2402,17 +2402,17 @@
     {
       "token": "PUBLIC_URL_SKILL_ASCII_ZINE_COMPOSITION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "ascii-zine-composition"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/ascii-zine-composition/",
+      "expected_url": "https://schemas.radiantnull.com/skills/ascii-zine-composition/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_AUDITION_A_PALETTE",
@@ -2432,32 +2432,32 @@
     {
       "token": "PUBLIC_URL_SKILL_AUDIT_ANTHROPOMORPHIC_CUES",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "audit-anthropomorphic-cues"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/audit-anthropomorphic-cues/",
+      "expected_url": "https://schemas.radiantnull.com/skills/audit-anthropomorphic-cues/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_BOUNDED_SUPPORT_ROUTING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "bounded-support-routing"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/bounded-support-routing/",
+      "expected_url": "https://schemas.radiantnull.com/skills/bounded-support-routing/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_BUILD_OUTPUT_EQUIVALENCE",
@@ -2493,17 +2493,17 @@
     {
       "token": "PUBLIC_URL_SKILL_COLLABORATION_ACCOUNTING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "collaboration-accounting"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/collaboration-accounting/",
+      "expected_url": "https://schemas.radiantnull.com/skills/collaboration-accounting/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_COLLABORATION_ACCOUNT_EXAMPLE",
@@ -2525,17 +2525,17 @@
     {
       "token": "PUBLIC_URL_SKILL_COLLABORATION_RUNBOOK_AUTHORING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "collaboration-runbook-authoring"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/collaboration-runbook-authoring/",
+      "expected_url": "https://schemas.radiantnull.com/skills/collaboration-runbook-authoring/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_COLLABORATION_SKILLS_README",
@@ -2558,212 +2558,212 @@
     {
       "token": "PUBLIC_URL_SKILL_CONTEXTUAL_JARGON_SCAN",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "contextual-jargon-scan"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/contextual-jargon-scan/",
+      "expected_url": "https://schemas.radiantnull.com/skills/contextual-jargon-scan/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_CONTEXT_CANVAS_CSS_OWNERSHIP",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "context-canvas-css-ownership"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/context-canvas-css-ownership/",
+      "expected_url": "https://schemas.radiantnull.com/skills/context-canvas-css-ownership/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_CONTEXT_CANVAS_SURFACE_READING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "context-canvas-surface-reading"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/context-canvas-surface-reading/",
+      "expected_url": "https://schemas.radiantnull.com/skills/context-canvas-surface-reading/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_CONTEXT_CANVAS_VISUAL_VERIFICATION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "context-canvas-visual-verification"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/context-canvas-visual-verification/",
+      "expected_url": "https://schemas.radiantnull.com/skills/context-canvas-visual-verification/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_CONVERSATION_DATA_VISUALIZATION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "conversation-data-visualization"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/conversation-data-visualization/",
+      "expected_url": "https://schemas.radiantnull.com/skills/conversation-data-visualization/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_COST_AND_OWNERSHIP_ANALYSIS",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "cost-and-ownership-analysis"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/cost-and-ownership-analysis/",
+      "expected_url": "https://schemas.radiantnull.com/skills/cost-and-ownership-analysis/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_DATA_VISUALIZATION_FOUNDATIONS",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "data-visualization-foundations"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/data-visualization-foundations/",
+      "expected_url": "https://schemas.radiantnull.com/skills/data-visualization-foundations/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_DECLARATIVE_SKILL_AUTHORING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "declarative-skill-authoring"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/declarative-skill-authoring/",
+      "expected_url": "https://schemas.radiantnull.com/skills/declarative-skill-authoring/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_EMBEDDED_PROTOTYPE_LAYOUT",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "embedded-prototype-layout"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/embedded-prototype-layout/",
+      "expected_url": "https://schemas.radiantnull.com/skills/embedded-prototype-layout/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_EVIDENCE_BEARING_TEST_DESIGN",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "evidence-bearing-test-design"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/evidence-bearing-test-design/",
+      "expected_url": "https://schemas.radiantnull.com/skills/evidence-bearing-test-design/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_EVIDENCE_GROUNDED_RESEARCH_SPIKE",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "evidence-grounded-research-spike"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/evidence-grounded-research-spike/",
+      "expected_url": "https://schemas.radiantnull.com/skills/evidence-grounded-research-spike/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_ISSUE_CHAIN_STEWARDSHIP",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "issue-chain-stewardship"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/issue-chain-stewardship/",
+      "expected_url": "https://schemas.radiantnull.com/skills/issue-chain-stewardship/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_LOCATOR_BOUNDARY_STEWARDSHIP",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "locator-boundary-stewardship"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/locator-boundary-stewardship/",
+      "expected_url": "https://schemas.radiantnull.com/skills/locator-boundary-stewardship/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_PDF_DATA_VISUALIZATION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "pdf-data-visualization"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/pdf-data-visualization/",
+      "expected_url": "https://schemas.radiantnull.com/skills/pdf-data-visualization/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_PDF_DELIVERY_PREFLIGHT",
@@ -2816,17 +2816,17 @@
     {
       "token": "PUBLIC_URL_SKILL_PRACTITIONER_PROBE",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "practitioner-probe"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/practitioner-probe/",
+      "expected_url": "https://schemas.radiantnull.com/skills/practitioner-probe/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_PROPORTIONATE_WRITING",
@@ -2876,32 +2876,32 @@
     {
       "token": "PUBLIC_URL_SKILL_REPOSITORY_ATTRIBUTION_STEWARDSHIP",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "repository-attribution-stewardship"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/repository-attribution-stewardship/",
+      "expected_url": "https://schemas.radiantnull.com/skills/repository-attribution-stewardship/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_REPOSITORY_REENTRY",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "repository-reentry"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/repository-reentry/",
+      "expected_url": "https://schemas.radiantnull.com/skills/repository-reentry/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_RETIRED_PROJECTION_EXAMPLE",
@@ -2923,32 +2923,32 @@
     {
       "token": "PUBLIC_URL_SKILL_SCHEMA_CONTRACT_AUTHORING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "schema-contract-authoring"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/schema-contract-authoring/",
+      "expected_url": "https://schemas.radiantnull.com/skills/schema-contract-authoring/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_SECRET_BOUNDARY_INSPECTION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "secret-boundary-inspection"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/secret-boundary-inspection/",
+      "expected_url": "https://schemas.radiantnull.com/skills/secret-boundary-inspection/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_SELECTED_WORK_SLIDE_ART_DIRECTION",
@@ -2983,47 +2983,47 @@
     {
       "token": "PUBLIC_URL_SKILL_SEMANTIC_TABLE_DESIGN",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "semantic-table-design"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/semantic-table-design/",
+      "expected_url": "https://schemas.radiantnull.com/skills/semantic-table-design/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_SOURCE_AUTHORITY_MAPPING",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "source-authority-mapping"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/source-authority-mapping/",
+      "expected_url": "https://schemas.radiantnull.com/skills/source-authority-mapping/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_STATEFUL_ARTIFACT_BEHAVIOR_CONTRACTS",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "stateful-artifact-behavior-contracts"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/stateful-artifact-behavior-contracts/",
+      "expected_url": "https://schemas.radiantnull.com/skills/stateful-artifact-behavior-contracts/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_TEST_SUITE_COMPOSITION",
@@ -3043,32 +3043,32 @@
     {
       "token": "PUBLIC_URL_SKILL_UV_BACKED_PYTHON_EXECUTION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "uv-backed-python-execution"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/uv-backed-python-execution/",
+      "expected_url": "https://schemas.radiantnull.com/skills/uv-backed-python-execution/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     },
     {
       "token": "PUBLIC_URL_SKILL_WEB_DATA_VISUALIZATION",
       "authority_class": "skill",
-      "role": "skill_retrieval",
+      "role": "skill_pages_html",
       "owner": {
         "type": "skill_publication_selection",
         "skill_name": "web-data-visualization"
       },
       "fragment": null,
-      "expected_url": "https://schemas.vik.guru/skills/web-data-visualization/",
+      "expected_url": "https://schemas.radiantnull.com/skills/web-data-visualization/",
       "allowed_carriers": [
         "anchor"
       ],
-      "selection_basis": "The repository skill publication selection includes this public-ready source package."
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
     }
   ]
 }
