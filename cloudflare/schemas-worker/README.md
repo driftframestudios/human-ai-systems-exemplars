@@ -238,13 +238,14 @@ signed-out response evidence.
 and portability role under `cloudflare/schema-delivery/`; production Custom
 Domain authority belongs to the schema Worker.
 
-Issue #659 owns the current Wrangler dependency gate; Issue #402 retains the
-preceding accepted coordinate. Both reviewed locks resolve Wrangler `4.155.0`
-through Miniflare `5.20261023.2-beta` to Undici `7.30.1` and stable Sharp
-`0.35.5`. The repository dependency test proves that exact lock topology and
-floor; schema-delivery CI also observes both installed trees. Human-controlled
-receiver and dependency gates hold production activation until an explicitly
-selected release reaches its production boundary.
+Both package owners pin Wrangler `4.173.1`. See the [dependency review](../../threadkeeping/dependency-security-fast-uri.md)
+for Miniflare, workerd, Undici, ws and Sharp versions. Schema delivery checks
+both installed trees before the production job can run.
+
+The Worker configuration keeps observability and invocation logging enabled
+at full sampling, with tracing disabled. Compare the Cloudflare script
+settings with the reviewed configuration before and after deployment.
+Keep request details in Cloudflare and record the settings in release notes.
 
 The GitHub `prod` environment carries the non-sensitive
 `CLOUDFLARE_ACCOUNT_ID` variable and the least-privilege

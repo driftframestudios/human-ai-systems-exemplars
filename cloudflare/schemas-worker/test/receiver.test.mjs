@@ -63,6 +63,12 @@ test("Wrangler keeps the Worker authoritative for every custom-domain path", asy
   assert.equal(config.assets.html_handling, "none");
   assert.equal(config.assets.not_found_handling, "none");
   assert.equal(config.workers_dev, false);
+  assert.equal(config.observability.enabled, true);
+  assert.equal(config.observability.head_sampling_rate, 1);
+  assert.deepEqual(config.observability.logs, {
+    enabled: true, head_sampling_rate: 1, invocation_logs: true, persist: true,
+  });
+  assert.equal(config.observability.traces.enabled, false);
   assert.deepEqual(config.routes, [{ pattern: "schemas.vik.guru", custom_domain: true }]);
 });
 
