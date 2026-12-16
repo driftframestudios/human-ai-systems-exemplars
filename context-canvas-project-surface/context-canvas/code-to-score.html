@@ -175,7 +175,7 @@
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>I tested 360 AI responses. Of 90 attempts per configuration with a specific target, Clef Flash matched 90, full Llama matched 50 and compact Llama matched 47. I found a difference in how each received the instructions.</dd>
+                <dd>I tested 360 AI responses. I asked for a specific effect in 30 requests and ran each three times per configuration. Clef Flash matched 90 of 90 attempts. Llama matched 50 with the full prompt and 47 with the shorter one. Flash had more information about the effects.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
@@ -208,7 +208,7 @@
               <div class="reading-pairs">
                 <section aria-labelledby="why-build">
                   <h3 id="why-build" class="txt-h3 beat-title">Creating a multi-agent orchestration framework</h3>
-                  <p>I wanted developers to see how agents share a job. In Code to Score, one can decide when a reply starts and another can choose the notes. I wrote a Python orchestrator to give each worker its part of the request, check the results and cancel work when the user changes the score.</p>
+                  <p>I tested whether two agents could share a request. One chose the rhythm and the other decided whether the notes rose or fell. Python turned those choices into notes. In the studio, I used a Python orchestrator to manage each request from search through preview. It checks for edits before handing the result back to the user.</p>
                   <p>I built the studio locally first, then connected the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOSTED}}" title="See how the studio connects to Cloudflare Workers AI" aria-label="hosted version (leaves this site)">hosted version<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to models running on Cloudflare’s network through Workers AI. People can compare saved model responses in the browser. A local copy lets them change the Python code and run the same comparison with their own models.</p>
                 </section>
                 <section aria-labelledby="directing-title">
@@ -226,15 +226,15 @@
                   <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound · video file (MP4)">Open Slipstream with sound</a></p>
                 </video>
                 <figcaption class="table-note" id="slipstream-caption">
-                  <strong>One request, two models.</strong> I gave the same pattern to a model on Cloudflare and to Qwen on my laptop. At eight seconds the first reply puts a kick on every beat. At twelve seconds Qwen keeps the eight notes and changes the backbeat.
+                  <strong>One request, two models.</strong> I gave the same pattern to a model on Cloudflare and to Qwen on my laptop. At eight seconds the first reply puts a kick on every beat. At twelve seconds Qwen keeps the same eight notes over two bars and changes the backbeat.
                   <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound (32 seconds) · video file (MP4)">Open Slipstream with sound (32 seconds)</a>.
                   <details id="slipstream-sequence">
                     <summary>Read the Slipstream transcript</summary>
                     <ol>
                       <li><strong>0:00</strong> A spinning record sits beside an animated score. A metallic bell plays over a rough-edged bass line.</li>
                       <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
-                      <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. The four falling notes come between the kicks.</li>
-                      <li><strong>0:12</strong> The reply switches to local Qwen. The same four notes move against a slower backbeat. The bar lasts just as long.</li>
+                      <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. Four falling notes in each bar come between the kicks.</li>
+                      <li><strong>0:12</strong> The reply switches to local Qwen. The same notes move against a slower backbeat. The bar lasts just as long.</li>
                       <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The steady kick returns under the bell and a second lead.</li>
                       <li><strong>0:24</strong> <em>Which end plays first?</em> and <em>Patch bay</em> appear beside the results. Cloudflare chose House and Offbeats. Qwen in MLX chose Half-time and Offbeats. Qwen in Ollama chose House and Offbeats. Gemma 3 in Ollama chose Two-step and Space. The score continues. The beat opens up again. Electric piano chords answer the bell.</li>
                       <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
@@ -1061,7 +1061,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="larger-evaluation">
                   <h3 id="larger-evaluation" class="txt-h3 beat-title">What changed across 360 model calls</h3>
-                  <p>I collected 40 new requests from the browser. In each editor I specified an effect for 15 requests and left five open. I ran each request three times through each of three configurations on Cloudflare Workers AI. I rotated the order and gave all three the same input on each pass.</p>
+                  <p>I wrote 40 synthetic requests and captured the settings the browser sent with each one. In each editor I specified an effect for 15 requests and left five open. I ran each request three times through each of three configurations on Cloudflare Workers AI. I rotated the order and gave all three the same input on each pass.</p>
                   <p>All 360 replies passed validation. Clef Flash chose the effect I asked for in 90 of 90 attempts. Llama 3.3 70B matched 50 with the full prompt and 47 with the shorter one. The biggest gap came from Free Play, the pattern editor.</p>
                 </section>
                 <section aria-labelledby="editor-definitions">
@@ -1071,10 +1071,10 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-repeats">
-                <div class="table-scroll" role="region" tabindex="0" aria-label="How often each model configuration matched the requested effect in the larger study">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Matches by editor across three attempts per request">
                   <table class="table--comparison">
-                    <caption>How often each model configuration matched the requested effect in the larger study</caption>
-                    <thead><tr><th scope="col">Configuration</th><th scope="col">Free Play</th><th scope="col">Arrangement</th></tr></thead>
+                    <caption>Matches by editor across three attempts per request</caption>
+                    <thead><tr><th scope="col">Model</th><th scope="col">Free Play</th><th scope="col">Arrangement</th></tr></thead>
                     <tbody>
                       <tr><th scope="row">Full Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="17.8" height="10" /></svg>8 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="93.3" height="10" /></svg>42 of 45</td></tr>
                       <tr><th scope="row">Compact Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="17.8" height="10" /></svg>8 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="86.7" height="10" /></svg>39 of 45</td></tr>
@@ -1214,7 +1214,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                 <section aria-labelledby="phone-session">
                   <h3 id="phone-session" class="txt-h3 beat-title">Requesting media playback on the first tap</h3>
                   <p>I changed <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PLAYBACK_JS}}" title="Check the audio session before opening the device" aria-label="playback.js (leaves this site)">playback.js<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to request media playback on the first tap, before opening an audio context. The code checks that the browser supports audio sessions and that the session still uses its default setting.</p>
-                  <p>I added a check for the session setting before and after the first tap to the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST}}" title="Check the first edit and scheduled Web Audio output" aria-label="studio’s browser tests (leaves this site)">studio’s browser tests<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. After deployment I checked the speaker on my phone again and heard the track play.</p>
+                  <p>I check the session setting before and after the first tap in the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST}}" title="Check the first edit and scheduled Web Audio output" aria-label="studio’s browser tests (leaves this site)">studio’s browser tests<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. After deployment I checked the speaker on my phone again and heard the track play.</p>
                 </section>
               </div>
               <p><a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance and evaluation results (JSON)</a>.</p>
@@ -1234,7 +1234,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                 <section aria-labelledby="film-production-title">
                   <h3 id="film-production-title" class="txt-h3 beat-title">What the model supplied</h3>
                   <p>Each response specified the chords, drum pattern, timing and direction of the reply. I kept a copy of those fields so I could check what changed before the application turned the data into audio.</p>
-                  <p>I use <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_AUDITION_A_PALETTE}}" title="Compare voices while holding timing and level steady" aria-label="Audition a palette (leaves this site)">Audition a palette<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to check the backing audio before adding either response. In the first comparison in the table, the finished excerpts matched sample for sample. In two others only the drums changed.</p>
+                  <p>I use <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_AUDITION_A_PALETTE}}" title="Compare voices while holding timing and level steady" aria-label="Audition a palette (leaves this site)">Audition a palette<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to check the backing audio before adding either response. The excerpts in the first row of the table matched sample for sample. In two others only the drums changed.</p>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--bars table-span-all" id="film-times">

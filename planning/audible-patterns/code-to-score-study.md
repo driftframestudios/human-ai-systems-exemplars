@@ -4,7 +4,7 @@ I asked the models for a specific change, timed the response and inspected what 
 
 [Read the study](https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.md) · [Inspect 360 observations](https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.csv) · [Recount the results offline](https://github.com/driftframestudios/code-to-score/blob/main/tools/response_study.py)
 
-## How the instructions affected the comparison
+## Which instructions each model received
 
 I ran 40 new synthetic requests from two editors. Fifteen requests in each editor specified an effect. Five were open. Each of the three configurations received the same three inputs per request, with the seed changing between repeats. I rotated the order to give each version the first call once. The 40 rhythms shared three starting mixes and eleven arrangements. Repeats measure variation on a request.
 
