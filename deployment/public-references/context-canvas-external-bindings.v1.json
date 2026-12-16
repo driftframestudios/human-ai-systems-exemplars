@@ -2016,6 +2016,24 @@
       "selection_basis": "Compare each request with the effect the model chose"
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LISTENING",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/listen-phrases.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the four models and rebuild the listening pairs"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CHUNKS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/chunking.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the cuts and play the two phrases"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_JUDGE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/runbooks/judge.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the tool calls, labels, correction and cost"
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK",
       "url": "https://github.com/driftframestudios/code-to-score/pull/238",
       "allowed_carriers": ["anchor"],

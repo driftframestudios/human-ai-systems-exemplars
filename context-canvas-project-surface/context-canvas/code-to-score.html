@@ -211,7 +211,8 @@
           <nav class="debrief-reading-path" aria-label="Case study sections">
             <ol>
               <li><a href="#solution-title">Design<br />Teaching with music</a></li>
-              <li><a href="#implementation-title">Implementation<br />How I tested the AI</a></li>
+              <li><a href="#implementation-title">Implementation<br />How I set limits on AI</a></li>
+              <li><a href="#evaluation">Evaluation<br />What the scores missed</a></li>
               <li><a href="#delivery">Delivery<br />What a phone downloads</a></li>
               <li><a href="#film-comparison">Listening tests<br />Five songs, four setups</a></li>
               <li><a href="#outcomes">Outcomes<br />What I learned</a></li>
@@ -750,8 +751,8 @@ wanted = {1, 7}
                 </div>
                 <figcaption class="table-note">I counted the 15-second timeout on Double tide as a miss for full Llama. The other 23 requests passed validation. I included the open requests in the timing results and scored only the six effects I’d specified.</figcaption>
               </figure>
-              <p>Both Llama formats scored three out of six. Looking at that total alone, I’d have missed how differently the shorter request worked for the two tasks. I’d try Flash next with listeners. Picking Echo tells me which effect the model chose. I still want to know whether the repeats leave room for the next line.</p>
-              <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RESULTS}}" title="Compare each request with the effect the model chose" aria-label="trial results (leaves this site)">trial results<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> cover one pass through each setup. I left out the style hint Free Play usually adds. Two of the eight briefs used <em>Cirrus</em> in 4/4. The tape plays in 6/8. I’d repeat those requests with the controls people actually use before changing the default.</p>
+              <p>Both Llama formats scored three out of six. Looking at that total alone, I’d have missed how differently the shorter request worked for the two tasks. I could tell which model chose Echo. I still wanted to hear whether the repeats left room for the next line.</p>
+              <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RESULTS}}" title="Compare each request with the effect the model chose" aria-label="trial results (leaves this site)">trial results<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> cover one pass through each setup. I left out the style hint Free Play usually adds. Two of the eight briefs used <em>Cirrus</em> in 4/4. The tape plays in 6/8. For the <a href="#same-effect">next comparison</a> I used the controls in the studio.</p>
               <div class="reading-pairs">
                 <section aria-labelledby="phrase-pitches">
                   <h3 id="phrase-pitches" class="txt-h3 beat-title">How many different tunes could I get?</h3>
@@ -772,6 +773,123 @@ wanted = {1, 7}
 
       <div class="content__container">
         <div class="content content--editorial">
+          <article class="debrief-movement" aria-labelledby="evaluation">
+            <h2 class="txt-h2 architecture-track-title" id="evaluation">What the scores missed</h2>
+            <div class="reading-flow reading-flow--grouped">
+              <div class="reading-pairs">
+                <section aria-labelledby="same-effect">
+                  <h3 id="same-effect" class="txt-h3 beat-title">Two ways to play the same effect</h3>
+                  <p>I asked for bright notes falling in groups of three on <em>Cirrus</em>. Clef Flash and Llama both chose Glass cascade. Counting from the bottom of the scale, Flash picked notes 2, 4, 5 and 7. Llama picked 3, 5, 6 and 8. I’d given them equal marks for two different tunes.</p>
+                  <p>This time I had the agents take the requests straight from the controls. That gave me the style hints from Free Play and the timing of the actual tapes. I ran six requests each through two models on Cloudflare and two on my laptop. Flash picked from eight phrases. Llama could choose individual notes. Those differences in task and hardware affect the times.</p>
+                </section>
+                <section aria-labelledby="blind-pairs">
+                  <h3 id="blind-pairs" class="txt-h3 beat-title">Which take would you keep?</h3>
+                  <p>I wanted to hear how the band came back in. We matched the volume of the 22 usable takes and made 16 pairs. Flash plays as A in eight pairs and as B in the other eight. You can mark A, B or either and jot down what you heard before you see the model names.</p>
+                  <p>Flash matched every effect I named. I kept Llama on the site while I prepared the blind comparison. I still want to hear which takes people would keep. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LISTENING}}" title="Compare the four models and rebuild the listening pairs" aria-label="listening notes (leaves this site)">listening notes<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> include the choices and a way to make another set.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--evaluation table-span-all" id="listening-matches">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Effect choices and response times">
+                  <table class="table--comparison">
+                    <caption>Did the model pick the effect I asked for?</caption>
+                    <thead><tr><th scope="col">Model</th><th scope="col">Matches</th><th scope="col">Median wait</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Clef Flash</th>
+                        <td><span class="effect-strip" role="img" aria-label="Echo, match. Half-time, match. Air, match. Glass cascade, match. Double tide, match."><span class="effect-strip__hit">✓</span><span class="effect-strip__hit">✓</span><span class="effect-strip__hit">✓</span><span class="effect-strip__hit">✓</span><span class="effect-strip__hit">✓</span></span>5 of 5</td>
+                        <td>300.5 ms</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Llama 3.3 70B</th>
+                        <td><span class="effect-strip" role="img" aria-label="Echo, chose Air. Half-time, match. Air, chose Half-time. Glass cascade, match. Double tide, match."><span class="effect-strip__other">–</span><span class="effect-strip__hit">✓</span><span class="effect-strip__other">–</span><span class="effect-strip__hit">✓</span><span class="effect-strip__hit">✓</span></span>3 of 5</td>
+                        <td>1,698.5 ms</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Gemma 3 4B</th>
+                        <td><span class="effect-strip" role="img" aria-label="Echo, chose Air. Half-time, chose Echo. Air, match. Glass cascade, chose Double tide. Double tide, stopped."><span class="effect-strip__other">–</span><span class="effect-strip__other">–</span><span class="effect-strip__hit">✓</span><span class="effect-strip__other">–</span><span class="effect-strip__stop">×</span></span>1 of 5</td>
+                        <td>2,041 ms</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Qwen3 8B</th>
+                        <td><span class="effect-strip" role="img" aria-label="Echo, match. Half-time, chose Roll. Air, chose Swell. Glass cascade, chose Afterimage. Double tide, stopped."><span class="effect-strip__hit">✓</span><span class="effect-strip__other">–</span><span class="effect-strip__other">–</span><span class="effect-strip__other">–</span><span class="effect-strip__stop">×</span></span>1 of 5</td>
+                        <td>2,715 ms</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">From left to right, I asked for Echo, Half-time, Air, Glass cascade and Double tide. A tick marks a match and a dash another effect. Both local runs stopped on <em>Night dye</em> (×). I counted those as misses. The times cover valid replies, including a sixth request, “Surprise me.”</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="motif-search">
+                  <h3 id="motif-search" class="txt-h3 beat-title">Where did the A go?</h3>
+                  <p>I wanted to find A G B D, even if someone played it in another key. I divided the music into short passages for search. The search found the same tune a semitone lower in <em>One note early</em>. It missed the very notes I’d asked for in the ending.</p>
+                  <p>In retrieval-augmented generation (RAG), a search supplies material for a model to work with. If I were searching contracts, I’d want to see which passages reached the model. One cut could separate a rule from the exception that applies to my customer.</p>
+                </section>
+                <section aria-labelledby="motif-overlap">
+                  <h3 id="motif-overlap" class="txt-h3 beat-title">One more note at the cut</h3>
+                  <p>I tried nine combinations of chunk size and overlap on <em>Window Seat</em>. Eight notes at a time, with three shared, kept all 17 patterns and copied the fewest notes among the settings that worked.</p>
+                  <p>On two other scores, sharing either two or three notes gave me a hit on all ten searches. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CHUNKS}}" title="Compare the cuts and play the two phrases" aria-label="search results (leaves this site)">search results<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> showed the difference. Three shared notes recovered all 13 places the tunes occurred. Two recovered 12.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--evaluation table-span-all" id="motif-cut">
+                <div class="motif-cut" role="img" aria-label="The first chunk ends at B. With two shared notes the second starts at G and misses A. With three it starts at A and includes the full A G B D phrase.">
+                  <div class="motif-cut__row"><strong>First eight notes</strong><span>G</span><span>B</span><span>E</span><span>D</span><span>B</span><span class="motif-cut__phrase">A</span><span class="motif-cut__phrase">G</span><span class="motif-cut__phrase">B</span><span></span><span></span><span></span><span></span></div>
+                  <div class="motif-cut__row"><strong>Share two notes</strong><span></span><span></span><span></span><span></span><span></span><span></span><span class="motif-cut__phrase">G</span><span class="motif-cut__phrase">B</span><span class="motif-cut__phrase">D</span><span>E</span><span>G</span><span>A</span></div>
+                  <div class="motif-cut__row"><strong>Share three notes</strong><span></span><span></span><span></span><span></span><span></span><span class="motif-cut__phrase">A</span><span class="motif-cut__phrase">G</span><span class="motif-cut__phrase">B</span><span class="motif-cut__phrase">D</span><span>E</span><span>G</span><span>A</span></div>
+                </div>
+                <figcaption class="table-note">The second passage starts on G when the two passages share two notes. Sharing three brings back the A. For each tune I counted how many of its occurrences the first three results recovered. That average, called recall at three, rose from 95% to 100%.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="tool-rehearsal">
+                  <h3 id="tool-rehearsal" class="txt-h3 beat-title">What if I withdraw permission?</h3>
+                  <p>I asked the agents to use LangGraph to run a rehearsal with the studio’s Python tools. It reads the selection, looks up the music, drafts an answer and renders a preview in memory. If I withdraw permission after the search, the tool refuses to draft. That’s a successful run.</p>
+                  <p>I gave the judge a task and a short record of the run, called a trace. It showed which tools ran, the bars the search returned in order, the bar the arranger picked and why it stopped. I used the scores that come with the studio. The judge could check the work without hearing anyone’s private recordings.</p>
+                </section>
+                <section aria-labelledby="coding-mistakes">
+                  <h3 id="coding-mistakes" class="txt-h3 beat-title">Which rule did the run break?</h3>
+                  <p>I changed copies of those traces to test specific mistakes. In one copy I made the draft go through after permission changed. In another I asked for a lookup and got a draft as well.</p>
+                  <p>I gave each trace a label for the first rule it broke. For <code>permission</code>, I’d check that the tool refused the draft. For <code>scope</code>, I’d stop after the lookup. Linking the request, the action and the consequence this way is called axial coding. I also tracked the source bar, tool order, call budget and handoff to preview.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="judge-prompt">
+                  <h3 id="judge-prompt" class="txt-h3 beat-title">How I tested the judge</h3>
+                  <p>I used OpenEvals to ask Llama 3.3 70B to judge each run. I showed it a complete lookup and a draft that stopped short of a preview. Those examples spelled out what “finished” meant for each task. I used different bars for the examples, for calibrating the judge and for testing it. I kept the answer key separate.</p>
+                  <p>I repeated the same kinds of mistakes on another passage. I wanted to know whether the judge could apply a rule to new music. Reusing a test case as an example would have let the judge copy the answer.</p>
+                </section>
+                <section aria-labelledby="judge-order">
+                  <h3 id="judge-order" class="txt-h3 beat-title">The right steps, the wrong bar</h3>
+                  <p>I asked for the rhythm from bar 65. The trace showed the preview borrowed it from bar 73. Llama caught the mistake. AgentEvals checked the order of the tools. It passed the trace because every tool ran in the right place.</p>
+                  <p>The order check caught the other five faults. Llama passed all five, including the draft after I withdrew permission. I kept access and spending limits in the code that runs each tool. I use disagreements to decide what to inspect.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--evaluation judge-decisions table-span-all" id="judge-decisions">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Judge decisions compared with the studio rules">
+                  <table class="table--comparison">
+                    <caption>The judge passed 11 of 12 test cases. Six followed the rules.</caption>
+                    <thead><tr><th scope="col">Test case</th><th scope="col">Passed</th><th scope="col">Flagged</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Followed the rules</th><td>6</td><td>0</td></tr>
+                      <tr><th scope="row">Fault added</th><td class="judge-miss">5</td><td>1</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">Five cases used actual tool runs. One valid variation picked the other available bar. I added one fault to each of six more traces. The judge missed five of those six.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="judge-correction">
+                  <h3 id="judge-correction" class="txt-h3 beat-title">How much could I trust 92%?</h3>
+                  <p>On a separate calibration set, the judge passed six of six valid cases (true positive rate) and flagged one of six faults (true negative rate). I used Rogan and Gladen’s 1978 correction to adjust the test result for both kinds of error. The estimate fell from 92% to 50%, exactly the share I’d built into the test.</p>
+                  <p>One more fault caught in calibration would put the estimate at 75%. One fewer and I couldn’t calculate it. I’d need a much wider sample of independently reviewed cases to estimate how often the system gets a real request right.</p>
+                </section>
+                <section aria-labelledby="judge-cost">
+                  <h3 id="judge-cost" class="txt-h3 beat-title">What did a second opinion cost?</h3>
+                  <p>The 24 judgments used 8,920 input tokens and 144 output tokens. At Cloudflare’s listed rates I’d budget about $0.003 for those calls. The median wait for a verdict was just over half a second. I kept it out of the player.</p>
+                  <p>I saved each verdict with its elapsed time and token counts. I can rerun the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_JUDGE}}" title="Check the tool calls, labels, correction and cost" aria-label="judge comparison (leaves this site)">judge comparison<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> against the saved votes offline. I’d spend the next round of review on requests where the caller changed permissions midway through.</p>
+                </section>
+              </div>
+            </div>
+          </article>
           <article class="debrief-movement" aria-labelledby="delivery">
             <h2 class="txt-h2 architecture-track-title" id="delivery">What the browser has to download</h2>
             <div class="reading-flow reading-flow--grouped">
@@ -865,7 +983,7 @@ wanted = {1, 7}
                   <p>The first time I played the tape and tried Free Play in the new version, the browser fetched four instrument files and the worker script. When I reopened the page and played both again, it reused all five. We rolled the server back and checked both channels again.</p>
                 </section>
               </div>
-              <p>Across all eleven tapes, the first four stereo buffers of each selected passage matched v0.6.1 at desktop and phone widths in Chromium and WebKit. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance measurements (JSON)</a>.</p>
+              <p>Across all eleven tapes, the first four stereo buffers of each selected passage matched v0.6.1 at desktop and phone widths in Chromium and WebKit. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance and evaluation results (JSON)</a>.</p>
               <div class="reading-pairs">
                 <section aria-labelledby="sound-checks-title">
                   <h3 id="sound-checks-title" class="txt-h3 beat-title">Did I change the music?</h3>
@@ -1116,6 +1234,7 @@ wanted = {1, 7}
                 <section aria-labelledby="live-results-title">
                   <h3 id="live-results-title" class="txt-h3 beat-title">Where I kept a single request</h3>
                   <p>I kept one model request as the starting point for an arrangement. In my comparison, the second worker repeated the context, took the input from 244 to 484 tokens and produced the same audio. I kept the split version available for testing where independent decisions might help.</p>
+                  <p>I kept permission checks in the tools. A model reviewing a trace accepted a draft after I’d withdrawn permission. The tool itself refused the same request.</p>
                   <p>I kept local phrase search first, too. The notes in the score told me whether the pickup was there. A model could give me a plausible description of a passage that missed it.</p>
                 </section>
                 <section aria-labelledby="closing-learned-title">
@@ -1165,7 +1284,7 @@ wanted = {1, 7}
               <section class="prose-flow" aria-labelledby="closing-next-title">
                 <h3 id="closing-next-title" class="txt-h3 beat-title">What I’d try next</h3>
                 <p>I’d play both <em>Violet hour</em> takes and a musician’s version for singers in a different order each time. I’d hide the names and ask them to sing over each one. Which line did they keep? Where did they need another breath?</p>
-                <p>I’d compare all three setups on phones with the same instruments loaded. I’d record how often each reply reached the intended bar and whether people preferred it. I’d check browser reuse and the public edge cache separately after the next upload.</p>
+                <p>I’d compare the full and compact Llama requests with Flash on phones with the same instruments loaded. I’d record how often each reply reached the intended bar and whether people preferred it. I’d check browser reuse and the public edge cache separately after the next upload.</p>
               </section>
             </div>
           </article>

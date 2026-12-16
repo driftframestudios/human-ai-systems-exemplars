@@ -365,3 +365,65 @@
 .debrief-reading .change-comparison.change-comparison--bars td svg { display: block; inline-size: 100%; margin: 0 0 .35rem; }
 /* Leave equal space for Free Play and Arrangement at phone widths. */
 .debrief-reading .change-comparison.change-comparison--requests thead tr > :first-child { inline-size: 26%; }
+
+/* Code to Score. Each column stays on the same request or note across rows. */
+.debrief-reading .change-comparison--evaluation figcaption {
+  padding-block-start: .45rem;
+}
+.effect-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: .12rem;
+  max-inline-size: 11rem;
+  margin-block-end: .3rem;
+  line-height: 1.45;
+  font-weight: 700;
+  text-align: center;
+}
+.effect-strip__hit { background: var(--debrief-cobalt-deep); color: var(--debrief-paper); }
+.effect-strip__other { background: var(--debrief-cobalt-pale); }
+.effect-strip__stop, .change-comparison td.judge-miss {
+  background: var(--debrief-rose);
+  color: var(--debrief-cobalt-ink);
+  font-weight: 750;
+}
+.judge-decisions :is(td, thead th:not(:first-child)) { text-align: center; }
+.change-comparison.judge-decisions td { font-size: 1.25rem; }
+.motif-cut__row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: .25rem clamp(1px, .35vw, .35rem);
+  text-align: center;
+}
+.motif-cut__row + .motif-cut__row { margin-block-start: .85rem; }
+.motif-cut__row strong { grid-column: 1 / -1; text-align: start; }
+.motif-cut__row span {
+  padding-block: .35rem;
+  background: var(--debrief-cobalt-pale);
+  font-weight: 700;
+  font-size: clamp(.875rem, 1.8vw, 1.25rem);
+}
+.motif-cut__row span:empty {
+  background: transparent;
+  border: 1px dashed var(--debrief-rule);
+}
+.motif-cut__row .motif-cut__phrase {
+  color: var(--debrief-paper);
+  background: var(--debrief-cobalt-deep);
+  text-decoration: underline .12em;
+  text-underline-offset: .15em;
+}
+@container grouped-reading (min-width: 43rem) {
+  .motif-cut__row {
+    grid-template-columns: 12rem repeat(12, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .motif-cut__row strong { grid-column: auto; align-self: center; }
+}
+@media print, (forced-colors: active) {
+  .effect-strip span, .motif-cut__row span, .change-comparison td.judge-miss {
+    color: CanvasText;
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}
