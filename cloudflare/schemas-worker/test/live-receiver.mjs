@@ -74,12 +74,12 @@ console.log(`Catalog source observations: ${JSON.stringify(catalogObservations)}
 
 const liveManifest = JSON.parse(observations.get("/publication-manifest.json").bytes);
 assert.deepEqual(liveManifest.peerRelease, {
-  releaseTag: "pages-v0.4.0",
-  tagObject: "2c253529e85f3b853e139a4c5fd6d83cd328037e",
-  projectionRevision: "4a4a37633e81a80f1ef45386ce22d3de4657384d",
-  closureSha256: "80cb2f1100adaedcda8179abbd4e1c84bcc8fbc5af60ce6eab4ec37cf587d2cb",
+  releaseTag: "pages-v0.6.0",
+  tagObject: "1d5011cfcc9d7449f60453f881152b157bcbcf8c",
+  projectionRevision: "fcdb2a82ace815803579e989671291a909a2d71c",
+  closureSha256: "41417998603e1217e2ee87a40e758dc7eeb36ec1cc82c87b78e9411cc975de41",
 });
-assert.equal(liveManifest.sourceRevision, "a5ed640bb0982044d46e6e874867eb8f0e760169");
+assert.equal(liveManifest.sourceRevision, "4e2afea7cdb1f1c3043c97e06f4e283568f9be23");
 
 let schemaRoutes = 0;
 for (const contract of schemaCatalog.contracts) {
@@ -97,8 +97,8 @@ for (const contract of schemaCatalog.contracts) {
 }
 
 const skillPaths = skillArtifactPaths(skillCatalog);
-assert.equal(skillCatalog.skills.length, 31);
-assert.equal(skillPaths.length, 102);
+assert.equal(skillCatalog.skills.length, 39);
+assert.equal(skillPaths.length, 127);
 for (const [index, skill] of skillCatalog.skills.entries()) {
   const path = `/skills/${skill.projectionPath}`;
   const projection = JSON.parse(await publicAsset(path));
