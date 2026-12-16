@@ -2,6 +2,8 @@
    the general reading styles can still display the columns, lab and figures. */
 /* The caption paints outside the table grid. Give it the same surface as the figure. */
 .debrief-reading .change-comparison {
+  --canvas-link-color: var(--canvas-link-on-light);
+  --canvas-link-visited-color: var(--canvas-link-visited-on-light);
   margin: 2rem auto;
   inline-size: min(100%, 60rem);
   scroll-margin-block-start: 5rem;

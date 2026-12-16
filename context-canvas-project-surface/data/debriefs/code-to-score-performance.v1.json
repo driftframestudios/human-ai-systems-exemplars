@@ -41,7 +41,7 @@
       "previous": 4800626,
       "current": 2267846
     },
-    "stereo": "Eight bars per opening mix matched. We compared four stereo buffers per passage on eleven tapes at two viewport widths in two browsers. All 44 comparisons matched.",
+    "stereo": "Eight bars per opening mix matched. I compared four stereo buffers per passage on eleven tapes at two viewport widths in two browsers. All 44 comparisons matched.",
     "decoding": {
       "description": "Median milliseconds across eight paired runs with all 107 recordings. Timing excludes the network and device output.",
       "chromium": {
