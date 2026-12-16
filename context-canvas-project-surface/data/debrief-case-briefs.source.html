@@ -9,17 +9,35 @@
 <main data-debrief-case-brief-sources>
   <h1>Showcase catalog summaries</h1>
   <article data-case-brief-source="code-to-score.html">
-    <!-- case-brief-sync 1f8303dbaed28e5a6edb4fd5ec8cc0b239b2efaa244d4a54352d477d223c30d4 5e8187483890414f1d275a867926844837869d20d6837baea37084bc514f762e -->
-    <h2 data-case-brief-title>Building Code to Score</h2>
+    <!-- case-brief-sync d3c7f6c6943ffac866f1eefcee6e77c54b269b9f92f4faed62033f5e5179d7d1 945d35880b9cb6e2b684f09bd3a1bf8ca46124d9a6cce294391cfe7bd8db0acc -->
+    <h2 data-case-brief-title>Multi-Agent Orchestration</h2>
     <h3 data-case-brief-orientation-heading>At-a-Glance</h3>
     <p data-case-brief-orientation>People kept telling me they wanted to build with AI and didn’t know where to start. I built a music studio they could clone, run locally and take apart.</p>
     <dl data-case-brief-fields>
-      <div><dt>Situation and stakes</dt><dd>I wanted people to learn computer science by changing the code and hearing the result. I also wanted them to see when a few lines of Python could handle a request on their own.</dd></div>
-      <div><dt>Scope and role</dt><dd>I directed AI coding agents to build the Python services and browser interface. I designed the evaluations and connected the live site to Cloudflare Workers AI.</dd></div>
-      <div><dt>Challenges</dt><dd>I needed to tell a retrieval error from a model error and account for the time the browser spent preparing the result.</dd></div>
-      <div><dt>Key decision</dt><dd>I let models propose changes. The application checks access at dispatch and again before offering a preview. The user decides what to save.</dd></div>
-      <div><dt>Results</dt><dd>One request used 244 input tokens. Two workers used 484 for identical output. I used a language model to review tool calls. It missed five of six faults I introduced.</dd></div>
-      <div><dt>What this enables</dt><dd>Developers can replay a saved response, change a validation rule and compare the results without calling the model again.</dd></div>
+      <div>
+        <dt>Situation and stakes</dt>
+        <dd>I wanted people to learn computer science by changing the code and hearing the result. I also wanted them to see when a few lines of Python could handle a request on their own.</dd>
+      </div>
+      <div>
+        <dt>Scope and role</dt>
+        <dd>I directed AI coding agents to build the Python services and browser interface. I designed the evaluations and connected the live site to Cloudflare Workers AI.</dd>
+      </div>
+      <div>
+        <dt>Challenges</dt>
+        <dd>I needed to tell a retrieval error from a model error and account for the time the browser spent preparing the result.</dd>
+      </div>
+      <div>
+        <dt>Key decision</dt>
+        <dd>I let models propose changes. The application checks access at dispatch and again before offering a preview. The user decides what to save.</dd>
+      </div>
+      <div>
+        <dt>Results</dt>
+        <dd>I tested 360 AI responses. I asked for a specific effect in 30 requests and ran each three times per configuration. Clef Flash matched 90 of 90 attempts. Llama matched 50 with the full prompt and 47 with the shorter one. Flash had more information about the effects.</dd>
+      </div>
+      <div>
+        <dt>What this enables</dt>
+        <dd>Developers can replay a saved response, change a validation rule and compare the results without calling the model again.</dd>
+      </div>
     </dl>
     <p data-case-brief-basis><strong>Basis and limits:</strong> I tested local models on one laptop and hosted models through Cloudflare. I used simulated delays to isolate timing faults. The model trials measured behavior on specific requests.</p>
     <div data-case-brief-detail>

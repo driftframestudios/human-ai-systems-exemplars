@@ -11,6 +11,7 @@ const TOKEN = /^PUBLIC_URL_EXTERNAL_[A-Z0-9]+(?:_[A-Z0-9]+)*$/;
 const CARRIERS = new Set(['anchor', 'license', 'video_source', 'video_poster', 'video_caption']);
 // Bound reviewed selectors to the public document or demonstration that owns them.
 const publicSelectors = new Map([
+  ['bugs.webkit.org/show_bug.cgi', ['?id=252746#c2']],
   ['kindlight.ai/', ['?scene=plate', '?scene=plate&plate=history', '?scene=corridor',
     '?section=sources', '?section=requirements', '?section=biomarkers', '?section=cohort', '?section=profile', '?section=qc', '?section=specimens']],
   ['fhir.epic.com/Specifications', ['?api=10304']],

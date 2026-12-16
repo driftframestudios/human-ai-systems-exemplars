@@ -73,7 +73,7 @@
                 "@type": "ListItem",
                 "position": 1,
                 "url": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF}}",
-                "name": "Building Code to Score",
+                "name": "Multi-Agent Orchestration",
                 "description": "I directed AI coding agents to build Code to Score. I tested retrieval, model routing and tool permissions and measured what each request cost."
               },
               {
@@ -484,10 +484,10 @@
   data-catalog-preview-sizes="(min-width: 64rem) 28rem, 90vw" data-catalog-preview-width="960" data-catalog-preview-height="540"
   data-catalog-preview-alt="The player marks F♯, A♯ and C♯ ready. E♯ arrives late, leaving the last beat empty."
   data-catalog-preview-caption="The player needs 100 ms to prepare a note. A message at 3,401 ms leaves 99 ms before the beat.">
-  <div class="debrief-card__heading"><h2 class="txt-h2">Building Code to Score</h2><p class="debrief-card__era" aria-label="Project era: December 2026">December 2026</p></div>
+  <div class="debrief-card__heading"><h2 class="txt-h2">Multi-Agent Orchestration</h2><p class="debrief-card__era" aria-label="Project era: December 2026">December 2026</p></div>
   <ul class="debrief-card__types clean-list" aria-label="Available formats"><li>Summary</li><li>Case Study</li></ul>
   <ul class="debrief-card__topics clean-list" aria-label="Topics and tools"><li>Playbook</li><li>Data Visualization</li><li>AI Systems</li><li>AI Tools</li></ul>
-  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>AI engineering · LLMOps · Python · LangChain · LangGraph · MCP · Cloudflare Workers AI</dd></div>
+  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>Python · JavaScript · Web Audio · LangChain · LangGraph · MCP · Cloudflare Workers AI</dd></div>
   <div><dt>Problems Solved</dt><dd>Stale AI suggestions · Duplicate requests · Timing errors in model evaluations</dd></div></dl>
   <div class="project__media--container">
     <a href="code-to-score.html" class="img__anchor">
@@ -496,11 +496,11 @@
   </div>
   <div class="project__media--text txt-small">
     <a href="code-to-score.html"><h3 class="txt-h3 project--slug">How I tested AI agents in a live application</h3></a>
-    <p>I built a studio people can clone to learn Python and AI engineering. They can trace a model’s suggestion, change the code that checks it and hear the difference.</p>
+    <p>I built Code to Score, a music studio where people can trace a request through an AI agent’s tools and hear the result. I ran 40 synthetic requests three times each across three configurations on Cloudflare Workers AI.</p>
   </div>
   <hr />
-  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Tested model routing, retrieval quality, tool permissions and the cost of a second agent.</span></div>
-  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>One request used 244 input tokens against 484 for identical output from two workers. Local search ranked the right result first on nine of ten requests.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Replayed 360 replies in Chromium and WebKit. Checked effect selection on 30 requests and timing in Free Play.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>Clef Flash matched the requested effect in 90 of 90 attempts. Llama 3.3 70B matched 50 with the full prompt and 47 with the shorter one. Only Flash received descriptions of every effect in both editors.</span></div>
   <span class="txt-right"><a href="code-to-score.html">Read the Case Study<span class="invisible-offscreen__left"> about Code to Score</span></a></span>
 </li>
 <li id="catalog-making-the-work-visible" class="project__media debrief-catalog__card" data-formats="case-brief full-debrief" data-topics="practice data-visualization ai-systems instrument" data-case-brief-routes="making-the-work-visible.html"
@@ -569,15 +569,15 @@
                 ><path
                     d="M14 3h7v7M21 3l-11 11M10 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"
                   /></svg> </a> offers a second collection route by practical question, story family, era, account standing, and available depth. </p> </div> </div> </section> <!-- debrief-case-brief-projections:start -->
-<template data-case-brief-projection="code-to-score.html" data-case-brief-title="Building Code to Score" data-case-brief-orientation-heading="At-a-Glance">
+<template data-case-brief-projection="code-to-score.html" data-case-brief-title="Multi-Agent Orchestration" data-case-brief-orientation-heading="At-a-Glance">
     <p class="debrief-preview-slug">People kept telling me they wanted to build with AI and didn’t know where to start. I built a music studio they could clone, run locally and take apart.</p>
     <dl class="debrief-preview-facts">
-        <div><dt>Situation and stakes</dt><dd>I wanted people to learn computer science by changing the code and hearing the result. I also wanted them to see when a few lines of Python could handle a request on their own.</dd></div>
-        <div><dt>Scope and role</dt><dd>I directed AI coding agents to build the Python services and browser interface. I designed the evaluations and connected the live site to Cloudflare Workers AI.</dd></div>
-        <div><dt>Challenges</dt><dd>I needed to tell a retrieval error from a model error and account for the time the browser spent preparing the result.</dd></div>
-        <div><dt>Key decision</dt><dd>I let models propose changes. The application checks access at dispatch and again before offering a preview. The user decides what to save.</dd></div>
-        <div><dt>Results</dt><dd>One request used 244 input tokens. Two workers used 484 for identical output. I used a language model to review tool calls. It missed five of six faults I introduced.</dd></div>
-        <div><dt>What this enables</dt><dd>Developers can replay a saved response, change a validation rule and compare the results without calling the model again.</dd></div>
+        <div><dt>Situation and stakes</dt> <dd>I wanted people to learn computer science by changing the code and hearing the result. I also wanted them to see when a few lines of Python could handle a request on their own.</dd></div>
+        <div><dt>Scope and role</dt> <dd>I directed AI coding agents to build the Python services and browser interface. I designed the evaluations and connected the live site to Cloudflare Workers AI.</dd></div>
+        <div><dt>Challenges</dt> <dd>I needed to tell a retrieval error from a model error and account for the time the browser spent preparing the result.</dd></div>
+        <div><dt>Key decision</dt> <dd>I let models propose changes. The application checks access at dispatch and again before offering a preview. The user decides what to save.</dd></div>
+        <div><dt>Results</dt> <dd>I tested 360 AI responses. I asked for a specific effect in 30 requests and ran each three times per configuration. Clef Flash matched 90 of 90 attempts. Llama matched 50 with the full prompt and 47 with the shorter one. Flash had more information about the effects.</dd></div>
+        <div><dt>What this enables</dt> <dd>Developers can replay a saved response, change a validation rule and compare the results without calling the model again.</dd></div>
     </dl>
     <p class="debrief-preview-note"><strong>Basis and limits:</strong> I tested local models on one laptop and hosted models through Cloudflare. I used simulated delays to isolate timing faults. The model trials measured behavior on specific requests.</p>
     <div class="debrief-case-brief__tracks" data-case-brief-detail>

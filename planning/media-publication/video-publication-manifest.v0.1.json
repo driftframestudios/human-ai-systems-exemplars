@@ -1647,7 +1647,7 @@
     {
       "semantic_id": "code-to-score-tour",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-tour",
       "source": {
@@ -1747,7 +1747,7 @@
     {
       "semantic_id": "code-to-score-deadline",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-deadline",
       "source": {
@@ -1847,7 +1847,7 @@
     {
       "semantic_id": "code-to-score-slow-glass",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-slow-glass",
       "source": {
@@ -1947,7 +1947,7 @@
     {
       "semantic_id": "code-to-score-night-dye",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-night-dye",
       "source": {
@@ -2047,7 +2047,7 @@
     {
       "semantic_id": "code-to-score-cirrus",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-cirrus",
       "source": {
@@ -2147,7 +2147,7 @@
     {
       "semantic_id": "code-to-score-slipstream",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-slipstream",
       "source": {
@@ -2247,7 +2247,7 @@
     {
       "semantic_id": "code-to-score-violet-hour",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-violet-hour",
       "source": {
@@ -2347,7 +2347,7 @@
     {
       "semantic_id": "code-to-score-split-time",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-split-time",
       "source": {
@@ -2447,7 +2447,7 @@
     {
       "semantic_id": "code-to-score-hold-the-line",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-hold-the-line",
       "source": {
@@ -2547,7 +2547,7 @@
     {
       "semantic_id": "code-to-score-last-gap",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-last-gap",
       "source": {
@@ -2647,7 +2647,7 @@
     {
       "semantic_id": "code-to-score-first-pick",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-first-pick",
       "source": {
@@ -2747,7 +2747,7 @@
     {
       "semantic_id": "code-to-score-crossfade",
       "asset_version": "v1.0.0",
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
       "visitor_placement": "inside #code-to-score-crossfade",
       "source": {

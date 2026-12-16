@@ -8,7 +8,7 @@
       "selector": {
         "prefix": "context-canvas-project-surface/img/debriefs/code-to-score/"
       },
-      "semantic_owner": "Building Code to Score",
+      "semantic_owner": "Multi-Agent Orchestration",
       "roles": [
         {
           "id": "live_product_capture",
