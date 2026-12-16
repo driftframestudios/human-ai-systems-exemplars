@@ -4,11 +4,11 @@
 
 The repository root resolves every `fast-uri` instance to exact version
 `4.2.3`. The root and schema Worker resolve one reviewed toolchain:
-Wrangler `4.155.0`, Miniflare `5.20261023.2-beta`, Undici `7.30.1`,
-Workerd `1.20261023.1`, and Sharp `0.35.5`.
+Wrangler `4.173.1`, Miniflare `5.20261208.1`, Undici `8.13.1`,
+Workerd `1.20261208.1`, and Sharp `0.35.5`.
 
 [Issue #659](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/659)
-owns this successor decision and its acceptance evidence. Issue #292 and PR #291
+records the preceding Wrangler 4.155.0 decision and its acceptance evidence. Issue #292 and PR #291
 established the earlier fast-uri floor. Issue #402 established the preceding
 Wrangler and Sharp path. Those completed records retain their historical
 coordinates.
@@ -22,22 +22,24 @@ acceptance.
 | Package or edge | Reviewed coordinate | Purpose in this repository |
 | --- | --- | --- |
 | `Ajv -> fast-uri` | `fast-uri 4.2.3` | Local schema parsing and validation |
-| root and schema Worker | `wrangler 4.155.0` | Worker build, local emulation, dry run, and deployment tooling |
-| `Wrangler -> Miniflare` | `5.20261023.2-beta` | Wrangler-owned Worker emulation |
-| `Miniflare -> Undici` | `7.30.1` | HTTP behavior used by the development toolchain |
+| root and schema Worker | `wrangler 4.173.1` | Worker build, local emulation, dry run, and deployment tooling |
+| `Wrangler -> Miniflare` | `5.20261208.1` | Wrangler-owned Worker emulation |
+| `Miniflare -> ws` | `8.23.1` | WebSocket transport in local emulation |
+| `Sharp -> semver` | `7.8.6` | Dependency version parsing |
+| `Wrangler and Miniflare -> Undici` | `8.13.1` | HTTP behavior used by the development toolchain |
 | `Miniflare -> Sharp` | `0.35.5` | Image support in the Wrangler toolchain |
-| `Wrangler -> Workerd` | `1.20261023.1` | Local Worker runtime selected by Wrangler |
+| `Wrangler -> Workerd` | `1.20261208.1` | Local Worker runtime selected by Wrangler |
 
 The root manifest pins `fast-uri 4.2.3` through npm's root-only override
 mechanism. Ajv 8.20.0 declares `fast-uri ^3.0.1`; the exact override
 intentionally crosses that range. Draft-07, 2020-12, schema-consumer, and URI
 regressions therefore remain part of acceptance.
 
-Both package authorities pin Wrangler `4.155.0`. Wrangler `4.153.0` is the
-first release beyond the npm advisory range observed during this review;
-`4.155.0` is the selected current-stable coordinate. Repository Worker tests,
-all maintained Wrangler dry runs, and generated-byte checks establish its fit
-for this codebase.
+Both package owners pin Wrangler `4.173.1`. Wrangler and Miniflare select
+Undici `8.13.1` directly. Each supports Node 22.19.0 and later, including
+the repository's reviewed 22.23.4 runtime. Both Worker configurations preserve
+full invocation logging and disabled tracing across deployment. Review future
+logging changes alongside the Cloudflare script settings and configuration tests.
 
 ## Advisory observation
 
@@ -57,23 +59,16 @@ The same floor retains the earlier corrections for
 and
 [CVE-2026-86818](https://github.com/fastify/fast-uri/security/advisories/GHSA-jvvf-x445-j334).
 
-Undici `7.30.1` is the selected reviewed coordinate for the advisory set observed through
-Wrangler and Miniflare: EventSource memory growth, Subresource Integrity
-algorithm-token handling, excessive content-encoding failure, cross-origin
-redirect cache handling, Agent TLS-option propagation, TLS 1.2
-certificate-changing renegotiation, WebSocket PONG buffering, and
-decompression-interceptor exception handling. Issue #659 links each advisory
-record and preserves the pre-change audit receipt. The EventSource advisory
-also covers Undici `>=8.0.0 <8.12.2`; the executable contract therefore admits
-the exact selected `7.30.1` coordinate rather than treating every later major
-as accepted.
+Issue #659 records the earlier Undici 7.30.1 decision. The current check
+admits the exact 8.13.1 release and tests neighboring and prerelease versions.
+The new Miniflare dependency updates ws, and both Sharp installations now
+resolve the same semver patch. Check each installation separately because
+npm can preserve different valid transitive versions in each lock.
 
-Before this update, npm reported five affected package nodes in the root
-development tree and three in the schema-Worker development tree. These counts
-describe dependency-graph nodes rather than distinct vulnerability mechanisms.
-Both production-only audits were clear because these packages belong to local
-and CI build, validation, emulation, and deployment tooling. Static carriers
-and deployed workerd receivers retain their separate runtime owners.
+The December 2026 audit found a clean schema Worker tree. Five moderate
+root findings remain on the HTML, CSS, SVG and JavaScript tooling paths.
+The production-only audit covers a different set of dependencies. Record
+both results when reviewing a successor.
 
 ## Source-owned enforcement
 
@@ -86,8 +81,8 @@ The root `package.json` declares:
 ```
 
 The root and `cloudflare/schemas-worker/package.json` each declare exact
-Wrangler `4.155.0`. Their generated locks record the complete selected
-resolution and integrity. The reviewed locks were regenerated with npm 10.9.9
+Wrangler `4.173.1`. Their generated locks record the complete selected
+resolution and integrity. The reviewed locks were regenerated with npm 11.20.0
 under Node 22.23.4 and retain the accepted Sharp and libvips platform metadata.
 
 The dependency-security test verifies the two manifest and lock authorities,
@@ -101,8 +96,8 @@ schema dialect consumers.
 npm ci --ignore-scripts --no-audit --no-fund
 npm --prefix cloudflare/schemas-worker ci --ignore-scripts --no-audit --no-fund
 npm ls fast-uri --all
-npm ls wrangler miniflare undici sharp workerd --all
-npm --prefix cloudflare/schemas-worker ls wrangler miniflare undici sharp workerd --all
+npm ls wrangler miniflare undici sharp workerd ws semver --all
+npm --prefix cloudflare/schemas-worker ls wrangler miniflare undici sharp workerd ws semver --all
 npm run test:dependency-security
 node --test tests/investment-analysis/core.test.mjs tests/schema-pages/builder.test.mjs tests/narrative-architectures/schema-contracts.test.mjs
 npm run check:schemas

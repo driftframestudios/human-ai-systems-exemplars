@@ -182,6 +182,7 @@ for (const engine of ['chromium', 'firefox', 'webkit']) {
     const page = await open(t, engine, { javaScriptEnabled: false });
     await settle(page, 1440);
     const scriptless = await observe(page);
+    assert.equal(scriptless[0]?.href, 'code-to-score.html', 'The first case study opens without scripts');
     assert.equal(scriptless.find(card => card.id === 'catalog-adjustable-2x2')?.href, 'adjustable-2x2.html');
     assertCardRoom(scriptless, 'Scriptless catalog');
     for (const media of [{ media: 'print' }, { media: 'screen', forcedColors: 'active' }]) {

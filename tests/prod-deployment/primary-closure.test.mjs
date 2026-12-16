@@ -28,6 +28,7 @@ const repositoryRoot = path.resolve(
 const canvasRoot = "context-canvas-project-surface/context-canvas";
 const execFileAsync = promisify(execFile);
 const acceptedRoutes = [
+  "code-to-score.html",
   "making-the-work-visible.html",
   "adjustable-2x2.html",
   "index.html",

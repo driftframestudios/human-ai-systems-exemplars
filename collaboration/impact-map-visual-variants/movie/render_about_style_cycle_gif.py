@@ -17,6 +17,8 @@ import re
 import shutil
 import subprocess
 import tempfile
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -99,22 +101,19 @@ def validate_manifest(
         raise ValueError("Expected About visual-sequence manifest version 0.4.0.")
 
     output = manifest.get("output")
-    if not isinstance(output, dict):
-        raise ValueError("The manifest requires an output object.")
-    width = require_integer(output.get("width"), field="output.width", minimum=1)
-    height = require_integer(output.get("height"), field="output.height", minimum=1)
-    hold_ms = require_integer(
-        output.get("hold_ms"), field="output.hold_ms", minimum=1
-    )
-    transition_frame_ms = require_integer(
-        output.get("transition_frame_ms"),
-        field="output.transition_frame_ms",
-        minimum=1,
-    )
-    if hold_ms % 10 or transition_frame_ms % 10:
-        raise ValueError(
-            "GIF hold and transition timings must use whole 10 ms centiseconds."
-        )
+    video = manifest.get("progressive_video")
+    if not isinstance(output, dict) or not isinstance(video, dict):
+        raise ValueError("The manifest requires output and progressive_video profiles.")
+    validate_profiles(output, video)
+    validate_timing(output, video["frames_per_second"])
+    validate_transition(manifest.get("transition"), output["width"], output["height"])
+    validate_sources(manifest.get("frames"), repository_root)
+    return manifest
+
+
+def validate_profiles(output: dict, progressive_video: dict) -> None:
+    require_integer(output.get("width"), field="output.width", minimum=1)
+    require_integer(output.get("height"), field="output.height", minimum=1)
     require_integer(
         output.get("palette_colors"),
         field="output.palette_colors",
@@ -128,9 +127,6 @@ def validate_manifest(
             "output.dither must select none or floyd_steinberg."
         )
 
-    progressive_video = manifest.get("progressive_video")
-    if not isinstance(progressive_video, dict):
-        raise ValueError("The manifest requires a progressive_video object.")
     video_width = require_integer(
         progressive_video.get("width"),
         field="progressive_video.width",
@@ -145,7 +141,7 @@ def validate_manifest(
         raise ValueError(
             "progressive_video dimensions must be even for yuv420p encoding."
         )
-    frames_per_second = require_integer(
+    require_integer(
         progressive_video.get("frames_per_second"),
         field="progressive_video.frames_per_second",
         minimum=1,
@@ -174,6 +170,21 @@ def validate_manifest(
         raise ValueError("progressive_video.audio must declare this sequence silent.")
     if progressive_video.get("fast_start") is not True:
         raise ValueError("progressive_video.fast_start must remain enabled.")
+
+
+def validate_timing(output: dict, frames_per_second: int) -> None:
+    hold_ms = require_integer(
+        output.get("hold_ms"), field="output.hold_ms", minimum=1
+    )
+    transition_frame_ms = require_integer(
+        output.get("transition_frame_ms"),
+        field="output.transition_frame_ms",
+        minimum=1,
+    )
+    if hold_ms % 10 or transition_frame_ms % 10:
+        raise ValueError(
+            "GIF hold and transition timings must use whole 10 ms centiseconds."
+        )
     for field, duration_ms in {
         "output.hold_ms": hold_ms,
         "output.transition_frame_ms": transition_frame_ms,
@@ -184,7 +195,8 @@ def validate_manifest(
                 f"{frames_per_second} fps."
             )
 
-    transition = manifest.get("transition")
+
+def validate_transition(transition: Any, width: int, height: int) -> None:
     if not isinstance(transition, dict):
         raise ValueError("The manifest requires a transition object.")
     if transition.get("id") != "assembly_relay":
@@ -251,7 +263,8 @@ def validate_manifest(
     if len(set(inspiration)) != len(inspiration):
         raise ValueError("transition.inspiration entries must be distinct.")
 
-    frames = manifest.get("frames")
+
+def validate_sources(frames: Any, repository_root: Path) -> None:
     if not isinstance(frames, list) or len(frames) < 2:
         raise ValueError("The About visual sequence requires at least two frames.")
     frame_ids: set[str] = set()
@@ -314,8 +327,6 @@ def validate_manifest(
             "spaces."
         )
 
-    return manifest
-
 
 def load_manifest(path: Path, repository_root: Path) -> dict[str, Any]:
     with path.open(encoding="utf-8") as source:
@@ -327,13 +338,15 @@ def load_stills(
     manifest: dict[str, Any],
     repository_root: Path,
     *,
-    size: tuple[int, int] | None = None,
-) -> list[Image.Image]:
-    output = manifest["output"]
-    target_size = size or (int(output["width"]), int(output["height"]))
+    include_video: bool,
+) -> tuple[list[Image.Image], list[Image.Image]]:
+    """Fit each verified source for the GIF and the requested high-resolution views."""
+    output, video = manifest["output"], manifest["progressive_video"]
+    gif_size = output["width"], output["height"]
+    video_size = video["width"], video["height"]
     stills: list[Image.Image] = []
-
-    for frame in manifest["frames"]:
+    high_resolution: list[Image.Image] = []
+    for index, frame in enumerate(manifest["frames"]):
         source = resolve_repository_source(repository_root, frame["source_path"])
         if not source.is_file():
             raise FileNotFoundError(
@@ -350,21 +363,19 @@ def load_stills(
                 f"{actual_digest}. Deliberately refresh the accepted source and "
                 "manifest digest together."
             )
-        centering = tuple(float(value) for value in frame["centering"])
+        centering = tuple(frame["centering"])
         with Image.open(source) as image:
             rgb_source = image.convert("RGB")
-            # The sequence owns its timing and one-shot behavior. Source-carrier
-            # playback metadata must not silently turn the fallback into a loop.
+            # Keep source playback metadata out of the one-shot GIF.
             rgb_source.info.clear()
-            fitted = ImageOps.fit(
-                rgb_source,
-                target_size,
-                method=Image.Resampling.LANCZOS,
-                centering=centering,
-            )
-            fitted.info.clear()
-            stills.append(fitted)
-    return stills
+            stills.append(ImageOps.fit(
+                rgb_source, gif_size, method=Image.Resampling.LANCZOS, centering=centering
+            ))
+            if include_video or index == 0:
+                high_resolution.append(ImageOps.fit(
+                    rgb_source, video_size, method=Image.Resampling.LANCZOS, centering=centering
+                ))
+    return stills, high_resolution
 
 
 def assembly_relay(
@@ -376,7 +387,7 @@ def assembly_relay(
     colors: list[str],
     progress_points: list[float],
     reverse: bool,
-) -> list[Image.Image]:
+) -> Iterator[Image.Image]:
     """Reveal one still through a deterministic diagonal grid boundary."""
 
     width, height = current.size
@@ -390,7 +401,6 @@ def assembly_relay(
         )
     )
     rank = {cell: index for index, cell in enumerate(cells)}
-    transitions: list[Image.Image] = []
 
     for progress in progress_points:
         boundary = progress * len(cells)
@@ -408,24 +418,20 @@ def assembly_relay(
                 elif cell_rank < boundary + 2:
                     color = palette[(column + row) % len(palette)]
                     frame.paste(color, box)
-        transitions.append(frame)
-    return transitions
+        yield frame
 
 
-def build_frames(
+def timed_frames(
     stills: list[Image.Image],
     manifest: dict[str, Any],
-) -> tuple[list[Image.Image], list[int]]:
+) -> Iterator[tuple[Image.Image, int]]:
     output = manifest["output"]
     transition = manifest["transition"]
     hold_ms = int(output["hold_ms"])
     transition_ms = int(output["transition_frame_ms"])
-    frames: list[Image.Image] = []
-    durations: list[int] = []
 
     for index, still in enumerate(stills):
-        frames.append(still.copy())
-        durations.append(hold_ms)
+        yield still, hold_ms
         if index == len(stills) - 1:
             continue
         relay = assembly_relay(
@@ -437,38 +443,35 @@ def build_frames(
             progress_points=[float(value) for value in transition["progress"]],
             reverse=bool(index % 2),
         )
-        frames.extend(relay)
-        durations.extend([transition_ms] * len(relay))
-
-    return frames, durations
+        for frame in relay:
+            yield frame, transition_ms
 
 
-def quantize_frames(
-    frames: list[Image.Image],
-    colors: int,
-    *,
-    dither: str,
-) -> list[Image.Image]:
-    """Give each held view its own palette so interface colors remain legible."""
-
-    dither_method = (
+def encode_gif(stills: list[Image.Image], manifest: dict, destination: Path) -> list[int]:
+    """Keep only palette frames while assembling the GIF."""
+    output = manifest["output"]
+    dither = (
         Image.Dither.FLOYDSTEINBERG
-        if dither == "floyd_steinberg"
+        if output["dither"] == "floyd_steinberg"
         else Image.Dither.NONE
     )
-    return [
-        frame.quantize(
-            colors=colors,
-            method=Image.Quantize.MEDIANCUT,
-            dither=dither_method,
-        )
-        for frame in frames
-    ]
+    quantized = []
+    durations = []
+    for frame, duration in timed_frames(stills, manifest):
+        quantized.append(frame.quantize(
+            colors=output["palette_colors"], method=Image.Quantize.MEDIANCUT, dither=dither
+        ))
+        durations.append(duration)
+    quantized[0].save(
+        destination, format="GIF", save_all=True, append_images=quantized[1:],
+        duration=durations, disposal=2, optimize=True,
+    )
+    return durations
 
 
 def encode_progressive_video(
     manifest: dict[str, Any],
-    repository_root: Path,
+    stills: list[Image.Image],
     mp4_output: Path,
 ) -> None:
     """Encode the same accepted sequence as a deterministic, silent H.264 MP4."""
@@ -481,19 +484,14 @@ def encode_progressive_video(
         )
 
     video = manifest["progressive_video"]
-    size = (int(video["width"]), int(video["height"]))
-    stills = load_stills(manifest, repository_root, size=size)
-    frames, durations = build_frames(stills, manifest)
-    authored_duration_seconds = sum(durations) / 1000
-
-    mp4_output.parent.mkdir(parents=True, exist_ok=True)
+    duration = 0
     with tempfile.TemporaryDirectory(prefix="about-style-cycle-video-") as temporary:
         temporary_root = Path(temporary)
         concat_path = temporary_root / "frames.txt"
-        temporary_output = temporary_root / mp4_output.name
         concat_lines: list[str] = []
 
-        for index, (frame, duration_ms) in enumerate(zip(frames, durations)):
+        for index, (frame, duration_ms) in enumerate(timed_frames(stills, manifest)):
+            duration += duration_ms
             frame_path = temporary_root / f"frame-{index:03d}.png"
             frame.save(frame_path, format="PNG", compress_level=6)
             concat_lines.extend(
@@ -524,7 +522,7 @@ def encode_progressive_video(
             "-i",
             str(concat_path),
             "-t",
-            f"{authored_duration_seconds:.3f}",
+            f"{duration / 1000:.3f}",
             "-vf",
             (
                 f"fps={int(video['frames_per_second'])}:round=near,"
@@ -557,7 +555,7 @@ def encode_progressive_video(
             "1",
             "-f",
             "mp4",
-            str(temporary_output),
+            str(mp4_output),
         ]
         completed = subprocess.run(
             command,
@@ -568,7 +566,52 @@ def encode_progressive_video(
         if completed.returncode:
             details = completed.stderr.strip() or "ffmpeg returned no diagnostics."
             raise RuntimeError(f"ffmpeg could not encode the About sequence: {details}")
-        temporary_output.replace(mp4_output)
+
+
+@contextmanager
+def stage_outputs(targets: list[Path]) -> Iterator[dict[Path, Path]]:
+    """Finish every encode before replacing files. Restore earlier targets on failure."""
+    staged: dict[Path, Path] = {}
+    backups: dict[Path, Path | None] = {}
+    retained: set[Path] = set()
+    try:
+        for target in targets:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            directory = Path(tempfile.mkdtemp(prefix=".about-", dir=target.parent))
+            staged[target] = directory / ("candidate" + target.suffix)
+        yield staged
+        for target, candidate in staged.items():
+            if not candidate.is_file() or not candidate.stat().st_size:
+                raise RuntimeError(f"Retry the interrupted export of {target}.")
+        for target, candidate in staged.items():
+            backup = candidate.parent / "previous"
+            if target.exists():
+                shutil.copy2(target, backup)
+                backups[target] = backup
+            else:
+                backups[target] = None
+            candidate.replace(target)
+    except BaseException as error:
+        for target, backup in reversed(backups.items()):
+            if staged[target].exists():  # The rename did not take effect.
+                continue
+            try:
+                if backup is None:
+                    target.unlink(missing_ok=True)
+                else:
+                    backup.replace(target)
+                error.add_note(f"Restored the earlier state of {target}.")
+            except OSError as recovery:
+                if backup is not None:
+                    retained.add(backup.parent)
+                action = f"Restore {backup} to {target}" if backup else f"Remove {target}"
+                error.add_note(f"{target} changed. {action} after resolving {recovery}.")
+        raise
+    finally:
+        for candidate in staged.values():
+            if candidate.parent not in retained:
+                shutil.rmtree(candidate.parent, ignore_errors=True)
+
 
 def build(
     manifest_path: Path,
@@ -580,70 +623,25 @@ def build(
     output_paths = [gif_output, poster_output]
     if mp4_output is not None:
         output_paths.append(mp4_output)
-    if len(set(output_paths)) != len(output_paths):
+    if len({path.resolve() for path in output_paths}) != len(output_paths):
         raise ValueError("GIF, poster, and MP4 outputs must use distinct paths.")
 
     manifest = load_manifest(manifest_path, repository_root)
-    stills = load_stills(manifest, repository_root)
-    video_profile = manifest["progressive_video"]
-    poster_size = (
-        int(video_profile["width"]),
-        int(video_profile["height"]),
+    stills, high_resolution = load_stills(
+        manifest, repository_root, include_video=mp4_output is not None,
     )
-    poster_still = load_stills(
-        manifest,
-        repository_root,
-        size=poster_size,
-    )[0]
-    frames, durations = build_frames(stills, manifest)
-    quantized = quantize_frames(
-        frames,
-        int(manifest["output"]["palette_colors"]),
-        dither=str(manifest["output"]["dither"]),
-    )
-
-    with tempfile.TemporaryDirectory(prefix="about-style-cycle-") as temporary:
-        temporary_root = Path(temporary)
-        temporary_gif = temporary_root / "sequence.gif"
-        temporary_poster = temporary_root / "poster.jpg"
-        temporary_mp4 = temporary_root / "sequence.mp4" if mp4_output else None
-
-        quantized[0].save(
-            temporary_gif,
-            save_all=True,
-            append_images=quantized[1:],
-            duration=durations,
-            disposal=2,
-            optimize=True,
-        )
+    poster_still = high_resolution[0]
+    with stage_outputs(output_paths) as staged:
+        durations = encode_gif(stills, manifest, staged[gif_output])
         poster_still.save(
-            temporary_poster,
-            format="JPEG",
-            quality=90,
-            subsampling=0,
-            optimize=True,
-            progressive=True,
+            staged[poster_output], format="JPEG", quality=90, subsampling=0,
+            optimize=True, progressive=True,
         )
-
-        # Encode every requested carrier before promoting any destination. An
-        # encoder failure therefore leaves the previously accepted family intact.
-        if temporary_mp4 is not None:
-            encode_progressive_video(manifest, repository_root, temporary_mp4)
-
-        staged_outputs = [
-            (temporary_gif, gif_output),
-            (temporary_poster, poster_output),
-        ]
-        if temporary_mp4 is not None and mp4_output is not None:
-            staged_outputs.append((temporary_mp4, mp4_output))
-
-        for _, target in staged_outputs:
-            target.parent.mkdir(parents=True, exist_ok=True)
-        for staged, target in staged_outputs:
-            staged.replace(target)
+        if mp4_output is not None:
+            encode_progressive_video(manifest, high_resolution, staged[mp4_output])
 
     print(
-        f"GIF {stills[0].width}x{stills[0].height} · {len(frames)} frames · "
+        f"GIF {stills[0].width}x{stills[0].height} · {len(durations)} frames · "
         f"{sum(durations) / 1000:.2f}s · {gif_output.stat().st_size} bytes · "
         f"sha256 {sha256(gif_output)}"
     )

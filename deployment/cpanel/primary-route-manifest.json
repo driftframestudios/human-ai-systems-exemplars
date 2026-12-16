@@ -23,6 +23,11 @@
       "media_type": "text/javascript"
     },
     {
+      "source_path": "context-canvas-project-surface/data/debriefs/code-to-score-performance.v1.json",
+      "projected_path": "data/debriefs/code-to-score-performance.v1.json",
+      "media_type": "application/json"
+    },
+    {
       "source_path": "context-canvas-project-surface/data/debriefs/making-the-work-visible-evidence.v1.json",
       "projected_path": "data/debriefs/making-the-work-visible-evidence.v1.json",
       "media_type": "application/json"
@@ -231,6 +236,11 @@
       "source_path": "context-canvas-project-surface/context-canvas/about-media.js",
       "projected_path": "about-media.js",
       "media_type": "text/javascript"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/about-super-reel-encore.en.vtt",
+      "projected_path": "about-super-reel-encore.en.vtt",
+      "media_type": "text/vtt"
     },
     {
       "source_path": "context-canvas-project-surface/context-canvas/ai-systems.html",
@@ -2103,6 +2113,126 @@
       "media_type": "image/webp"
     },
     {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement.webp",
+      "projected_path": "img/debriefs/code-to-score/arrangement.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-960.webp",
+      "projected_path": "img/debriefs/code-to-score/arrangement-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/arrangement-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/arrangement-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab.webp",
+      "projected_path": "img/debriefs/code-to-score/evals-lab.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-960.webp",
+      "projected_path": "img/debriefs/code-to-score/evals-lab-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/evals-lab-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/evals-lab-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/observer.webp",
+      "projected_path": "img/debriefs/code-to-score/observer.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/observer-960.webp",
+      "projected_path": "img/debriefs/code-to-score/observer-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/observer-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/observer-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/stream-timing.webp",
+      "projected_path": "img/debriefs/code-to-score/stream-timing.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/stream-timing-960.webp",
+      "projected_path": "img/debriefs/code-to-score/stream-timing-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/stream-timing-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/stream-timing-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tape-window.webp",
+      "projected_path": "img/debriefs/code-to-score/tape-window.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tape-window-960.webp",
+      "projected_path": "img/debriefs/code-to-score/tape-window-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tape-window-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/tape-window-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/compare-effect.webp",
+      "projected_path": "img/debriefs/code-to-score/compare-effect.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/compare-effect-960.webp",
+      "projected_path": "img/debriefs/code-to-score/compare-effect-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/compare-effect-1920.webp",
+      "projected_path": "img/debriefs/code-to-score/compare-effect-1920.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline.webp",
+      "projected_path": "img/debriefs/code-to-score/deadline.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline-480.webp",
+      "projected_path": "img/debriefs/code-to-score/deadline-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/deadline-960.webp",
+      "projected_path": "img/debriefs/code-to-score/deadline-960.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour.webp",
+      "projected_path": "img/debriefs/code-to-score/tour.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour-480.webp",
+      "projected_path": "img/debriefs/code-to-score/tour-480.webp",
+      "media_type": "image/webp"
+    },
+    {
+      "source_path": "context-canvas-project-surface/img/debriefs/code-to-score/tour-960.webp",
+      "projected_path": "img/debriefs/code-to-score/tour-960.webp",
+      "media_type": "image/webp"
+    },
+    {
       "source_path": "context-canvas-project-surface/img/debriefs/adjustable-2x2/customer-service.webp",
       "projected_path": "img/debriefs/adjustable-2x2/customer-service.webp",
       "media_type": "image/webp"
@@ -2413,9 +2543,9 @@
       "media_type": "image/gif"
     },
     {
-      "source_path": "context-canvas-project-surface/img/media/impact-map-style-cycle-poster.jpg",
-      "projected_path": "img/media/impact-map-style-cycle-poster.jpg",
-      "media_type": "image/jpeg"
+      "source_path": "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
+      "projected_path": "img/media/super-reel-encore-plate.webp",
+      "media_type": "image/webp"
     },
     {
       "source_path": "context-canvas-project-surface/img/plot/about_prompt_conditions_cartography.svg",
@@ -3070,6 +3200,11 @@
     {
       "source_path": "context-canvas-project-surface/context-canvas/readable-tables-reusable-evidence.html",
       "projected_path": "readable-tables-reusable-evidence.html",
+      "media_type": "text/html"
+    },
+    {
+      "source_path": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "projected_path": "code-to-score.html",
       "media_type": "text/html"
     },
     {

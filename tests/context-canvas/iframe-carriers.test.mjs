@@ -31,6 +31,8 @@ const canvasRouteManifestPath = join(
 const exemplarOwner =
   "context-canvas-project-surface/site-readings/exemplars/index-exemplar--cobalt-temporal-field.html";
 const primaryIndexOwner = "context-canvas-project-surface/context-canvas/index.html";
+const studioLabPath = "studio-rack/lab.html";
+const studioLabSource = `context-canvas-project-surface/context-canvas/${studioLabPath}`;
 
 const expectedCarrierInventory = [
   [
@@ -115,6 +117,12 @@ const expectedCarrierInventory = [
     "context-canvas-project-surface/context-canvas/initiative-costing.html",
     "https://iframes.vik.guru/v1/canvas/cross-functional-investment-model-studio/",
     "Interactive Cross-Functional Investment Model Studio with eight costing methods",
+    "lazy",
+  ],
+  [
+    "context-canvas-project-surface/context-canvas/making-the-work-visible.html",
+    studioLabPath,
+    "Studio Rack component lab",
     "lazy",
   ],
   [
@@ -326,12 +334,17 @@ test("all Context Canvas iframe carriers remain explicitly inventoried", async (
   const contextCoreFiles = new Map(
     contextCoreManifest.prototypes.map((entry) => [entry.id, entry.file]),
   );
-  const routeByPublicUrl = new Map();
+  const routeBySrc = new Map();
   for (const [family, manifest] of manifests) {
     for (const route of manifest.routes) {
       const publicUrl = `https://${manifest.host}${route.public_alias}`;
-      assert.equal(routeByPublicUrl.has(publicUrl), false, `${publicUrl} has one manifest owner`);
-      routeByPublicUrl.set(publicUrl, { family, manifest, route });
+      assert.equal(routeBySrc.has(publicUrl), false, `${publicUrl} has one manifest owner`);
+      routeBySrc.set(publicUrl, {
+        id: route.id,
+        sourceIdentity: routeSourceIdentity(family, route, contextCoreFiles),
+        referrerPolicy: manifest.carrier_contract.referrer_policy,
+        policy: route.carrier_policy,
+      });
     }
   }
 
@@ -341,9 +354,9 @@ test("all Context Canvas iframe carriers remain explicitly inventoried", async (
     expectedCarrierInventory,
     "the authored owner, route, title, loading, and source order stay explicit",
   );
-  assert.equal(carriers.length, 25, "the visitor source owns 25 iframe occurrences");
-  assert.equal(new Set(carriers.map(({ src }) => src)).size, 22, "the carriers use 22 routes");
-  assert.equal(new Set(carriers.map(({ owner }) => owner)).size, 18, "18 visitor files own carriers");
+  assert.equal(carriers.length, 26, "the visitor source owns 25 hosted frames and one local lab");
+  assert.equal(new Set(carriers.map(({ src }) => src)).size, 23, "the carriers use 23 routes");
+  assert.equal(new Set(carriers.map(({ owner }) => owner)).size, 19, "19 visitor files own carriers");
   const canvasCarriers = carriers.filter(({ src }) =>
     src.startsWith("https://iframes.vik.guru/v1/canvas/"));
   assert.equal(canvasCarriers.length, 16, "the Canvas manifest owns 16 carrier occurrences");
@@ -354,13 +367,27 @@ test("all Context Canvas iframe carriers remain explicitly inventoried", async (
     "the three declared routes have duplicate carriers",
   );
 
+  // The Studio Rack ships with the parent site. Verify its local delivery
+  // separately while applying the same frame and full-view checks below.
+  const primaryManifest = JSON.parse(await readFile(
+    join(repositoryRoot, "deployment/cpanel/primary-route-manifest.json"), "utf8",
+  ));
+  const lab = primaryManifest.files.find(file => file.source_path === studioLabSource);
+  assert.equal(lab?.projected_path, studioLabPath);
+  assert.equal(lab.media_type, "text/html");
+  routeBySrc.set(lab.projected_path, {
+    id: "studio-rack",
+    sourceIdentity: lab.source_path,
+    referrerPolicy: "no-referrer",
+    policy: { sandbox_tokens: ["allow-scripts", "allow-forms"], permissions_policy: [] },
+  });
   for (const carrier of carriers) {
-    const profile = routeByPublicUrl.get(carrier.src);
-    const label = `${carrier.owner} → ${profile?.route.id ?? carrier.src}`;
-    assert.ok(profile, `${label} resolves through the Core or Canvas manifest`);
+    const profile = routeBySrc.get(carrier.src);
+    const label = `${carrier.owner} → ${profile?.id ?? carrier.src}`;
+    assert.ok(profile, `${label} resolves through its delivery manifest`);
     assert.ok(carrier.title?.trim(), `${label} has a contextual title`);
     assert.notEqual(carrier.sandbox, null, `${label} declares an explicit sandbox`);
-    assert.equal(carrier.referrerpolicy, profile.manifest.carrier_contract.referrer_policy, `${label} referrer policy`);
+    assert.equal(carrier.referrerpolicy, profile.referrerPolicy, `${label} referrer policy`);
     assert.equal(attributeValue(carrier.tag, "srcdoc"), null, `${label} does not use srcdoc`);
     assert.equal(attributeValue(carrier.tag, "data-src"), null, `${label} is not deferred`);
     assert.equal(attributeValue(carrier.tag, "data-public-src"), null, `${label} uses its active route directly`);
@@ -371,21 +398,21 @@ test("all Context Canvas iframe carriers remain explicitly inventoried", async (
     assert.equal(new Set(allowFeatures).size, allowFeatures.length, `${label} permission features are unique`);
     assert.deepEqual(
       [...sandboxTokens].sort(),
-      [...profile.route.carrier_policy.sandbox_tokens].sort(),
+      [...profile.policy.sandbox_tokens].sort(),
       `${label} uses the exact minimal sandbox profile`,
     );
     assert.deepEqual(
       [...allowFeatures].sort(),
-      [...profile.route.carrier_policy.permissions_policy].sort(),
+      [...profile.policy.permissions_policy].sort(),
       `${label} uses the exact minimal Permissions Policy profile`,
     );
     assert.equal(
       carrier.allow === null,
-      profile.route.carrier_policy.permissions_policy.length === 0,
+      profile.policy.permissions_policy.length === 0,
       `${label} omits an empty Permissions Policy attribute`,
     );
 
-    const sourceIdentity = routeSourceIdentity(profile.family, profile.route, contextCoreFiles);
+    const { sourceIdentity } = profile;
     const sourcePath = resolve(repositoryRoot, sourceIdentity.split(/[?#]/u, 1)[0]);
     assert.equal((await stat(sourcePath)).isFile(), true, `${label} local source is a regular file`);
     const singleCarrierBlocks = carrier.blocks.filter(
@@ -404,7 +431,7 @@ test("all Context Canvas iframe carriers remain explicitly inventoried", async (
     );
     assert.ok(
       localAnchorIdentities.some((identities) => identities.includes(
-        profile.route.id === "investment-studio-chapters"
+        profile.id === "investment-studio-chapters"
           ? "collaboration/initiative-costing-calculator/index.html"
           : sourceIdentity,
       )),

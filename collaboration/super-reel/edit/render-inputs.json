@@ -1,0 +1,349 @@
+{
+  "captureRepositories": {
+    "human-ai-systems-exemplars": "06886e743966e303231e5a5e048b954912ad4b3d",
+    "source-of-truth-life-sciences": "fc86666d8a4b01e0624b3231aa42546632b8fa95",
+    "fractal-two-by-two": "fe64208ece281626ba54f2223bdb1ca45cd1684b9b43f6c838404a95c8b42a47"
+  },
+  "inputs": {
+    "clips/adjustable-cube-encore-portrait.mp4": {
+      "sha256": "b9e6b394529f292f539cdd9ee7c95bcae4476e5eb8df657e7e77f147a2ff30c5",
+      "bytes": 1808772
+    },
+    "clips/adjustable-cube-encore.mp4": {
+      "sha256": "0def6b2804ccb1806078366d62d38a85e646a75033497864ff0d9d002e1a141e",
+      "bytes": 1825544
+    },
+    "clips/adjustable-cube-freight.mp4": {
+      "sha256": "1ef446c9b1781d0a1de7124297c48b21b145a873a48836e338a67b246160f59c",
+      "bytes": 1648741
+    },
+    "clips/adjustable-full-orbit-portrait.mp4": {
+      "sha256": "6c7f355adadfd52512136f3fd0413443ff6f19d0558fe2673f82c0a106d546f2",
+      "bytes": 2608021
+    },
+    "clips/adjustable-full-orbit.mp4": {
+      "sha256": "7b6b28f40b754b3bd9f21d4efcf5b4eaba67396bdc9bb6dcafc94a777791e8fb",
+      "bytes": 2585343
+    },
+    "clips/adjustable-slice.mp4": {
+      "sha256": "5ba4dc6e48c7225b697d1b12aad6cb05bf92c3d1f5bc491a8dabc4e8ed39088f",
+      "bytes": 570178
+    },
+    "clips/adjustable-workspace-areas.mp4": {
+      "sha256": "b7ad63fe517275fa1ccaf0ed351ce8ac5320ca490e75d097e8427c6f22406449",
+      "bytes": 789096
+    },
+    "clips/adjustable-workspace-axes.mp4": {
+      "sha256": "9959dd78aa4fc8c56bcb30172e7d39d0a2444fca345499a5db52f23d1dd5c5ce",
+      "bytes": 421009
+    },
+    "clips/adjustable-workspace-setup.mp4": {
+      "sha256": "e0dfa34bf975bdfaadc0ba6f9f0bc441a1c9aa517b2488ea2c6691014eca0160",
+      "bytes": 1469873
+    },
+    "clips/adjustable-workspace-themes.mp4": {
+      "sha256": "5f674a35cbead10c3aadca3d741bedfdedb4bf0dbb74b2b9580fed82d8f9b761",
+      "bytes": 625289
+    },
+    "clips/art-cells.mp4": {
+      "sha256": "ae07b6040eae647a45e9752fbc3961220df01b289b8741b21b3e8d04b37731cb",
+      "bytes": 44695
+    },
+    "clips/art-chamber.mp4": {
+      "sha256": "9fb1d3212c79fb1ea2b31aca9d1d1f8f143ca51957087105f94ade36b482c366",
+      "bytes": 4654382
+    },
+    "clips/art-process-map-portrait.mp4": {
+      "sha256": "30e75c0ec0e29f3e25434022b3b7dab2aac7372c56700380acf3bab842468cef",
+      "bytes": 449908
+    },
+    "clips/art-process-map-wide.mp4": {
+      "sha256": "3b67ca8129c8a7bbf0e8def36f9adf45b09a41c4ccf695b49ae160eab2f0f911",
+      "bytes": 752535
+    },
+    "clips/atlas-machine-failures.mp4": {
+      "sha256": "9dc9da9ab69bb3e041c91fde29d0af5613968634b3ef72fe07d60b03a1abc365",
+      "bytes": 893026
+    },
+    "clips/bumper-actor-color-portrait.mp4": {
+      "sha256": "9e7234582455592ba2cc136df12de9ecfdad50ef710b5fed3ed4394f567e4506",
+      "bytes": 534081
+    },
+    "clips/bumper-actor-color-wide.mp4": {
+      "sha256": "77a30903f95fa037b3ef36c58f3a7f22e3055a7b9ac448a10411587760583083",
+      "bytes": 1252621
+    },
+    "clips/bumper-actor-plus-portrait.mp4": {
+      "sha256": "5e29bfc89275970e7d708aed7aa21472e361b7c4a3431691d7151ac1165ec1eb",
+      "bytes": 306397
+    },
+    "clips/bumper-actor-plus-wide.mp4": {
+      "sha256": "3606407ddd2b618303c32926a189831336eb83cabe1ab1238460a2ccda568803",
+      "bytes": 396251
+    },
+    "clips/bumper-assembly-filter-portrait.mp4": {
+      "sha256": "01f4ffac95d7b5bce6f5ea1afd8334d38985215c646d2ea30cc41f11cee48c3a",
+      "bytes": 314021
+    },
+    "clips/bumper-assembly-filter-wide.mp4": {
+      "sha256": "e6d0d31719c319a70a0da334c3686c9cfe5602c2c05267e28e09ba6b33465bbf",
+      "bytes": 660353
+    },
+    "clips/bumper-ledger-minus-portrait.mp4": {
+      "sha256": "baede020faff34bc3e926cc7595a71e963204fe291f4af626d673ee323be5e98",
+      "bytes": 236366
+    },
+    "clips/bumper-ledger-minus-wide.mp4": {
+      "sha256": "71c3c2d6252dca421a5504cc23778557d223ec742990250246a31d0209be5272",
+      "bytes": 322034
+    },
+    "clips/bumper-recorded-graph-portrait.mp4": {
+      "sha256": "2b9a5182319c3e2978012b9e040be136063cee80b58b24cf65d06a0cd45cb78d",
+      "bytes": 402265
+    },
+    "clips/bumper-recorded-graph-wide.mp4": {
+      "sha256": "92fc5a33b44db6236d0a5f54e8ecc7e4d5ed7d9863819f60a8b343e93a2e23e5",
+      "bytes": 472303
+    },
+    "clips/bumper-shared-color-portrait.mp4": {
+      "sha256": "c1a43a352c156cc97e650dc357015a96cad0eb8056f50882e399426a4d16a5b6",
+      "bytes": 559164
+    },
+    "clips/bumper-shared-color-wide.mp4": {
+      "sha256": "c22ab9aff666536f550c8326bce639e67e1acc81bf35a0b8b46613843c693df9",
+      "bytes": 682819
+    },
+    "clips/choose-your-player.mp4": {
+      "sha256": "2779052c3ae4db7b2b66739e50d58957784c56f16682acd95cfc1ac476e79d71",
+      "bytes": 3751656
+    },
+    "clips/color-directed-graph-portrait.mp4": {
+      "sha256": "daeb9e343aca955bc34ad0e343d5f650cc7918064a7be27c092b66702b93376e",
+      "bytes": 1833663
+    },
+    "clips/color-directed-graph-wide.mp4": {
+      "sha256": "fd2d0888a1c1a9589e0ceac22bf12c178cf4a7a340bf22c4bdbabbe7e9a2eb4b",
+      "bytes": 3244442
+    },
+    "clips/graph-live-stack-portrait.mp4": {
+      "sha256": "c0e454847ca4f33f1de53883b8df5eba0705c16b59602789a7c4288634676d54",
+      "bytes": 2115630
+    },
+    "clips/graph-live-stack-wide.mp4": {
+      "sha256": "14834ea3c3024b7a748c82ffa745f7b629e38ffcf004dc99639e8ee1a5e473c3",
+      "bytes": 785707
+    },
+    "clips/ledger-actor-context-board-removing-one.mp4": {
+      "sha256": "a59f11d000eec44e7ab95bff5393f8cff72c8d2c08735d84635145f1efadf86f",
+      "bytes": 321845
+    },
+    "clips/life-cohort-build.mp4": {
+      "sha256": "9d1713d04017bccfa29a4e4661c71d8780e04b0438a2a162e76ab48512c44367",
+      "bytes": 252231
+    },
+    "clips/life-cohort-presets.mp4": {
+      "sha256": "1a78b4173732218f4e079782d3f55abe4c56f78e18f137ae6ccd16c5d6e73f8f",
+      "bytes": 282172
+    },
+    "clips/life-corridor-mobile-clusters-portrait.mp4": {
+      "sha256": "20eab18ba7324e82d1a5a908a0670ee5a3bb9761e97bfd79602174f017d9f432",
+      "bytes": 3005383
+    },
+    "clips/life-corridor-mobile-clusters.mp4": {
+      "sha256": "ed5e5a49058be14557ade6aa49d3e06c2ec64c85249675fe74d2a8caaaf6a76c",
+      "bytes": 2476839
+    },
+    "clips/life-corridor-mobile-orbit-portrait.mp4": {
+      "sha256": "4135893afbb26dc1c28e689949c853446d0370be5106467284ecaa34e9882eb3",
+      "bytes": 3884518
+    },
+    "clips/life-corridor-mobile-orbit.mp4": {
+      "sha256": "9bceed46166d2e07078c64844ea945b5f87f42a23faff34be4f9043950ff02a1",
+      "bytes": 6980395
+    },
+    "clips/life-corridor-mobile-records-portrait.mp4": {
+      "sha256": "fed33485bb7ca2ff31e1d09df401b604cf15d47718a3a1674a4ff5db8699d234",
+      "bytes": 533482
+    },
+    "clips/life-corridor-mobile-records.mp4": {
+      "sha256": "8bbba85b2a673c4ab436c32ab4c902259965f4bf3abb56e13ebe5b15e858be6e",
+      "bytes": 564136
+    },
+    "clips/life-corridor-orbit-continuous.mp4": {
+      "sha256": "09185136d605a05e00d9aff2f2bf1647fd68de669f40941ac909332e16346426",
+      "bytes": 9482632
+    },
+    "clips/life-corridor-orbit.mp4": {
+      "sha256": "263171a5292f23bb7feee1380ace0120094b2f75e4083c9ff27d9f8f65816bd0",
+      "bytes": 3779605
+    },
+    "clips/life-corridor-responsive.mp4": {
+      "sha256": "18b42ac782f478b8a4bb8061f58b842f6d9941dce99e1bf482987ffe3bc5422a",
+      "bytes": 1467482
+    },
+    "clips/life-corridor-travel-continuous.mp4": {
+      "sha256": "7040737847a2988e334cf101a0a39a68ad7a1662139343ff5e84f4ae70ea1943",
+      "bytes": 13268281
+    },
+    "clips/life-corridor-travel.mp4": {
+      "sha256": "1bd9aa5db23cfdfc1f43572d14ea50fa6fbcb463585a345581b1eda1046a6e3d",
+      "bytes": 8179861
+    },
+    "clips/life-guide-intake-to-lanes.mp4": {
+      "sha256": "8c80719fa3c6dc11cd05857bf37cb224c532723418c26b57c4ed041f5ff6d664",
+      "bytes": 5025778
+    },
+    "clips/life-plate-encore-layout-choices.mp4": {
+      "sha256": "38213cd2735ec82cb2acfc3c31c38460c6f3d29a2b48c26d1a73a9ea74c56726",
+      "bytes": 641227
+    },
+    "clips/life-plate-encore-mobile-pack.mp4": {
+      "sha256": "f07fa0a6ccdfddd967c3facb38191d733cdf16ba51ebfc0a4310a1de1c2cdd57",
+      "bytes": 980390
+    },
+    "clips/life-plate-encore-pullback.mp4": {
+      "sha256": "eca56d96511f4a6d4dc6cdde59dfdfc361a6e60d3bb18ef5d394d70dc1d67c96",
+      "bytes": 6553595
+    },
+    "clips/life-plate-encore-reading-choices-portrait.mp4": {
+      "sha256": "df733b83f7e83deeaf64a54951562de22830ea0c3a8b4348df342f651f96a3d7",
+      "bytes": 267119
+    },
+    "clips/life-plate-encore-reading-choices.mp4": {
+      "sha256": "f6fe7ba694178903721e2a7917149a15b446adc6fc8b8cad09959b5d2ede2c31",
+      "bytes": 345536
+    },
+    "clips/life-plate-encore-results.mp4": {
+      "sha256": "c6099162118fae08db29ae84adcc836f56f4ee83e5992b7d7606d60d20905cef",
+      "bytes": 1813987
+    },
+    "clips/life-plate-encore-spring-portrait.mp4": {
+      "sha256": "9d84600a2e7fa8f071179617fc34b3e2fa0922a3566815b49f8e29d724b632bb",
+      "bytes": 2081306
+    },
+    "clips/life-plate-encore-spring-themes-portrait.mp4": {
+      "sha256": "64cd796c96dc05e3ee8edeb33bd3f33dde36214d34dffffe601a819f26517769",
+      "bytes": 2427885
+    },
+    "clips/life-plate-encore-spring-themes.mp4": {
+      "sha256": "0acdd36c1895439e5bfd6ff9c36a2cfc40a20a221636f6bb96699227bbe9b353",
+      "bytes": 2211958
+    },
+    "clips/life-plate-encore-spring.mp4": {
+      "sha256": "ff6554fa89fc6672e6582f867c8787dfc9155ee545000ae49622dad4136d6cde",
+      "bytes": 1865744
+    },
+    "clips/life-plate-history-responsive.mp4": {
+      "sha256": "240f9968e95baea57bdcd92922b59a4a01e388e55bb1fb0dae2ac2a016b98a95",
+      "bytes": 1631444
+    },
+    "clips/life-plate-history.mp4": {
+      "sha256": "7cc6c46e4c8cd513656b67beb889478c63d7ff20b691ecaf1b440fea65f3d715",
+      "bytes": 750894
+    },
+    "clips/life-plate-orbit.mp4": {
+      "sha256": "0e071acabce4fc500164c2c74515e9f87a96edbcd93fdd8faf1d0ff7144d203c",
+      "bytes": 3027355
+    },
+    "clips/life-plate-responsive.mp4": {
+      "sha256": "ff784a61c8245192a942af82d2bf2395ab8f20e2835ffac54b67af6d880f868e",
+      "bytes": 1196059
+    },
+    "clips/poda-diagram.mp4": {
+      "sha256": "7b40b9176c168c161acc91b053428bc639e88e25f6808d9c4db9e90e852b20dc",
+      "bytes": 159825
+    },
+    "clips/poda-four-columns-portrait.mp4": {
+      "sha256": "720b30f0f41a5de6f63d01e1f2c2d4b2651907f0269ea424462002cc9b480bf9",
+      "bytes": 253475
+    },
+    "clips/poda-four-columns.mp4": {
+      "sha256": "c86158aa850617c606c547fcdd6ec068f15b544e5149753fc1a2ccaa02d31061",
+      "bytes": 312373
+    },
+    "clips/soft-color-blocking-actor-board-adding-one.mp4": {
+      "sha256": "ea08bb4b5754da74e49e0cb59d59d22099ec5168bd3135aac6f4339dc887bac1",
+      "bytes": 439637
+    },
+    "clips/strategy-canvas.mp4": {
+      "sha256": "fb782a17ae02863f1cb5daedd65829eabd0a68cbc60808f04e366bba420beaf2",
+      "bytes": 220638
+    },
+    "clips/structured-ledger-shared-context-adding-one.mp4": {
+      "sha256": "36c773a7f5817f19b40f2aa66b209fa5639ba06fde48ce8803040cb6c18e5f90",
+      "bytes": 220150
+    },
+    "clips/studio-add-track.mp4": {
+      "sha256": "8eb193d4ee801fc3ffac8767a6d33415822464194201982c435aa0c578fe856c",
+      "bytes": 155530
+    },
+    "clips/studio-coordination-dials-portrait.mp4": {
+      "sha256": "caeec8e4e8996d2860e793cc2733d1a4dc6fba02850563929f317fc91fcaddf5",
+      "bytes": 495340
+    },
+    "clips/studio-coordination-dials.mp4": {
+      "sha256": "7336c07778a58261eb02db1ab03024ef2c3adb75017b708b03403b6e4aa82c7f",
+      "bytes": 1062009
+    },
+    "clips/studio-coordination-sprints-portrait.mp4": {
+      "sha256": "155b6dc9c8db0f4f1853e0800e89f9a32fc9dd266d4a1eb3568d4c9346581566",
+      "bytes": 261088
+    },
+    "clips/studio-coordination-sprints.mp4": {
+      "sha256": "01244384cc3c213d3058c6c99125b12e16b0c0b63743a8a3536bbe13848eeb4f",
+      "bytes": 603517
+    },
+    "clips/studio-dependent-reels.mp4": {
+      "sha256": "65a120e5848570d917c0bdbc5c77fed303085c205f6e684ab54abd42a09d2436",
+      "bytes": 976570
+    },
+    "clips/studio-investment-internal.mp4": {
+      "sha256": "8b9ad0767bf68276f893a0ef81e24e4b849b0aa1ea25797e3034fe0f1f0bdea1",
+      "bytes": 723008
+    },
+    "clips/studio-investment-rose-portrait.mp4": {
+      "sha256": "0ca8928fb7e422f0d24a97639320cd5ed0e566da2d51b7cf089577e2d2a016f7",
+      "bytes": 1090015
+    },
+    "clips/studio-investment-rose.mp4": {
+      "sha256": "47aa447868a0edad5be8d0212b91549aac168dd77fcfbe5fbbe6f6c216876765",
+      "bytes": 869329
+    },
+    "clips/studio-tape-closeup.mp4": {
+      "sha256": "b7eeeea5029823cbc5a3d66d237f6d0e236c93956b758c756e82e02c33f2b858",
+      "bytes": 487784
+    },
+    "clips/studio-tapes-responsive.mp4": {
+      "sha256": "2ca73f8b977e9c5ae2a0d8c586f7a41d52bbddb3e5f771854a02b791307383e2",
+      "bytes": 1007983
+    },
+    "clips/studio-teams.mp4": {
+      "sha256": "cd493a080f8891afbd3dd520d2eba3d77fafa1b6abeb9a7bf270a10e2d58897c",
+      "bytes": 1191904
+    },
+    "clips/systems-plate-orbit.mp4": {
+      "sha256": "07c85b7ffcf47dd98062d459202d10eba35265770e0ad49efe9c5b1f84732c5c",
+      "bytes": 1679565
+    },
+    "clips/who-to-believe-graph.mp4": {
+      "sha256": "ce6cc53cb92ba9b3b3ee0a3886a7c0bed65398058622fd43eea0556ed840588e",
+      "bytes": 929536
+    },
+    "clips/who-to-believe-handoff.mp4": {
+      "sha256": "301a8022ceb2ab9bb07b517c64c79fa57a1b64666410081ea56913e312e3dca6",
+      "bytes": 464824
+    },
+    "exports/score-encore.flac": {
+      "sha256": "81977372fd3ebf4ee90432e211c588e3cc66443601628ad9ff2d90b326ef62b6",
+      "bytes": 27615455
+    },
+    "exports/score-social.flac": {
+      "sha256": "6f9a00a879e8ac35dcbeb854918bfbef1f36f5f87d29e463572c958336c312f2",
+      "bytes": 4964355
+    },
+    "exports/super-reel-score.flac": {
+      "sha256": "e32df35d3d91210c0a76784c34bc534438a1e83f0a33f046e73603c39b071ed2",
+      "bytes": 19458353
+    }
+  }
+}

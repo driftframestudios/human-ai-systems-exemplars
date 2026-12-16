@@ -3,11 +3,11 @@
 Use this contract to validate portable accepted state for the Initiative Costing
 Calculator and Cross-Functional Investment Model Studio.
 
-- [Exact schema](state.schema.json)
-- [Worked example](example.json)
-- [Schema catalog and source digests](../../schema-catalog.json)
+- [Exact schema](https://schemas.vik.guru/investment-analysis/0.2.0/state.schema.json)
+- [Worked example](https://schemas.vik.guru/investment-analysis/0.2.0/example.json)
+- [Schema catalog and source digests](https://schemas.vik.guru/schema-catalog.json)
 
-The five domains are internal investment, customer implementation, commercial
+The domains are internal investment, customer implementation, commercial
 cohort, service and operational value, and capital allocation. Applicable records
 carry inputs, assumptions, calculations, evidence, and decisions. Blank values
 leave a measure unavailable; explicit zero remains zero.
@@ -22,6 +22,6 @@ projection. The catalog records the accepted source revision and SHA-256.
 
 The stable identifier is
 `https://schemas.vik.guru/investment-analysis/0.2.0/state.schema.json`.
-The relative download above retrieves this host's equivalent copy. Validators
-can register the downloaded schema by that identifier and validate locally.
+The schema link above retrieves the Worker copy. Validators can register the
+downloaded schema by that identifier and validate locally.
 Later contract changes use an explicitly reviewed successor version.
