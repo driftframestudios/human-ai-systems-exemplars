@@ -69,6 +69,8 @@ async function inventory(page) {
       if (!['http:', 'https:'].includes(url.protocol)) return [];
       if (url.hostname === 'vik.guru' && url.pathname.startsWith('/v1-cdn/video/')) context = 'owned-media';
       else if (url.origin !== location.origin) context = 'outside';
+      else if (url.pathname.startsWith('/context-canvas-project-surface/data/debriefs/') &&
+          link.type === 'application/json' && url.pathname.endsWith('.json')) context = 'owned-data';
       else if (url.pathname.startsWith(canvasRoot) || url.pathname.startsWith(canvasAssets)) return [];
       else context = /\.(?:svg|webp|png|jpg|mp4)$/u.test(url.pathname) ? 'full-size-artifact' : 'outside';
     }
@@ -95,6 +97,9 @@ async function inventory(page) {
 function assertLink(link) {
   if (link.context === 'footer') {
     assert.match(link.text, /(?:leaves? this site|leaves the Context Canvas|outside the Context Canvas)/u);
+    assert.equal(link.target, '');
+  } else if (link.context === 'owned-data') {
+    assert.match(link.text, /\(JSON\)/u, 'Local evidence links identify the file format.');
     assert.equal(link.target, '');
   } else if (['owned-media', 'full-size-artifact'].includes(link.context)) {
     assert.match(link.name ?? link.text, /(?:file \(MP4\)|at full size)/u, 'Full-view media names its context directly.');
@@ -156,7 +161,10 @@ function assertPaint(value, { screen = true } = {}) {
 }
 
 test('The link inventory covers all catalog readings and preserves materialized Registry cues', async () => {
-  assert.equal(new Set(routes).size, 24);
+  assert.equal(new Set(routes).size, 27);
+  for (const page of ['code-to-score.html', 'making-the-work-visible.html', 'adjustable-2x2.html']) {
+    assert.ok(routes.includes(page));
+  }
   const catalog = await readFile(new URL('debriefs.html', directory), 'utf8');
   for (const route of routes.filter(route => route !== 'debriefs.html')) assert.ok(catalog.includes(`href="${route}"`), `${route}: the route belongs to the current catalog`);
   let resolved = 0;
@@ -178,7 +186,12 @@ for (const route of routes) {
     const links = await inventory(page);
     for (const link of links) assertLink(link);
     assert.ok(links.some(link => link.context === 'outside'), 'The reading exercises an outgoing destination.');
-    assert.equal(links.filter(link => link.context === 'new-tab').length, route === 'fmi-lims-eln-replatforming.html' ? 17 : 0);
+    const newTabs = links.filter(link => link.context === 'new-tab');
+    if (route === 'making-the-work-visible.html') {
+      assert.deepEqual(newTabs.map(link => link.href), ['studio-rack/lab.html']);
+    } else {
+      assert.equal(newTabs.length, route === 'fmi-lims-eln-replatforming.html' ? 17 : 0);
+    }
   });
 }
 

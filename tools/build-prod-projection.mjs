@@ -180,6 +180,7 @@ const mediaTypesByExtension = new Map([
   [".png", new Set(["image/png"])],
   [".svg", new Set(["image/svg+xml"])],
   [".txt", new Set(["text/plain"])],
+  [".vtt", new Set(["text/vtt"])],
   [".webmanifest", new Set(["application/manifest+json"])],
   [".webp", new Set(["image/webp"])],
   [".woff", new Set(["font/woff"])],
@@ -3726,7 +3727,7 @@ function transformPrimaryBytes(
   onResolvedReference,
 ) {
   const extension = path.posix.extname(file.source_path).toLowerCase();
-  const textExtensions = new Set([".css", ".html", ".js", ".json", ".jsonld", ".md", ".svg", ".txt", ".webmanifest", ".xml"]);
+  const textExtensions = new Set([".css", ".html", ".js", ".json", ".jsonld", ".md", ".svg", ".txt", ".vtt", ".webmanifest", ".xml"]);
   if (!textExtensions.has(extension)) return bytes;
   let text = bytes.toString("utf8");
   const referenceOptions = { absoluteProjectionUrls, onResolvedReference };

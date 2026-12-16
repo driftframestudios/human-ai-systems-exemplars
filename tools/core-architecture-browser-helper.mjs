@@ -48,6 +48,7 @@ export async function startStaticServer(contentRoot = repositoryRoot) {
     ".json": "application/json; charset=utf-8",
     ".png": "image/png",
     ".svg": "image/svg+xml; charset=utf-8",
+    ".vtt": "text/vtt; charset=utf-8",
     ".webp": "image/webp"
   };
   const server = createServer(async (request, response) => {
