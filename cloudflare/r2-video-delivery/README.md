@@ -155,6 +155,14 @@ configuration and range behavior][cache], [fixed-length Worker responses][respon
 [routes]: https://developers.cloudflare.com/workers/configuration/routing/routes/
 [runbook]: ../../planning/media-publication/runbooks/r2-progressive-video-publication.v0.1.md
 
+## Deployment settings
+
+Wrangler reads observability from the route configuration on each deploy.
+Keep invocation logs enabled at full sampling and tracing disabled. Compare
+the live script settings with the reviewed configuration before and after
+activation. The [dependency review](../../threadkeeping/dependency-security-fast-uri.md)
+covers the root CLI and the schema Worker toolchain.
+
 ## CLI runtime
 
 Use the [reviewed repository Node lane](../../NODE-RUNTIME.md) for Wrangler

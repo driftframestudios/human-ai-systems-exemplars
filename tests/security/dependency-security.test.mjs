@@ -11,7 +11,7 @@ const ajvRequire = createRequire(require.resolve("ajv"));
 const uri = ajvRequire("fast-uri");
 const root = new URL("../../", import.meta.url);
 const readJson = async relative => JSON.parse(await readFile(new URL(relative, root), "utf8"));
-const reviewedUndiciVersion = "7.30.1";
+const reviewedUndiciVersion = "8.13.1";
 
 function isReviewedUndiciVersion(version) {
   return version === reviewedUndiciVersion;
@@ -44,7 +44,7 @@ test("the root policy, complete lock resolution and installed Ajv dependency mee
 });
 
 test("both Wrangler locks and installed trees resolve one reviewed dependency closure", async () => {
-  for (const version of ["7.29.1", "7.30.0", "7.30.1-rc.1", "8.0.0", "8.12.1"]) {
+  for (const version of ["7.30.1", "8.0.0", "8.12.1", "8.13.0", "8.13.1-rc.1", "8.13.2"]) {
     assert.equal(isReviewedUndiciVersion(version), false, `${version} remains outside the reviewed Undici coordinate`);
   }
   assert.equal(isReviewedUndiciVersion(reviewedUndiciVersion), true);
@@ -63,7 +63,13 @@ test("both Wrangler locks and installed trees resolve one reviewed dependency cl
     const sharp = lock.packages["node_modules/sharp"];
     const workerd = lock.packages["node_modules/workerd"];
 
-    assert.equal(manifest.devDependencies?.wrangler, "4.155.0", `${label} pins the reviewed Wrangler release`);
+    assert.equal(manifest.devDependencies?.wrangler, "4.173.1", `${label} pins the reviewed Wrangler release`);
+    assert.equal(wrangler?.dependencies?.undici, reviewedUndiciVersion, `${label} Wrangler directly uses the reviewed Undici release`);
+    assert.equal(miniflare?.dependencies?.ws, "8.23.1", `${label} Miniflare selects the reviewed WebSocket package`);
+    const semver = lock.packages["node_modules/semver"];
+    assert.equal(semver?.version, "7.8.6", `${label} Sharp resolves the reviewed semver patch`);
+    const ws = lock.packages["node_modules/ws"];
+    assert.equal(ws?.version, miniflare.dependencies.ws, `${label} WebSocket lock matches Miniflare`);
     assert.equal(lock.packages[""]?.devDependencies?.wrangler, manifest.devDependencies.wrangler, `${label} manifest and lock agree`);
     assert.equal(wrangler?.version, manifest.devDependencies.wrangler, `${label} lock resolves the pinned Wrangler release`);
     assert.equal(wrangler?.dependencies?.miniflare, miniflare?.version, `${label} Wrangler resolves the inspected Miniflare package`);
@@ -72,7 +78,7 @@ test("both Wrangler locks and installed trees resolve one reviewed dependency cl
     assert.equal(miniflare?.dependencies?.sharp, sharp?.version, `${label} Miniflare resolves the inspected Sharp package`);
     assert.equal(isReviewedUndiciVersion(undici?.version), true, `${label} Undici resolves the exact reviewed release`);
     assert(meetsStableFloor(sharp?.version ?? "", [0, 35, 5]), `${label} Sharp is a stable release at or above the 0.35.5 reviewed floor`);
-    for (const [packageName, locked] of Object.entries({ wrangler, miniflare, undici, sharp, workerd })) {
+    for (const [packageName, locked] of Object.entries({ wrangler, miniflare, undici, sharp, workerd, ws, semver })) {
       const installed = await readJson(`${prefix}node_modules/${packageName}/package.json`);
       assert.equal(installed.version, locked?.version, `${label} installed ${packageName} matches the lock`);
     }
