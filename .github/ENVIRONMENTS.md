@@ -16,8 +16,8 @@ controls with different jobs:
   publish or deploy. Its resting value is `[]`.
 - `SCHEMA_WORKER_DEPENDENCY_GATE` is the repository-level production dependency
   prerequisite. Its resting, held state is unset or any value other than
-  `open`. The reviewed Wrangler `4.155.0` / Miniflare `5.20261023.2-beta` /
-  Undici `7.30.1` / Sharp `0.35.5` locks satisfy the dependency floor owned
+  `open`. The reviewed Wrangler `4.173.1` / Miniflare `5.20261208.1` /
+  Undici `8.13.1` / Sharp `0.35.5` locks satisfy the dependency floor owned
   by Issue #659. Set this gate to `open` only
   for an explicitly selected production activation. This gate applies only to
   the `prod` deployment job and grants no runner or deployment authority by
@@ -131,15 +131,14 @@ supplies contract evidence; live-route authority remains with `prod`.
 Production deployment retains source acceptance, active-receiver selection, the
 dependency gate, and a separately accepted activation handoff.
 
-The current plan makes a named required reviewer available after the deliberate
-public transition; GitHub rejected that configuration while the repository was
-private. The environment kept its exact-`prod` branch policy and disabled
-administrator bypass. Issue
+The 2026-12-16 environment check confirmed an exact `prod` branch policy
+and disabled administrator bypass. The branch policy was the only configured
+environment protection rule. Explicit human source acceptance and both
+repository gates govern the deployment handoff. Issue
 [#481](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/481)
-owns the named `driftframestudios` reviewer, permitted self-review, and
-held-gate exercise after the deliberate public transition. Until that feature
-becomes available, explicit human source acceptance plus the two narrow
-repository gates supply the bounded activation decision.
+tracks the proposed `driftframestudios` reviewer, permitted self-review and
+a trial with deployment held for the public repository.
+Recheck those settings before each activation.
 
 ## First connected schema activation · 2026-10-13
 

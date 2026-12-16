@@ -8,7 +8,7 @@ import { browserLaunchOptions, startStaticServer } from '../../tools/core-archit
 
 const catalog = '/showcase/';
 const catalogCanonical = 'https://vik.guru/showcase/';
-const cases = ['/making-the-work-visible/', '/adjustable-2x2/', '/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
+const cases = ['/code-to-score/', '/making-the-work-visible/', '/adjustable-2x2/', '/multilingual-clinical-vocabulary-practice/', '/recoverable-enterprise-forms/'];
 
 test('printed links, Showcase previews and the About Studio work from the built cPanel root', async t => {
   const root = path.resolve(process.argv[2] ?? '.prod-projection-build/primary-public');
@@ -52,7 +52,7 @@ test('printed links, Showcase previews and the About Studio work from the built 
   }
 
   const rail = page.locator('nav[aria-label="Catalog entries"] a');
-  for (const [index, id] of ['catalog-making-the-work-visible', 'catalog-adjustable-2x2'].entries()) {
+  for (const [index, id] of ['catalog-code-to-score', 'catalog-making-the-work-visible', 'catalog-adjustable-2x2'].entries()) {
     const card = page.locator('[data-debrief-list] > li').nth(index);
     await expect(card).toHaveAttribute('id', id);
     await expect(rail.nth(index)).toHaveAttribute('href', '#' + id);
@@ -95,6 +95,11 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(page).toHaveURL(server.origin + cases.at(-1));
   const footer = page.locator('footer');
   await expect(footer.getByRole('link', { name: 'Case Studies & Articles', exact: true })).toHaveAttribute('href', catalog);
+  const study = footer.getByRole('link', { name: 'Multi-Agent Orchestration (Code to Score)', exact: true });
+  await expect(study).toHaveAttribute('href', '/code-to-score/');
+  await study.click();
+  await expect(page).toHaveURL(server.origin + '/code-to-score/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Multi-Agent Orchestration');
   await footer.getByRole('link', { name: 'About', exact: true }).click();
   await expect(page).toHaveURL(server.origin + '/');
   await expect(page.locator('[data-native-coordination]')).toHaveAttribute('data-native-ready', 'true');

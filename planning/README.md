@@ -26,6 +26,7 @@ preserves the decision and return point.
 
 ## Current planning areas
 
+- [Audible Patterns](audible-patterns/README.md) pairs programming experiments with arrangements, camera cues and listening checks for short films.
 - [Repository test architecture and evidence coherence](testing-suite-consolidation/README.md): owned Node, Python and browser suites; phased evidence bundles; helper convergence; active portable testing skills; and the cross-repository stewardship route.
 
 - [Cross-repository LIMS/ELN functional nucleus](functional-nucleus-assessment-horizon.md)

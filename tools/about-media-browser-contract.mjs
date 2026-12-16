@@ -18,10 +18,9 @@ import { loadPublicRouteReferenceBinding } from "./public-route-reference-contra
 import { loadRegistryReferenceBinding } from "./registry-reference-contract.mjs";
 
 const route = "context-canvas-project-surface/context-canvas/index.html";
-const stillName = "impact-map-style-cycle-poster.jpg";
+const stillName = "super-reel-encore-plate.webp";
 const gifName = "impact-map-style-cycle-calm.gif";
-const videoUrl = "https://vik.guru/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/movie.mp4";
-const videoPosterUrl = "https://vik.guru/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/poster.webp";
+const videoUrl = "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4";
 
 async function mediaState(page) {
   return page.evaluate(() => {
@@ -34,7 +33,8 @@ async function mediaState(page) {
     return {
       videoSource: source?.getAttribute("src") || "",
       videoPoster: video?.getAttribute("poster") || "",
-      deliveryPoster: video?.dataset.videoPoster || "",
+      muted: video?.muted,
+      defaultMuted: video?.defaultMuted,
       preload: video?.getAttribute("preload") || "",
       autoplay: Boolean(video?.autoplay),
       controls: Boolean(video?.controls),
@@ -234,7 +234,8 @@ try {
   assert.deepEqual(normalState, {
     videoSource: videoUrl,
     videoPoster: `../img/media/${stillName}`,
-    deliveryPoster: videoPosterUrl,
+    muted: true,
+    defaultMuted: true,
     preload: "none",
     autoplay: false,
     controls: true,
@@ -257,6 +258,12 @@ try {
   assertContained(await mediaLayout(normal.page), 1440, "desktop");
   assert.equal(normal.gifRequests.length, 0, "the initial reading leaves fallback motion unloaded");
 
+  // Select the track explicitly so the browser parses the actual timed cues.
+  const track = normal.page.locator("[data-about-media-video] track[kind=captions]");
+  await track.evaluate(element => { element.track.mode = "hidden"; });
+  await normal.page.waitForFunction(() => document.querySelector("[data-about-media-video] track").readyState === 2);
+  assert.deepEqual(await track.evaluate(element => Array.from(element.track.cues, cue => cue.startTime)),
+    [0, 40, 44, 108, 112.85, 120, 158]);
   assertTelemetry(normal.telemetry);
   await normal.context.close();
   await assertDescriptionPrint(browser, server.origin, "Chromium");
@@ -319,6 +326,8 @@ try {
   const webkitState = await mediaState(webkitNormal.page);
   assert.equal(webkitState.preload, "none", "WebKit receives the authored preload hint");
   assert.equal(webkitState.autoplay, false, "WebKit leaves playback under visitor control");
+  assert.equal(webkitState.defaultMuted, true);
+  assert.equal(webkitState.muted, true);
   assert.equal(webkitState.controls, true, "WebKit exposes native controls");
   assert.equal(webkitState.playsInline, true, "WebKit keeps playback inline");
   assert.equal(webkitState.paused, true, "WebKit begins on the passive poster");

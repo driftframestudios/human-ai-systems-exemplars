@@ -5,6 +5,11 @@ declares while the host Python installation remains intact. This skill makes
 the runtime coordinates and evidence boundary clear enough to interpret the
 result or resume from one owned environment problem.
 
+If the terminal prints a listening address and the browser stays closed, open
+the address directly. Check the page, browser launch and optional services
+separately. The [local app example](SKILL.md#scenario-a-local-app-starts-and-the-browser-stays-closed)
+shows how to report each result.
+
 ## Start here
 
 - [Read the authoritative skill contract](SKILL.md)

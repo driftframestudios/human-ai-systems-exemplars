@@ -1376,8 +1376,8 @@ test("the repository source materializes from discovered keys without frozen rou
   assert.equal(marker.route_reference.bindingCount, routeKeys.length);
   assert.equal(marker.external_reference.bindingCount, externalKeys.length);
   const generatedAbout = await readFile(join(outputRoot, 'context-canvas/index.html'), 'utf8');
-  assert.match(generatedAbout, /data-video-poster="https:\/\/vik\.guru\/v1-cdn\/video\//);
-  assert.match(generatedAbout, /<source src="https:\/\/vik\.guru\/v1-cdn\/video\//);
+  assert.ok(generatedAbout.includes('poster="../img/media/super-reel-encore-plate.webp"'));
+  assert.ok(generatedAbout.includes('<source src="https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4"'));
 
   const generatedShell = await readFile(
     join(outputRoot, "context-canvas/canvas-shell.js"),
@@ -1411,7 +1411,7 @@ test('external selections retain their declared carriers and reject build overri
   const external = await loadExternalReferenceBinding();
   const html = `<link rel="license" href="{{PUBLIC_URL_EXTERNAL_APACHE_LICENSE}}">
     <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_PROFILE}}">Source code</a>
-    <video poster="fallback.jpg" data-video-poster="{{PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_POSTER}}">
+    <video poster="fallback.jpg" data-video-poster="{{PUBLIC_URL_EXTERNAL_PLATE_HISTORY_POSTER}}">
       <source type="video/mp4" src="{{PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_VIDEO}}">
     </video>`;
   const inspection = inspectPublicReferenceHtml(html, 'about', null, null, external.destinations);
@@ -1430,6 +1430,49 @@ test('external selections retain their declared carriers and reject build overri
     configurationSource: '', environment: { PUBLIC_URL_EXTERNAL_GITHUB_PROFILE: 'https://other.example/' },
     externalDestinations: external.destinations,
   }), { code: 'PUBLIC_REFERENCE_EXTERNAL_OVERRIDE' });
+});
+
+test('Code to Score anchors preserve both Free Play sections and the supporting readings', async () => {
+  const external = await loadExternalReferenceBinding();
+  const routes = new Map([
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE', '/'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ARRANGEMENT', '/freeplay#arrangement'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS', '/freeplay#evals'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM', '/stream'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL', '/planning/local-model-trial'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP', '/score/stdio'],
+    ['PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BLUEPRINT', '/planning/ai-systems-service-blueprint'],
+  ]);
+  const page = 'context-canvas/code-to-score.html';
+  const source = await readFile(join(PUBLIC_REFERENCE_SOURCE, page), 'utf8');
+  const { keys } = inspectPublicReferenceHtml(source, page, null, null, external.destinations);
+  for (const [key, path] of routes) {
+    assert.ok(keys.has(key), key);
+    assert.equal(external.destinations.get(key), 'https://infratone.org' + path);
+  }
+});
+
+test('Showcase film links share their source and keep captions on their own track', async () => {
+  const external = await loadExternalReferenceBinding();
+  for (const name of ['code-to-score', 'making-the-work-visible', 'adjustable-2x2']) {
+    const page = 'context-canvas/' + name + '.html';
+    const source = await readFile(join(PUBLIC_REFERENCE_SOURCE, page), 'utf8');
+    assert.doesNotMatch(source, /https:\/\/vik\.guru\/v1-cdn\/video/);
+    const videos = [...source.matchAll(/<video\b[^>]*>[\s\S]*?<\/video>/g)];
+    assert.ok(videos.length);
+    for (const [video] of videos) {
+      const html = materializePublicReferenceHtml(video, new Map(external.destinations.entries()), page, null, null, external.destinations);
+      const movie = html.match(/<source src="([^"]+)"/)?.[1];
+      assert.ok(movie?.endsWith('/movie.mp4'));
+      assert.ok(html.includes('href="' + movie + '"'));
+      assert.ok(html.includes('poster="' + new URL('poster.webp', movie).href + '"'));
+      if (name === 'code-to-score') assert.ok(html.includes('src="' + new URL('captions.en.vtt', movie).href + '"'));
+    }
+  }
+  assert.throws(() => inspectPublicReferenceHtml(
+    '<track kind="metadata" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOUR_CAPTIONS}}">',
+    'code-to-score', null, null, external.destinations,
+  ), { code: 'PUBLIC_REFERENCE_EXTERNAL_CARRIER' });
 });
 
 test('external binding requires exact keys, public destinations and distinct tokens', () => {
@@ -1454,6 +1497,8 @@ test('external binding requires exact keys, public destinations and distinct tok
     'https://other.example/?section=profile', 'https://kindlight.ai/other?section=profile',
     'https://kindlight.ai/?section=other', 'https://kindlight.ai/?section=profile&extra=value',
     'https://kindlight.ai/?section=profile#private', 'https://tc39.es/ecma262/#unreviewed',
+    'https://infratone.org/freeplay#unreviewed', 'https://infratone.org/stream#arrangement',
+    'https://other.example/freeplay#evals', 'https://infratone.org/freeplay?extra=1#evals',
     'https://fhir.epic.com/Specifications?api=anything', 'https://example.org/?', 'https://example.org/#']) {
     assert.throws(() => parse({ ...binding, bindings: [{ ...binding.bindings[0], url }] }), /normalized public HTTPS/);
   }

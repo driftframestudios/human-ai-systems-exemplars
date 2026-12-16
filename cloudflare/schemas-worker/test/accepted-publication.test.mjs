@@ -16,15 +16,15 @@ const publicRoot = fileURLToPath(new URL("../public/", import.meta.url));
 
 test("the checked-in Worker is the exact accepted Pages and source closure", async () => {
   assert.deepEqual(await verifyAcceptedPublication({ repositoryRoot, publicRoot }), {
-    publicationRevision: "a8f9c75244f72e9ec9bec195e6fc0c324ccf8424",
-    sourceRevision: "a5ed640bb0982044d46e6e874867eb8f0e760169",
-    releaseTag: "pages-v0.4.0",
+    publicationRevision: "10723160fd90293d52560270a34f79dc14930312",
+    sourceRevision: "4e2afea7cdb1f1c3043c97e06f4e283568f9be23",
+    releaseTag: "pages-v0.6.0",
     schemas: 33,
-    publicReadySkills: 31,
+    publicReadySkills: 39,
     publicPossibleSkills: 8,
-    files: 163,
-    routes: 216,
-    closureSha256: "80cb2f1100adaedcda8179abbd4e1c84bcc8fbc5af60ce6eab4ec37cf587d2cb",
+    files: 188,
+    routes: 241,
+    closureSha256: "41417998603e1217e2ee87a40e758dc7eeb36ec1cc82c87b78e9411cc975de41",
   });
 });
 

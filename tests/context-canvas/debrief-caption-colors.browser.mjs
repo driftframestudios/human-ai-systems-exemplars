@@ -14,7 +14,11 @@ const routes = [...catalog.matchAll(/<script type="application\/ld\+json">([\s\S
   .flatMap(([, data]) => (JSON.parse(data)['@graph'] || []).filter(item => item['@type'] === 'ItemList')
     .flatMap(item => item.itemListElement).map(item => new URL(resolveSourceRouteValue(item.url, routeAuthority)).pathname.split('/').at(-1)));
 const repaired = '#genomics-responsive-interface-caption, #genomics-permissions-caption';
-const captionRoots = 'figcaption, .table-note, .prototype-description, .media-description, figure details';
+const captionRoots = [
+  'figcaption', '.table-note', '.prototype-description', '.media-description', 'figure details',
+  '.debrief-track--implementation .architecture-track-title',
+  '.change-comparison caption', '.change-comparison th',
+].join(', ');
 const descendants = 'strong, b, em, code, a, summary, p, li, h3, h4, .table-source, .table-caveat';
 let server;
 const browsers = new Map();

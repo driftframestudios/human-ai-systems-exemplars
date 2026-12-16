@@ -18,8 +18,9 @@ const destinations = [
 ];
 const representatives = ['index.html', 'ai-systems.html', 'debriefs.html',
   'genomic-viewer-replatforming.html', 'fmi-lims-eln-replatforming.html', 'exemplar-index-landing.html'];
+const pages = (await readdir(directory)).filter(name => name.endsWith('.html')).sort();
 const consumers = [];
-for (const route of (await readdir(directory)).filter(name => name.endsWith('.html')).sort()) {
+for (const route of pages) {
   const source = await readFile(new URL(route, directory), 'utf8');
   if (source.includes('styles/components/site-navigation.css')) consumers.push(route);
 }
@@ -153,9 +154,9 @@ async function assertStickyAndFragments(page, label, { fragments = true, nextLin
   }
 }
 
-test('the shared navigation has exactly forty source consumers', () => {
-  assert.equal(consumers.length, 40);
-  assert.ok(!consumers.includes('404.html') && !consumers.includes('conditioning-field.html'));
+test('the shared navigation reaches every page in the portfolio shell', () => {
+  const standalone = new Set(['404.html', 'conditioning-field.html']);
+  assert.deepEqual(consumers, pages.filter(route => !standalone.has(route)));
   assert.ok(representatives.every(route => consumers.includes(route)));
 });
 
@@ -299,8 +300,9 @@ test('the shared footer presents source labels and publishes three native links'
   const siteMap = page.getByRole('navigation', { name: 'Site map' });
   assert.deepEqual(await siteMap.getByRole('heading').allTextContents(), ['About', 'Case Studies & Articles', 'AI Systems']);
   const studies = siteMap.locator('[data-footer-routes="showcase"] .super-footer__list a');
-  const featured = await studies.evaluateAll(links => links.slice(0, 2).map(link => [link.textContent, link.getAttribute('href')]));
+  const featured = await studies.evaluateAll(links => links.slice(0, 3).map(link => [link.textContent, link.getAttribute('href')]));
   assert.deepEqual(featured, [
+    ['Multi-Agent Orchestration (Code to Score)', 'code-to-score.html'],
     ['Making the Work Visible', 'making-the-work-visible.html'],
     ['Building Adjustable 2×2', 'adjustable-2x2.html'],
   ], 'The footer follows the Showcase order and opens each full case study');

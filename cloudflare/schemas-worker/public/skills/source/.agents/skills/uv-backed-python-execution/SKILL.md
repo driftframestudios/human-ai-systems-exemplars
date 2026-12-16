@@ -101,6 +101,12 @@ Classify a failed run as runtime selection, lock or dependency resolution, cache
 - **When:** the collaborator selects a task-temporary cache and repeats the same named check.
 - **Then:** a passing run establishes the cache-boundary recovery; a dependency or interpreter download failure returns separately to its network or installation owner.
 
+### Scenario: A local app starts and the browser stays closed
+
+- **Given** the command prints a listening address and the desktop reports a browser launch error.
+- **When** the collaborator opens that address directly, check the expected page title or a distinctive control. If the project offers a browser-free switch, repeat with the same lock, extras and port on a fresh start. Stop only the process you started.
+- **Then** report which page the server delivered, whether the browser opened automatically and which optional services you actually exercised. A working page lets the reader continue immediately. If the page fails, check the build and listening port before changing the interpreter or dependencies.
+
 ## Completion
 
 The skill completes when the named check has run through a repository-compatible uv-backed environment and its evidence coordinates and source-state observation are legible, or when one unresolved runtime dimension has an owner and a changed-signal re-entry condition. A natural Poetry, pyenv, or non-Python host-preservation task can reopen the broader question of a repository-declared runtime-execution family; this skill retains the uv and Python job.
