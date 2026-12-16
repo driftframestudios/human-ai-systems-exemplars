@@ -41,7 +41,7 @@
       "previous": 4800626,
       "current": 2267846
     },
-    "stereo": "Eight bars per opening mix matched. Four stereo buffers from one selected passage per tape matched in all 44 browser and viewport combinations.",
+    "stereo": "Eight bars per opening mix matched. We compared four stereo buffers per passage on eleven tapes at two viewport widths in two browsers. All 44 comparisons matched.",
     "decoding": {
       "description": "Median milliseconds across eight paired runs with all 107 recordings. Timing excludes the network and device output.",
       "chromium": {
@@ -414,7 +414,24 @@
         "WebKit"
       ],
       "test": "tools/first-edit.cjs",
-      "observation": "Repeat a successful local soundcheck with the same model between two eligible drops. The new comparison starts empty. Its first eligible drop counts once. A scan, cancellation or failed soundcheck preserves the active comparison."
+      "observation": "Repeat a successful local soundcheck with the same model between two eligible drops. The new comparison starts empty. Its first eligible drop counts once. A scan, cancellation or failed soundcheck preserves the active comparison.",
+      "baselineRevision": "92706e1f879b5b669e661967e7112a3e03a22a07ccbca3a2381808701a23b635",
+      "replay": "Separate local browser replay with simulated replies. Start three runs with the same model. Request one drop per run. Complete a new soundcheck before runs two and three. Delay the last reply until the second bar. Each result gives drops that reached the next bar over eligible drops shown in Evals Lab. Both browsers agreed.",
+      "simulatedDelayMs": [
+        35,
+        35,
+        2150
+      ],
+      "before": [
+        "1/1",
+        "2/2",
+        "2/3"
+      ],
+      "after": [
+        "1/1",
+        "1/1",
+        "0/1"
+      ]
     }
   },
   "livePhraseStudy": {

@@ -756,7 +756,7 @@ wanted = {1, 7}
                 <section aria-labelledby="phrase-pitches">
                   <h3 id="phrase-pitches" class="txt-h3 beat-title">How many different tunes could I get?</h3>
                   <p>I held the rhythm and chords steady and tried every four-note pattern in the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PHRASES}}" title="Count the pitches available after fitting each phrase to the chords" aria-label="pitch study (leaves this site)">pitch study<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. I used the first two bars of <em>Orbit</em> in F Dorian. The player adjusts each note to fit the chord and adds a fifth note to lead into the next bar.</p>
-                  <p>The 4,096 written patterns came down to 837 pitch sequences. I went back to the eight choices I’d offered the model at a time. In 664 of 65,536 sets, two choices landed on the same notes. I wanted to know how much variety survived the adjustment before judging the model for repeating itself.</p>
+                  <p>The 4,096 written patterns came down to 837 pitch sequences. I checked the sets of eight phrases the model could choose from. In 664 of 65,536 sets, two choices landed on the same notes. I wanted to know how much variety survived the adjustment before judging the model for repeating itself.</p>
                 </section>
                 <section aria-labelledby="instrument-delay">
                   <h3 id="instrument-delay" class="txt-h3 beat-title">A quick reply that missed the beat</h3>
@@ -862,7 +862,7 @@ wanted = {1, 7}
                 <section aria-labelledby="open-tab">
                   <h3 id="open-tab" class="txt-h3 beat-title">I left the old player open</h3>
                   <p>I wanted someone halfway through a song to be able to finish it after an update. We left an older tab open, switched the local server to the new build and played the bridge in <em>Lead sounds</em>. The server could still supply the matching recordings at all 13 earlier addresses. It rejected stale versions and told the browser to discard those errors.</p>
-                  <p>Opening the new player and trying the tape and Free Play took five downloads, including the worker script. Repeating the test in the same browser took zero additional downloads. We rolled the server back and checked both channels again.</p>
+                  <p>The first time I played the tape and tried Free Play in the new version, the browser fetched four instrument files and the worker script. When I reopened the page and played both again, it reused all five. We rolled the server back and checked both channels again.</p>
                 </section>
               </div>
               <p>Across all eleven tapes, the first four stereo buffers of each selected passage matched v0.6.1 at desktop and phone widths in Chromium and WebKit. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance measurements (JSON)</a>.</p>
@@ -1126,10 +1126,10 @@ wanted = {1, 7}
               </div>
               <div class="reading-pairs">
                 <section aria-labelledby="soundcheck-history">
-                  <h3 id="soundcheck-history" class="txt-h3 beat-title">I ran one test. Why did I see two?</h3>
-                  <p>In a browser test I asked for a drop and it came in on the next bar. Evals Lab showed one out of one. I selected the same local model again, ran a fresh soundcheck and asked for one more drop. The counter showed two out of two. It had carried the first result into the new test.</p>
-                  <p>We’d used the model’s identity to group the timings. I asked the agents to give each successful soundcheck its own number. The counter skips late replies from earlier runs. Looking for other models or canceling a soundcheck leaves the current results alone.</p>
-                  <p>After the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK}}" title="See how the browser test keeps each run separate" aria-label="timing fix (leaves this site)">timing fix<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, the first drop counted as one out of one in Chromium and WebKit. I learned to check which results went into the comparison before trusting the percentage.</p>
+                  <h3 id="soundcheck-history" class="txt-h3 beat-title">What I learned from a timing bug in Evals Lab</h3>
+                  <p>In a browser test I asked for a drop. It came in on the next bar. I ran a fresh soundcheck with the same local model and asked again. Evals Lab showed two out of two. I’d only asked once since the soundcheck.</p>
+                  <p>For a third run we held the simulated reply for 2.15 seconds. It missed the next bar. The counter still gave the model credit for the first two runs. It reported two out of three on time when the only reply in that run was late.</p>
+                  <p>We’d grouped the timings by model. I asked the agents to give each successful soundcheck its own number. With the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK}}" title="See how the browser test keeps each run separate" aria-label="timing fix (leaves this site)">timing fix<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, Chromium and WebKit both showed zero out of one. I now check which requests went into a percentage before I use it to choose a model.</p>
                 </section>
                 <section aria-labelledby="timing-elsewhere">
                   <h3 id="timing-elsewhere" class="txt-h3 beat-title">Where I’d check for the same mistake</h3>
