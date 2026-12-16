@@ -338,28 +338,30 @@
 }
 
 .cobalt-operating-field .story-visual figcaption strong { color: inherit; }
-:is(#trial, #size, #film-times, #voice-sizes, #render-gaps) table {
+.debrief-reading .change-comparison.table-span-all table {
   table-layout: auto;
   min-inline-size: 0;
   inline-size: 100%;
 }
-:is(#trial, #size, #film-times, #voice-sizes, #render-gaps) tr > :first-child {
+.debrief-reading .change-comparison.table-span-all tr > :first-child {
   inline-size: auto;
   min-inline-size: 0;
 }
-:is(#trial, #size, #film-times, #voice-sizes, #render-gaps) .table-scroll { scrollbar-gutter: auto; }
-:is(#trial, #size, #film-times, #voice-sizes, #render-gaps) caption { inline-size: auto; }
+.debrief-reading .change-comparison.table-span-all .table-scroll { scrollbar-gutter: auto; }
+.debrief-reading .change-comparison.table-span-all caption { inline-size: auto; }
 @container grouped-reading (max-width: 34rem) {
-  :is(#trial, #size, #film-times, #voice-sizes, #render-gaps) :is(th, td) {
+  .debrief-reading .change-comparison.table-span-all :is(th, td) {
     padding-inline: .2rem;
     font-size: .875rem;
     overflow-wrap: normal;
   }
 }
 @media screen and (max-width: 23rem) {
-  :is(#trial, #size, #film-times, #voice-sizes, #render-gaps) { margin-inline: -.5rem; inline-size: calc(100% + 1rem); }
+  .debrief-reading .change-comparison.table-span-all { margin-inline: -.5rem; inline-size: calc(100% + 1rem); }
 }
-/* All ten timings use the same scale, including when the value wraps below its bar. */
-:is(#film-times, #voice-sizes, #render-gaps) table { table-layout: fixed; }
-:is(#film-times, #voice-sizes, #render-gaps) :is(th, td) { overflow-wrap: anywhere; }
-:is(#film-times, #voice-sizes, #render-gaps) td svg { display: block; inline-size: 100%; margin: 0 0 .35rem; }
+/* Each comparison uses one scale, including when a value wraps below its bar. */
+.debrief-reading .change-comparison.change-comparison--bars table { table-layout: fixed; }
+.debrief-reading .change-comparison.change-comparison--bars :is(th, td) { overflow-wrap: anywhere; }
+.debrief-reading .change-comparison.change-comparison--bars td svg { display: block; inline-size: 100%; margin: 0 0 .35rem; }
+/* Leave equal space for Free Play and Arrangement at phone widths. */
+.debrief-reading .change-comparison.change-comparison--requests thead tr > :first-child { inline-size: 26%; }

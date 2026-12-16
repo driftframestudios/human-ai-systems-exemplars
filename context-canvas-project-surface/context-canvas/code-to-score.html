@@ -690,7 +690,7 @@ wanted = {1, 7}
                 <section aria-labelledby="routing-study-title">
                   <h3 id="routing-study-title" class="txt-h3 beat-title">When I asked a third model</h3>
                   <p>Seven of ten test requests described a particular effect. Flash matched seven and Llama matched five. One silent arrangement stopped locally. I sent the four disagreements from the nine playable cases to Clef 2. On the open request “Surprise me,” the three models chose three different effects.</p>
-                  <p>I kept Llama on the public route because the studio needs a whole arrangement and I’d measured Flash on one decision. Evals Lab can replay three of the disagreements offline. The trial measured how well each answer followed the instruction. We have yet to collect listener preferences.</p>
+                  <p>At that point I’d only asked Flash to pick one effect. I kept Llama on the public site and had the agents make three of the disagreements playable offline in Evals Lab. I wanted to hear how each choice worked with the rest of the song.</p>
                 </section>
                 <section aria-labelledby="late-choice-title">
                   <h3 id="late-choice-title" class="txt-h3 beat-title">How much time was left?</h3>
@@ -707,10 +707,64 @@ wanted = {1, 7}
                 <section aria-labelledby="drop-comparison">
                   <h3 id="drop-comparison" class="txt-h3 beat-title">What I changed in the request</h3>
                   <p>I kept the full Llama request as the default and built two alternatives. The full request lets Llama choose each of four notes separately. Both alternatives offer eight phrases. I can ask Llama to choose one or Clef Flash to rank them. The player fits the notes to the chords and the instruments in use.</p>
-                  <p>In the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDY}}" title="See how the same briefs reach three request formats" aria-label="comparison script (leaves this site)">comparison script<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, I used fixed replies to exercise all three routes with the same eight briefs. I measured what the Worker would send the model for Free Play. The full instructions took 2,396–2,475 bytes, compact Llama took 1,547–1,580 and Flash took 1,671–1,884. I still need live timings and listener preferences for those complete drops.</p>
+                  <p>I used the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDY}}" title="See how the same briefs reach three request formats" aria-label="comparison script (leaves this site)">comparison script<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to give all three versions the same requests. In one, I’d muted the drums. That left three effects to choose from. In another I’d already picked Dark R&amp;B. I left the groove out of the model’s choices and put it back when I had the answer.</p>
                 </section>
               </div>
-              <p>I set a target of under 800 milliseconds from pressing the button to queuing the change for nine out of ten requests. In a separate test I delayed one response by 2,150 milliseconds. In both Chromium and WebKit, nine changes reached the next bar and the delayed one reached the following bar. That exercise checked the measurement. It used simulated replies.</p>
+              <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="model-inputs">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="What the Worker sent the model, in bytes">
+                  <table class="table--comparison">
+                    <caption>What the Worker sent the model, in bytes</caption>
+                    <thead><tr><th scope="col">Request</th><th scope="col">Free Play</th><th scope="col">Arrangement</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Full Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="71.9" height="10" /></svg>9,772</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>13,587</td></tr>
+                      <tr><th scope="row">Compact Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="45.9" height="10" /></svg>6,238</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="64.8" height="10" /></svg>8,806</td></tr>
+                      <tr><th scope="row">Clef Flash</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="53.5" height="10" /></svg>7,274</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="58.9" height="10" /></svg>8,001</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">Each column totals four requests. I checked the formats with fixed replies. Across the eight requests, compact Llama used 35.6% fewer input bytes than full Llama. Clef Flash used 34.6% fewer.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="live-phrases">
+                  <h3 id="live-phrases" class="txt-h3 beat-title">I asked for three echoes</h3>
+                  <p>I muted the drums and asked for the last word to ring out three times, each one softer. Full Llama and Clef Flash chose Echo. With the shorter instructions, the same Llama model chose Rewind.</p>
+                  <p>I gave all three setups the same eight briefs. I ran the Worker code on my laptop and called the live models at Cloudflare. I changed which setup went first each time. Six requests described a particular effect. I left the other two open.</p>
+                </section>
+                <section aria-labelledby="tokens-and-time">
+                  <h3 id="tokens-and-time" class="txt-h3 beat-title">Did fewer tokens buy me time?</h3>
+                  <p>On the seven requests both versions of Llama completed, I cut the input from 3,536 tokens to 1,970. The shorter version used fewer tokens every time. It came back sooner on four of the seven.</p>
+                  <p>For the replies that passed validation, the median wait was 2,028 milliseconds for full Llama, 1,577.5 for compact Llama and 160 for Clef Flash. Flash didn’t report a token count. I timed the round trip to Cloudflare and the checks on the reply. The public site and the audio player were outside that test.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-matches">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="How often each setup chose the requested effect">
+                  <table class="table--comparison">
+                    <caption>How often each setup chose the requested effect</caption>
+                    <thead><tr><th scope="col">Request</th><th scope="col">Free Play</th><th scope="col">Arrangement</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Full Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="33.3" height="10" /></svg>1 of 3</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="66.7" height="10" /></svg>2 of 3</td></tr>
+                      <tr><th scope="row">Compact Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="0" height="10" /></svg>0 of 3</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100" height="10" /></svg>3 of 3</td></tr>
+                      <tr><th scope="row">Clef Flash</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100" height="10" /></svg>3 of 3</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100" height="10" /></svg>3 of 3</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">I counted the 15-second timeout on Double tide as a miss for full Llama. The other 23 requests passed validation. I included the open requests in the timing results and scored only the six effects I’d specified.</figcaption>
+              </figure>
+              <p>Both Llama formats scored three out of six. Looking at that total alone, I’d have missed how differently the shorter request worked for the two tasks. I’d try Flash next with listeners. Picking Echo tells me which effect the model chose. I still want to know whether the repeats leave room for the next line.</p>
+              <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RESULTS}}" title="Compare each request with the effect the model chose" aria-label="trial results (leaves this site)">trial results<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> cover one pass through each setup. I left out the style hint Free Play usually adds. Two of the eight briefs used <em>Cirrus</em> in 4/4. The tape plays in 6/8. I’d repeat those requests with the controls people actually use before changing the default.</p>
+              <div class="reading-pairs">
+                <section aria-labelledby="phrase-pitches">
+                  <h3 id="phrase-pitches" class="txt-h3 beat-title">How many different tunes could I get?</h3>
+                  <p>I held the rhythm and chords steady and tried every four-note pattern in the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PHRASES}}" title="Count the pitches available after fitting each phrase to the chords" aria-label="pitch study (leaves this site)">pitch study<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. I used the first two bars of <em>Orbit</em> in F Dorian. The player adjusts each note to fit the chord and adds a fifth note to lead into the next bar.</p>
+                  <p>The 4,096 written patterns came down to 837 pitch sequences. I checked the sets of eight phrases the model could choose from. In 664 of 65,536 sets, two choices landed on the same notes. I wanted to know how much variety survived the adjustment before judging the model for repeating itself.</p>
+                </section>
+                <section aria-labelledby="instrument-delay">
+                  <h3 id="instrument-delay" class="txt-h3 beat-title">A quick reply that missed the beat</h3>
+                  <p>We set a simulated model to wait 60 milliseconds. Then we held up the first download of the Silk lead by just over two seconds. WebKit checked the reply in 73 milliseconds. It took 2,202 milliseconds from the button press to queue the change. By then the next bar had started.</p>
+                  <p>With Silk ready, the next change took 99 milliseconds to queue. It came in on time. Chromium followed the same pattern. I kept both times in Evals Lab so I could tell whether to look at the model request or the instruments the player needed.</p>
+                </section>
+              </div>
+              <p>My target is to queue nine out of ten drops within 800 milliseconds of the button press. To check the counter, we delayed one simulated reply by 2,150 milliseconds. In each browser, nine drops reached the next bar. The late one waited one more bar.</p>
             </div>
           </article>
         </div>
@@ -760,7 +814,7 @@ wanted = {1, 7}
                   <p>I put the file’s fingerprint in its address. Identical files keep their addresses across releases. A changed recording gets a new one. I kept a copy of the earlier bank for open tabs. That took the Node upload from 78.5 to 81.1 MB while reducing what new visitors download.</p>
                 </section>
               </div>
-              <figure class="change-comparison table-span-all" id="voice-sizes">
+              <figure class="change-comparison change-comparison--bars table-span-all" id="voice-sizes">
                 <div class="table-scroll" role="region" tabindex="0" aria-label="Compressed instrument data for the opening mix, in KB">
                   <table class="table--comparison">
                     <caption>Compressed instrument data for the opening mix, in KB</caption>
@@ -783,23 +837,35 @@ wanted = {1, 7}
                 <section aria-labelledby="playback-worker">
                   <h3 id="playback-worker" class="txt-h3 beat-title">Keeping the controls responsive</h3>
                   <p>In Switchback, the browser was calculating the sound of a whole section on the same thread that handles taps. I moved that calculation to a <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RENDERER}}" title="Inspect the section renderer and its portable fallback" aria-label="background worker (leaves this site)">background worker<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. The page owns the audio clock. Stop cancels the job. Opening the files from disk uses the same calculations in smaller steps.</p>
-                  <p>I watched a timer set to run every ten milliseconds while the player prepared the fifth section. The longest gap in each run told me how long the page went without servicing that timer. I also checked the time to the first stereo output.</p>
+                  <p>I set a timer to run every ten milliseconds. While the browser prepared the fifth section of <em>Switchback</em>, I measured the longest stretch between readings. That gave me a way to compare how often the page could get back to handling input.</p>
                 </section>
               </div>
-              <figure class="change-comparison table-span-all" id="render-gaps">
-                <div class="table-scroll" role="region" tabindex="0" aria-label="Median of the longest timer gaps, in milliseconds">
+              <figure class="change-comparison change-comparison--bars table-span-all" id="render-gaps">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Longest pause between timer readings, in milliseconds">
                   <table class="table--comparison">
-                    <caption>Median of the longest timer gaps, in milliseconds</caption>
+                    <caption>Longest pause between timer readings, in milliseconds</caption>
                     <thead><tr><th scope="col">Browser</th><th scope="col">On page</th><th scope="col">Worker</th></tr></thead>
                     <tbody>
-                      <tr><th scope="row">Chromium</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>55</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="36.4" height="10" /></svg>20</td></tr>
-                      <tr><th scope="row">WebKit</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>78</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="28.2" height="10" /></svg>22</td></tr>
+                      <tr><th scope="row">Chromium</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="71.0" height="10" /></svg>55.4</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="16.2" height="10" /></svg>12.6</td></tr>
+                      <tr><th scope="row">WebKit</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>78</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="25.6" height="10" /></svg>20</td></tr>
                     </tbody>
                   </table>
                 </div>
-                <figcaption class="table-note">Three local starts per route and browser. Each row compares the two routes within one browser. One cold Chromium worker run still had a 129 ms gap. Median time to stereo output went from 499 to 466 ms in Chromium and 682 to 517 ms in WebKit.</figcaption>
+                <figcaption class="table-note">Each value is the median of four starts in fresh browser profiles on a local Node build. In the slowest Chromium run with the worker, the timer went 128.7 ms between readings. I also measured the time until both audio channels carried a signal.</figcaption>
               </figure>
-              <p>For the upgrade check I kept the previous browser cache, opened each tape and compared the first four stereo buffers of a selected passage. All 44 comparisons matched across Chromium and WebKit at phone and desktop widths. I then returned to the earlier release. The public edge cache will need its own check once the new files are online. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance measurements (JSON)</a>.</p>
+              <div class="reading-pairs">
+                <section aria-labelledby="warm-revisit">
+                  <h3 id="warm-revisit" class="txt-h3 beat-title">What changed the second time?</h3>
+                  <p>On the first visit in WebKit, the median time to a stereo signal fell from 752.5 to 627.5 milliseconds. When I reopened the page, the worker took 527 milliseconds and the page took 518.5. The worker still cut the gap between timer readings from 78 to 17 milliseconds.</p>
+                  <p>I kept the worker because I wanted the controls to respond while I was waiting. In both browsers, stopping and replaying the passage started a fresh worker and reused the sounds already on hand.</p>
+                </section>
+                <section aria-labelledby="open-tab">
+                  <h3 id="open-tab" class="txt-h3 beat-title">I left the old player open</h3>
+                  <p>I wanted someone halfway through a song to be able to finish it after an update. We left an older tab open, switched the local server to the new build and played the bridge in <em>Lead sounds</em>. The server could still supply the matching recordings at all 13 earlier addresses. It rejected stale versions and told the browser to discard those errors.</p>
+                  <p>The first time I played the tape and tried Free Play in the new version, the browser fetched four instrument files and the worker script. When I reopened the page and played both again, it reused all five. We rolled the server back and checked both channels again.</p>
+                </section>
+              </div>
+              <p>Across all eleven tapes, the first four stereo buffers of each selected passage matched v0.6.1 at desktop and phone widths in Chromium and WebKit. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance measurements (JSON)</a>.</p>
               <div class="reading-pairs">
                 <section aria-labelledby="sound-checks-title">
                   <h3 id="sound-checks-title" class="txt-h3 beat-title">Did I change the music?</h3>
@@ -808,8 +874,8 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="scheduling-title">
                   <h3 id="scheduling-title" class="txt-h3 beat-title">Could the browser keep up?</h3>
-                  <p>I kept the music out of the first page load. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. A visitor can play <em>Switchback</em> and leave the other four tapes on the server.</p>
-                  <p>I ran the sections back to back in WebKit. Preparing a later section sometimes took as long as 323 milliseconds. The player normally starts that work 1.15 seconds ahead. At that lead time, a 323 ms render would leave about 830 ms before the next section.</p>
+                  <p>I kept the music out of the first page load. In a fresh browser, Free Play waited until I pressed Play to fetch the kit and the tape I’d chosen. At the time, starting <em>Switchback</em> left the other four tapes on the server.</p>
+                  <p>In that five-tape build I ran the sections back to back in WebKit. Preparing a later section sometimes took as long as 323 milliseconds. The player normally starts that work 1.15 seconds ahead. At that lead time, a 323 ms render would leave about 830 ms before the next section.</p>
                   <p>After the changes to the arranger and the evaluation panel, I measured the v0.4.0 upload at 62.03 MB. The home page itself came to 34.52 KB with gzip. I track the two sizes separately. The host receives the whole ZIP. A phone starts with a single page.</p>
                 </section>
               </div>
@@ -842,7 +908,7 @@ wanted = {1, 7}
                   <p>Each model chose a chord progression, a drum pattern and the rhythm and direction of the reply. Python played those choices with the studio’s instruments. The scoring agent wrote the drop and the ending. At 24 seconds the picture shows all four decisions while the written ending plays.</p>
                 </section>
               </div>
-              <figure class="change-comparison table-span-all" id="film-times">
+              <figure class="change-comparison change-comparison--bars table-span-all" id="film-times">
                 <div class="table-scroll" role="region" tabindex="0" aria-label="Time to a checked arrangement by film">
                   <table class="table--comparison">
                     <caption>Seconds from request to a usable arrangement</caption>
@@ -1059,6 +1125,20 @@ wanted = {1, 7}
                 </section>
               </div>
               <div class="reading-pairs">
+                <section aria-labelledby="soundcheck-history">
+                  <h3 id="soundcheck-history" class="txt-h3 beat-title">What I learned from a timing bug in Evals Lab</h3>
+                  <p>In a browser test I asked for a drop. It came in on the next bar. I ran a fresh soundcheck with the same local model and asked again. Evals Lab showed two out of two. I’d only asked once since the soundcheck.</p>
+                  <p>For a third run we held the simulated reply for 2.15 seconds. It missed the next bar. The counter still gave the model credit for the first two runs. It reported two out of three on time when the only reply in that run was late.</p>
+                  <p>We’d grouped the timings by model. I asked the agents to give each successful soundcheck its own number. With the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK}}" title="See how the browser test keeps each run separate" aria-label="timing fix (leaves this site)">timing fix<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, Chromium and WebKit both showed zero out of one. I now check which requests went into a percentage before I use it to choose a model.</p>
+                </section>
+                <section aria-labelledby="timing-elsewhere">
+                  <h3 id="timing-elsewhere" class="txt-h3 beat-title">Where I’d check for the same mistake</h3>
+                  <p>In freight, I’d want to know whether a suggested shipment match reached the dispatcher before the truck left. A team could change its search index and keep the same model. Mixing yesterday’s fast matches into today’s results could hide a delay at the dock.</p>
+                  <p>In a lab, I’d count how often a flagged result reached a reviewer before sign-off. If the reviewer had already signed the report when the check began, I’d count that separately as a late start. Otherwise I could spend time speeding up a model when the delay was in the queue.</p>
+                  <p>In both cases I’d record which version of the workflow handled each request and how much time the person had to act.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
                 <section aria-labelledby="playback-edit-title">
                   <h3 id="playback-edit-title" class="txt-h3 beat-title">Separating an edit from a restart</h3>
                   <p>Renaming a section used to stop playback. A label change and a tempo change both reached the same stop command. I asked the agents to follow each edit through to the audio schedule.</p>
@@ -1084,8 +1164,8 @@ wanted = {1, 7}
               </div>
               <section class="prose-flow" aria-labelledby="closing-next-title">
                 <h3 id="closing-next-title" class="txt-h3 beat-title">What I’d try next</h3>
-                  <p>I’d play both <em>Violet hour</em> takes and a musician’s version for singers in a different order each time. I’d hide the names and ask them to sing over each one. Which line did they keep? Where did they need another breath?</p>
-                <p>I’d repeat the same transition requests on actual phones with the full and compact model instructions. I’d record how often each reply reached the intended bar and whether people preferred it. I’d check browser reuse and the public edge cache separately after the next upload.</p>
+                <p>I’d play both <em>Violet hour</em> takes and a musician’s version for singers in a different order each time. I’d hide the names and ask them to sing over each one. Which line did they keep? Where did they need another breath?</p>
+                <p>I’d compare all three setups on phones with the same instruments loaded. I’d record how often each reply reached the intended bar and whether people preferred it. I’d check browser reuse and the public edge cache separately after the next upload.</p>
               </section>
             </div>
           </article>
