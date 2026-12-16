@@ -1954,6 +1954,336 @@
       "url": "https://infratone.org/planning/ai-systems-service-blueprint",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Trace a proposal through the Code to Score service blueprint."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOURCE",
+      "url": "https://github.com/driftframestudios/code-to-score",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Open the source code and local setup instructions on GitHub"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOOLS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/tools.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect tool arguments, results and limits"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP_SOURCE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/mcp.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the local MCP server implementation"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PRODUCER",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/producer.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Trace a turn from the first proposal to review"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_COORDINATOR",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/orchestrator.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect cancellation and proposal handling"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_GATEWAY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/gateway.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how a local model receives its allowed source bars"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ENSEMBLE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/ensemble.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare one local arranger with two workers"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_WORKER",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/service.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Follow a signed request through the hosted service"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/figure-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how the same briefs reach three request formats"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SCHEDULER",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/web/song-audio.js",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the dependency check and scheduling code"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RENDERER",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/web/tapes-bank.js",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the section renderer and its portable fallback"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CIRRUS_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Cirrus."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CIRRUS_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Cirrus."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CIRRUS_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-cirrus/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Cirrus."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CROSSFADE_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Crossfade."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CROSSFADE_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Crossfade."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CROSSFADE_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-crossfade/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Crossfade."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DEADLINE_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-deadline/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Deadline."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DEADLINE_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-deadline/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Deadline."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DEADLINE_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-deadline/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Deadline."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_PICK_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score First Pick."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_PICK_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score First Pick."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_PICK_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-first-pick/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score First Pick."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOLD_THE_LINE_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Hold The Line."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOLD_THE_LINE_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Hold The Line."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOLD_THE_LINE_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Hold The Line."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LAST_GAP_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Last Gap."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LAST_GAP_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Last Gap."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LAST_GAP_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-last-gap/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Last Gap."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_NIGHT_DYE_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Night Dye."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_NIGHT_DYE_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Night Dye."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_NIGHT_DYE_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-night-dye/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Night Dye."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Slipstream."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Slipstream."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slipstream/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Slipstream."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Slow Glass."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Slow Glass."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-slow-glass/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Slow Glass."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SPLIT_TIME_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Split Time."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SPLIT_TIME_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Split Time."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SPLIT_TIME_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-split-time/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Split Time."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOUR_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-tour/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Tour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOUR_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-tour/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Tour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOUR_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-tour/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Tour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VIOLET_HOUR_CAPTIONS",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/captions.en.vtt",
+      "allowed_carriers": ["video_caption"],
+      "selection_basis": "English captions for Code To Score Violet Hour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VIOLET_HOUR_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Code To Score Violet Hour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VIOLET_HOUR_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/code-to-score-violet-hour/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Code To Score Violet Hour."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Investment Studio."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Investment Studio."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_FUNDING_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-funding/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Adjustable 2X2 Funding."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_FUNDING_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-funding/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Adjustable 2X2 Funding."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_MATCH_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-match/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Adjustable 2X2 Match."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_MATCH_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-match/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Adjustable 2X2 Match."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_ORIENTATION_VIDEO",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-orientation/v1.0.0/movie.mp4",
+      "allowed_carriers": ["anchor", "video_source"],
+      "selection_basis": "Video and direct playback link for Adjustable 2X2 Orientation."
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_ADJUSTABLE_2X2_ORIENTATION_POSTER",
+      "url": "https://vik.guru/v1-cdn/video/adjustable-2x2-orientation/v1.0.0/poster.webp",
+      "allowed_carriers": ["video_poster"],
+      "selection_basis": "Video poster for Adjustable 2X2 Orientation."
     }
   ]
 }
