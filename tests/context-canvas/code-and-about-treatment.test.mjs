@@ -214,7 +214,7 @@ test("the About folios keep selected work in closed disclosures and retain role 
 });
 
 test("the About visual sequence begins on a local poster and leaves native playback to the visitor", async () => {
-  const [css, html, script, gif, poster, manifestSource, captureScript, generator] = await Promise.all([
+  const [css, html, script, gif, poster, manifestSource, captureScript] = await Promise.all([
     readCanvasFile("styles/routes/about.css"),
     readCanvasFile("index.html"),
     readCanvasFile("about-media.js"),
@@ -224,7 +224,7 @@ test("the About visual sequence begins on a local poster and leaves native playb
     )),
     readFile(resolve(
       repositoryRoot,
-      "context-canvas-project-surface/img/media/impact-map-style-cycle-poster.jpg",
+      "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
     )),
     readFile(resolve(
       repositoryRoot,
@@ -233,10 +233,6 @@ test("the About visual sequence begins on a local poster and leaves native playb
     readFile(resolve(
       repositoryRoot,
       "collaboration/impact-map-visual-variants/movie/capture_about_style_cycle_sources.mjs",
-    ), "utf8"),
-    readFile(resolve(
-      repositoryRoot,
-      "collaboration/impact-map-visual-variants/movie/render_about_style_cycle_gif.py",
     ), "utf8"),
   ]);
 
@@ -252,21 +248,18 @@ test("the About visual sequence begins on a local poster and leaves native playb
   const videoTag = section.match(/<video class="about-media__video"[^>]+>/u)?.[0];
   assert.ok(videoTag, "Expected one native About video receiver");
   assert.match(videoTag, /data-about-media-video/u);
-  assert.match(
-    videoTag,
-    /data-video-poster="https:\/\/vik\.guru\/v1-cdn\/video\/about-problem-to-system-sequence\/v0\.1\.0\/poster\.webp"/u,
-  );
+  assert.match(videoTag, /\smuted(?:\s|>)/u);
   assert.match(videoTag, /\scontrols(?:\s|>)/u);
   assert.match(videoTag, /\splaysinline(?:\s|>)/u);
   assert.match(videoTag, /preload="none"/u);
-  assert.match(videoTag, /width="1280" height="720"/u);
-  assert.match(videoTag, /poster="\.\.\/img\/media\/impact-map-style-cycle-poster\.jpg"/u);
+  assert.match(videoTag, /width="1920" height="1080"/u);
+  assert.match(videoTag, /poster="\.\.\/img\/media\/super-reel-encore-plate\.webp"/u);
   assert.match(videoTag, /aria-describedby="about-media-caption"/u);
   assert.match(videoTag, /aria-details="about-media-sequence"/u);
   assert.doesNotMatch(videoTag, /\sautoplay(?:\s|=|>)/u);
   assert.match(
     section,
-    /<source src="https:\/\/vik\.guru\/v1-cdn\/video\/about-problem-to-system-sequence\/v0\.1\.0\/movie\.mp4" type="video\/mp4">/u,
+    /<source src="https:\/\/vik\.guru\/v1-cdn\/video\/super-reel-encore-desktop\/v0\.1\.1\/movie\.mp4" type="video\/mp4">/u,
   );
   assert.match(
     section,
@@ -300,7 +293,7 @@ test("the About visual sequence begins on a local poster and leaves native playb
   );
   assert.equal(
     sha256(poster),
-    "4520e4909b9490d1c9f580f90cdee979bdeb6bddf212a8cb2d475e7c609d4790",
+    "7fd1fa64e4dffc02186a6ea715c17078debdbbc27a8d4a3856eb165425a536b5",
   );
 
   const manifest = JSON.parse(manifestSource);
@@ -388,14 +381,6 @@ test("the About visual sequence begins on a local poster and leaves native playb
   assert.match(captureScript, /sha256/u);
   assert.match(captureScript, /#impact-map/u);
   assert.match(captureScript, /#visual-surface/u);
-  assert.match(generator, /def assembly_relay\(/u);
-  assert.match(generator, /expected_digest/u);
-  assert.match(generator, /reverse=bool\(index % 2\)/u);
-  assert.match(generator, /def encode_progressive_video\(/u);
-  assert.match(generator, /subsampling=0/u);
-  assert.match(generator, /Encode every requested carrier before promoting any destination/u);
-  assert.match(generator, /frames_per_second/u);
-  assert.match(generator, /whole progressive-video frames/u);
 
   assert.match(script, /root\.querySelector\("\[data-about-media-video\]"\)/u);
   assert.match(script, /video\?\.querySelector\("source"\)/u);

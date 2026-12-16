@@ -38,6 +38,13 @@
       "dependencies": []
     },
     {
+      "name": "audition-a-palette",
+      "sourcePath": ".agents/skills/audition-a-palette/SKILL.md",
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": []
+    },
+    {
       "name": "bounded-support-routing",
       "sourcePath": ".agents/skills/bounded-support-routing/SKILL.md",
       "publicationStanding": "public_ready",
@@ -283,6 +290,25 @@
         ".agents/skills/proportionate-writing/references/structure-and-collaboration.md",
         "proportionate-writing-exemplars-bundle-v0.1/README.md",
         "proportionate-writing-exemplars-bundle-v0.1/evidence.md"
+      ]
+    },
+    {
+      "name": "python-decision-and-data-design",
+      "sourcePath": ".agents/skills/python-decision-and-data-design/SKILL.md",
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/python-decision-and-data-design/references/motif.md",
+        ".agents/skills/python-decision-and-data-design/references/replay.md"
+      ]
+    },
+    {
+      "name": "python-media-timing",
+      "sourcePath": ".agents/skills/python-media-timing/SKILL.md",
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/python-media-timing/references/cues.md"
       ]
     },
     {

@@ -121,17 +121,12 @@ Pages now uses the Actions delivery route: each deployment names both immutable
 commits, rebuilds from source, and requires complete file membership and byte
 equality before upload.
 
-Pages settings remain the custom-domain authority. The recorded Pages family
-is `schemas.radiantnull.com`; completed Issue #406 preserves the
-`schemas.vik.guru` v0.3.0 Worker activation and recovery lineage. Completed
-Issue #531 records the active v0.3.1 Worker publication and live parity. Issues
-#1001 and #1008 coordinate the accepted v0.4.0 successor. The
-generated public
-`release.json`, accepted annotated tag, and matching workflow receipt identify
-the active Pages coordinate. The `pages-v0.4.0` tag at docs commit
-`4a4a37633e81` with recorded source commit `a5ed640bb098` is active.
-`pages-v0.3.1`, `pages-v0.3.0`, `pages-v0.2.0`, and the earlier
-`pages-v0.1.0` observation remain historical evidence.
+Pages serves [schemas.radiantnull.com](https://schemas.radiantnull.com/).
+Issue #1161 records `pages-v0.6.0` at docs commit `fcdb2a82ace8` from
+source `4e2afea7cdb1`. Match the public `release.json` to the annotated tag
+and deployment run. Issue #1053 records the previous site, `pages-v0.5.0`,
+for recovery. The [Worker record](../cloudflare/schemas-worker/PUBLICATION-RECORD.md)
+tracks the separate publication at `schemas.vik.guru`.
 The recorded `docs:/` source setting remains the recovery coordinate: an
 authorized recovery can restore legacy mode, verify the accepted `docs` bytes,
 and return the environment allowlist to its prior state when needed. Current
@@ -157,8 +152,8 @@ an eight-minute ceiling, serializes in one production group, uses the
 branch-restricted `prod` GitHub environment, and also requires `prod` in
 `DEPLOYMENT_ACTIVE_RECEIVERS` plus the repository variable
 `SCHEMA_WORKER_DEPENDENCY_GATE=open`. The receiver's documented resting value is
-`[]`. The reviewed Wrangler `4.155.0` / Miniflare `5.20261023.2-beta` /
-Undici `7.30.1` / Sharp `0.35.5` locks satisfy the dependency floor owned
+`[]`. The reviewed Wrangler `4.173.1` / Miniflare `5.20261208.1` /
+Undici `8.13.1` / Sharp `0.35.5` locks satisfy the dependency floor owned
 by Issue #659; the dependency gate remains a separate
 human-held activation control. Preserve that activation posture and the recorded 300-minute allocation for
 each branch per collaboration cycle. Current live variable values and remaining
@@ -197,7 +192,7 @@ The 2026-10-18 v0.3.1 activation exercised the same route at exact
 authorization, an operator opened the bounded activation window for run
 `39166814705` attempt 2. The run passed the contract and admitted the deployment
 job. The operator returned both repository gates to rest while the admitted job
-completed. Issue #531 records the active Worker, Cloudflare deployment,
+completed. Issue #531 records that Worker version, Cloudflare deployment,
 signed-out route observations, and v0.3.0 recovery coordinate.
 
 ## Production-carrier contract

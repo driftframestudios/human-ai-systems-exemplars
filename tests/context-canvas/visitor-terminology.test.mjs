@@ -236,13 +236,15 @@ test("About distinguishes human decisions, model contributions and software cont
   assert.doesNotMatch(html, /\brooms?\b|\bviewlets?\b/iu);
 });
 
-test("room language retains reviewed runtime, classroom, citation, space, and latitude contexts", async () => {
+test("room language retains reviewed meanings across the catalog and readings", async () => {
   assert.deepEqual(
     await topLevelHtmlFilesContaining(/\brooms?\b/iu),
     [
+      "code-to-score.html",
       "debriefs.html",
       "grammar-family.html",
       "hiring-surfaces-talent-agent-intake.html",
+      "making-the-work-visible.html",
       "prompt-side-conditions-practice.html",
       tableReadingRoute,
     ],
@@ -259,6 +261,17 @@ test("room language retains reviewed runtime, classroom, citation, space, and la
   assert.match(runtime, /per-room coordination/u);
   assert.match(citation, /Pink Elephant[^<]+LLM’s Room/u);
   assert.match(classroom, /Room configuration:/u);
+
+  for (const [route, phrases] of [
+    ["code-to-score.html", ["room for 2,048 tokens", "room between attacks"]],
+    ["making-the-work-visible.html", ["room, equipment", "room, sets up the equipment"]],
+  ]) {
+    const text = (await readCanvasFile(route)).replace(/\s+/gu, " ");
+    const uses = [...text.matchAll(/\brooms?\b/giu)].map(match =>
+      phrases.find(phrase => text.startsWith(phrase, match.index)),
+    );
+    assert.deepEqual(uses, phrases, `${route}: capacity, musical spacing, or a meeting location`);
+  }
 
   const senses = classifyRoomUses(tableReading);
   assert.equal(senses.includes(null), false, "Each table-reading room use has a reviewed context");

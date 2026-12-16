@@ -1,0 +1,83 @@
+{
+  "video": [
+    {
+      "name": "actor-context-board-color-swap.mp4",
+      "seconds": 6.467,
+      "dimensions": [
+        2786,
+        1534
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "bold-blueprint-context-assembly-filtering.mp4",
+      "seconds": 7.533,
+      "dimensions": [
+        3570,
+        1498
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "directed-component-graph.mp4",
+      "seconds": 7.4,
+      "dimensions": [
+        3000,
+        1580
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "ledger-actor-context-board-removing-one.mp4",
+      "seconds": 2.367,
+      "dimensions": [
+        2730,
+        1478
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "shared-context-color-swap.mp4",
+      "seconds": 9.133,
+      "dimensions": [
+        3488,
+        1438
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "soft-color-blocking-actor-board-adding-one.mp4",
+      "seconds": 3.333,
+      "dimensions": [
+        2606,
+        1482
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    },
+    {
+      "name": "structured-ledger-shared-context-adding-one.mp4",
+      "seconds": 3.4,
+      "dimensions": [
+        3572,
+        1482
+      ],
+      "frameRate": "30/1",
+      "audio": false
+    }
+  ],
+  "audio": [
+    {
+      "name": "goatatone_synthetic_score.wav",
+      "seconds": 32.0,
+      "dimensions": null,
+      "frameRate": null,
+      "audio": true
+    }
+  ]
+}

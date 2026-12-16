@@ -1186,68 +1186,41 @@
       }
     },
     {
-      "semantic_id": "about-problem-to-system-sequence",
-      "asset_version": "v0.1.0",
+      "semantic_id": "super-reel-encore-desktop",
+      "asset_version": "v0.1.1",
       "semantic_owner": "Context Canvas About page",
       "visitor_page": "context-canvas-project-surface/context-canvas/index.html",
       "visitor_placement": "inside the Background section before the career and quality operating folios",
       "source": {
         "standing": "repository_generated_accepted_master",
-        "repository_coordinate": "collaboration/impact-map-visual-variants/movie/about-style-cycle-sequence.json",
-        "repository_coordinate_standing": "generation_recipe; the adjacent sha256 binds the accepted generated movie bytes",
-        "sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f"
+        "repository_coordinate": "collaboration/super-reel/exports/review.json",
+        "repository_coordinate_standing": "The desktop Encore export binds the R2 movie to the reviewed score and edit.",
+        "sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28"
       },
       "carriers": {
         "movie": {
-          "public_path": "/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
-          "object_key": "v1/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
+          "public_path": "/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
+          "object_key": "v1/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
           "media_type": "video/mp4",
-          "sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f",
-          "bytes": 1496567,
-          "duration_seconds": 16.4,
-          "width": 1280,
-          "height": 720,
-          "frame_rate": "25/1",
-          "audio_standing": "verified_silent"
-        },
-        "poster": {
-          "public_path": "/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/poster.webp",
-          "object_key": "v1/video/about-problem-to-system-sequence/v0.1.0/poster.webp",
-          "media_type": "image/webp",
-          "sha256": "479ff28efa549d5d40b326f9232cbcfe4298bdf0eef6ec54831c362a0a41bd3a",
-          "bytes": 51668,
-          "width": 1280,
-          "height": 720,
-          "source_master_sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f",
-          "timestamp_seconds": 0.0,
-          "derivation": {
-            "frame_decoder": "FFmpeg 9.0.2",
-            "image_encoder": "cwebp 1.6.0",
-            "settings": {
-              "quality": 90,
-              "metadata": "none"
-            }
-          },
-          "selection_reason": "The opening plate view presents a polished working interface before the sequence revisits its problem and solution spaces.",
-          "review": {
-            "standing": "candidate_pending_human_page_release",
-            "review_owner": "human_publication_owner",
-            "selected_by": "human-directed repository collaboration",
-            "visible_content_standing": "reviewed_repository_generated_sequence_frame",
-            "rights_standing": "inherits_repository_source_review_and_approved_publication",
-            "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md"
-          }
+          "sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28",
+          "bytes": 67769159,
+          "duration_seconds": 160,
+          "width": 1920,
+          "height": 1080,
+          "frame_rate": "30/1",
+          "audio_standing": "instrumental_aac_stereo"
         }
       },
       "accessibility": {
-        "branch": "verified_silent_visual_sequence",
+        "branch": "audio_captions_transcript",
         "accessible_name": "Problem, solution, and implementation views move between shared questions and working systems",
         "standing_text_id": "about-media-standing",
         "figure_caption_id": "about-media-caption",
         "visual_sequence_id": "about-media-sequence",
         "visual_sequence_relationship": "aria-details",
-        "captions_standing": "not_applicable_verified_silent_source",
-        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence",
+        "transcript_id": "about-media-score"
       },
       "delivery": {
         "adapter": "cloudflare_r2_progressive_video",
@@ -1258,24 +1231,64 @@
       "release": {
         "transport": {
           "standing": "accepted",
-          "observed_on": "2026-10-12",
+          "observed_on": "2026-12-16",
           "observation_owner": "human-directed repository collaboration",
-          "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md",
-          "receiver": "live_same_origin_cloudflare_worker_route_with_exact_movie_and_poster_acceptance",
+          "evidence": "collaboration/super-reel/exports/review.json",
+          "receiver": "live_same_origin_cloudflare_worker_movie",
           "verifier": "npm run verify:r2-video:live"
         },
         "visitor_source": "candidate",
         "local_browser": {
           "standing": "observed",
-          "observed_on": "2026-10-12",
-          "observation_owner": "human-directed repository collaboration",
-          "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md",
-          "receiver": "cross_engine_structural_receiver_with_local_poster_and_real_source_failure_recovery; loopback playback remains outside the same-origin production boundary",
+          "observed_on": "2026-12-16",
+          "observation_owner": "repository browser checks",
+          "evidence": "collaboration/super-reel/exports/README.md",
+          "receiver": "about_native_player_poster_muted_start_and_gif_recovery",
           "rerunnable_repository_check": "npm run test:about-media-browser"
         },
         "deployed_page": "pending",
         "physical_safari_ios": "pending",
         "human_page_release": "pending"
+      },
+      "local_companions": {
+        "poster": {
+          "source_path": "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
+          "projected_path": "img/media/super-reel-encore-plate.webp",
+          "media_type": "image/webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 109806,
+          "sha256": "7fd1fa64e4dffc02186a6ea715c17078debdbbc27a8d4a3856eb165425a536b5",
+          "source_master_sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28",
+          "timestamp_seconds": 0,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 94,
+              "method": 6,
+              "sharp_yuv": true,
+              "metadata": "none"
+            }
+          },
+          "selection_reason": "The opening frame shows the whole plate and the highlighted wells before the camera rotates.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_repository_generated_sequence_frame",
+            "rights_standing": "inherits_repository_source_review_and_approved_publication",
+            "evidence": "collaboration/super-reel/exports/README.md"
+          }
+        },
+        "captions_en": {
+          "source_path": "context-canvas-project-surface/context-canvas/about-super-reel-encore.en.vtt",
+          "projected_path": "about-super-reel-encore.en.vtt",
+          "media_type": "text/vtt",
+          "language": "en",
+          "bytes": 573,
+          "sha256": "0b4bb3809cf25a1d68255eab81a0daf53ee64727f330cd16758211e8d757fd4c"
+        }
       }
     },
     {
@@ -1638,6 +1651,1206 @@
           "observation_owner": "human-directed repository collaboration",
           "evidence": "planning/media-publication/exercises/adjustable-2x2.md",
           "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-tour",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-tour",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "4d1e8d202a1ff24c2891679ca3ad7fbf8b4b2a2b911fda3f27cd2461f9cd3d83"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-tour/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-tour/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "4d1e8d202a1ff24c2891679ca3ad7fbf8b4b2a2b911fda3f27cd2461f9cd3d83",
+          "bytes": 2996830,
+          "width": 1920,
+          "height": 1080,
+          "duration_seconds": 16,
+          "frame_rate": "40/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-tour/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-tour/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "94a112534ac32535448b0085adb7cac32cd3f917b20ef6d3addbf5eabc6ce4d1",
+          "bytes": 198276,
+          "width": 1920,
+          "height": 1080,
+          "source_master_sha256": "4d1e8d202a1ff24c2891679ca3ad7fbf8b4b2a2b911fda3f27cd2461f9cd3d83",
+          "timestamp_seconds": 3.5,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "Follow the plucked notes as they move onto the guitar beats.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-tour/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-tour/v1.0.0/captions.en.vtt",
+          "bytes": 777,
+          "sha256": "a715aa29dc6c4db64fb5a96851a7941ef735885ef498f8f3ccfe95a58a198e7c"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Four edits you can hear",
+        "figure_caption_id": "tour-caption",
+        "transcript_id": "tour-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-14",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-14",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-deadline",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-deadline",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "85d48470ba804ac350f8afcef5660d04cdb83b5e20e724cf0b579f8832b74d17"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-deadline/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-deadline/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "85d48470ba804ac350f8afcef5660d04cdb83b5e20e724cf0b579f8832b74d17",
+          "bytes": 557233,
+          "width": 1920,
+          "height": 1080,
+          "duration_seconds": 8,
+          "frame_rate": "40/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-deadline/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-deadline/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "6d5c9e6e799178b52c914cfb993f93b5e3b5012e9b80edf9c5db75400ef3c045",
+          "bytes": 136016,
+          "width": 1920,
+          "height": 1080,
+          "source_master_sha256": "85d48470ba804ac350f8afcef5660d04cdb83b5e20e724cf0b579f8832b74d17",
+          "timestamp_seconds": 7.65,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "I moved the last message from 3,400 to 3,401 milliseconds in a simulated stream. Listen just before the guitar repeats.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-deadline/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-deadline/v1.0.0/captions.en.vtt",
+          "bytes": 424,
+          "sha256": "075951566b9428ccdb06c26719d03250f73588118803eebcafb762105ea424c2"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Where did the fourth note go?",
+        "figure_caption_id": "deadline-caption",
+        "transcript_id": "deadline-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-14",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-14",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_and_seeking_in_chrome_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-slow-glass",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-slow-glass",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "da9f2a2938e8f6ec88e862ab7de73b2e12a5de219cb6916438102ee2711e3736"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-slow-glass/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-slow-glass/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "da9f2a2938e8f6ec88e862ab7de73b2e12a5de219cb6916438102ee2711e3736",
+          "bytes": 3933046,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-slow-glass/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-slow-glass/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "315133258031d50fbdc2b68aacd47c4f63a60a47aeffa488f59600139a9790fa",
+          "bytes": 60486,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "da9f2a2938e8f6ec88e862ab7de73b2e12a5de219cb6916438102ee2711e3736",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The mint label and paired speakers introduce the echo before the slide into Free Play.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-slow-glass/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-slow-glass/v1.0.0/captions.en.vtt",
+          "bytes": 570,
+          "sha256": "b271f0e3fe09b69d0619d382bb3cf44810eace873f65f39928912e409121bdb6"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Slow glass",
+        "figure_caption_id": "slow-glass-caption",
+        "transcript_id": "slow-glass-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-night-dye",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-night-dye",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "c9e4a5771a1f86f46df8add5c74570de0b1163810435a4e8c641f5a212d38510"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-night-dye/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-night-dye/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "c9e4a5771a1f86f46df8add5c74570de0b1163810435a4e8c641f5a212d38510",
+          "bytes": 4033903,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-night-dye/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-night-dye/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "f8518a1684116434c771ac05e9a9e71c45e1b7c310cd9bad2123cb1087ff54fa",
+          "bytes": 63322,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "c9e4a5771a1f86f46df8add5c74570de0b1163810435a4e8c641f5a212d38510",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The violet label sits next to the timing dial for the slow keyboard figure.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-night-dye/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-night-dye/v1.0.0/captions.en.vtt",
+          "bytes": 605,
+          "sha256": "6533fe8ae2980834aeeb6b752ce106d5126e147aeff57fe247d0b96a0c8c8708"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Night dye",
+        "figure_caption_id": "night-dye-caption",
+        "transcript_id": "night-dye-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-cirrus",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-cirrus",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "269bc7fc485a8cabe049585461281ca5071981ebbf1a5b0ec70b913e56ef8bc2"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-cirrus/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-cirrus/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "269bc7fc485a8cabe049585461281ca5071981ebbf1a5b0ec70b913e56ef8bc2",
+          "bytes": 3943992,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-cirrus/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-cirrus/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "09ef1f7b46830b63d2da66c9971974eb30cee3ffff3ad520e42eff6d38b909d9",
+          "bytes": 51150,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "269bc7fc485a8cabe049585461281ca5071981ebbf1a5b0ec70b913e56ef8bc2",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "Note columns on the purple keyboard mark the pitches beside the gold label.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-cirrus/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-cirrus/v1.0.0/captions.en.vtt",
+          "bytes": 574,
+          "sha256": "ec315389f54368485a37a44594806954fa67d53f6b4186b4c02161c84b059079"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Cirrus",
+        "figure_caption_id": "cirrus-caption",
+        "transcript_id": "cirrus-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-slipstream",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-slipstream",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "c671437129647fda759331ace4ab42d142415b5ceccacb209ebeef377c235f26"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-slipstream/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-slipstream/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "c671437129647fda759331ace4ab42d142415b5ceccacb209ebeef377c235f26",
+          "bytes": 4558861,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-slipstream/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-slipstream/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "c9c6066168ec3d0933b169b655335f64afa761064f7512185eb44d1a61421283",
+          "bytes": 76566,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "c671437129647fda759331ace4ab42d142415b5ceccacb209ebeef377c235f26",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The red label and a sequencer identify the drum comparison.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-slipstream/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-slipstream/v1.0.0/captions.en.vtt",
+          "bytes": 589,
+          "sha256": "53627adaeacfbb5fef3538e3dfe6a82e66dee4f44bd404e5ad8a1eef2c44a73c"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Slipstream",
+        "figure_caption_id": "slipstream-caption",
+        "transcript_id": "slipstream-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-violet-hour",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-violet-hour",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "3685658a7476425f24f3345a3b972c948d3bd4b4342c73020cfa0311b55886a2"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-violet-hour/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-violet-hour/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "3685658a7476425f24f3345a3b972c948d3bd4b4342c73020cfa0311b55886a2",
+          "bytes": 4253458,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-violet-hour/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-violet-hour/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "ed8912524e6cb58926239224a2d9063d5bcec9cddd8295e64ce0dfe204022ef0",
+          "bytes": 71342,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "3685658a7476425f24f3345a3b972c948d3bd4b4342c73020cfa0311b55886a2",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The pink label introduces a pair of musical parts beside a set of note controls.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-violet-hour/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-violet-hour/v1.0.0/captions.en.vtt",
+          "bytes": 587,
+          "sha256": "a66651195aa458a06775602e8a680431a48dad0fd34ddd57612c7b628c41eeb4"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Violet hour",
+        "figure_caption_id": "violet-hour-caption",
+        "transcript_id": "violet-hour-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-split-time",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-split-time",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b",
+          "bytes": 3163629,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "e12748f7e758f31c228e563461d299f7563b2af473c97cea3d4695098ac3ddd3",
+          "bytes": 62686,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "9822f016dddb14dc911d25d4eb05da8c1835c49df8272cb9ee0a96245cdb3b8b",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The numbered pads introduce a split between two musical parts.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-split-time/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-split-time/v1.0.0/captions.en.vtt",
+          "bytes": 658,
+          "sha256": "2d713f536cde96a8ec997ada4995b34c4541c415057150baf5bd5d00b18526c5"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Split time",
+        "figure_caption_id": "split-time-caption",
+        "transcript_id": "split-time-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-hold-the-line",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-hold-the-line",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8",
+          "bytes": 3880109,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "6f918e2ac7295aad1b4b2a036939f6475956a6e59a35c8831b7a605f62bbc0c3",
+          "bytes": 67604,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "acbc39ea295747ff4c646a1a44660576e2be037a3a8c383e0ed9ad0aafc2e5e8",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "A gold record and a swinging delay introduce the echo test.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-hold-the-line/v1.0.0/captions.en.vtt",
+          "bytes": 626,
+          "sha256": "f849b4aaa9fe675a032621d6d5687d2da87b713a5144a24ed31c384771352095"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Hold the line",
+        "figure_caption_id": "hold-the-line-caption",
+        "transcript_id": "hold-the-line-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-last-gap",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-last-gap",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a",
+          "bytes": 3989312,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "a072a981de7a6faa27e163b2d18253d2213eb5b34bae77995580eed6d7c2857b",
+          "bytes": 62050,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "0cd5079c1567496663365ba9a2b2343651351698ae1c7a46366b009df7f56d8a",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The moving score and pink record introduce the remaining space in a bar.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-last-gap/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-last-gap/v1.0.0/captions.en.vtt",
+          "bytes": 634,
+          "sha256": "aafce6eb4f9a058fb3a3a99dffcd5f1c390d471268a47f4ef19850a57e83b2ca"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Last gap",
+        "figure_caption_id": "last-gap-caption",
+        "transcript_id": "last-gap-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-first-pick",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-first-pick",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119",
+          "bytes": 3453756,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "f4435f03305a736c31d8bdffc320ad096bdaa3b69f19f8088780db52665970f7",
+          "bytes": 70026,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "80335cb088d4086860556e2a8ef30f45f5f9f54d4f575a13c7c5a28fbace3119",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The plucks sit beside the record that names the search comparison.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-first-pick/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-first-pick/v1.0.0/captions.en.vtt",
+          "bytes": 642,
+          "sha256": "8d375d3f4307055856063bb16487423a4f8d69ecb5bca41b40c7751bd95963b1"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "First pick",
+        "figure_caption_id": "first-pick-caption",
+        "transcript_id": "first-pick-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
+        },
+        "deployed_page": "pending",
+        "physical_safari_ios": "pending",
+        "human_page_release": "pending"
+      }
+    },
+    {
+      "semantic_id": "code-to-score-crossfade",
+      "asset_version": "v1.0.0",
+      "semantic_owner": "Multi-Agent Orchestration",
+      "visitor_page": "context-canvas-project-surface/context-canvas/code-to-score.html",
+      "visitor_placement": "inside #code-to-score-crossfade",
+      "source": {
+        "standing": "human_selected_accepted_master",
+        "repository_coordinate": null,
+        "coordinate_standing": "externally_held_master_digest_bound_to_accepted_public_carrier",
+        "sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18"
+      },
+      "carriers": {
+        "movie": {
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/movie.mp4",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/movie.mp4",
+          "media_type": "video/mp4",
+          "sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18",
+          "bytes": 3083908,
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": 32,
+          "frame_rate": "24/1",
+          "audio_standing": "original_instrumental_music"
+        },
+        "poster": {
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/poster.webp",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/poster.webp",
+          "media_type": "image/webp",
+          "sha256": "84b8c2725e3ab7d670cad16994e9e02844acf4caa0de791a4a49e754a17ca353",
+          "bytes": 74602,
+          "width": 1280,
+          "height": 720,
+          "source_master_sha256": "790e7a2f33fe94cd80e139a84b9c0220aa61d22c675347f721e598de9096bb18",
+          "timestamp_seconds": 1,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 92,
+              "metadata": "none",
+              "method": 6,
+              "sharp_yuv": true
+            }
+          },
+          "selection_reason": "The green sleeve identifies the two ways to finish a phrase.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_studio_comparison",
+            "rights_standing": "author_approved_studio_capture",
+            "evidence": "planning/media-publication/exercises/code-to-score.md"
+          }
+        },
+        "captions_en": {
+          "media_type": "text/vtt",
+          "language": "en",
+          "public_path": "/v1-cdn/video/code-to-score-crossfade/v1.0.0/captions.en.vtt",
+          "object_key": "v1/video/code-to-score-crossfade/v1.0.0/captions.en.vtt",
+          "bytes": 648,
+          "sha256": "3ca90cda10fbca08c2c536c29ea317370b719bfc2b351a3298dad73a7013ffc6"
+        }
+      },
+      "accessibility": {
+        "branch": "audio_captions_transcript",
+        "accessible_name": "Crossfade",
+        "figure_caption_id": "crossfade-caption",
+        "transcript_id": "crossfade-sequence",
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+      },
+      "delivery": {
+        "adapter": "cloudflare_r2_progressive_video",
+        "page_relationship": "same_origin",
+        "future_adapter": "cloudflare_stream",
+        "recovery": "Restore the preceding visitor-page pointer while the versioned R2 family remains retained."
+      },
+      "release": {
+        "transport": {
+          "standing": "accepted",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "live_same_origin_cloudflare_worker_route",
+          "verifier": "npm run verify:r2-video:live"
+        },
+        "visitor_source": "candidate",
+        "local_browser": {
+          "standing": "observed",
+          "observed_on": "2026-12-15",
+          "observation_owner": "human-directed repository collaboration",
+          "evidence": "planning/media-publication/exercises/code-to-score.md",
+          "receiver": "local_page_with_live_same_origin_playback_captions_and_seeking_in_chromium_and_webkit"
         },
         "deployed_page": "pending",
         "physical_safari_ios": "pending",

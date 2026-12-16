@@ -248,8 +248,11 @@ test('derives page, fragment, asset, iframe, schema, and skill destinations from
     ['PUBLIC_URL_PAGE_ABOUT_STUDIO', 'https://vik.guru/#studio-title'],
     ['PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF', 'https://vik.guru/adjustable-2x2.html'],
     ['PUBLIC_URL_PAGE_ADJUSTABLE_2X2_DEBRIEF_ARTICLE', 'https://vik.guru/adjustable-2x2.html#article'],
+    ['PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF', 'https://vik.guru/code-to-score.html'],
+    ['PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF_ARTICLE', 'https://vik.guru/code-to-score.html#article'],
     ['PUBLIC_URL_PAGE_EHR_THREE_FRONT_DOORS_ARTICLE', 'https://vik.guru/ehr-three-front-doors.html#article'],
     ['PUBLIC_URL_ASSET_ADJUSTABLE_2X2_FREIGHT_DESKTOP', 'https://vik.guru/img/debriefs/adjustable-2x2/freight-desktop.webp'],
+    ['PUBLIC_URL_ASSET_CODE_TO_SCORE_TOUR', 'https://vik.guru/img/debriefs/code-to-score/tour.webp'],
     ['PUBLIC_URL_ASSET_PORTRAIT_OF_VVK_TECHNOLOGY_LEADER', 'https://vik.guru/portrait-of-vvk-technology-leader.jpg'],
     ['PUBLIC_URL_ASSET_VISUALIZATION_FIDELITY_CLEAN_EXEMPLAR', 'https://vik.guru/img/plot/visualization_fidelity_clean_exemplar.svg'],
     ['PUBLIC_URL_IFRAME_CORE_ARCHITECTURES', 'https://iframes.vik.guru/v1/core/'],
@@ -259,7 +262,7 @@ test('derives page, fragment, asset, iframe, schema, and skill destinations from
     ['PUBLIC_URL_SKILL_PORTABLE_SKILL_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/portable-skill.example.json'],
     ['PUBLIC_URL_SKILL_RETIRED_PROJECTION_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/retired-projection.example.json'],
     ['PUBLIC_URL_SKILL_COLLABORATION_ACCOUNT_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/collaboration-account.example.json'],
-    ['PUBLIC_URL_SKILL_SOURCE_AUTHORITY_MAPPING', 'https://schemas.vik.guru/skills/source-authority-mapping/'],
+    ['PUBLIC_URL_SKILL_SOURCE_AUTHORITY_MAPPING', 'https://schemas.radiantnull.com/skills/source-authority-mapping/'],
   ]);
   for (const [token, destination] of expected) {
     assert.equal(result.destinations.get(token), destination, token);

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/audition-a-palette/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "audition-a-palette",
+  "description": "Compare voicings and effects for an Audible Patterns film while protecting the audible programming example. Use when changing the instrument family, arrangement, meter or mix, or deciding which sound should become a default.",
+  "semanticAuthorityRef": "../source/.agents/skills/audition-a-palette/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/2",
+  "contract": {
+    "what": "Produce a plain reference and a candidate that let a listener identify the same code change.",
+    "when": [
+      "A new sound could improve the music or obscure a teaching cue."
+    ],
+    "boundaries": [
+      "The score establishes the intended event. The editor judges tone, feel and clarity. An audition keeps the accepted take available."
+    ],
+    "result": "A repeatable comparison with one predicted difference, a silent cue and a way to recover the plain version."
+  },
+  "receivingUse": {
+    "job": "A new sound could improve the music or obscure a teaching cue.",
+    "materialResult": "A repeatable comparison with one predicted difference, a silent cue and a way to recover the plain version.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/audition-a-palette/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}
