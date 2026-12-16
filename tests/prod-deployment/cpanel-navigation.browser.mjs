@@ -95,6 +95,11 @@ test('printed links, Showcase previews and the About Studio work from the built 
   await expect(page).toHaveURL(server.origin + cases.at(-1));
   const footer = page.locator('footer');
   await expect(footer.getByRole('link', { name: 'Case Studies & Articles', exact: true })).toHaveAttribute('href', catalog);
+  const study = footer.getByRole('link', { name: 'Multi-Agent Orchestration (Code to Score)', exact: true });
+  await expect(study).toHaveAttribute('href', '/code-to-score/');
+  await study.click();
+  await expect(page).toHaveURL(server.origin + '/code-to-score/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Multi-Agent Orchestration');
   await footer.getByRole('link', { name: 'About', exact: true }).click();
   await expect(page).toHaveURL(server.origin + '/');
   await expect(page.locator('[data-native-coordination]')).toHaveAttribute('data-native-ready', 'true');

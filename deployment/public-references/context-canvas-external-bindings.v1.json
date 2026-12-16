@@ -2202,6 +2202,24 @@
       "selection_basis": "Inspect effect choices and replay timings by request"
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_STUDY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/effect-study.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Review the matched requests, costs and timing"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_ROWS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/effect-study.csv",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the effect choices and browser timings"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_ADAPTER",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/effect-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the effect descriptions supplied to each model"
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SCOPE",
       "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/context.py",
       "allowed_carriers": ["anchor"],

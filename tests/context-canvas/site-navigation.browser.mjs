@@ -302,7 +302,7 @@ test('the shared footer presents source labels and publishes three native links'
   const studies = siteMap.locator('[data-footer-routes="showcase"] .super-footer__list a');
   const featured = await studies.evaluateAll(links => links.slice(0, 3).map(link => [link.textContent, link.getAttribute('href')]));
   assert.deepEqual(featured, [
-    ['Multi-Agent Orchestration', 'code-to-score.html'],
+    ['Multi-Agent Orchestration (Code to Score)', 'code-to-score.html'],
     ['Making the Work Visible', 'making-the-work-visible.html'],
     ['Building Adjustable 2×2', 'adjustable-2x2.html'],
   ], 'The footer follows the Showcase order and opens each full case study');
