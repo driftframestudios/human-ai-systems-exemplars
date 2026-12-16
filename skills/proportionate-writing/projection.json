@@ -5,7 +5,7 @@
   "name": "proportionate-writing",
   "description": "Selects the detail and form a reader needs to act, decide, understand, or resume work. Applies when a README, handoff, technical explanation, or other artifact needs a complete and concise route.",
   "semanticAuthorityRef": "../source/.agents/skills/proportionate-writing/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/23",
+  "sourceRef": "../catalog.json#/skills/24",
   "contract": {
     "what": "A reader-centered selection of content, form, and disclosure depth.",
     "when": [

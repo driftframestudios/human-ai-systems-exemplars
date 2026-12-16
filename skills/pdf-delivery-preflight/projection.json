@@ -5,7 +5,7 @@
   "name": "pdf-delivery-preflight",
   "description": "Checks a final PDF against the recipient's expected identity, navigation, reading conditions, and upload requirements. Applies before handing off a deck, report, or application attachment.",
   "semanticAuthorityRef": "../source/.agents/skills/pdf-delivery-preflight/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/20",
+  "sourceRef": "../catalog.json#/skills/21",
   "contract": {
     "what": "Find the mistakes a recipient would encounter when opening the delivered copy, reading a page, or following a promised action.",
     "when": [

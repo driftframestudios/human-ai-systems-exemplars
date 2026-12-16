@@ -5,7 +5,7 @@
   "name": "pdf-upload-optimization",
   "description": "Produces a size-bounded upload copy of a PDF by measuring and selectively optimizing its image streams. Applies when an upload receiver imposes a byte limit and the PDF must preserve readable evidence, searchable text, metadata, and navigation.",
   "semanticAuthorityRef": "../source/.agents/skills/pdf-upload-optimization/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/21",
+  "sourceRef": "../catalog.json#/skills/22",
   "contract": {
     "what": "A measured, reversible compression pass on an authored or exported PDF.",
     "when": [
