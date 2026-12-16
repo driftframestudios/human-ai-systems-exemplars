@@ -24,7 +24,7 @@ practitioner, domain reviewer, executive evaluator, or maintainer.
 
 - [`index.html`](index.html) introduces the technology leadership portfolio and the Context Canvas method.
 - [`ai-systems.html`](ai-systems.html) gathers methods, contracts, and working software for accountable decisions, explicit human authority, and recoverable work.
-- [`shared-machinery.html`](shared-machinery.html) compares instruments for framing, shaping, staging, recovering, and handing off work across tools and teams.
+- [`shared-machinery.html`](shared-machinery.html) compares ten instruments for planning work, recovering from interruptions, and handing tasks between teams.
 - [`benchmark-orientation.html`](benchmark-orientation.html) connects benchmark revision, model and harness conditions, scoring, aggregation, uncertainty, and receiving use in one result coordinate.
 - [`maps-evaluations.html`](maps-evaluations.html) begins with Alignment Research Center's canonical MAPS canary record and keeps adjacent public ARA evaluation work source-bounded.
 - [Showcase](debriefs.html) collects case studies and articles.
@@ -216,7 +216,13 @@ follow these footer links locally.
 
 ### Iframe destinations
 
-Activated visible iframe carriers use their public route manifests directly. Their
+In [Making the Work Visible](making-the-work-visible.html#component-lab), the
+[Studio Rack lab](studio-rack/lab.html) runs in a sandbox on the primary site.
+The full-view link opens a separate example in a new tab so visitors can keep
+their changes in the embedded workshop. The primary route manifest carries
+the lab document, stylesheet, and script.
+
+Core and Canvas iframes use their public route manifests directly. Their
 `src` values point to stable aliases in either the `/v1/core/` or
 `/v1/canvas/` family. Adjacent full-view links name the standalone destination:
 a repository-local base prototype or a materialized public route. About's

@@ -65,17 +65,19 @@ test("About has a complete named first-paint CSS path without the legacy sheet",
 });
 
 test("legacy consumers load extracted owners before their remaining route terrain", async () => {
-  const htmlFiles = (await readdir(canvasRoot)).filter(path => path.endsWith(".html"));
-  let legacyConsumerCount = 0;
-  let tableConsumerCount = 0;
+  const htmlFiles = (await readdir(canvasRoot)).filter(path => path.endsWith(".html")).sort();
+  const routesWithoutLegacy = [];
+  const legacyPagesWithoutTables = [];
   const routeCardConsumers = [];
 
   for (const path of htmlFiles) {
     const html = await canvasFile(path);
     const order = stylesheetOrder(html);
     const consumesLegacy = order.includes(owners.legacy);
-    if (!consumesLegacy) continue;
-    legacyConsumerCount += 1;
+    if (!consumesLegacy) {
+      routesWithoutLegacy.push(path);
+      continue;
+    }
 
     assertOrdered(order, [
       owners.tokens,
@@ -91,8 +93,9 @@ test("legacy consumers load extracted owners before their remaining route terrai
       `${path}: the table component follows an actual semantic-table or table-wrapper consumer`,
     );
     if (carriesTable) {
-      tableConsumerCount += 1;
       assertOrdered(order, [owners.navigation, owners.tables, owners.legacy], path);
+    } else {
+      legacyPagesWithoutTables.push(path);
     }
 
     if (/about-route-grid/u.test(html)) routeCardConsumers.push(path);
@@ -103,8 +106,9 @@ test("legacy consumers load extracted owners before their remaining route terrai
     );
   }
 
-  assert.equal(legacyConsumerCount, 39);
-  assert.equal(tableConsumerCount, 37);
+  // Pin exceptions by route so additions inherit the same order and usage checks.
+  assert.deepEqual(routesWithoutLegacy, ["404.html", "conditioning-field.html", "index.html"]);
+  assert.deepEqual(legacyPagesWithoutTables, ["debriefs.html", "exemplar-index-landing.html"]);
   assert.deepEqual(routeCardConsumers, ["prompt-side-conditions-practice.html"]);
 });
 
