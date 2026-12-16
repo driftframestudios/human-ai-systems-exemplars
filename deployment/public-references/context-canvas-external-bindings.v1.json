@@ -1993,7 +1993,7 @@
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ENSEMBLE",
-      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/ensemble.py",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/workers.py",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Compare one local arranger with two workers"
     },

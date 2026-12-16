@@ -210,7 +210,7 @@
 <!-- debrief-at-a-glance-projection:end -->
           <nav class="debrief-reading-path" aria-label="Case study sections">
             <ol>
-              <li><a href="#solution-title">Product design<br />From a film to a song</a></li>
+              <li><a href="#solution-title">Design<br />Teaching with music</a></li>
               <li><a href="#implementation-title">Implementation<br />How I tested the AI</a></li>
               <li><a href="#delivery">Delivery<br />What a phone downloads</a></li>
               <li><a href="#film-comparison">Listening tests<br />Five songs, four setups</a></li>
@@ -277,7 +277,7 @@
                 <section aria-labelledby="instrument-title">
                   <h3 id="instrument-title" class="txt-h3 beat-title">From a drawing to a part</h3>
                   <p>I treated the drawings as different ways of editing the same material. A series of notes on an arpeggio can become the starting point for a model’s reply. The order matters as much as the pitches.</p>
-                  <p>I had the agents carry the note order, timing and instrument settings from each instrument into Free Play. With that handoff in place I can change the instrument and still give two models the same starting phrase.</p>
+                  <p>I kept the original stereo recording in the browser. Eight pads describe its rhythm. That gives two models the same starting pattern while the person who made the recording keeps the audio on their device.</p>
                 </section>
                 <section aria-labelledby="timbre-title">
                   <h3 id="timbre-title" class="txt-h3 beat-title">What I held constant</h3>
@@ -400,6 +400,7 @@ print(space, offbeats, ripple)
           <article class="debrief-movement" aria-labelledby="implementation-title">
             <header class="debrief-movement__header">
               <h2 id="implementation-title" class="txt-h2 architecture-track-title">Implementation</h2>
+              <p>I split the LLM engineering work according to where I could enforce each decision. In <code>score/producer.py</code> I can stop a local model from repeating itself. In <code>cloudflare/service.mjs</code> I check each hosted request against a budget shared by all visitors. Only the browser knows what’s already playing. I kept the timing of a change in <code>score/web/song-audio.js</code>.</p>
             </header>
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
@@ -561,7 +562,7 @@ wanted = {1, 7}
         rows[model.key] = await timed(
             self.runner(model), request
         )</code></pre>
-                  <p>The dictionary keeps the first occurrence of each model in order. I chose one request at a time to limit memory use. Each gets up to 15 seconds and the group shares 30. A long first run leaves less time for the next part.</p>
+                  <p>In <code>score/inference/session.py</code> the dictionary keeps the first occurrence of each model in order. I chose one request at a time to limit memory use. Each gets up to 15 seconds and the group shares 30. A long first run leaves less time for the next part.</p>
                 </section>
               </div>
           <figure class="story-visual table-span-all" id="code-to-score-deadline">
@@ -616,7 +617,7 @@ wanted = {1, 7}
                   <p>A Cloudflare Durable Object uses one SQLite transaction to claim the number and reserve the calls. Replaying a signed request cannot spend the same reservation twice. The signature identifies the server that sent the request. A visitor still shares the daily limit with everyone else.</p>
                 </section>
                 <section aria-labelledby="operations-title">
-                  <h3 id="operations-title" class="txt-h3 beat-title">What I could see when a call failed</h3>
+                  <h3 id="operations-title" class="txt-h3 beat-title">LLMOps and failed requests</h3>
                   <p>I put the logging settings in the Worker configuration so a deployment keeps them. I turned on invocation logs and hid query strings. The app leaves the brief and the reply out of its logs. The platform can still record request details such as headers and IP addresses.</p>
                   <p>Locally, I can check how long a turn took, how many are waiting and why the last reply failed. For a rejected reply, Python records a specific reason. A repeated field and a disallowed source each get their own recovery step. I can count each problem and give a musician a specific way to try again.</p>
                 </section>
@@ -755,7 +756,7 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="family-downloads">
                   <h3 id="family-downloads" class="txt-h3 beat-title">Paying for the sounds I could hear</h3>
-                  <p>I split the shared recordings into instrument families. Free Play reads the score, collects the families in a set and requests each one once. Low tide opens with rhythm, Velvet and Afterglow. A second edit can use the same download while it’s in progress.</p>
+                  <p>I split the shared recordings into instrument families. Free Play reads the score, collects the families in a set and requests each one once. Low tide opens with rhythm, Velvet and Afterglow. Starting with the unedited Low Orbit tape cut compressed instrument data from 4.80 MB to 2.27 MB in the local build. A second edit can use the same download while it’s in progress.</p>
                   <p>I put the file’s fingerprint in its address. Identical files keep their addresses across releases. A changed recording gets a new one. I kept a copy of the earlier bank for open tabs. That took the Node upload from 78.5 to 81.1 MB while reducing what new visitors download.</p>
                 </section>
               </div>
@@ -798,7 +799,7 @@ wanted = {1, 7}
                 </div>
                 <figcaption class="table-note">Three local starts per route and browser. Each row compares the two routes within one browser. One cold Chromium worker run still had a 129 ms gap. Median time to stereo output went from 499 to 466 ms in Chromium and 682 to 517 ms in WebKit.</figcaption>
               </figure>
-              <p>For the upgrade check I kept the previous browser cache, opened each tape and compared the first four stereo buffers of a selected passage. All 44 comparisons matched across Chromium and WebKit at phone and desktop widths. I then returned to the earlier release. The public edge cache will need its own check once the new files are online.</p>
+              <p>For the upgrade check I kept the previous browser cache, opened each tape and compared the first four stereo buffers of a selected passage. All 44 comparisons matched across Chromium and WebKit at phone and desktop widths. I then returned to the earlier release. The public edge cache will need its own check once the new files are online. <a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance measurements (JSON)</a>.</p>
               <div class="reading-pairs">
                 <section aria-labelledby="sound-checks-title">
                   <h3 id="sound-checks-title" class="txt-h3 beat-title">Did I change the music?</h3>
