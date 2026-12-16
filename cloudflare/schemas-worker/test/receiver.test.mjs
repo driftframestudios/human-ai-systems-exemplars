@@ -63,6 +63,12 @@ test("Wrangler keeps the Worker authoritative for every custom-domain path", asy
   assert.equal(config.assets.html_handling, "none");
   assert.equal(config.assets.not_found_handling, "none");
   assert.equal(config.workers_dev, false);
+  assert.equal(config.observability.enabled, true);
+  assert.equal(config.observability.head_sampling_rate, 1);
+  assert.deepEqual(config.observability.logs, {
+    enabled: true, head_sampling_rate: 1, invocation_logs: true, persist: true,
+  });
+  assert.equal(config.observability.traces.enabled, false);
   assert.deepEqual(config.routes, [{ pattern: "schemas.vik.guru", custom_domain: true }]);
 });
 
@@ -83,24 +89,24 @@ test("the publication media-type table uses the exact receiver literals", () => 
   assert.throws(() => expectedContentType("unknown.bin"), /No declared publication media type/u);
 });
 
-test("the v2 manifest is the exact 33-contract and 31-skill publication allowlist", async () => {
+test("the v2 manifest is the exact 33-contract and 39-skill publication allowlist", async () => {
   assert.equal(manifest.schemaVersion, "2");
-  assert.equal(manifest.sourceRevision, "a5ed640bb0982044d46e6e874867eb8f0e760169");
+  assert.equal(manifest.sourceRevision, "4e2afea7cdb1f1c3043c97e06f4e283568f9be23");
   assert.deepEqual(manifest.peerRelease, {
-    releaseTag: "pages-v0.4.0",
-    tagObject: "2c253529e85f3b853e139a4c5fd6d83cd328037e",
-    projectionRevision: "4a4a37633e81a80f1ef45386ce22d3de4657384d",
-    closureSha256: "80cb2f1100adaedcda8179abbd4e1c84bcc8fbc5af60ce6eab4ec37cf587d2cb",
+    releaseTag: "pages-v0.6.0",
+    tagObject: "1d5011cfcc9d7449f60453f881152b157bcbcf8c",
+    projectionRevision: "fcdb2a82ace815803579e989671291a909a2d71c",
+    closureSha256: "41417998603e1217e2ee87a40e758dc7eeb36ec1cc82c87b78e9411cc975de41",
   });
   assert.equal(schemaCatalog.sourceRevision, manifest.sourceRevision);
   assert.equal(skillCatalog.sourceRevision, manifest.sourceRevision);
   assert.equal(schemaCatalog.contracts.length, 33);
-  assert.equal(skillCatalog.skills.length, 31);
-  assert.equal(new Set(skillCatalog.skills.map(({ name }) => name)).size, 31);
+  assert.equal(skillCatalog.skills.length, 39);
+  assert.equal(new Set(skillCatalog.skills.map(({ name }) => name)).size, 39);
 
   const skillPaths = skillArtifactPaths(skillCatalog);
-  assert.equal(skillPaths.length, 102);
-  assert.equal(manifest.inventory.length, 163);
+  assert.equal(skillPaths.length, 127);
+  assert.equal(manifest.inventory.length, 188);
   assert.deepEqual(manifest.inventory, [...manifest.inventory].sort((left, right) => left.localeCompare(right)));
   assert.equal(new Set(manifest.inventory).size, manifest.inventory.length);
   assert.deepEqual(
@@ -125,7 +131,7 @@ test("the v2 manifest is the exact 33-contract and 31-skill publication allowlis
     assert.equal(manifest.resources[requestPath]?.asset, asset, requestPath);
   }
 
-  assert.equal(Object.keys(manifest.resources).length, 216);
+  assert.equal(Object.keys(manifest.resources).length, 241);
   assert.equal(manifest.frozen.length, 63);
   assert.deepEqual(manifest.frozen, [...manifest.frozen].sort());
   assert.equal(new Set(manifest.frozen).size, manifest.frozen.length);
@@ -210,12 +216,12 @@ test("all 33 schema contracts retain canonical and direct-asset identities", asy
   }
 });
 
-test("the 31-skill machine/source closure is complete, linked, and revalidating", async () => {
+test("the 39-skill machine/source closure is complete, linked, and revalidating", async () => {
   const paths = skillArtifactPaths(skillCatalog);
-  assert.equal(paths.length, 102);
+  assert.equal(paths.length, 127);
   assert(paths.every((path) => !path.endsWith("/index.html")));
   assert(skillCatalog.skills.every(({ publicationStanding }) => publicationStanding === "public_ready"));
-  assert.equal(skillCatalog.skills.length, 31);
+  assert.equal(skillCatalog.skills.length, 39);
 
   const sourceRecords = new Map();
   const addSource = (path, digest) => {
@@ -237,7 +243,7 @@ test("the 31-skill machine/source closure is complete, linked, and revalidating"
     assert.equal(sourceRef.hash, `#/skills/${index}`, skill.name);
   }
   for (const source of skillCatalog.supportingSources) addSource(source.path, source.sha256);
-  assert.equal(sourceRecords.size, 70);
+  assert.equal(sourceRecords.size, 87);
   for (const [path, digest] of sourceRecords) {
     assert.equal(sha256(await publicationBytes(`/skills/${path}`)), digest, path);
   }

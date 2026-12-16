@@ -1,0 +1,145 @@
+{
+  "title": "Super Reel · Social",
+  "fps": 30,
+  "score": "score-social.flac",
+  "historyDownbeats": [
+    20
+  ],
+  "shots": [
+    {
+      "end": 2.6,
+      "clip": "life-corridor-mobile-orbit",
+      "source": [
+        0,
+        5.8
+      ],
+      "action": "Orbit the lanes in the compact Corridor and approach the lane entrances."
+    },
+    {
+      "end": 8.6,
+      "clip": "poda-four-columns",
+      "source": [
+        0,
+        8
+      ],
+      "action": "Build the four-column PODA diagram and connect its items."
+    },
+    {
+      "end": 12,
+      "clip": "graph-live-stack-wide",
+      "source": [
+        0.2,
+        3.8
+      ],
+      "action": "Follow selected nodes and switch application representations."
+    },
+    {
+      "end": 13.7,
+      "clip": "color-directed-graph-wide",
+      "source": [
+        1.77,
+        3.98
+      ],
+      "action": "Shift the active graph from mint through cobalt and coral."
+    },
+    {
+      "end": 19.2,
+      "clip": "studio-investment-rose",
+      "source": [
+        0.12,
+        6.7
+      ],
+      "action": "Increase the reserve and return the allocation to its opening value."
+    },
+    {
+      "end": 23.2,
+      "clip": "life-plate-encore-spring",
+      "source": [
+        0,
+        4
+      ],
+      "action": "On the downbeat, open B4 into layered history."
+    },
+    {
+      "end": 24.7,
+      "clip": "adjustable-workspace-areas",
+      "source": [
+        0.1,
+        0.94
+      ],
+      "crop": [
+        1760,
+        990,
+        0,
+        0
+      ],
+      "portrait": {
+        "panels": [
+          [
+            680,
+            555,
+            630,
+            190
+          ],
+          [
+            367,
+            370,
+            1392,
+            157
+          ]
+        ],
+        "heights": [
+          766,
+          584
+        ],
+        "background": "0xede8dd"
+      },
+      "action": "Select Performance and scale in All areas and watch the cube turn."
+    },
+    {
+      "end": 26.2,
+      "clip": "adjustable-workspace-axes",
+      "source": [
+        0.25,
+        1.7
+      ],
+      "crop": [
+        1760,
+        990,
+        0,
+        0
+      ],
+      "portrait": {
+        "panels": [
+          [
+            780,
+            735,
+            475,
+            108
+          ],
+          [
+            138,
+            62,
+            21,
+            904
+          ]
+        ],
+        "heights": [
+          1184,
+          166
+        ],
+        "background": "0x0b1423"
+      },
+      "action": "Swap Action authority and Recovery effort in the institutional finance workspace."
+    },
+    {
+      "end": 30,
+      "clip": "adjustable-full-orbit",
+      "source": [
+        0.03,
+        4.95
+      ],
+      "action": "Circle the complete live cube through 360 degrees and settle on the opening faces."
+    }
+  ]
+}

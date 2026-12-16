@@ -199,7 +199,7 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
 
   const caseBriefCards = cards.filter(card => values(card.tag, "data-formats").includes("case-brief"));
   const articleCards = cards.filter(card => values(card.tag, "data-formats").includes("article"));
-  assert.deepEqual(studyRoutes.slice(0, 2), ["making-the-work-visible.html", "adjustable-2x2.html"]);
+  assert.deepEqual(studyRoutes.slice(0, 3), ["code-to-score.html", "making-the-work-visible.html", "adjustable-2x2.html"]);
   for (const card of caseBriefCards) {
     assert.deepEqual(values(card.tag, "data-formats"), ["case-brief", "full-debrief"]);
     assert.ok(attribute(card.tag, "data-case-brief-routes"), `${card.id} should name its case study`);
@@ -229,8 +229,9 @@ test("Debrief catalog gives Case Briefs a true display mode and retains every di
   ), match => match[1]).sort();
   assert.deepEqual(ehrSeriesLinks, ehrRoutes, "Each EHR series route should open its complete Full Debrief");
   assert.deepEqual(
-    cards.slice(0, 10).map(card => card.id),
+    cards.slice(0, 11).map(card => card.id),
     [
+      "catalog-code-to-score",
       "catalog-making-the-work-visible",
       "catalog-adjustable-2x2",
       "catalog-genomic-viewer",
