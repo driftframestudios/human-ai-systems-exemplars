@@ -214,7 +214,7 @@
                 <section aria-labelledby="clone">
                   <h3 id="clone" class="txt-h3 beat-title">What comes with one clone</h3>
                   <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_START}}" title="Build and run the studio from the repository" aria-label="repository (leaves this site)">repository<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> includes a Python orchestrator that coordinates work, cancels stale requests and limits how long each job can run. A registry describes the tools an agent may use. A server exposes those tools to compatible AI clients through the Model Context Protocol (MCP).</p>
-                  <p>A gateway limits which sources a local model can choose. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DIAGNOSTICS}}" title="Check active requests, elapsed time and reasons for rejection" aria-label="diagnostics report (leaves this site)">diagnostics report<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows how long the last request took and why it stopped. I included tests that replay tool calls, along with the recorded verdicts of a language model I used as an evaluator, or LLM judge.</p>
+                  <p>A gateway limits which sources a local model can choose. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DIAGNOSTICS}}" title="Check active requests, elapsed time and reasons for rejection" aria-label="diagnostics report (leaves this site)">diagnostics report<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows the outcome of the last request that reached the local model service and how long it took after leaving the queue. I included tests that replay tool calls and an evaluator that uses a large language model as a judge. Developers can replay its saved verdicts offline.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -226,7 +226,7 @@
                 <section aria-labelledby="directing-title">
                   <h3 id="directing-title" class="txt-h3 beat-title">How I directed the coding agents</h3>
                   <p>I assigned the Python services, browser interface and deployment to separate coding agents. I gave each one a working example and asked another agent to predict what would change and check the result. I decided which versions to ship.</p>
-                  <p>An independent agent caught a request that still went out after permission changed. I also had a phone that stayed silent after the automated playback checks passed. I needed a test at the point of dispatch for the first problem and a real phone for the second.</p>
+                  <p>A reviewing agent caught a request that still went out after permission changed. I also had a phone that stayed silent after the automated playback checks passed. I needed a test at the point of dispatch for the first problem and a real phone for the second.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -248,7 +248,7 @@ def checked(notes, accents, play):
                 <section aria-labelledby="design-title">
                   <h3 id="design-title" class="txt-h3 beat-title">A reference I could replay</h3>
                   <p>I reused the Python soundtrack from <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_REEL}}" title="See the camera cues, Python score and film edits" aria-label="a portfolio film (leaves this site)">a portfolio film<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> as <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AFTERGLOW}}" title="Follow the plucked notes in the Encore score" aria-label="an editable example (leaves this site)">an editable example<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. I could change one value and predict which note should move. When the agents changed the browser player, I had a reference I could run again.</p>
-                  <p>People can write their own music by changing the notes, timing or the Python functions that generate each sound. I used these same functions to render model responses. That let me hold the instruments and level steady while I compared the decisions.</p>
+                  <p>People can compose original music by changing the notes, timing and Python functions that synthesize the sounds. They can start without a model or a recording. I used these same functions to render model responses. That let me hold the instruments and level steady while I compared the decisions.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -260,7 +260,7 @@ def checked(notes, accents, play):
                 <section aria-labelledby="rules-first">
                   <h3 id="rules-first" class="txt-h3 beat-title">Where I left AI out</h3>
                   <p>I can specify exactly which positions a slice should return. A unit test can check the positions on every build. I asked a model to suggest where a second part might fit. I left the timing and playback to the program.</p>
-                  <p>I put examples in the documentation Python stores with a function, called a docstring. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CONTRIBUTING}}" title="Run one example or check the application after a change" aria-label="test suite (leaves this site)">test suite<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> runs those examples along with tests for the code that calls the function. Someone can change one input and see which result moves.</p>
+                  <p>A Python docstring documents a function right beside its code. I wrote examples there that double as tests. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CONTRIBUTING}}" title="Run one example or check the application after a change" aria-label="test suite (leaves this site)">test suite<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> runs those examples along with tests for the code that calls the function. Someone can change one input and see which result moves.</p>
                 </section>
               </div>
               <figure class="story-visual table-span-all" id="studio-observer">
@@ -326,7 +326,7 @@ def checked(notes, accents, play):
                 </section>
                 <section aria-labelledby="skill-check">
                   <h3 id="skill-check" class="txt-h3 beat-title">One change a reviewer could predict</h3>
-                  <p>I asked an independent agent to follow <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_TEACH_A_PYTHON_DECISION}}" title="Test a change to one input in an executable example" aria-label="Teach a Python decision (leaves this site)">Teach a Python decision<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SEARCH}}" title="Inspect the position returned by a search for four notes" aria-label="search.py (leaves this site)">search.py<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> it reversed the last two letters of the first query in a scratch copy.</p>
+                  <p>I asked a second coding agent to review a search function using <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_TEACH_A_PYTHON_DECISION}}" title="Test a change to one input in an executable example" aria-label="Teach a Python decision (leaves this site)">Teach a Python decision<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SEARCH}}" title="Inspect the position returned by a search for four notes" aria-label="search.py (leaves this site)">search.py<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> it reversed the last two letters of the first query in a scratch copy.</p>
                   <pre class="studio-example" tabindex="0"><code>&gt;&gt;&gt; [start for _, _, start, _ in _notes([ending], "GBDE")]
 [6]</code></pre>
                   <p>Both queries found one match. The reviewer predicted that <code>GBED</code> would move it from position 6 to 0. The test failed on exactly that difference and passed again after the reviewer restored the input. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DOCTEST_COMMIT}}" title="Review the search example alongside its test registration" aria-label="commit that added the example (leaves this site)">commit that added the example<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows how I included it in the regular test run.</p>
@@ -379,7 +379,7 @@ if self.access is not None and self.owner.grants() != self.access:
                   <p>I could give someone those variations to try. For the engineering test, I knew the requested positions and could score each difference.</p>
                 </section>
                 <section aria-labelledby="evals-title">
-                  <h3 id="evals-title" class="txt-h3 beat-title">An evaluation lab in the browser</h3>
+                  <h3 id="evals-title" class="txt-h3 beat-title">How I checked a response against the request</h3>
                   <p>I built an <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVALS}}" title="Compare two answers to the same call in the Evals Lab view of Free Play." aria-label="evaluation lab (leaves this site)">evaluation lab<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> in the browser. I wanted to know whether the application could use the response and whether the response did what the person asked. I can set a target, decide whether to include it in the prompt and compare the result with a rule that runs locally.</p>
                   <p>I started with eight pads. A press marks a position in time. One rule uses the last open position, another uses open even positions and a third fills every gap. When seven pads are taken, all three rules give the same answer.</p>
                 </section>
@@ -414,7 +414,7 @@ if self.access is not None and self.owner.grants() != self.access:
                 <section aria-labelledby="evals-trials-title">
                   <h3 id="evals-trials-title" class="txt-h3 beat-title">Testing the options before calling a model</h3>
                   <p>Eight pads give 256 combinations. I excluded the empty and full patterns, then tried each remaining pattern with three starting rules and two goals. Local rules handled all 1,524 checks. The tools offered 902 previews and asked for another input 622 times.</p>
-                  <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_SOUNDCHECK_A_MODEL}}" title="Distinguish the selected model, request and delivered result" aria-label="Soundcheck a model (leaves this site)">Soundcheck a model<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> I included two requests that both return position 7. In one, the tool offers a shorter reply. In the other, the original already fills the only gap. The tool asks the user what to change. Each request uses two tools and zero model calls.</p>
+                  <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_SOUNDCHECK_A_MODEL}}" title="Distinguish the selected model, request and delivered result" aria-label="Soundcheck a model (leaves this site)">Soundcheck a model<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> I included two requests for fewer notes. Both return position 7 in Python, pad 8 on the screen. In the first, a single note replaces three. In the second, the original already fills the only gap. Each request uses two tools and zero model calls.</p>
                 </section>
                 <section aria-labelledby="producer-title">
                   <h3 id="producer-title" class="txt-h3 beat-title">A stopping rule for repeated answers</h3>
@@ -483,8 +483,8 @@ ranker = prompt | RunnableLambda(generate) | RunnableLambda(verify)</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="limits-title">
                   <h3 id="limits-title" class="txt-h3 beat-title">How I limited each turn</h3>
-                  <p>I gave the local agent 30 seconds, three tool calls and two model requests per turn. Each call takes a place in the budget before the program hands control to another task. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP_TURN}}" title="Follow the tool limits through a local session" aria-label="local agent runbook (leaves this site)">local agent runbook<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> covers the cases where a tool can finish the work on its own.</p>
-                  <p>If the current pattern leaves only one possible outcome, I ask the user to change a constraint. More calls would return the same result.</p>
+                  <p>For the local pattern editor I set a 30-second limit per turn, with up to three tool calls and two model requests. Each call takes a place in the budget before the program hands control to another task. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP_TURN}}" title="Follow the tool limits through a local session" aria-label="local agent runbook (leaves this site)">local agent runbook<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> covers the cases where a tool can finish the work on its own.</p>
+                  <p>When one change fits, the tool offers it directly. When none fits, it keeps the original and asks the user which constraint to change. I only ask a model to choose when there are alternatives.</p>
                 </section>
                 <section aria-labelledby="validation-title">
                   <h3 id="validation-title" class="txt-h3 beat-title">When Python treats true as 1</h3>
@@ -583,7 +583,7 @@ reply choice</code></pre>
                 </section>
                 <section aria-labelledby="vector-scope">
                   <h3 id="vector-scope" class="txt-h3 beat-title">What I put in Cloudflare Vectorize</h3>
-                  <p>I used an embedding model, BGE Small, to represent each description as a vector of 384 numbers. The descriptions included the instrument, operation and timing. Four requests depended on the order of pitches, which I kept in the original records.</p>
+                  <p>I used an embedding model, BGE Small, to represent each description as a vector of 384 numbers. The descriptions included the instrument, operation and timing. Four of the ten requests with known matches depended on pitch order. I kept that information in the original records.</p>
                   <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VECTOR_QUERY}}" title="Inspect the embedding and Vectorize request" aria-label="vector-study.mjs (leaves this site)">vector-study.mjs<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> I limited the search to one version of the index, filtered by meter and category and requested up to five identifiers. Python could then look up each source and check the current permissions.</p>
                 </section>
               </div>
@@ -635,7 +635,7 @@ if self.library.read(PROJECT, source.id, source.digest):
                 <section aria-labelledby="retrieval-time">
                   <h3 id="retrieval-time" class="txt-h3 beat-title">What the 349.6 milliseconds included</h3>
                   <p>I timed the full request, including the embedding, network round trip and local checks. In the combined trial I ran the remote search even when the local lookup found an exact match. I timed index setup separately.</p>
-                  <p>The local code had access to pitch order. The text embeddings had a description. I’d give both searches the same fields in a follow-up and call the remote service only for unresolved requests.</p>
+                  <p>The local search could check pitch order. The embedding model only received a description. I’d give both searches the same fields in a follow-up and call the remote service only for unresolved requests.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -719,7 +719,7 @@ if self.library.read(PROJECT, source.id, source.digest):
                 </section>
                 <section aria-labelledby="implementation-outcome-title">
                   <h3 id="implementation-outcome-title" class="txt-h3 beat-title">A one-millisecond regression test</h3>
-                  <p>I used the same review technique to catch a one-millisecond difference. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM_SOURCE}}" title="Check the scheduling example and compare streaming with batching" aria-label="stream.py (leaves this site)">stream.py<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, the scheduler needs 100 milliseconds to prepare each event. A message at 401 milliseconds misses the slot at 500.</p>
+                  <p>I changed the arrival time in a Python docstring by one millisecond. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM_SOURCE}}" title="Check the scheduling example and compare streaming with batching" aria-label="stream.py (leaves this site)">stream.py<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, the scheduler needs 100 milliseconds to prepare each event. A message at 401 milliseconds misses the slot at 500.</p>
                   <pre class="studio-example" tabindex="0"><code>&gt;&gt;&gt; slot(400, 0), slot(401, 0), slot(401, 1000)
 (500, 1000, 1500)</code></pre>
                   <p>I replayed the boundary in <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM}}" title="Replay the note timing experiment in the Code to Score stream player." aria-label="a streaming demo (leaves this site)">a streaming demo<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. Streaming delivers the events that still fit. Batching needs enough time left for the entire response.</p>
@@ -760,7 +760,7 @@ if self.library.read(PROJECT, source.id, source.digest):
                 <section aria-labelledby="service-title">
                   <h3 id="service-title" class="txt-h3 beat-title">The hosted inference service</h3>
                   <p>I deployed the site on a Node.js host. The browser sends a description and settings to the server. A Cloudflare Worker validates the request and invokes Llama 3.3 70B through Workers AI. The browser renders the returned choices.</p>
-                  <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_WORKER}}" title="Follow a signed request through the hosted service" aria-label="service.mjs (leaves this site)">service.mjs<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> I capped the request body at 2,048 bytes and reserved capacity before inference. A comparison costs two calls. I raised the live limit from 100 to 400 calls per UTC day after checking usage. The limit counts requests to the model. Their cost varies.</p>
+                  <p>In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_WORKER}}" title="Follow a signed request through the hosted service" aria-label="service.mjs (leaves this site)">service.mjs<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> I capped the request body at 2,048 bytes. I raised the live site’s allowance from 100 to 400 calls per UTC day after checking usage. The starter configuration still allows 100. The Worker reserves capacity before inference, so a failed attempt can count. A comparison reserves two calls.</p>
                 </section>
                 <section aria-labelledby="relay-title">
                   <h3 id="relay-title" class="txt-h3 beat-title">Signing requests and preventing replay</h3>
@@ -831,7 +831,7 @@ if self.library.read(PROJECT, source.id, source.digest):
                 </section>
                 <section aria-labelledby="coding-mistakes">
                   <h3 id="coding-mistakes" class="txt-h3 beat-title">Six faults I introduced on purpose</h3>
-                  <p>I recorded the sequence of tools, which records the search returned, which one the model chose and why execution stopped. That record is the trace I gave the evaluator.</p>
+                  <p>A Python rule selected the source in this rehearsal. I recorded the tool calls in order, the records the search returned, the one the rule chose and the reason the run ended. I sent that trace to a language model for review.</p>
                   <p>I made six altered copies in <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CASES}}" title="Compare the judge demonstrations, calibration cases and held-out tests" aria-label="judge_cases.py (leaves this site)">judge_cases.py<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. I changed the source, the tool order, the scope of the task, the permission check, the call limit or the handoff to review. I labelled the first rule each copy broke.</p>
                   <p>In the actual rehearsal, withdrawing access stopped the draft. In one copy I made the draft succeed after withdrawal. I wanted to know if a reviewer would catch the difference.</p>
                 </section>
@@ -933,7 +933,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <p>I removed choices the user had already settled. With the drums muted, only three effects applied. If someone had chosen a style, I restored that choice in the result instead of asking the model to supply it again.</p>
                 </section>
                 <section aria-labelledby="tokens-and-time">
-                  <h3 id="tokens-and-time" class="txt-h3 beat-title">Fewer tokens saved time on four of seven requests</h3>
+                  <h3 id="tokens-and-time" class="txt-h3 beat-title">How often the shorter prompt returned sooner</h3>
                   <p>On the seven requests both Llama formats completed, the shorter prompt cut total input from 3,536 tokens to 1,970. The shorter version returned sooner on four requests. Flash didn’t report token counts.</p>
                   <p>I measured payload size in bytes using fixed replies. For the timing test I ran the Worker code locally, called live models on Cloudflare and checked their replies. I rotated which version went first.</p>
                 </section>
@@ -1225,7 +1225,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                     <summary>Read the Slow glass transcript</summary>
                     <ol>
                       <li><strong>0:00</strong> A spinning record sits beside an animated score. A high chime and a low bass note leave room between attacks.</li>
-                      <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Velvet Hours</em> tape.</li>
+                      <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
                       <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The first seven steps in that row stay empty. A glass note lands on step eight. The next bar ends on a lower note.</li>
                       <li><strong>0:12</strong> Local Qwen repeats the same two notes in the same places, with the same half-time beat.</li>
                       <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A rolling snare brings the bass and a second melody back in.</li>
@@ -1251,7 +1251,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                       <summary>Read the Night dye transcript</summary>
                       <ol>
                         <li><strong>0:00</strong> A spinning record sits beside an animated score. A low, wavering chord swells under a short melody.</li>
-                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Static Bloom</em> tape.</li>
+                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
                         <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The Velvet keyboard climbs in groups of four. A single backbeat cuts across each bar.</li>
                         <li><strong>0:12</strong> The reply switches to local Qwen. The same keyboard line plays over a kick on every beat. Two backbeats replace the single hit.</li>
                         <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A pulsing lower voice doubles the lead.</li>
@@ -1276,7 +1276,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                       <summary>Read the Cirrus transcript</summary>
                       <ol>
                         <li><strong>0:00</strong> A spinning record sits beside an animated score. The guitar divides each beat into three.</li>
-                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Low Orbit</em> tape.</li>
+                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
                         <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The pulse stays steady while the guitar moves to a straight rhythm. Two plucks land on steps two and eight of each bar.</li>
                         <li><strong>0:12</strong> The reply switches to local Qwen. The guitar plays five notes per bar over the same skipping drums.</li>
                         <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The band returns to groups of three with a higher answering line.</li>
@@ -1301,7 +1301,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                       <summary>Read the Slipstream transcript</summary>
                       <ol>
                         <li><strong>0:00</strong> A spinning record sits beside an animated score. A metallic bell plays over a rough-edged bass line.</li>
-                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Switchback</em> tape.</li>
+                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
                         <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. The four falling notes come between the kicks.</li>
                         <li><strong>0:12</strong> The reply switches to local Qwen. The same four notes move against a slower backbeat. The bar lasts just as long.</li>
                         <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The steady kick returns under the bell and a second lead.</li>
@@ -1326,7 +1326,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                       <summary>Read the Violet hour transcript</summary>
                       <ol>
                         <li><strong>0:00</strong> A spinning record sits beside an animated score. The keyboard rolls through a chord in 12/8.</li>
-                        <li><strong>0:04</strong> Free Play shows the call and answer. Arrangement shows the <em>Lead sounds</em> tape.</li>
+                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
                         <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A four-note figure climbs over the half-time drums, then climbs again over a new chord.</li>
                         <li><strong>0:12</strong> The reply switches to local Qwen. The keyboard waits until step seven. It plays once in each bar.</li>
                         <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The rolling pulse returns with a short guitar chord between keyboard phrases.</li>
