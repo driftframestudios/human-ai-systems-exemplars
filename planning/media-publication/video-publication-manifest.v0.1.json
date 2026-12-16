@@ -1186,68 +1186,41 @@
       }
     },
     {
-      "semantic_id": "about-problem-to-system-sequence",
-      "asset_version": "v0.1.0",
+      "semantic_id": "super-reel-encore-desktop",
+      "asset_version": "v0.1.1",
       "semantic_owner": "Context Canvas About page",
       "visitor_page": "context-canvas-project-surface/context-canvas/index.html",
       "visitor_placement": "inside the Background section before the career and quality operating folios",
       "source": {
         "standing": "repository_generated_accepted_master",
-        "repository_coordinate": "collaboration/impact-map-visual-variants/movie/about-style-cycle-sequence.json",
-        "repository_coordinate_standing": "generation_recipe; the adjacent sha256 binds the accepted generated movie bytes",
-        "sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f"
+        "repository_coordinate": "collaboration/super-reel/exports/review.json",
+        "repository_coordinate_standing": "The desktop Encore export binds the R2 movie to the reviewed score and edit.",
+        "sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28"
       },
       "carriers": {
         "movie": {
-          "public_path": "/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
-          "object_key": "v1/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
+          "public_path": "/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
+          "object_key": "v1/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
           "media_type": "video/mp4",
-          "sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f",
-          "bytes": 1496567,
-          "duration_seconds": 16.4,
-          "width": 1280,
-          "height": 720,
-          "frame_rate": "25/1",
-          "audio_standing": "verified_silent"
-        },
-        "poster": {
-          "public_path": "/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/poster.webp",
-          "object_key": "v1/video/about-problem-to-system-sequence/v0.1.0/poster.webp",
-          "media_type": "image/webp",
-          "sha256": "479ff28efa549d5d40b326f9232cbcfe4298bdf0eef6ec54831c362a0a41bd3a",
-          "bytes": 51668,
-          "width": 1280,
-          "height": 720,
-          "source_master_sha256": "c212723c571e33a765c22c8afecbb3847322c72b6dc4dcf96eabd9e1b101d90f",
-          "timestamp_seconds": 0.0,
-          "derivation": {
-            "frame_decoder": "FFmpeg 9.0.2",
-            "image_encoder": "cwebp 1.6.0",
-            "settings": {
-              "quality": 90,
-              "metadata": "none"
-            }
-          },
-          "selection_reason": "The opening plate view presents a polished working interface before the sequence revisits its problem and solution spaces.",
-          "review": {
-            "standing": "candidate_pending_human_page_release",
-            "review_owner": "human_publication_owner",
-            "selected_by": "human-directed repository collaboration",
-            "visible_content_standing": "reviewed_repository_generated_sequence_frame",
-            "rights_standing": "inherits_repository_source_review_and_approved_publication",
-            "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md"
-          }
+          "sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28",
+          "bytes": 67769159,
+          "duration_seconds": 160,
+          "width": 1920,
+          "height": 1080,
+          "frame_rate": "30/1",
+          "audio_standing": "instrumental_aac_stereo"
         }
       },
       "accessibility": {
-        "branch": "verified_silent_visual_sequence",
+        "branch": "audio_captions_transcript",
         "accessible_name": "Problem, solution, and implementation views move between shared questions and working systems",
         "standing_text_id": "about-media-standing",
         "figure_caption_id": "about-media-caption",
         "visual_sequence_id": "about-media-sequence",
         "visual_sequence_relationship": "aria-details",
-        "captions_standing": "not_applicable_verified_silent_source",
-        "meaningful_visual_information": "nearby_visible_ordered_sequence"
+        "captions_standing": "reviewed_english_music_cues",
+        "meaningful_visual_information": "nearby_visible_ordered_sequence",
+        "transcript_id": "about-media-score"
       },
       "delivery": {
         "adapter": "cloudflare_r2_progressive_video",
@@ -1258,24 +1231,64 @@
       "release": {
         "transport": {
           "standing": "accepted",
-          "observed_on": "2026-10-12",
+          "observed_on": "2026-12-16",
           "observation_owner": "human-directed repository collaboration",
-          "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md",
-          "receiver": "live_same_origin_cloudflare_worker_route_with_exact_movie_and_poster_acceptance",
+          "evidence": "collaboration/super-reel/exports/review.json",
+          "receiver": "live_same_origin_cloudflare_worker_movie",
           "verifier": "npm run verify:r2-video:live"
         },
         "visitor_source": "candidate",
         "local_browser": {
           "standing": "observed",
-          "observed_on": "2026-10-12",
-          "observation_owner": "human-directed repository collaboration",
-          "evidence": "planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md",
-          "receiver": "cross_engine_structural_receiver_with_local_poster_and_real_source_failure_recovery; loopback playback remains outside the same-origin production boundary",
+          "observed_on": "2026-12-16",
+          "observation_owner": "repository browser checks",
+          "evidence": "collaboration/super-reel/exports/README.md",
+          "receiver": "about_native_player_poster_muted_start_and_gif_recovery",
           "rerunnable_repository_check": "npm run test:about-media-browser"
         },
         "deployed_page": "pending",
         "physical_safari_ios": "pending",
         "human_page_release": "pending"
+      },
+      "local_companions": {
+        "poster": {
+          "source_path": "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
+          "projected_path": "img/media/super-reel-encore-plate.webp",
+          "media_type": "image/webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 109806,
+          "sha256": "7fd1fa64e4dffc02186a6ea715c17078debdbbc27a8d4a3856eb165425a536b5",
+          "source_master_sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28",
+          "timestamp_seconds": 0,
+          "derivation": {
+            "frame_decoder": "FFmpeg 9.0.2",
+            "image_encoder": "cwebp 1.6.0",
+            "settings": {
+              "quality": 94,
+              "method": 6,
+              "sharp_yuv": true,
+              "metadata": "none"
+            }
+          },
+          "selection_reason": "The opening frame shows the whole plate and the highlighted wells before the camera rotates.",
+          "review": {
+            "standing": "candidate_pending_human_page_release",
+            "review_owner": "human_publication_owner",
+            "selected_by": "human-directed repository collaboration",
+            "visible_content_standing": "reviewed_repository_generated_sequence_frame",
+            "rights_standing": "inherits_repository_source_review_and_approved_publication",
+            "evidence": "collaboration/super-reel/exports/README.md"
+          }
+        },
+        "captions_en": {
+          "source_path": "context-canvas-project-surface/context-canvas/about-super-reel-encore.en.vtt",
+          "projected_path": "about-super-reel-encore.en.vtt",
+          "media_type": "text/vtt",
+          "language": "en",
+          "bytes": 573,
+          "sha256": "0b4bb3809cf25a1d68255eab81a0daf53ee64727f330cd16758211e8d757fd4c"
+        }
       }
     },
     {

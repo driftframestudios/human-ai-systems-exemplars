@@ -22,6 +22,8 @@ python3 scripts/render_editions.py encore desktop
 python3 scripts/render_cut.py
 ```
 
+The desktop Encore command builds the original cut. For the About edition, follow the [two high-density plate replacements](exports/README.md#desktop-encore-v011) after that render. Use the published SHA-256 in [review.json](exports/review.json) to identify the exact delivered film.
+
 The [score script](scripts/score_editions.py) uses NumPy and the production owner's pluck reference to regenerate the Social and Encore scores from the original score master. [Score synthesis](scripts/score.py)
 
 Add `--approved` to a render command to compare the selected clips and score with the input inventory. For replacement takes, run the command in a scratch copy of this directory. Successful renders replace their destination. Pass `--cache` with a directory to reuse checked segments across edition renders.

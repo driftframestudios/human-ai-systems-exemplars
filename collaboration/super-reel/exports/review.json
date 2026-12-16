@@ -7,9 +7,9 @@
     "fps": 30,
     "video": "h264",
     "audio": "aac",
-    "bytes": 68665776,
-    "sha256": "b43d55ab2cbb77c9c27b7ed6c2efb76e55c63d256a99f0e3d9f6a741325932b0",
-    "url": "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.0/movie.mp4"
+    "bytes": 67769159,
+    "sha256": "551d8edb8840480257939f21307027e42748fbf8593df5c75d98cd8a9bf91f28",
+    "url": "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4"
   },
   {
     "file": "super-reel-encore-portrait.mp4",

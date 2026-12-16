@@ -1947,7 +1947,7 @@
       "recovery_condition": "Run the named build script from the repository root and review the complete About sequence. Run the capture script first only when intentionally refreshing a repository-rendered source frame."
     },
     {
-      "source_path": "context-canvas-project-surface/img/media/impact-map-style-cycle-poster.jpg",
+      "source_path": "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
       "semantic_key": "context-canvas.about.visual-sequence.still",
       "roles": [
         {
@@ -1957,12 +1957,12 @@
         }
       ],
       "source_relationship": {
-        "standing": "generated_derivative",
-        "canonical_source_path": "collaboration/impact-map-visual-variants/movie/about-style-cycle-sequence.json",
-        "generator_path": "collaboration/impact-map-visual-variants/movie/render_about_style_cycle_gif.py",
-        "profile": "1280x720-plate-first-frame-progressive-jpeg"
+        "standing": "manifest_declared_derivative",
+        "canonical_source_path": "collaboration/super-reel/exports/review.json",
+        "relationship_owner_path": "planning/media-publication/video-publication-manifest.v0.1.json",
+        "profile_standing": "The 1920×1080 WebP is frame zero of the reviewed Encore desktop film."
       },
-      "recovery_condition": "Run the named build script from the repository root and review the About still. Run the capture script first only when intentionally refreshing a repository-rendered source frame."
+      "recovery_condition": "Verify the desktop master digest, extract frame zero and repeat the WebP settings in the video manifest."
     },
     {
       "source_path": "context-canvas-project-surface/img/plot/visualization_fidelity_clean_exemplar.svg",
