@@ -149,9 +149,8 @@ version; compatible corrections advance its patch version; changed site-level
 consumer contracts earn a major version. In a tagged artifact, the generated
 `release.json` binds the selected site tag and exact source revision. The
 accepted annotated tag and matching workflow/deployment receipt identify the
-active coordinate. The generated `release.json` names the active patch
-coordinate. Source/docs receipts preserve the accepted v0.5.0 and v0.4.0 site
-coordinates alongside the historical v0.3, v0.2.0, and v0.1.0 releases.
+active coordinate. [Issue #1161](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/1161)
+records the active `pages-v0.6.0` release and the `pages-v0.5.0` recovery point.
 
 The published-byte lock lives in `tools/schema-publication-lock.json`. Existing
 entries preserve exact-version bytes, including annotations. New identities and
@@ -159,13 +158,11 @@ paths receive reviewed additions. Updated visitor display names belong in the
 catalog. Recovery keeps every promised schema route; after adding contracts,
 prefer a forward repair over an older artifact that omits those routes.
 
-The accepted author-host Worker uses the same selected contract payload.
-Issue #18 and PRs #311-#313 preserve the earlier delivery lineage;
-completed Issue #406, PR #480, and workflow run `38411427064` preserve the
-v0.3.0 activation lineage. Completed Issue #531 records the active v0.3.1
-parity, cache/CORS, activation, and recovery receipt; PR #536 preserves its
-accepted production source, and workflow run `39166814705` records deployment
-execution.
+The [Worker publication record](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/cloudflare/schemas-worker/PUBLICATION-RECORD.md)
+separates the selected v0.6.0 files from the v0.4.0 deployment observed on
+2026-12-16. Both releases retain the 33 schema contracts. Activation adds
+eight skills to the Worker catalog. Issues #406 and #531 retain the earlier
+activation and recovery records.
 The catalog's observed edge addition is classified
 separately from exact schema-byte parity; the Worker README describes that
 source-preservation boundary and its focused check. Selected

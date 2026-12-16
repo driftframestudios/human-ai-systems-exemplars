@@ -1,10 +1,10 @@
 # Schema and skill projection Worker
 
-This Worker is the production owner for `https://schemas.vik.guru/`. The
-checked-in publication carries the schema cohort and public-ready skill closure
-accepted for `pages-v0.4.0` from one reviewed source revision while GitHub Pages
-provides the richer visitor and skill-reading surface. The production
-observation below identifies the active receiver and immediate recovery pair.
+The Worker serves machine-readable schemas and skills at
+[schemas.vik.guru](https://schemas.vik.guru/). The checked-in publication uses the shared schema and skill files from
+`pages-v0.6.0`. [GitHub Pages](https://schemas.radiantnull.com/skills/) also
+provides a readable guide for each skill. A separate production deployment
+activates the reviewed Worker files.
 
 The fetch handler runs before its `ASSETS` binding and owns HTTPS redirects,
 exact-route lookup, media types, cache classes, conditional retrieval, CORS,
@@ -27,15 +27,16 @@ links the selected Pages release and the Worker publication lock.
 ## Active production observation
 
 The [production observation](PUBLICATION-RECORD.md#active-production-observation)
-records the v0.3.1 activation and recovery coordinate. The publication lock,
-release Issues, and live receiver checks establish later state.
+records the v0.4.0 deployment observed on 2026-12-16. Check the live
+`/publication-manifest.json` and Cloudflare deployment history before activating
+the next version.
 
 ## Publication boundary
 
-The accepted v0.4.0 source coordinate selects schema contracts and
-examples, contexts, and guide companions. The checked-in route ledger names
-this successor cohort; a reviewed activation will establish its production
-membership. `tools/schema-publication-lock.json` binds every selected schema
+The selected v0.6.0 publication contains 33 schema contracts and 39 skills
+across 188 files and 241 request paths. It preserves the bytes of all 63 frozen
+routes. The catalog includes examples, contexts and guides.
+`tools/schema-publication-lock.json` binds every selected schema
 contract to its accepted digest. The Worker publishes each accepted contract
 through its established route and its `/schemas/` asset route while preserving
 its canonical `$id`.
@@ -114,14 +115,14 @@ policy.
 Use the [reviewed Node 22.23.4 lane](../../NODE-RUNTIME.md). Wrangler runs
 on this Node executable; the deployed Worker runs on Cloudflare workerd. Form the publication in a clean checkout at the exact
 accepted semantic source so later repository work retains its own release
-boundary. The initial selection names both accepted coordinates:
+boundary. Reproduce the selected publication with these inputs.
 
 ```sh
 cd cloudflare/schemas-worker
 npm ci --ignore-scripts --no-audit --no-fund
 npm run prepare:publication -- \
-  --source-revision a5ed640bb0982044d46e6e874867eb8f0e760169 \
-  --pages-release-tag pages-v0.4.0
+  --source-revision 4e2afea7cdb1f1c3043c97e06f4e283568f9be23 \
+  --pages-release-tag pages-v0.6.0
 ```
 
 Validate the checked-in accepted release without consulting current source
@@ -262,10 +263,9 @@ full rerun of that same push opened the bounded deployment path at the same
 `GITHUB_SHA` and `GITHUB_REF`. The contract passed and the deployment job was
 admitted; both repository gates returned to rest before the admitted deployment
 passed and the signed-out checks observed the live route.
-[Environment guidance](../../.github/ENVIRONMENTS.md) records the current
-private-repository reviewer boundary and Issue
-[#481](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/481)
-owns its public-transition follow-up.
+[Environment guidance](../../.github/ENVIRONMENTS.md) records the
+branch restrictions and the separate reviewer follow-up under
+[#481](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/481).
 
 `npm run deploy` remains an operator command for a separately authorized local
 or recovery route. It checks the pinned accepted publication before invoking
@@ -277,13 +277,13 @@ enter through the process environment.
 
 ## Recovery
 
-Worker version `a21e8ecf-01c2-4bac-9c2c-db2a8371b817` remains the immediate
-platform recovery coordinate for this release. A later accepted deployment
-advances that predecessor coordinate through its own durable receipt. The
-repository retains reproducible source, the annotated Pages
-peer coordinate, and every promised versioned schema byte. A forward repair
-restores the complete accepted route set when an activation observation finds
-friction; recovery preserves all previously published immutable routes.
+Before deployment, capture the active Cloudflare version and traffic share.
+Compare the [production observation](PUBLICATION-RECORD.md#active-production-observation)
+with the live manifest and retain the serving version for recovery.
+If verification fails, compare the previous version's route inventory with
+the promised routes. Restore it when it covers those commitments. For newly
+promised routes, prepare a forward repair that preserves every immutable byte.
+Record the decision, deployment identifier and signed-out checks in the release issue.
 
 Platform references: [asset-binding behavior](https://developers.cloudflare.com/workers/static-assets/binding/),
 [Worker-first routing](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/),

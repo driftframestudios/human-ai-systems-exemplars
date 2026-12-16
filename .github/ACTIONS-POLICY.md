@@ -120,8 +120,8 @@ eight-minute ceiling, single production concurrency group, branch-restricted
 `prod` environment, credential check, active-receiver condition, and repository
 variable `SCHEMA_WORKER_DEPENDENCY_GATE=open` keep the accepted
 `cloudflare/schemas-worker` bundle aligned with the existing Custom Domain. The
-reviewed Wrangler `4.155.0` / Miniflare `5.20261023.2-beta` / Undici
-`7.30.1` / Sharp `0.35.5` chain satisfies the dependency floor owned by
+reviewed Wrangler `4.173.1` / Miniflare `5.20261208.1` / Undici
+`8.13.1` / Sharp `0.35.5` chain satisfies the dependency floor owned by
 Issue #659. The dependency gate remains a human-held
 activation control. Each admitted job finishes the selected deployment and
 records the accepted repository coordinate. Its deployment log names the new
@@ -143,8 +143,9 @@ rechecked that exact push coordinate and admitted the deployment job after the
 contract passed. Following explicit human authorization, an operator returned
 both repository gates to rest while the admitted job completed. Signed-out
 receiver and browser checks then established all 160 allowlisted routes and
-both no-script viewport states. Issue #531 records the active Worker and
-immediate recovery coordinates.
+both no-script viewport states. Issue #531 records that historical activation.
+The [Worker publication record](../cloudflare/schemas-worker/PUBLICATION-RECORD.md)
+separates the selected release from the verified deployment and recovery version.
 
 The Pages workflow receives an exact accepted source commit, reviewed `docs`
 commit, and `pages-vMAJOR.MINOR.PATCH` release tag through manual dispatch. One
@@ -154,10 +155,9 @@ The default `activate_deployment=false` keeps publication steps resting. Pages p
 are job-level, and the `schema-pages` concurrency group serializes runs with
 `cancel-in-progress: false`. PRs #308/#309 record the accepted tagged-release
 transition. The generated public `release.json`, its annotated tag, and the
-matching workflow receipt identify the active Pages coordinate. The accepted
-`pages-v0.5.0` coordinate is active, and `pages-v0.4.0` remains its immediate
-recovery coordinate. `pages-v0.3.1`, `pages-v0.3.0`, `pages-v0.2.0`, and
-the 2026-10-01 `pages-v0.1.0` observations remain historical evidence.
+matching workflow receipt identify the active Pages coordinate. Issue #1161 records the
+active `pages-v0.6.0` release. Issue #1053 records `pages-v0.5.0`, the immediate
+Pages recovery point. The Worker follows its own protected deployment process.
 Each selected pair starts after its source reaches `main` and its projection
 reaches `docs`; the documented `github-pages` environment admits both branches.
 The recorded legacy `docs:/` source remains the recovery route.
