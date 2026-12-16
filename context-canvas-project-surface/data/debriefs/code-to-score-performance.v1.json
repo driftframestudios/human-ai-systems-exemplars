@@ -985,5 +985,159 @@
         }
       }
     }
+  },
+  "matchedEffectStudy": {
+    "observedOn": "2026-12-15",
+    "replayCompletedOn": "2026-12-16",
+    "revision": "d8ccbc812322d3a9fc7882807eb98e5f40086302b540565a8191cb98c0c1ef86",
+    "reportRevision": "578cb6cecc4c776048773277614eff247d6f57082da075a8f13c1c946c1f48c8",
+    "observations": "planning/effect-study.csv",
+    "adapter": "tools/effect-study.mjs",
+    "analysis": "tools/response_study.py --definitions",
+    "design": "40 new synthetic requests with fresh rhythms. Each editor supplied 15 specific and 5 open requests. Three seeds per request. Both models received the same eligible effect descriptions. I paired each Free Play Llama call with a control using labels alone.",
+    "timing": "Nearest ranks from dispatch in the local Worker through validation, including live Workers AI inference. Local replays used the same responses in both browsers. Only Free Play used a next-bar deadline.",
+    "limits": "Three mixes and eleven tapes. Three appended style cues included a target label. Flash scores options and Llama returns structured fields. A paired Llama comparison holds the response format fixed.",
+    "liveCalls": 480,
+    "immediateBrowserReplays": 960,
+    "delayedFreePlayReplays": 600,
+    "specificAttemptsPerEditorPerRoute": 45,
+    "effectDescriptionExtraTokensPerFreePlayLlamaCall": 91,
+    "extraMatchesFlashVsFull": 36,
+    "pairedBootstrap95ExtraMatches": [
+      23,
+      49
+    ],
+    "extraMatchesFlashVsCompact": 24,
+    "pairedBootstrap95ExtraMatchesVsCompact": [
+      12,
+      36
+    ],
+    "priceBasis": "USD 0.293 per million input tokens and 2.253 per million output tokens for both Llama routes. Flash usage unavailable.",
+    "routes": {
+      "llama": {
+        "valid": 120,
+        "freePlayMatches": 12,
+        "arrangementMatches": 33,
+        "medianMs": 1715,
+        "p95Ms": 3022,
+        "specificFreePlayInputTokens": 26157,
+        "specificFreePlayOutputTokens": 2072,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 36,
+            "requestedOnNextBar": 8
+          },
+          "webkit": {
+            "nextBar": 34,
+            "requestedOnNextBar": 8
+          }
+        }
+      },
+      "compact": {
+        "valid": 120,
+        "freePlayMatches": 30,
+        "arrangementMatches": 27,
+        "medianMs": 1458,
+        "p95Ms": 2999,
+        "specificFreePlayInputTokens": 17382,
+        "specificFreePlayOutputTokens": 1747,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 40,
+            "requestedOnNextBar": 27
+          },
+          "webkit": {
+            "nextBar": 39,
+            "requestedOnNextBar": 26
+          }
+        }
+      },
+      "clef-flash": {
+        "valid": 120,
+        "freePlayMatches": 39,
+        "arrangementMatches": 42,
+        "medianMs": 260,
+        "p95Ms": 549,
+        "specificFreePlayInputTokens": null,
+        "specificFreePlayOutputTokens": null,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 45,
+            "requestedOnNextBar": 39
+          },
+          "webkit": {
+            "nextBar": 45,
+            "requestedOnNextBar": 39
+          }
+        }
+      },
+      "llama-labels": {
+        "valid": 60,
+        "freePlayMatches": 7,
+        "arrangementMatches": null,
+        "medianMs": 1546,
+        "p95Ms": 2609,
+        "specificFreePlayInputTokens": 22062,
+        "specificFreePlayOutputTokens": 2116,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 38,
+            "requestedOnNextBar": 5
+          },
+          "webkit": {
+            "nextBar": 38,
+            "requestedOnNextBar": 5
+          }
+        }
+      },
+      "compact-labels": {
+        "valid": 60,
+        "freePlayMatches": 13,
+        "arrangementMatches": null,
+        "medianMs": 1257,
+        "p95Ms": 2576,
+        "specificFreePlayInputTokens": 13287,
+        "specificFreePlayOutputTokens": 1762,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 42,
+            "requestedOnNextBar": 12
+          },
+          "webkit": {
+            "nextBar": 42,
+            "requestedOnNextBar": 12
+          }
+        }
+      }
+    },
+    "pairedFreePlay": {
+      "llama": {
+        "gained": 12,
+        "lost": 7,
+        "retained": 0,
+        "pairedBootstrap95NetMatches": [
+          -4,
+          14
+        ]
+      },
+      "compact": {
+        "gained": 20,
+        "lost": 3,
+        "retained": 10,
+        "pairedBootstrap95NetMatches": [
+          6,
+          27
+        ]
+      }
+    },
+    "blindPairs": {
+      "pairing": "Full Llama and Flash, including open requests. Each arrangement uses the isolated response track. I compared the original stereo samples before matching loudness.",
+      "prepared": 120,
+      "sameEffectFreePlay": 14,
+      "sameEffectArrangement": 34,
+      "sameEffectWithDifferentProposedNotes": 48,
+      "identicalStereoPairs": 0,
+      "humanRatings": 0
+    }
   }
 }

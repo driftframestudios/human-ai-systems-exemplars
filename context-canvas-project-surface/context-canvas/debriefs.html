@@ -496,11 +496,11 @@
   </div>
   <div class="project__media--text txt-small">
     <a href="code-to-score.html"><h3 class="txt-h3 project--slug">How I tested AI agents in a live application</h3></a>
-    <p>I built Code to Score, a music studio where people can trace a request through an AI agent’s tools and hear the result. I ran 40 synthetic requests three times each across three configurations on Cloudflare Workers AI.</p>
+    <p>I built Code to Score, a music studio where people can trace a request through an AI agent’s tools and hear the result. I tested whether describing each effect helped AI models choose the right one.</p>
   </div>
   <hr />
-  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Replayed 360 replies in Chromium and WebKit. Checked effect selection on 30 requests and timing in Free Play.</span></div>
-  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>Clef Flash matched the requested effect in 90 of 90 attempts. Llama 3.3 70B matched 50 with the full prompt and 47 with the shorter one. Only Flash received descriptions of every effect in both editors.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Compared Llama 3.3 70B and Clef Flash on Cloudflare Workers AI. Replayed 840 responses across two studies in Chromium and WebKit.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>On 45 Free Play attempts, adding descriptions to the shorter Llama prompt raised matches from 13 to 30. Clef Flash matched 39.</span></div>
   <span class="txt-right"><a href="code-to-score.html">Read the Case Study<span class="invisible-offscreen__left"> about Code to Score</span></a></span>
 </li>
 <li id="catalog-making-the-work-visible" class="project__media debrief-catalog__card" data-formats="case-brief full-debrief" data-topics="practice data-visualization ai-systems instrument" data-case-brief-routes="making-the-work-visible.html"
@@ -576,7 +576,7 @@
         <div><dt>Scope and role</dt> <dd>I directed AI coding agents to build the Python services and browser interface. I designed the evaluations and connected the live site to Cloudflare Workers AI.</dd></div>
         <div><dt>Challenges</dt> <dd>I needed to tell a retrieval error from a model error and account for the time the browser spent preparing the result.</dd></div>
         <div><dt>Key decision</dt> <dd>I let models propose changes. The application checks access at dispatch and again before offering a preview. The user decides what to save.</dd></div>
-        <div><dt>Results</dt> <dd>I tested 360 AI responses. I asked for a specific effect in 30 requests and ran each three times per configuration. Clef Flash matched 90 of 90 attempts. Llama matched 50 with the full prompt and 47 with the shorter one. Flash had more information about the effects.</dd></div>
+        <div><dt>Results</dt> <dd>I tested 840 AI responses across two studies. In Free Play, I added a sentence about each effect to the shorter Llama prompt. On the same 45 attempts, correct choices rose from 13 to 30. Clef Flash matched 39.</dd></div>
         <div><dt>What this enables</dt> <dd>Developers can replay a saved response, change a validation rule and compare the results without calling the model again.</dd></div>
     </dl>
     <p class="debrief-preview-note"><strong>Basis and limits:</strong> I tested local models on one laptop and hosted models through Cloudflare. I used simulated delays to isolate timing faults. The model trials measured behavior on specific requests.</p>

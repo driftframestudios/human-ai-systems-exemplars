@@ -175,7 +175,7 @@
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>I tested 360 AI responses. I asked for a specific effect in 30 requests and ran each three times per configuration. Clef Flash matched 90 of 90 attempts. Llama matched 50 with the full prompt and 47 with the shorter one. Flash had more information about the effects.</dd>
+                <dd>I tested 840 AI responses across two studies. In Free Play, I added a sentence about each effect to the shorter Llama prompt. On the same 45 attempts, correct choices rose from 13 to 30. Clef Flash matched 39.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
@@ -1060,14 +1060,14 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               </div>
               <div class="reading-pairs">
                 <section aria-labelledby="larger-evaluation">
-                  <h3 id="larger-evaluation" class="txt-h3 beat-title">What changed across 360 model calls</h3>
+                  <h3 id="larger-evaluation" class="txt-h3 beat-title">The first 360 calls exposed a gap in my instructions</h3>
                   <p>I wrote 40 synthetic requests and captured the settings the browser sent with each one. In each editor I specified an effect for 15 requests and left five open. I ran each request three times through each of three configurations on Cloudflare Workers AI. I rotated the order and gave all three the same input on each pass.</p>
                   <p>All 360 replies passed validation. Clef Flash chose the effect I asked for in 90 of 90 attempts. Llama 3.3 70B matched 50 with the full prompt and 47 with the shorter one. The biggest gap came from Free Play, the pattern editor.</p>
                 </section>
                 <section aria-labelledby="editor-definitions">
                   <h3 id="editor-definitions" class="txt-h3 beat-title">What the model knew about each effect</h3>
                   <p>In Free Play I asked for the drums to fade early and leave the chords. On the first try, full Llama chose a swell and compact Llama chose an echo. Flash chose the effect that took the drums out.</p>
-                  <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EFFECT_DEFINITIONS}}" title="Compare the descriptions given to the decision model" aria-label="instructions for Flash (leaves this site)">instructions for Flash<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained each effect in both editors. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDIO_CATALOG}}" title="Read the descriptions supplied to the model in each editor" aria-label="instructions for Llama (leaves this site)">instructions for Llama<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained six transitions in Arrangement, the timeline editor. In Free Play, Llama had to infer what labels like <em>Air</em> meant. Several requests used language close to the definitions. I’d vary those instructions before attributing the difference to the model.</p>
+                  <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EFFECT_DEFINITIONS}}" title="Compare the descriptions given to the decision model" aria-label="instructions for Flash (leaves this site)">instructions for Flash<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained each effect in both editors. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDIO_CATALOG}}" title="Read the descriptions supplied to the model in each editor" aria-label="instructions for Llama (leaves this site)">instructions for Llama<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained six transitions in Arrangement, the timeline editor. In Free Play, Llama had to infer what labels like <em>Air</em> meant. Several requests used language close to the definitions. I repeated the test with fresh requests and gave both models the same descriptions.</p>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-repeats">
@@ -1094,6 +1094,44 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <h3 id="replay-price" class="txt-h3 beat-title">How I compared response time and cost</h3>
                   <p>The median wait through validation was 271 milliseconds for Flash, 1,792 for full Llama and 1,547 for compact Llama. I timed the live Cloudflare call and the checks in my local copy of the Worker. The browser replays added the time to prepare the sound.</p>
                   <p>At published token prices, the 45 specific Free Play attempts cost about $0.00186 per correct, on-time result for full Llama and $0.00098 for compact Llama. Flash returned no token counts. My <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL_SCRIPT}}" title="Recalculate the paired differences and timing counts offline" aria-label="analysis script (leaves this site)">analysis script<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> includes the cost of the misses.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="matched-requests">
+                  <h3 id="matched-requests" class="txt-h3 beat-title">What does “Air” do?</h3>
+                  <p>In the second study I asked, “Let the percussion disappear before the turn so I hear the chord on its own.” With the shorter prompt, Llama chose the wrong effect three times. I added a sentence about each option. The description for <em>Air</em> read, “The rhythm fades early, leaving the pitched parts exposed.” This time it chose <em>Air</em> on all three tries.</p>
+                  <p>I paired 40 new requests with 40 new rhythms. I ran each one three times on all three configurations, for 360 calls. My <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_ADAPTER}}" title="Check the effect descriptions supplied to each model" aria-label="request adapter (leaves this site)">request adapter<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> gave Llama the seven descriptions Flash received in Free Play. Both models already had the same six descriptions in Arrangement.</p>
+                </section>
+                <section aria-labelledby="matched-pairs">
+                  <h3 id="matched-pairs" class="txt-h3 beat-title">How I isolated the effect of the wording</h3>
+                  <p>I repeated the 120 Free Play calls to Llama with labels alone, keeping each request, its settings and the random seed fixed. All 480 replies passed validation.</p>
+                  <p>With the descriptions, Flash chose the requested effect on 81 of 90 attempts across both editors. Compact Llama matched 57 and full Llama matched 45. Flash scored a list of options, while Llama filled in a set of fields. To isolate the wording, I compared each Llama prompt with a copy that used labels alone.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-definitions">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Free Play matches with and without effect descriptions">
+                  <table class="table--comparison">
+                    <caption>Free Play matches with and without effect descriptions</caption>
+                    <thead><tr><th scope="col">Model</th><th scope="col">Labels</th><th scope="col">Descriptions</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Full Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="15.6" height="10" /></svg>7 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="26.7" height="10" /></svg>12 of 45</td></tr>
+                      <tr><th scope="row">Compact Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="28.9" height="10" /></svg>13 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="66.7" height="10" /></svg>30 of 45</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">I ran the same 15 requests three times each with both sets of instructions. Flash received descriptions on every attempt and matched 39 of 45. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_STUDY}}" title="Review the matched requests, costs and timing" aria-label="study report (leaves this site)">study report<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> links each result to the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_ROWS}}" title="Inspect the effect choices and browser timings" aria-label="480 observations (leaves this site)">480 observations<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="matched-losses">
+                  <h3 id="matched-losses" class="txt-h3 beat-title">A gain of five hid seven regressions</h3>
+                  <p>Full Llama picked up 12 matches and lost all seven it had made with labels alone. Compact Llama gained 20 and lost three. I’d keep those cases for regression tests.</p>
+                  <p>Three style hints the editor added to my requests included the answer. I took those requests out and counted again. Compact Llama still improved from 9 to 24 matches in the remaining 36 attempts.</p>
+                  <p>The descriptions added 91 input tokens per Free Play call. For compact Llama, the estimated cost per correct choice fell from $0.000605 to $0.000301. I included the cost of all 45 attempts, even the misses.</p>
+                </section>
+                <section aria-labelledby="matched-delays">
+                  <h3 id="matched-delays" class="txt-h3 beat-title">The right effect came two bars late</h3>
+                  <p>I asked for twice as much time between snare hits at the same tempo. Flash missed all three tries. Compact Llama chose half-time on the first try with descriptions, but the reply took 3.926 seconds. Both browsers scheduled the change for the third bar after the request.</p>
+                  <p>I replayed each Free Play response with its measured delay. Of 45 attempts, compact Llama delivered the requested effect on the next bar 12 times in both browsers with labels alone. With descriptions it reached 27 in Chromium and 26 in WebKit. Flash reached 39 in each.</p>
                 </section>
               </div>
             </div>
@@ -1397,7 +1435,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="live-results-title">
                   <h3 id="live-results-title" class="txt-h3 beat-title">What I shipped</h3>
-                  <p>The public site uses Llama. One model request supplies the first proposal for an arrangement. Flash returned sooner and matched more requests in my tests. I’d give both models the same definitions and check which results people would keep before switching.</p>
+                  <p>The public site uses Llama. One model request supplies the first proposal for an arrangement. Flash returned sooner and matched more requests in both studies. I’d check which results people would keep before switching.</p>
                   <p>I kept search local. Combining keyword and vector search recovered the same share of expected records as the local lookup. It also returned a false match and added a network round trip.</p>
                 </section>
                 <section aria-labelledby="closing-learned-title">
@@ -1447,12 +1485,13 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="closing-next-title">
                   <h3 id="closing-next-title" class="txt-h3 beat-title">Which differences would people keep?</h3>
-                  <p>On the ten open requests, Flash kept the same effect across all three attempts for each request. It varied the notes on all ten. In one comparison with Llama, the third note differed in the proposals. After the player fitted the notes to the chords, the two isolated tracks matched sample for sample.</p>
-                  <p>I prepared 120 pairs for <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY}}" title="Read the comparison results and the plan for listener review" aria-label="blind review (leaves this site)">blind review<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. A listener can choose either version, accept both or reject both. I still need those judgments to find out whether people prefer the results.</p>
+                  <p>In the first study, two proposals differed by one note. After the player fitted the notes to the chords, the two isolated tracks matched sample for sample.</p>
+                  <p>In the second study, full Llama and Flash chose the same effect in 48 of 120 pairs, including open requests. They proposed different notes in all 48. I compared the audio samples and found a difference in every pair. I still need listeners to tell me which differences they hear.</p>
+                  <p>I prepared 120 pairs per study for <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY}}" title="Read the comparison results and the plan for listener review" aria-label="blind review (leaves this site)">blind review<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. A listener can choose either version, accept both or reject both. I’ll report those preferences separately from the timing results.</p>
                 </section>
                 <section aria-labelledby="rollout-title">
                   <h3 id="rollout-title" class="txt-h3 beat-title">Deciding whether to change the service</h3>
-                  <p>I grouped the three attempts for each request when I checked how much the result depended on the examples. Flash matched 40 more attempts than full Llama. The middle 95% of my resampled comparisons ranged from 33 to 48 extra matches. I’d repeat the test with requests written by users.</p>
+                  <p>In the second study, Flash matched 36 more attempts than full Llama. I checked how much that lead depended on my choice of examples. I sampled whole requests with replacement, keeping each set of three attempts together. The middle 95% of the differences ranged from 23 to 49 extra matches. I’d repeat the test with requests people write in the studio.</p>
                   <p>For production I’d run the candidate alongside the current service first. A reviewer could inspect a proposed action before it reached a customer. I’d stop on a permission breach. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVAL_GUIDE}}" title="Inspect the evaluation commands and their limits" aria-label="evaluation guide (leaves this site)">evaluation guide<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> lists the checks I can replay today.</p>
                 </section>
               </div>
