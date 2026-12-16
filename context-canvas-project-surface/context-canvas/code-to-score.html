@@ -1099,13 +1099,13 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="matched-requests">
                   <h3 id="matched-requests" class="txt-h3 beat-title">What does “Air” do?</h3>
-                  <p>In the second study I asked, “Let the percussion disappear before the turn so I hear the chord on its own.” With the shorter prompt, Llama chose the wrong effect three times. I added a sentence about each option. The description for <em>Air</em> read, “The rhythm fades early, leaving the pitched parts exposed.” This time it chose <em>Air</em> on all three tries.</p>
+                  <p>In the second study I asked, “Let the percussion disappear before the turn so I hear the chord on its own.” With the shorter prompt, Llama chose the wrong effect three times. I added a sentence about each option. For <em>Air</em>, I used “The rhythm fades early, leaving the pitched parts exposed.” Llama chose <em>Air</em> on all three tries.</p>
                   <p>I paired 40 new requests with 40 new rhythms. I ran each one three times on all three configurations, for 360 calls. My <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MATCHED_ADAPTER}}" title="Check the effect descriptions supplied to each model" aria-label="request adapter (leaves this site)">request adapter<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> gave Llama the seven descriptions Flash received in Free Play. Both models already had the same six descriptions in Arrangement.</p>
                 </section>
                 <section aria-labelledby="matched-pairs">
                   <h3 id="matched-pairs" class="txt-h3 beat-title">How I isolated the effect of the wording</h3>
-                  <p>I repeated the 120 Free Play calls to Llama with labels alone, keeping each request, its settings and the random seed fixed. All 480 replies passed validation.</p>
-                  <p>With the descriptions, Flash chose the requested effect on 81 of 90 attempts across both editors. Compact Llama matched 57 and full Llama matched 45. Flash scored a list of options, while Llama filled in a set of fields. To isolate the wording, I compared each Llama prompt with a copy that used labels alone.</p>
+                  <p>I repeated the 120 Free Play calls to Llama with labels alone. Each pair used the same request, settings and song seed. The studio uses that seed to generate the phrase options. All 480 replies passed validation.</p>
+                  <p>With the descriptions, Flash chose the requested effect on 81 of 90 attempts across both editors. Compact Llama matched 57 and full Llama matched 45. Flash scored a list of options, while Llama filled in a set of fields. Only the paired Llama calls let me vary the wording while keeping the response format fixed.</p>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-definitions">

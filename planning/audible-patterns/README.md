@@ -2,7 +2,7 @@
 
 Start with a prediction. Which note will play next? Which voice will wait? What will someone hear twice if a retry goes wrong? Make the difference audible against a steady reference and visible with the sound off.
 
-[Compare 840 Code to Score calls across two studies](code-to-score-study.md), compare what reached the next bar and plan a blind listening session.
+[Review 840 Code to Score calls across two studies](code-to-score-study.md), compare what reached the next bar and plan a blind listening session.
 
 ## Replay the films
 

@@ -38,7 +38,7 @@ Arrangement waits for someone to start the preview. I checked the requested effe
 
 ## Second study · What the descriptions changed
 
-I wrote 40 new requests and used 40 new rhythms. Each editor had 15 requests for specific effects and five open requests. For each input I kept the settings and seed fixed across configurations. I rotated the order and ran three seeds. Those 360 calls used the same effect descriptions for both models. I added 120 control calls with the two original Llama prompts in Free Play. The six Arrangement descriptions already matched. All 480 replies passed validation on the first attempt.
+I wrote 40 new requests and used 40 new rhythms. Each editor had 15 requests for specific effects and five open requests. I used three song seeds per request to vary the phrase options. I kept the settings and song seed fixed within each comparison and rotated the order of the calls. Those 360 calls used the same effect descriptions for both models. I added 120 control calls with the two original Llama prompts in Free Play. The six Arrangement descriptions already matched. All 480 replies passed validation on the first attempt.
 
 | Configuration | Free Play | Arrangement | Both editors | Median wait | 95th percentile |
 | --- | ---: | ---: | ---: | ---: | ---: |
