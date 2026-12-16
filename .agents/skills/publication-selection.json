@@ -40,10 +40,9 @@
     {
       "name": "audition-a-palette",
       "sourcePath": ".agents/skills/audition-a-palette/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": []
     },
     {
       "name": "bounded-support-routing",
@@ -296,18 +295,21 @@
     {
       "name": "python-decision-and-data-design",
       "sourcePath": ".agents/skills/python-decision-and-data-design/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/python-decision-and-data-design/references/motif.md",
+        ".agents/skills/python-decision-and-data-design/references/replay.md"
+      ]
     },
     {
       "name": "python-media-timing",
       "sourcePath": ".agents/skills/python-media-timing/SKILL.md",
-      "publicationStanding": "public_possible",
-      "sourceAvailability": "repository_only",
-      "dependencies": [],
-      "publicationNote": "Review the complete source package and linked examples before a separate Pages release."
+      "publicationStanding": "public_ready",
+      "sourceAvailability": "included",
+      "dependencies": [
+        ".agents/skills/python-media-timing/references/cues.md"
+      ]
     },
     {
       "name": "relational-execution-review",

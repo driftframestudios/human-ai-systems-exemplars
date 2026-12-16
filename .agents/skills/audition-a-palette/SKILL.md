@@ -31,7 +31,7 @@ Keep the same motif and voicing order for a timbre comparison. Treat a new key, 
 
 ## Follow an arpeggio through the mix
 
-An arpeggio plays the notes of a chord in sequence. In the [Super Reel score](../../../collaboration/super-reel/scripts/score_cues.py), the dance figure revisits a pitch before it reaches the highest chord tone. Predict the fourth pluck. From `collaboration/super-reel/scripts`, run this with Python.
+An arpeggio plays the notes of a chord in sequence. In the [Super Reel score](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/6cab6d3f56ab94f8af2f4b0a8579d4ff2bd7e2e9/collaboration/super-reel/scripts/score_cues.py), the dance figure revisits a pitch before it reaches the highest chord tone. Predict the fourth pluck. From `collaboration/super-reel/scripts`, run this with Python.
 
 ```python
 from score_cues import Note, dance_bar
@@ -48,7 +48,7 @@ In a scratch copy, change only the fourth degree from 1 to 3. The fourth note mo
 
 ## Rehearse and recover
 
-Use [the order lesson](../../../audible-patterns/README.md#does-the-order-matter) for a short example. In Halo, the second note moves from 600 ms to 500 ms within the bar. Replay the pair with `--plain`. Check the changed note and an unchanged neighbor in both versions. Use [media timing](../python-media-timing/SKILL.md) for the decoded frame and sample boundaries.
+Use [the order lesson](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/6cab6d3f56ab94f8af2f4b0a8579d4ff2bd7e2e9/audible-patterns/README.md#does-the-order-matter) for a short example. In Halo, the second note moves from 600 ms to 500 ms within the bar. Replay the pair with `--plain`. Check the changed note and an unchanged neighbor in both versions. Use [media timing](../python-media-timing/SKILL.md) for the decoded frame and sample boundaries.
 
 Compare at similar listening levels. Try the pair quietly and in mono. If the onset disappears, mute sustained layers, echoes and fills in turn. Restore the first useful layer, then listen again. A peak reading can reveal overload. A listening judgment needs a listener.
 

@@ -262,7 +262,7 @@ test('derives page, fragment, asset, iframe, schema, and skill destinations from
     ['PUBLIC_URL_SKILL_PORTABLE_SKILL_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/portable-skill.example.json'],
     ['PUBLIC_URL_SKILL_RETIRED_PROJECTION_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/retired-projection.example.json'],
     ['PUBLIC_URL_SKILL_COLLABORATION_ACCOUNT_EXAMPLE', 'https://schemas.vik.guru/collaboration-skills/0.1.0/examples/collaboration-account.example.json'],
-    ['PUBLIC_URL_SKILL_SOURCE_AUTHORITY_MAPPING', 'https://schemas.vik.guru/skills/source-authority-mapping/'],
+    ['PUBLIC_URL_SKILL_SOURCE_AUTHORITY_MAPPING', 'https://schemas.radiantnull.com/skills/source-authority-mapping/'],
   ]);
   for (const [token, destination] of expected) {
     assert.equal(result.destinations.get(token), destination, token);

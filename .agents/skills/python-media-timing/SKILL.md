@@ -26,7 +26,7 @@ Represent source intervals as start inclusive and end exclusive. Map absolute po
 
 ### Follow the ending across two clocks
 
-In [Super Reel Encore](../../../collaboration/super-reel/edit/encore.json), the [score](../../../collaboration/super-reel/scripts/score_cues.py) starts its second clock after 112 seconds. The dance kit enters 8 seconds into that passage and the closing chord starts 46 seconds in. Add the origin once. At 48 kHz, the kit lands at sample frame 5,760,000 and the chord at 7,584,000. At 30 fps their video frames are 3,600 and 4,740, counting from zero.
+In [Super Reel Encore](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/6cab6d3f56ab94f8af2f4b0a8579d4ff2bd7e2e9/collaboration/super-reel/edit/encore.json), the [score](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/6cab6d3f56ab94f8af2f4b0a8579d4ff2bd7e2e9/collaboration/super-reel/scripts/score_cues.py) starts its second clock after 112 seconds. The dance kit enters 8 seconds into that passage and the closing chord starts 46 seconds in. Add the origin once. At 48 kHz, the kit lands at sample frame 5,760,000 and the chord at 7,584,000. At 30 fps their video frames are 3,600 and 4,740, counting from zero.
 
 For a listening excerpt starting at 116 seconds, expect those events at 4 and 42 seconds. Shift the start by one beat at 120 BPM. Both positions move half a second earlier and the source cues stay put. Check the final two seconds of the decoded release through the end at 160 seconds. A correct last onset can still lead into a truncated chord.
 
