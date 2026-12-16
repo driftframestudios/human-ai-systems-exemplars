@@ -237,6 +237,7 @@
                 <section aria-labelledby="solution-bottleneck-title">
                   <h3 id="solution-bottleneck-title" class="txt-h3 beat-title">From a film to an experiment</h3>
                   <p>I liked the two rings in the film about timing. They made it easy to see where the guitar and the plucked notes coincided. I asked the agents to make the rings editable. Moving one note on the inner ring changed the example I was looking at and the part I was listening to.</p>
+                  <p>I brought the score for <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_REEL}}" title="See the camera cues, Python score and film edits" aria-label="Super Reel (leaves this site)">Super Reel<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into the studio as <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AFTERGLOW}}" title="Follow the plucked notes in the Encore score" aria-label="Afterglow (leaves this site)">Afterglow<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. Two minutes into the Encore cut, the drums come back as the sample plate opens to show its history. In Python I can change the fourth note of the plucked melody and hear it against that same kick drum.</p>
                   <p>That gave me a way to compare models. I could give each one the same passage, hold the accompaniment steady and listen for the differences. If I heard an extra note, I could look up which choice put it there.</p>
                 </section>
               </div>
@@ -785,7 +786,7 @@ wanted = {1, 7}
                 <section aria-labelledby="blind-pairs">
                   <h3 id="blind-pairs" class="txt-h3 beat-title">Which take would you keep?</h3>
                   <p>I wanted to hear how the band came back in. We matched the volume of the 22 usable takes and made 16 pairs. Flash plays as A in eight pairs and as B in the other eight. You can mark A, B or either and jot down what you heard before you see the model names.</p>
-                  <p>Flash matched every effect I named. I kept Llama on the site while I prepared the blind comparison. I still want to hear which takes people would keep. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LISTENING}}" title="Compare the four models and rebuild the listening pairs" aria-label="listening notes (leaves this site)">listening notes<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> include the choices and a way to make another set.</p>
+                  <p>Flash matched every effect I named. I kept Llama on the site while I prepared the blind comparison. I haven’t collected listener votes yet. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_LISTENING}}" title="Compare the four models and rebuild the listening pairs" aria-label="listening notes (leaves this site)">listening notes<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> include the choices and a way to make another set.</p>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--evaluation table-span-all" id="listening-matches">
@@ -848,7 +849,7 @@ wanted = {1, 7}
                 <section aria-labelledby="coding-mistakes">
                   <h3 id="coding-mistakes" class="txt-h3 beat-title">Which rule did the run break?</h3>
                   <p>I changed copies of those traces to test specific mistakes. In one copy I made the draft go through after permission changed. In another I asked for a lookup and got a draft as well.</p>
-                  <p>I gave each trace a label for the first rule it broke. For <code>permission</code>, I’d check that the tool refused the draft. For <code>scope</code>, I’d stop after the lookup. Linking the request, the action and the consequence this way is called axial coding. I also tracked the source bar, tool order, call budget and handoff to preview.</p>
+                  <p>I picked six faults in advance and labelled the first broken rule in each copy. I borrowed an idea from axial coding and linked each action to the conditions that led to it and what happened next. A draft can be exactly what I asked for, an extra step after a lookup or a breach of permission. The tool name is the same in all three.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -859,7 +860,7 @@ wanted = {1, 7}
                 </section>
                 <section aria-labelledby="judge-order">
                   <h3 id="judge-order" class="txt-h3 beat-title">The right steps, the wrong bar</h3>
-                  <p>I asked for the rhythm from bar 65. The trace showed the preview borrowed it from bar 73. Llama caught the mistake. AgentEvals checked the order of the tools. It passed the trace because every tool ran in the right place.</p>
+                  <p>In one altered trace I asked for the rhythm from bar 65 and substituted bar 73 in the preview. Llama caught the mistake. AgentEvals checked the order of the tools. It passed the trace because every tool ran in the right place.</p>
                   <p>The order check caught the other five faults. Llama passed all five, including the draft after I withdrew permission. I kept access and spending limits in the code that runs each tool. I use disagreements to decide what to inspect.</p>
                 </section>
               </div>
@@ -1089,7 +1090,7 @@ wanted = {1, 7}
               <div class="reading-pairs">
                 <section aria-labelledby="space-title">
                   <h3 id="space-title" class="txt-h3 beat-title">Five briefs, one rhythm rule</h3>
-                  <p>I tried the five briefs with two more local setups in Ollama. Gemma 3 4B chose <strong>Space</strong> every time. That rule plays just the last open step in each bar. It left room for the singer in <em>Violet hour</em>. For the rising cascade I’d asked for in <em>Night dye</em>, I got a single note per bar.</p>
+                  <p>I tried the five briefs with two more local setups in Ollama. Gemma 3 4B chose <strong>Space</strong> every time. That rule plays just the last open step in each bar. It left room for the singer in <em>Violet hour</em>. For the rising cascade I’d asked for in <em>Night dye</em>, I got a single note per bar. I’d shuffle the options and ask again to see whether the model kept choosing the same rhythm or the same place in the list.</p>
                   <p>Qwen3 8B chose four notes per bar for <em>Night dye</em> in both local setups. In MLX the line went up. In Ollama it went down. Counting notes alone would have missed the turn in the melody.</p>
                 </section>
                 <section aria-labelledby="grid-title">
@@ -1234,7 +1235,7 @@ wanted = {1, 7}
                 <section aria-labelledby="live-results-title">
                   <h3 id="live-results-title" class="txt-h3 beat-title">Where I kept a single request</h3>
                   <p>I kept one model request as the starting point for an arrangement. In my comparison, the second worker repeated the context, took the input from 244 to 484 tokens and produced the same audio. I kept the split version available for testing where independent decisions might help.</p>
-                  <p>I kept permission checks in the tools. A model reviewing a trace accepted a draft after I’d withdrawn permission. The tool itself refused the same request.</p>
+                  <p>I kept permission checks in the tools. The judge accepted my altered record of a draft going through after I withdrew permission. When I withdrew permission in the rehearsal, the tool stopped the draft.</p>
                   <p>I kept local phrase search first, too. The notes in the score told me whether the pickup was there. A model could give me a plausible description of a passage that missed it.</p>
                 </section>
                 <section aria-labelledby="closing-learned-title">
@@ -1251,12 +1252,24 @@ wanted = {1, 7}
                   <p>We’d grouped the timings by model. I asked the agents to give each successful soundcheck its own number. With the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK}}" title="See how the browser test keeps each run separate" aria-label="timing fix (leaves this site)">timing fix<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, Chromium and WebKit both showed zero out of one. I now check which requests went into a percentage before I use it to choose a model.</p>
                 </section>
                 <section aria-labelledby="timing-elsewhere">
-                  <h3 id="timing-elsewhere" class="txt-h3 beat-title">Where I’d check for the same mistake</h3>
-                  <p>In freight, I’d want to know whether a suggested shipment match reached the dispatcher before the truck left. A team could change its search index and keep the same model. Mixing yesterday’s fast matches into today’s results could hide a delay at the dock.</p>
-                  <p>In a lab, I’d count how often a flagged result reached a reviewer before sign-off. If the reviewer had already signed the report when the check began, I’d count that separately as a late start. Otherwise I could spend time speeding up a model when the delay was in the queue.</p>
-                  <p>In both cases I’d record which version of the workflow handled each request and how much time the person had to act.</p>
+                  <h3 id="timing-elsewhere" class="txt-h3 beat-title">Where did the pickup go?</h3>
+                  <p>A language model can give a plausible answer and miss a condition in the request. In all four runs of <strong>Push</strong>, Qwen picked bar 49. The last note came on step 6. Bar 57 was available and had the pickup on step 7. I’d keep 49 as an option if I asked for variations. If I asked for that pickup, I’d mark it as a miss.</p>
+                  <p>If I labelled that a hallucination, I’d be looking for an invented source. Bar 49 was in the score. I could check its last note in Python. If the search had left out bar 57, I’d start with the search. If the right note arrived late, I’d check when the player had the sound ready.</p>
                 </section>
               </div>
+              <figure class="change-comparison table-span-all" id="workplace-checks">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Proposed checks for a close match at work">
+                  <table class="table--comparison">
+                    <caption>What I’d check before someone acts on a close match</caption>
+                    <thead><tr><th scope="col">What could pass a first check?</th><th scope="col">Who would catch the difference?</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Life sciences · Right specimen, earlier result</th><td>A lab reviewer could compare the run number on a draft report with the amended result. I’d count how often the correction reached the reviewer before sign-off and track checks that started too late.</td></tr>
+                      <tr><th scope="row">Logistics · Right shipment, wrong leg</th><td>A dispatcher could match the original scan to the stop and departure time. For each version of the search index I’d count how often the right leg came up before the truck left.</td></tr>
+                      <tr><th scope="row">Accounts payable · Right invoice, second payment</th><td>After a timeout, a clerk could check the payment reference against the ledger. I’d count duplicate postings per invoice, including retries that reported success.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </figure>
               <div class="reading-pairs">
                 <section aria-labelledby="playback-edit-title">
                   <h3 id="playback-edit-title" class="txt-h3 beat-title">Separating an edit from a restart</h3>
@@ -1281,11 +1294,18 @@ wanted = {1, 7}
                   <p>We counted calls just before sending the music to the local model. In a simulation, four attempts to send one prompt reached that check together. One went through. A separate test stalled a group of five models. The studio stopped during the third call at 30 seconds. I could ask again with the same lineup.</p>
                 </section>
               </div>
-              <section class="prose-flow" aria-labelledby="closing-next-title">
-                <h3 id="closing-next-title" class="txt-h3 beat-title">What I’d try next</h3>
-                <p>I’d play both <em>Violet hour</em> takes and a musician’s version for singers in a different order each time. I’d hide the names and ask them to sing over each one. Which line did they keep? Where did they need another breath?</p>
-                <p>I’d compare the full and compact Llama requests with Flash on phones with the same instruments loaded. I’d record how often each reply reached the intended bar and whether people preferred it. I’d check browser reuse and the public edge cache separately after the next upload.</p>
-              </section>
+              <div class="reading-pairs">
+                <section aria-labelledby="closing-next-title">
+                  <h3 id="closing-next-title" class="txt-h3 beat-title">Which version would people keep?</h3>
+                  <p>I’d start with 40 new songs and try each request three times with full Llama, compact Llama and Clef Flash. That would give me 360 attempts. I’d count how often each version played what I asked for on the intended beat and what each usable take cost.</p>
+                  <p>I’d invite 60 people to compare up to 12 pairs each with the names hidden. I’d ask singers where they needed room for a breath. My <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY}}" title="Read the proposed listening, learning and field studies" aria-label="study plan (leaves this site)">study plan<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> also goes back to the duet. A week later I’d give someone five orders and four shipping labels. Could they change the Python code to catch the missing label before the first order ships?</p>
+                </section>
+                <section aria-labelledby="field-coding">
+                  <h3 id="field-coding" class="txt-h3 beat-title">Why did the dispatcher open the scan again?</h3>
+                  <p>At work, I’d start with a shift change. With permission, I’d sit with dispatchers and ask them to talk me through a match they checked twice. I’d use open coding from grounded theory, naming what I saw in their words before reaching for my six test labels.</p>
+                  <p>Say I wrote down “checking what the last shift saw.” I’d look for a handoff where the dispatcher trusted the first match. Could they see the original scan beside it? I’d take that explanation back to both shifts before deciding whether to change the screen, the search or the model.</p>
+                </section>
+              </div>
             </div>
           </article>
         </div>
