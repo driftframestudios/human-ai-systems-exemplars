@@ -5,7 +5,7 @@
   "name": "semantic-attractor-design",
   "description": "Designs and reviews negation-aware guidance using a fitted semantic-attractor ladder. Applies when instructions, collaboration records, or generated language need a direct desired state and faithful boundaries.",
   "semanticAuthorityRef": "../source/.agents/skills/semantic-attractor-design/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/29",
+  "sourceRef": "../catalog.json#/skills/32",
   "contract": {
     "what": "A meaning-aware polarity and semantic-center pass, from the intended state through exact boundaries and receiving-task observation.",
     "when": [

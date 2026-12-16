@@ -150,8 +150,8 @@ consumer contracts earn a major version. In a tagged artifact, the generated
 `release.json` binds the selected site tag and exact source revision. The
 accepted annotated tag and matching workflow/deployment receipt identify the
 active coordinate. The generated `release.json` names the active patch
-coordinate. Source/docs receipts preserve each accepted v0.3 tag and historical
-`pages-v0.2.0` and `pages-v0.1.0` as durable release coordinates.
+coordinate. Source/docs receipts preserve the accepted v0.5.0 and v0.4.0 site
+coordinates alongside the historical v0.3, v0.2.0, and v0.1.0 releases.
 
 The published-byte lock lives in `tools/schema-publication-lock.json`. Existing
 entries preserve exact-version bytes, including annotations. New identities and

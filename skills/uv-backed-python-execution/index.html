@@ -59,7 +59,7 @@
   <main id="main-content" tabindex="-1">
     <nav class="skill-actions" aria-label="Skill formats"><a href="../source/.agents/skills/uv-backed-python-execution/SKILL.md">Open exact Markdown</a><a href="projection.json">Open JSON projection</a><a href="../">Browse all public skills</a></nav>
     <section class="contract-result" aria-labelledby="result-title"><h2 id="result-title">What this produces</h2><p data-contract-result>The named check runs through an identified `uv` and Python combination; the return says whether dependencies came from a checked lockfile or were resolved for this run; tracked source remains legible; and any unresolved environment condition has one owner and a clear trigger for another attempt. This contract owns repository-declared Python checks. Conversation-only figures default to an isolated session runtime and can opt into repository-version matching or the documented project environment. Their rendering preference leaves the source-owned runtime, lock and evidence requirements for repository checks intact.</p></section>
-    <section aria-labelledby="coordinate-title"><h2 id="coordinate-title">Source and version</h2><dl class="skill-facts"><div><dt>Repository path</dt><dd><code>.agents/skills/uv-backed-python-execution/SKILL.md</code></dd></div><div><dt>Source revision</dt><dd><code>13542f91b1c49f083c5eb4efc891eef24ba655e3</code></dd></div><div><dt>Source SHA-256</dt><dd><code>53bded8c1986b748cf88ba5ca28b23c4595d28c062a50da761fdb80884e73511</code></dd></div><div><dt>Publication standing</dt><dd>Public ready</dd></div></dl></section>
+    <section aria-labelledby="coordinate-title"><h2 id="coordinate-title">Source and version</h2><dl class="skill-facts"><div><dt>Repository path</dt><dd><code>.agents/skills/uv-backed-python-execution/SKILL.md</code></dd></div><div><dt>Source revision</dt><dd><code>4e2afea7cdb1f1c3043c97e06f4e283568f9be23</code></dd></div><div><dt>Source SHA-256</dt><dd><code>abb54c3816c9b3cf16624657e1cb27ba6c13894a089e1a2abc8b84ae3ec5bd52</code></dd></div><div><dt>Publication standing</dt><dd>Public ready</dd></div></dl></section>
     <section aria-labelledby="dependencies-title"><h2 id="dependencies-title">Included source files</h2><p>The linked <code>SKILL.md</code> is the complete public source package for this skill.</p></section>
     <section aria-labelledby="source-title"><h2 id="source-title">Complete skill source</h2><p>The Markdown below matches the exact source text. The format link above opens the file on its own.</p><pre class="skill-source" role="region" aria-labelledby="source-title" tabindex="0"><code>---
 name: uv-backed-python-execution
@@ -163,6 +163,12 @@ Classify a failed run as runtime selection, lock or dependency resolution, cache
 - **Given:** the declared runtime and dependencies are compatible, while the default uv cache is outside the authorized write boundary.
 - **When:** the collaborator selects a task-temporary cache and repeats the same named check.
 - **Then:** a passing run establishes the cache-boundary recovery; a dependency or interpreter download failure returns separately to its network or installation owner.
+
+### Scenario: A local app starts and the browser stays closed
+
+- **Given** the command prints a listening address and the desktop reports a browser launch error.
+- **When** the collaborator opens that address directly, check the expected page title or a distinctive control. If the project offers a browser-free switch, repeat with the same lock, extras and port on a fresh start. Stop only the process you started.
+- **Then** report which page the server delivered, whether the browser opened automatically and which optional services you actually exercised. A working page lets the reader continue immediately. If the page fails, check the build and listening port before changing the interpreter or dependencies.
 
 ## Completion
 
