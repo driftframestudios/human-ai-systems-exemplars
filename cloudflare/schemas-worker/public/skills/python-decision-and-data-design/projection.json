@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/python-decision-and-data-design/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "python-decision-and-data-design",
+  "description": "Select Python records, collections and control flow for edits where ordering, simultaneous actions, validation or shared mutation can change what a caller receives.",
+  "semanticAuthorityRef": "../source/.agents/skills/python-decision-and-data-design/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/25",
+  "contract": {
+    "what": "Trace an edit from input to branch, mutation and observable result. Choose the smallest Python representation that preserves the caller’s intent.",
+    "when": [
+      "An agent is separating planning from execution, adding a variant, or fixing lost events, shared edits or ambiguous defaults."
+    ],
+    "boundaries": [
+      "The existing consumer defines compatibility. A local constant change usually needs only a direct edit. Keep the caller’s units, output and recovery behavior unless the owner requests a change."
+    ],
+    "result": "A reviewer can change one input, predict the affected output and replay the accepted state."
+  },
+  "receivingUse": {
+    "job": "An agent is separating planning from execution, adding a variant, or fixing lost events, shared edits or ambiguous defaults.",
+    "materialResult": "A reviewer can change one input, predict the affected output and replay the accepted state.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/python-decision-and-data-design/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}

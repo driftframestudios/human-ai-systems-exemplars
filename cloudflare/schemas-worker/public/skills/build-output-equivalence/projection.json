@@ -5,7 +5,7 @@
   "name": "build-output-equivalence",
   "description": "Compares the artifacts a build or packaging change delivers at fixed inputs. Applies when a team replaces a reader, index, cache, compiler step, or packager and needs to establish which output bytes, metadata, and failure guarantees survive.",
   "semanticAuthorityRef": "../source/.agents/skills/build-output-equivalence/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/3",
+  "sourceRef": "../catalog.json#/skills/4",
   "contract": {
     "what": "Compare two implementations of a build through the files, archives and verification records their consumers receive.",
     "when": [

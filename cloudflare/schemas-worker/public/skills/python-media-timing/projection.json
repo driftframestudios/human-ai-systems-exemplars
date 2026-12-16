@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://schemas.vik.guru/skills/python-media-timing/projection.json",
+  "kind": "portable_skill_contract",
+  "name": "python-media-timing",
+  "description": "Trace a musical event or camera move from Python scheduling through a cut to decoded playback. Use when an edit can shift a beat, transition, sample boundary or final hold.",
+  "semanticAuthorityRef": "../source/.agents/skills/python-media-timing/SKILL.md",
+  "sourceRef": "../catalog.json#/skills/26",
+  "contract": {
+    "what": "Determine where a viewer should hear a cue and see the associated action.",
+    "when": [
+      "A change crosses musical time, source time, frame or sample positions, playback speed or an encoder boundary."
+    ],
+    "boundaries": [
+      "The approved edit supplies creative timing. An editor judges whether a gesture reads clearly. A poster-only correction goes directly to image review."
+    ],
+    "result": "A collaborator can locate the intended action, explain its lead or lag and reproduce the comparison on the affected output."
+  },
+  "receivingUse": {
+    "job": "A change crosses musical time, source time, frame or sample positions, playback speed or an encoder boundary.",
+    "materialResult": "A collaborator can locate the intended action, explain its lead or lag and reproduce the comparison on the affected output.",
+    "completion": "The receiving collaborator can locate the semantic source, work within its boundaries, and recognize the material result."
+  },
+  "standing": {
+    "routingStatus": "routable",
+    "contractVersionStatus": "draft",
+    "evidenceMaturity": "Repository-maintained portable contract with source-specific, revisable material-use evidence.",
+    "wakeTrigger": "Material use, human correction, receiving-artifact behavior, or independent evidence changes this route."
+  },
+  "evidence": {
+    "band": "source_supported",
+    "sourceRefs": [
+      "../source/.agents/skills/python-media-timing/SKILL.md"
+    ]
+  },
+  "transferBoundary": "This projection carries repository-local instruction yield. Current intent, repository evidence, and granted tool authority govern each activation."
+}
