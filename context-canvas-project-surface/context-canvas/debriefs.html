@@ -74,7 +74,7 @@
                 "position": 1,
                 "url": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF}}",
                 "name": "Building Code to Score",
-                "description": "How I directed AI coding agents to build a music studio where programmers can hear what changes when a message arrives one millisecond late."
+                "description": "How I used music to teach computer science and compare the timing, cost and accuracy of local and hosted AI models."
               },
               {
                 "@type": "ListItem",
@@ -487,20 +487,20 @@
   <div class="debrief-card__heading"><h2 class="txt-h2">Building Code to Score</h2><p class="debrief-card__era" aria-label="Project era: December 2026">December 2026</p></div>
   <ul class="debrief-card__types clean-list" aria-label="Available formats"><li>Summary</li><li>Case Study</li></ul>
   <ul class="debrief-card__topics clean-list" aria-label="Topics and tools"><li>Playbook</li><li>Data Visualization</li><li>AI Systems</li><li>AI Tools</li></ul>
-  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>Python · Web Audio · LangChain · Workers AI</dd></div>
-  <div><dt>Problems Solved</dt><dd>Late replies · Repetitive suggestions · Download size</dd></div></dl>
+  <dl class="debrief-card__catalog-meta"><div><dt>What’s Inside</dt><dd>AI engineering · LLM engineering · LLMOps · Python · LangChain · MCP servers · Tool registries · Multi-agent orchestration · Model evaluation</dd></div>
+  <div><dt>Problems Solved</dt><dd>Late model responses · Duplicate requests · Stale audio after updates</dd></div></dl>
   <div class="project__media--container">
     <a href="code-to-score.html" class="img__anchor">
       <img class="project__upfront" src="../img/debriefs/code-to-score/tour-480.webp" srcset="../img/debriefs/code-to-score/tour-480.webp 480w, ../img/debriefs/code-to-score/tour-960.webp 960w, ../img/debriefs/code-to-score/tour.webp 1920w" sizes="(min-width: 46.0625rem) 19rem, calc(100vw - 5rem)" width="480" height="270" loading="lazy" alt="A Python tuple and two rings show the guitar and plucks meeting at steps 0, 3 and 6.">
     </a>
   </div>
   <div class="project__media--text txt-small">
-    <a href="code-to-score.html"><h3 class="txt-h3 project--slug">How I built a music studio with AI</h3></a>
-    <p>I directed AI coding agents to turn 23 Python films into a music studio. I asked for room to sing. One arranger played eight notes. Another played two.</p>
+    <a href="code-to-score.html"><h3 class="txt-h3 project--slug">How I evaluated AI models with music</h3></a>
+    <p>I directed AI coding agents to build and deploy a full-stack application that teaches computer science through music. You can hear how local and hosted models respond to the same score.</p>
   </div>
   <hr />
-  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>I tried four model setups, tested 254 rhythms and compared timing and token use for one arranger and two workers.</span></div>
-  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>I kept all five tapes and cut the website ZIP from 92.25&nbsp;MB to 61.93&nbsp;MB. The band keeps playing while the arranger responds.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Activities</strong> <span>Designed the model gateway, tested tool permissions and compared response times and token use.</span></div>
+  <div class="slug article__summary margin__top--16px"><strong>Results</strong> <span>One model call used 244 input tokens against 484 for the same audio from two workers. Loading sounds by instrument cut the default mix’s audio download by 77%.</span></div>
   <span class="txt-right"><a href="code-to-score.html">Read the Case Study<span class="invisible-offscreen__left"> about Code to Score</span></a></span>
 </li>
 <li id="catalog-making-the-work-visible" class="project__media debrief-catalog__card" data-formats="case-brief full-debrief" data-topics="practice data-visualization ai-systems instrument" data-case-brief-routes="making-the-work-visible.html"
@@ -570,30 +570,30 @@
                     d="M14 3h7v7M21 3l-11 11M10 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"
                   /></svg> </a> offers a second collection route by practical question, story family, era, account standing, and available depth. </p> </div> </div> </section> <!-- debrief-case-brief-projections:start -->
 <template data-case-brief-projection="code-to-score.html" data-case-brief-title="Building Code to Score" data-case-brief-orientation-heading="At-a-Glance">
-    <p class="debrief-preview-slug">I wanted to hear what a line of Python did. Then I wanted to change the notes and have the band play along.</p>
+    <p class="debrief-preview-slug">When two models choose different notes for the same passage, you can hear the difference and trace it back to the code.</p>
     <dl class="debrief-preview-facts">
-        <div><dt>Situation and stakes</dt><dd>A model can take longer to answer than a band takes to play a bar. I wanted to keep the music going while I waited.</dd></div>
-        <div><dt>Scope and role</dt><dd>I directed AI coding agents, wrote the musical briefs, chose the sounds and asked independent reviewers to check the timing.</dd></div>
-        <div><dt>Challenges</dt><dd>My best search result lost a note I’d asked for. Three different rules could play exactly the same rhythm.</dd></div>
-        <div><dt>Key decision</dt><dd>I gave the browser the job of playing on time. The model proposes an arrangement. The musician can listen to it before changing the song.</dd></div>
-        <div><dt>Results</dt><dd>I kept all five tapes and cut the website ZIP by 30.32 MB. A comparison across 254 rhythms showed when three different rules played the same part.</dd></div>
-        <div><dt>What this enables</dt><dd>A musician can build a song offline, try a local model or ask the online studio for a transition.</dd></div>
+        <div><dt>Situation and stakes</dt><dd>A model can return a valid answer that misses the requested note or arrives too late to play.</dd></div>
+        <div><dt>Scope and role</dt><dd>I directed AI coding agents through design, implementation, independent review and deployment. I set the listening comparisons and decided which changes to keep.</dd></div>
+        <div><dt>Challenges</dt><dd>How could I tell whether a second agent improved the result enough to justify its cost?</dd></div>
+        <div><dt>Key decision</dt><dd>I kept the score and timing in the application. Each model could propose a change within the choices I gave it.</dd></div>
+        <div><dt>Results</dt><dd>One request used 244 input tokens. Two workers used 484 for the same audio. Loading instruments by family reduced the default mix’s compressed sound files from 2.53 MB to 589 KB.</dd></div>
+        <div><dt>What this enables</dt><dd>Students can change a data structure, hear the result and compare a rule with a local or hosted model.</dd></div>
     </dl>
-    <p class="debrief-preview-note"><strong>Basis and limits:</strong> I timed twelve choices on one laptop and compared five songs across four model setups. The films separate recorded answers from parts written for the score.</p>
+    <p class="debrief-preview-note"><strong>Basis and limits:</strong> I measured the local model on one laptop. The latest browser timings came from local builds. I used recorded or simulated responses where a repeatable delay mattered.</p>
     <div class="debrief-case-brief__tracks" data-case-brief-detail>
       <h4 class="txt-h4 debrief-case-brief__track-group-title">Solution and implementation quick scan</h4>
       <details class="debrief-case-brief__track debrief-case-brief__track--disclosure" data-case-brief-track="solution">
-        <summary class="debrief-case-brief__track-summary"><span class="debrief-case-brief__track-title">Product design</span> <span class="debrief-case-brief__track-state" aria-hidden="true"><span class="debrief-case-brief__track-state--expand">Expand</span><span class="debrief-case-brief__track-state--collapse">Collapse</span></span></summary>
-        <ol><li><strong><a href="code-to-score.html#solution-debrief-title">The original films.</a></strong> I wanted to edit a note and hear the band play my part.</li> <li><strong><a href="code-to-score.html#arrangement-title">Songwriting.</a></strong> I made it possible to change one chorus or every repeat.</li> <li><strong><a href="code-to-score.html#solution-intervention-title">Reviewing a take.</a></strong> I kept the player running while the arranger worked.</li> <li><strong><a href="code-to-score.html#solution-outcome-title">Local inference.</a></strong> I timed the same requests with the model unloaded and ready.</li> <li><strong><a href="code-to-score.html#evals-title">Evals Lab.</a></strong> I checked how many rhythms three rules could actually produce.</li></ol>
+        <summary class="debrief-case-brief__track-summary"><span class="debrief-case-brief__track-title">Design</span> <span class="debrief-case-brief__track-state" aria-hidden="true"><span class="debrief-case-brief__track-state--expand">Expand</span><span class="debrief-case-brief__track-state--collapse">Collapse</span></span></summary>
+        <ol><li><strong><a href="code-to-score.html#solution-debrief-title">Teaching computer science.</a></strong> A missing accent changes how many notes a Python iterator delivers.</li> <li><strong><a href="code-to-score.html#arrangement-title">Shared data.</a></strong> I used two choruses to show how references and copies behave.</li> <li><strong><a href="code-to-score.html#solution-intervention-title">Concurrent edits.</a></strong> I checked whether the reply still belonged to the current score.</li> <li><strong><a href="code-to-score.html#solution-outcome-title">Local inference.</a></strong> I timed the same requests with the model unloaded and ready.</li> <li><strong><a href="code-to-score.html#evals-title">Evals Lab.</a></strong> I checked how many rhythms three rules could actually produce.</li></ol>
       </details>
       <details class="debrief-case-brief__track debrief-case-brief__track--disclosure" data-case-brief-track="implementation">
         <summary class="debrief-case-brief__track-summary"><span class="debrief-case-brief__track-title">Implementation</span> <span class="debrief-case-brief__track-state" aria-hidden="true"><span class="debrief-case-brief__track-state--expand">Expand</span><span class="debrief-case-brief__track-state--collapse">Collapse</span></span></summary>
-        <ol><li><strong><a href="code-to-score.html#implementation-debrief-title">Phrase search.</a></strong> I checked whether the first result kept the pickup.</li> <li><strong><a href="code-to-score.html#implementation-bottleneck-title">Context and permissions.</a></strong> I limited the source bars the model could choose.</li> <li><strong><a href="code-to-score.html#implementation-intervention-title">Orchestration.</a></strong> I measured the extra tokens a second request used to play the same six notes.</li> <li><strong><a href="code-to-score.html#implementation-outcome-title">Independent review.</a></strong> I asked a reviewer to predict the effect of changing one millisecond.</li> <li><strong><a href="code-to-score.html#implementation-repeatability-title">Streaming.</a></strong> I compared the notes that survive a missed deadline.</li></ol>
+        <ol><li><strong><a href="code-to-score.html#implementation-debrief-title">Phrase search.</a></strong> I checked whether the first result kept the pickup.</li> <li><strong><a href="code-to-score.html#implementation-bottleneck-title">Context and permissions.</a></strong> I limited the source bars the model could choose.</li> <li><strong><a href="code-to-score.html#implementation-intervention-title">Orchestration.</a></strong> I measured the extra tokens a second request used to play the same six notes.</li> <li><strong><a href="code-to-score.html#implementation-outcome-title">Independent review.</a></strong> I asked a reviewer to predict the effect of changing one millisecond.</li> <li><strong><a href="code-to-score.html#request-time">LLM operations.</a></strong> I separated model time from the wait for the next bar.</li></ol>
       </details>
     </div>
     <div class="debrief-card__case-brief-media" data-case-brief-media>
       <h4 class="txt-h4">Music and measurements</h4>
-      <ul><li><strong><a href="code-to-score.html#code-to-score-tour">Four edits.</a></strong> Hear the effects of changing a tuple, a slice, an operation and an index.</li> <li><strong><a href="code-to-score.html#trial">Model timings.</a></strong> Compare three requests on two local runners.</li> <li><strong><a href="code-to-score.html#code-to-score-deadline">One millisecond.</a></strong> Listen for the missing fourth note.</li> <li><strong><a href="code-to-score.html#size">Download sizes.</a></strong> See where I saved 30.32 MB in the website ZIP.</li> <li><strong><a href="code-to-score.html#code-to-score-hold-the-line">Signed requests.</a></strong> Follow an echo from the server to the speakers.</li> <li><strong><a href="code-to-score.html#code-to-score-crossfade">Transition choices.</a></strong> Hear how Llama and Clef Flash ended the same bar.</li> <li><strong><a href="code-to-score.html#film-comparison">Five songs.</a></strong> Compare the phrasing, beat and gaps in each take.</li></ul>
+      <ul><li><strong><a href="code-to-score.html#code-to-score-tour">Four edits.</a></strong> Hear the effects of changing a tuple, a slice, an operation and an index.</li> <li><strong><a href="code-to-score.html#trial">Model timings.</a></strong> Compare three requests on two local runners.</li> <li><strong><a href="code-to-score.html#code-to-score-deadline">One millisecond.</a></strong> Listen for the missing fourth note.</li> <li><strong><a href="code-to-score.html#voice-sizes">Instrument downloads.</a></strong> Compare the bytes needed to play each opening mix.</li> <li><strong><a href="code-to-score.html#code-to-score-hold-the-line">Signed requests.</a></strong> Follow an echo from the server to the speakers.</li> <li><strong><a href="code-to-score.html#code-to-score-crossfade">Transition choices.</a></strong> Hear how Llama and Clef Flash ended the same bar.</li> <li><strong><a href="code-to-score.html#film-comparison">Five songs.</a></strong> Compare the phrasing, beat and gaps in each take.</li></ul>
     </div>
   </template>
 <template data-case-brief-projection="making-the-work-visible.html" data-case-brief-title="Making the Work Visible" data-case-brief-orientation-heading="At-a-Glance">

@@ -8,7 +8,7 @@ export const DEFAULT_EXTERNAL_REFERENCE_BINDING_PATH = fileURLToPath(
 );
 const CONTRACT_ID = 'context-canvas.external-public-reference-bindings.v1';
 const TOKEN = /^PUBLIC_URL_EXTERNAL_[A-Z0-9]+(?:_[A-Z0-9]+)*$/;
-const CARRIERS = new Set(['anchor', 'license', 'video_source', 'video_poster']);
+const CARRIERS = new Set(['anchor', 'license', 'video_source', 'video_poster', 'video_caption']);
 // Bound reviewed selectors to the public document or demonstration that owns them.
 const publicSelectors = new Map([
   ['kindlight.ai/', ['?scene=plate', '?scene=plate&plate=history', '?scene=corridor',

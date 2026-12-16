@@ -1452,6 +1452,29 @@ test('Code to Score anchors preserve both Free Play sections and the supporting 
   }
 });
 
+test('Showcase film links share their source and keep captions on their own track', async () => {
+  const external = await loadExternalReferenceBinding();
+  for (const name of ['code-to-score', 'making-the-work-visible', 'adjustable-2x2']) {
+    const page = 'context-canvas/' + name + '.html';
+    const source = await readFile(join(PUBLIC_REFERENCE_SOURCE, page), 'utf8');
+    assert.doesNotMatch(source, /https:\/\/vik\.guru\/v1-cdn\/video/);
+    const videos = [...source.matchAll(/<video\b[^>]*>[\s\S]*?<\/video>/g)];
+    assert.ok(videos.length);
+    for (const [video] of videos) {
+      const html = materializePublicReferenceHtml(video, new Map(external.destinations.entries()), page, null, null, external.destinations);
+      const movie = html.match(/<source src="([^"]+)"/)?.[1];
+      assert.ok(movie?.endsWith('/movie.mp4'));
+      assert.ok(html.includes('href="' + movie + '"'));
+      assert.ok(html.includes('poster="' + new URL('poster.webp', movie).href + '"'));
+      if (name === 'code-to-score') assert.ok(html.includes('src="' + new URL('captions.en.vtt', movie).href + '"'));
+    }
+  }
+  assert.throws(() => inspectPublicReferenceHtml(
+    '<track kind="metadata" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TOUR_CAPTIONS}}">',
+    'code-to-score', null, null, external.destinations,
+  ), { code: 'PUBLIC_REFERENCE_EXTERNAL_CARRIER' });
+});
+
 test('external binding requires exact keys, public destinations and distinct tokens', () => {
   const binding = {
     $schema: './context-canvas-external-bindings.schema.json',

@@ -439,12 +439,13 @@ function externalAttributeCarriers(html) {
   const profiles = {
     link: [{ attribute: "href", carrier: "license" }],
     source: [{ attribute: "src", carrier: "video_source" }],
+    track: [{ attribute: "src", carrier: "video_caption" }],
     video: [
       { attribute: "poster", carrier: "video_poster" },
       { attribute: "data-video-poster", carrier: "video_poster" },
     ],
   };
-  for (const match of html.matchAll(/<(link|source|video)\b[^>]*>/gi)) {
+  for (const match of html.matchAll(/<(link|source|track|video)\b[^>]*>/gi)) {
     const tag = match[0];
     const tagName = match[1].toLowerCase();
     for (const profile of profiles[tagName]) {
@@ -453,6 +454,7 @@ function externalAttributeCarriers(html) {
       if (token === null) continue;
       if (values.length !== 1 ||
           (profile.carrier === "license" && attributeMatches(tag, "rel")[0]?.[2] !== "license") ||
+          (profile.carrier === "video_caption" && attributeMatches(tag, "kind")[0]?.[2] !== "captions") ||
           (profile.carrier === "video_source" && attributeMatches(tag, "type")[0]?.[2] !== "video/mp4")) {
         throw new PublicReferenceContractError("PUBLIC_REFERENCE_EXTERNAL_CARRIER",
           `${token[1]} needs its declared license or video carrier`);
@@ -1544,7 +1546,7 @@ export function materializePublicReferenceHtml(
     ),
   );
 
-  materialized = materialized.replace(/<(link|source|video)\b[^>]*>/gi, (tag) => {
+  materialized = materialized.replace(/<(link|source|track|video)\b[^>]*>/gi, (tag) => {
     for (const carrier of externalAttributeCarriers(tag)) {
       const value = destinations.get(carrier.key);
       if (value === undefined) {

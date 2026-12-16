@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "case": "code-to-score",
+  "observedOn": "2026-12-15",
+  "baseline": "v0.6.1",
+  "reviewedRevision": "ffdb4d4880008f80d93c3b99d1a9144616d0d2cb83cddc4784dcaaf84b4f68bb",
+  "liveBaseline": {
+    "description": "From button press to parsed reply. The two transition requests used different briefs, tapes and browsers. These samples describe the old release only.",
+    "milliseconds": {
+      "mix": [
+        1690,
+        2062,
+        3414,
+        4893
+      ],
+      "drop": [
+        1840,
+        1852,
+        1860,
+        2146
+      ],
+      "directions": [
+        1373,
+        1570
+      ],
+      "transition": [
+        3715,
+        8900
+      ]
+    }
+  },
+  "localPlayback": {
+    "description": "Compressed JavaScript for instrument banks only, gzip level 6. Cold openings. Unedited Low Orbit uses its own bank alone.",
+    "previousSharedBytes": 2532780,
+    "openingBytes": {
+      "Low tide": 589257,
+      "Night drive": 564814,
+      "Glass steps": 694424
+    },
+    "lowOrbitBytes": {
+      "previous": 4800626,
+      "current": 2267846
+    },
+    "stereo": "Eight bars per opening mix matched. Four stereo buffers from one selected passage per tape matched in all 44 browser and viewport combinations.",
+    "decoding": {
+      "description": "Median milliseconds across eight paired runs with all 107 recordings. Timing excludes the network and device output.",
+      "chromium": {
+        "text": 128,
+        "bytes": 26
+      },
+      "webkit": {
+        "text": 171,
+        "bytes": 108
+      }
+    },
+    "responsiveness": {
+      "description": "Switchback section five. Largest gap between callbacks on a 10 ms timer and elapsed time to observed stereo output, in milliseconds. Three local trials per route and engine. The fallback yields on the main thread.",
+      "trials": [
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "gap": 129.3,
+          "output": 599.4
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "gap": 54,
+          "output": 490.9
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "gap": 55.1,
+          "output": 499.5
+        },
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "gap": 20.2,
+          "output": 466.3
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "gap": 55.3,
+          "output": 499.4
+        },
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "gap": 19,
+          "output": 466.2
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "gap": 43,
+          "output": 559
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "gap": 79,
+          "output": 815
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "gap": 78,
+          "output": 682
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "gap": 22,
+          "output": 509
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "gap": 77,
+          "output": 663
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "gap": 18,
+          "output": 517
+        }
+      ]
+    }
+  },
+  "localInferenceFixtures": {
+    "description": "Worker to model input bytes for fixed replies, one dispatch per route. This experiment measures input size and validation. Live speed and listener preference need separate trials.",
+    "bytesByBrief": {
+      "echo": {
+        "llama": 2396,
+        "clef-flash": 1671,
+        "compact": 1547
+      },
+      "kit": {
+        "clef-flash": 1884,
+        "compact": 1580,
+        "llama": 2475
+      },
+      "air": {
+        "compact": 1564,
+        "llama": 2459,
+        "clef-flash": 1868
+      },
+      "swerve": {
+        "llama": 2442,
+        "clef-flash": 1851,
+        "compact": 1547
+      },
+      "cascade": {
+        "clef-flash": 1668,
+        "compact": 1999,
+        "llama": 3039
+      },
+      "low": {
+        "compact": 2264,
+        "llama": 3511,
+        "clef-flash": 2106
+      },
+      "double": {
+        "llama": 3523,
+        "clef-flash": 2118,
+        "compact": 2276
+      },
+      "night": {
+        "clef-flash": 2109,
+        "compact": 2267,
+        "llama": 3514
+      }
+    },
+    "timingCheck": {
+      "description": "One intentionally late response per engine, with the other nine set to arrive promptly. The 800 ms target is a proposal.",
+      "injectedDelayMs": 2150,
+      "eligiblePerEngine": 10,
+      "nextBarPerEngine": 9,
+      "guardMs": 90,
+      "proposedP90Ms": 800
+    }
+  }
+}
