@@ -2,6 +2,8 @@
 
 Start with a prediction. Which note will play next? Which voice will wait? What will someone hear twice if a retry goes wrong? Make the difference audible against a steady reference and visible with the sound off.
 
+[Plan a larger Code to Score study](code-to-score-study.md) to compare what played on time, which takes people kept and what they learned from the code.
+
 ## Replay the films
 
 [One note early](../../audible-patterns/README.md) compares two edits that leave a variable with seven notes. Only one changes the list the player reads. Play the eighth note at 9.75 seconds and again at 17.75 seconds. A listener can identify the early return before the snare pattern changes. Try the alternate ending in the lesson before extending the renderer.

@@ -2028,6 +2028,24 @@
       "selection_basis": "Compare the cuts and play the two phrases"
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_REEL",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/tree/main/collaboration/super-reel",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See the camera cues, Python score and film edits"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AFTERGLOW",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/afterglow.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Follow the plucked notes in the Encore score"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/planning/audible-patterns/code-to-score-study.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the proposed listening, learning and field studies"
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_JUDGE",
       "url": "https://github.com/driftframestudios/code-to-score/blob/main/runbooks/judge.md",
       "allowed_carriers": ["anchor"],
