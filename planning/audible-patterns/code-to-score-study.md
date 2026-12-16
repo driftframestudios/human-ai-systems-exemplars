@@ -9,7 +9,7 @@ I’d start with 40 new songs from different musical sources, one request per so
 For each song I’d try three routes three times, randomizing their order within each repeat. That gives 360 attempts on 40 songs. Each route would get the same score, brief, entry point and device conditions within a repeat. I’d vary the menu seed between repeats and give both menu-based routes the same options.
 
 - **Full Llama and Clef Flash** compare two complete ways of making music. Llama picks individual notes. Flash chooses among eight phrases.
-- **Compact Llama and Flash** get the same eight phrases. This would help separate the choice of notes from the time each service takes.
+- **Compact Llama and Flash** get the same eight phrases. I could compare their choices and response times with the musical options held steady.
 - **Full and compact Llama** change both the prompt and the freedom to compose. A follow-up could hold the menu fixed and vary the wording alone.
 
 I’d spread the matched runs across phones and desktops, Chromium and WebKit, with fresh and warm browser caches. I’d record edge cache status separately. I’d freeze the prompt, model, tool and index versions and repeat a block if a provider changed versions, keeping the earlier results labelled.
@@ -37,13 +37,13 @@ I’d randomly assign learners with comparable Python experience to the interact
 
 ## Learn how failures arise at work
 
-I’d ask permission to observe dispatchers across shifts, collect only the details needed to reconstruct a decision and agree on who can read the notes and when to delete them. The unit of review is a handoff. Staff performance stays outside the study.
+I’d ask permission to observe dispatchers across shifts. I’d agree on who could read the notes and when to delete them, then record only what I needed to reconstruct each decision. The unit of review is a handoff. Staff performance stays outside the study.
 
 1. **Open coding.** Ask people to walk through recent matches, corrections and ordinary successes. Label actions in their words. “Checking what the last shift saw” could cover several reasons for reopening a scan. Keep the [six faults used to test the judge](https://github.com/driftframestudios/code-to-score/blob/main/runbooks/judge.md) apart from these first observations.
 2. **Constant comparison.** Compare one incident with the next. Write a memo about a possible explanation, the evidence for it and a case that challenges it. A dispatcher who sees the scan and still phones the depot could point to a conflicting departure time.
 3. **Theoretical sampling.** Seek the next cases that could change that explanation. Compare shifts with the scan visible, sites with amended bookings and handoffs that went smoothly. In axial coding, connect the conditions, action and consequence. Review the explanation with staff and document remaining disagreements and what new cases still change.
 
-This draws on [Tie, Birks and Francis on grounded theory](https://journals.sagepub.com/doi/10.1177/2050312118822927). A set of labels alone would tell me little about why a second check becomes necessary.
+This draws on [Chun Tie, Birks and Francis on grounded theory](https://journals.sagepub.com/doi/10.1177/2050312118822927). A set of labels alone would tell me little about why a second check becomes necessary.
 
 ## Turn an observation into a release decision
 
