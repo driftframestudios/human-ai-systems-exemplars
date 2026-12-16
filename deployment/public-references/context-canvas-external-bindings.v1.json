@@ -2010,6 +2010,24 @@
       "selection_basis": "See how the same briefs reach three request formats"
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RESULTS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/listen-before-routing.md#compare-a-complete-phrase",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare each request with the effect the model chose"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOUNDCHECK",
+      "url": "https://github.com/driftframestudios/code-to-score/pull/238",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how the browser test keeps each run separate"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PHRASES",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/phrase-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Count the pitches available after fitting each phrase to the chords"
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SCHEDULER",
       "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/web/song-audio.js",
       "allowed_carriers": ["anchor"],

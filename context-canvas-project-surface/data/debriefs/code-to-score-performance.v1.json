@@ -54,7 +54,7 @@
       }
     },
     "responsiveness": {
-      "description": "Switchback section five. Largest gap between callbacks on a 10 ms timer and elapsed time to observed stereo output, in milliseconds. Three local trials per route and engine. The fallback yields on the main thread.",
+      "description": "Switchback section five. Largest gap between callbacks on a 10 ms timer and elapsed time to observed stereo output, in milliseconds. Three local trials per route and engine. The fallback yields on the main thread. These first trials preceded the integrated Node build. The case study chart uses the later integrated trials.",
       "trials": [
         {
           "engine": "chromium",
@@ -129,6 +129,160 @@
           "output": 517
         }
       ]
+    },
+    "integratedPlayback": {
+      "revision": "92706e1f879b5b669e661967e7112a3e03a22a07ccbca3a2381808701a23b635",
+      "description": "Switchback section 5 at 128 BPM on the local Node build. Four fresh profiles per engine and route, alternating order. Cold is a fresh browser context. Replay is Stop then From selection in the same document. Revisit navigates to the same URL in that browser context. Gap is the longest 10 ms timer interval before a stereo analyser found absolute amplitude above 0.001 on both channels. Output is elapsed time from click to that reading. Scheduled is elapsed time to the first AudioBufferSourceNode.start call. Summary values are medians in ms except maxGap and total sound requests. The fallback disables window.Worker. Each start checked four stereo buffers against the prior release.",
+      "stereoMatches": 48,
+      "summary": [
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "phase": "cold",
+          "count": 4,
+          "gap": 12.6,
+          "output": 526.0,
+          "scheduled": 448.8,
+          "maxGap": 128.7,
+          "requests": 8
+        },
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "phase": "replay",
+          "count": 4,
+          "gap": 11.6,
+          "output": 426.2,
+          "scheduled": 349.9,
+          "maxGap": 12.1,
+          "requests": 0
+        },
+        {
+          "engine": "chromium",
+          "route": "worker",
+          "phase": "revisit",
+          "count": 4,
+          "gap": 22.1,
+          "output": 431.3,
+          "scheduled": 359.4,
+          "maxGap": 23.7,
+          "requests": 0
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "phase": "cold",
+          "count": 4,
+          "gap": 55.4,
+          "output": 571.2,
+          "scheduled": 492.1,
+          "maxGap": 63.9,
+          "requests": 4
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "phase": "replay",
+          "count": 4,
+          "gap": 78.3,
+          "output": 466.0,
+          "scheduled": 390.3,
+          "maxGap": 82.9,
+          "requests": 0
+        },
+        {
+          "engine": "chromium",
+          "route": "fallback",
+          "phase": "revisit",
+          "count": 4,
+          "gap": 56.5,
+          "output": 495.6,
+          "scheduled": 419.0,
+          "maxGap": 72.3,
+          "requests": 0
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "phase": "cold",
+          "count": 4,
+          "gap": 20.0,
+          "output": 627.5,
+          "scheduled": 554.5,
+          "maxGap": 26,
+          "requests": 8
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "phase": "replay",
+          "count": 4,
+          "gap": 13.0,
+          "output": 502.0,
+          "scheduled": 425.5,
+          "maxGap": 16,
+          "requests": 0
+        },
+        {
+          "engine": "webkit",
+          "route": "worker",
+          "phase": "revisit",
+          "count": 4,
+          "gap": 17.0,
+          "output": 527.0,
+          "scheduled": 449.0,
+          "maxGap": 27,
+          "requests": 0
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "phase": "cold",
+          "count": 4,
+          "gap": 78.0,
+          "output": 752.5,
+          "scheduled": 680.0,
+          "maxGap": 110,
+          "requests": 4
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "phase": "replay",
+          "count": 4,
+          "gap": 127.0,
+          "output": 524.0,
+          "scheduled": 450.5,
+          "maxGap": 134,
+          "requests": 0
+        },
+        {
+          "engine": "webkit",
+          "route": "fallback",
+          "phase": "revisit",
+          "count": 4,
+          "gap": 78.0,
+          "output": 518.5,
+          "scheduled": 445.5,
+          "maxGap": 80,
+          "requests": 0
+        }
+      ]
+    },
+    "cacheUpgrade": {
+      "description": "Local Node builds in Chromium and WebKit at 390 CSS pixels. Keep the previous tab open. Play Lead sounds and Free Play after changing the server build, revisit, then roll back. Counts per engine. Public cache behavior requires a separate check after deployment.",
+      "verifiedScriptPaths": 71,
+      "legacyNames": 13,
+      "legacyWithMatchingVersion": 13,
+      "staleVersion": {
+        "count": 13,
+        "passes": 2,
+        "status": 409,
+        "cacheControl": "no-store"
+      },
+      "newSoundRequests": 5,
+      "revisitSoundRequests": 0,
+      "stereoMatchedAfterRollback": true
     }
   },
   "localInferenceFixtures": {
@@ -182,6 +336,287 @@
       "nextBarPerEngine": 9,
       "guardMs": 90,
       "proposedP90Ms": 800
+    },
+    "inputBytesForFourBriefs": {
+      "freePlay": {
+        "llama": 9772,
+        "compact": 6238,
+        "clef-flash": 7274
+      },
+      "arrangement": {
+        "llama": 13587,
+        "compact": 8806,
+        "clef-flash": 8001
+      }
+    },
+    "fixturePlansAccepted": 24,
+    "callsPerPlan": 1,
+    "availablePitches": {
+      "description": "The offline phrase study counted the four fitted pitches and the pickup into bar two. The Echo call uses zero-based eighth notes. Each seed offers eight shapes to compact Llama or Clef Flash. The result counts options, independent of which one a model might select.",
+      "seeds": 65536,
+      "call": [
+        0,
+        3,
+        6
+      ],
+      "tonic": "F",
+      "mode": "Dorian",
+      "harmony": "Orbit",
+      "transition": "Echo",
+      "articulation": "Slide",
+      "rhythm": "Syncopated",
+      "shapes": 4096,
+      "pitches": 837,
+      "perRequest": {
+        "7": 664,
+        "8": 64872
+      }
+    },
+    "instrumentDelay": {
+      "description": "Two consecutive Free Play drops per engine in a local signed relay rehearsal with simulated compact Llama. The first Silk request waited an extra 2,050 ms. The player reused the loaded voice on the second request. Times to check start at dispatch. Times to queue start at button press. Bar 1 means the next downbeat.",
+      "providerDelayMs": 60,
+      "addedFirstLoadMs": 2050,
+      "trials": [
+        {
+          "engine": "chromium",
+          "voice": "held",
+          "checkMs": 65,
+          "pressToCueMs": 2169,
+          "barAfterPress": 2
+        },
+        {
+          "engine": "chromium",
+          "voice": "ready",
+          "checkMs": 64,
+          "pressToCueMs": 79,
+          "barAfterPress": 1
+        },
+        {
+          "engine": "webkit",
+          "voice": "held",
+          "checkMs": 73,
+          "pressToCueMs": 2202,
+          "barAfterPress": 2
+        },
+        {
+          "engine": "webkit",
+          "voice": "ready",
+          "checkMs": 64,
+          "pressToCueMs": 99,
+          "barAfterPress": 1
+        }
+      ]
+    },
+    "soundcheck": {
+      "revision": "380efb9f3e81821289e3f6881c2b50ab5fa87edd84ee57e14de51c3ddfbd0056",
+      "engines": [
+        "Chromium",
+        "WebKit"
+      ],
+      "test": "tools/first-edit.cjs",
+      "observation": "Repeat a successful local soundcheck with the same model between two eligible drops. The new comparison starts empty. Its first eligible drop counts once. A scan, cancellation or failed soundcheck preserves the active comparison."
     }
+  },
+  "livePhraseStudy": {
+    "description": "Eight synthetic briefs on December 15, 2026. The local Worker handler made one live inference request per route and brief, rotating the starting route. Times include the Cloudflare API round trip and validation. Browser preparation, public relay and playback were outside this test.",
+    "revision": "bf1afc9edf23ecb1b6304d54e07c80da9f6399872da008779b447c2395efbe8a",
+    "script": "tools/figure-study.mjs",
+    "models": {
+      "llama": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "compact": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "clef-flash": "@cf/cloudflare/clef-flash"
+    },
+    "criteria": "Match the named effect on six briefs. The two open briefs count toward durations and accepted plans only. A timeout counts as a missed target. The elapsed median covers accepted plans. Token totals compare the seven briefs where both Llama requests returned. Flash supplied no token counts.",
+    "summary": {
+      "llama": {
+        "accepted": 7,
+        "completedMedianMs": 2028,
+        "matched": 3
+      },
+      "compact": {
+        "accepted": 8,
+        "completedMedianMs": 1577.5,
+        "matched": 3
+      },
+      "clef-flash": {
+        "accepted": 8,
+        "completedMedianMs": 160.0,
+        "matched": 6
+      }
+    },
+    "pairedPromptTokens": {
+      "llama": 3536,
+      "compact": 1970
+    },
+    "trials": [
+      {
+        "brief": "echo",
+        "area": "Free Play",
+        "target": "Echo",
+        "llama": {
+          "ms": 2772,
+          "effect": "Echo",
+          "inputTokens": 467,
+          "outputTokens": 46
+        },
+        "compact": {
+          "ms": 1266,
+          "effect": "Rewind",
+          "inputTokens": 283,
+          "outputTokens": 41
+        },
+        "clef-flash": {
+          "ms": 141,
+          "effect": "Echo"
+        }
+      },
+      {
+        "brief": "kit",
+        "area": "Free Play",
+        "target": "Half-time",
+        "llama": {
+          "ms": 2327,
+          "effect": "Fake-out",
+          "inputTokens": 477,
+          "outputTokens": 48
+        },
+        "compact": {
+          "ms": 1440,
+          "effect": "Echo",
+          "inputTokens": 282,
+          "outputTokens": 39
+        },
+        "clef-flash": {
+          "ms": 298,
+          "effect": "Half-time"
+        }
+      },
+      {
+        "brief": "air",
+        "area": "Free Play",
+        "target": "Air",
+        "llama": {
+          "ms": 1539,
+          "effect": "Half-time",
+          "inputTokens": 473,
+          "outputTokens": 46
+        },
+        "compact": {
+          "ms": 1864,
+          "effect": "Half-time",
+          "inputTokens": 278,
+          "outputTokens": 42
+        },
+        "clef-flash": {
+          "ms": 151,
+          "effect": "Air"
+        }
+      },
+      {
+        "brief": "swerve",
+        "area": "Free Play",
+        "target": null,
+        "llama": {
+          "ms": 1542,
+          "effect": "Air",
+          "inputTokens": 471,
+          "outputTokens": 46
+        },
+        "compact": {
+          "ms": 1580,
+          "effect": "Air",
+          "inputTokens": 276,
+          "outputTokens": 39
+        },
+        "clef-flash": {
+          "ms": 360,
+          "effect": "Roll"
+        }
+      },
+      {
+        "brief": "cascade",
+        "area": "Arrangement",
+        "target": "Glass cascade",
+        "llama": {
+          "ms": 3964,
+          "effect": "Glass cascade",
+          "inputTokens": 513,
+          "outputTokens": 45
+        },
+        "compact": {
+          "ms": 1734,
+          "effect": "Glass cascade",
+          "inputTokens": 287,
+          "outputTokens": 38
+        },
+        "clef-flash": {
+          "ms": 168,
+          "effect": "Glass cascade"
+        }
+      },
+      {
+        "brief": "low",
+        "area": "Arrangement",
+        "target": "Undertow",
+        "llama": {
+          "ms": 2028,
+          "effect": "Undertow",
+          "inputTokens": 568,
+          "outputTokens": 55
+        },
+        "compact": {
+          "ms": 1575,
+          "effect": "Undertow",
+          "inputTokens": 282,
+          "outputTokens": 48
+        },
+        "clef-flash": {
+          "ms": 216,
+          "effect": "Undertow"
+        }
+      },
+      {
+        "brief": "double",
+        "area": "Arrangement",
+        "target": "Double tide",
+        "llama": {
+          "ms": 15002,
+          "effect": null,
+          "stop": "deadline"
+        },
+        "compact": {
+          "ms": 1534,
+          "effect": "Double tide",
+          "inputTokens": 287,
+          "outputTokens": 50
+        },
+        "clef-flash": {
+          "ms": 140,
+          "effect": "Double tide"
+        }
+      },
+      {
+        "brief": "night",
+        "area": "Arrangement",
+        "target": null,
+        "llama": {
+          "ms": 1844,
+          "effect": "Afterimage",
+          "inputTokens": 567,
+          "outputTokens": 53
+        },
+        "compact": {
+          "ms": 2205,
+          "effect": "Pressure wave",
+          "inputTokens": 282,
+          "outputTokens": 49
+        },
+        "clef-flash": {
+          "ms": 152,
+          "effect": "Undertow"
+        }
+      }
+    ],
+    "inputLimits": "The test omitted the browser style hint. Cascade and double used Cirrus in 4/4. The tape uses 6/8."
   }
 }
