@@ -12,7 +12,7 @@ The preview plays 66 and 69 together. The original still plays 64 and 67. The ri
 
 A shallow copy shares the original children. If the phrases were lists and the preview changed a list item directly, replay could change too. Prefer a replacement tuple here. A dictionary keyed by step alone would overwrite a simultaneous pitch.
 
-For the [Impact Map narrative](../../../../collaboration/impact-map-visual-variants/movie/), pass the edited sequence explicitly to the planner. Keep the default available for replay.
+For the [Impact Map narrative](https://github.com/driftframestudios/human-ai-systems-exemplars/blob/6cab6d3f56ab94f8af2f4b0a8579d4ff2bd7e2e9/collaboration/impact-map-visual-variants/movie/narrative_score.py), run the example from the directory containing `narrative_score.py` and pass the edited sequence to the planner. Keep the default available for replay.
 
 ```py
 from dataclasses import replace

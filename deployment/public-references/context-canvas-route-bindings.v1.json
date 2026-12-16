@@ -2415,6 +2415,21 @@
       "selection_basis": "The repository skill publication selection includes this public-ready source package."
     },
     {
+      "token": "PUBLIC_URL_SKILL_AUDITION_A_PALETTE",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "audition-a-palette"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/audition-a-palette/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
       "token": "PUBLIC_URL_SKILL_AUDIT_ANTHROPOMORPHIC_CUES",
       "authority_class": "skill",
       "role": "skill_retrieval",
@@ -2823,6 +2838,36 @@
       },
       "fragment": null,
       "expected_url": "https://schemas.radiantnull.com/skills/proportionate-writing/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PYTHON_DECISION_AND_DATA_DESIGN",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "python-decision-and-data-design"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/python-decision-and-data-design/",
+      "allowed_carriers": [
+        "anchor"
+      ],
+      "selection_basis": "GitHub Pages generates a visitor-readable page for this selected public skill."
+    },
+    {
+      "token": "PUBLIC_URL_SKILL_PYTHON_MEDIA_TIMING",
+      "authority_class": "skill",
+      "role": "skill_pages_html",
+      "owner": {
+        "type": "skill_publication_selection",
+        "skill_name": "python-media-timing"
+      },
+      "fragment": null,
+      "expected_url": "https://schemas.radiantnull.com/skills/python-media-timing/",
       "allowed_carriers": [
         "anchor"
       ],
