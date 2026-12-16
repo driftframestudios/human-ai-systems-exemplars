@@ -2043,7 +2043,235 @@
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY",
       "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/planning/audible-patterns/code-to-score-study.md",
       "allowed_carriers": ["anchor"],
-      "selection_basis": "Read the proposed listening, learning and field studies"
+      "selection_basis": "Read the proposed evaluation and field research design"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PAIRING",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/audible-patterns/pairing.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare streaming and validation before playback in Python"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOSTED",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/runbooks/cloudflare.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how the studio connects to Cloudflare Workers AI"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_START",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/README.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Build and run the studio from the repository"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ATLAS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/atlas.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare a slice with a rotation of the same notes"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ROUTING",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/routing.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Follow a generator through two routing strategies"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CONTRIBUTING",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/CONTRIBUTING.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Run one example or check the application after a change"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILLS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/LLMS.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Choose a skill by the question a reviewer needs to answer"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_REHEARSE_A_CHANGE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/.agents/skills/rehearse-a-change/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Locate the first changed event and check a neighbor"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_REVIEW_A_PROPOSAL",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/.agents/skills/review-a-proposal/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check scope, permissions and the saved revision"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_TEACH_A_PYTHON_DECISION",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/.agents/skills/teach-a-python-decision/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Test a change to one input in an executable example"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SEARCH",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/search.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the position returned by a search for four notes"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DOCTEST_COMMIT",
+      "url": "https://github.com/driftframestudios/code-to-score/commit/7ba088ae4ef01d78cbda37a43588f371d0d8a9a67ae931ae8d89836c3df84742",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Review the search example alongside its test registration"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_SOUNDCHECK_A_MODEL",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/.agents/skills/soundcheck-a-model/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Distinguish the selected model, request and delivered result"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_AUDITION_A_PALETTE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/.agents/skills/audition-a-palette/SKILL.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare voices while holding timing and level steady"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DIAGNOSTICS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/diagnostics.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check active requests, elapsed time and reasons for rejection"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SCOPE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/context.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how the context budget limits which examples reach the model"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_OLLAMA",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/local_ollama.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Find the permission check at dispatch to the local model"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_REPLIES",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/inference/replies.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the type and value of every choice in the reply"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RANKING",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/ranking.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See the requests, reference answers and timing checks"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VECTOR_QUERY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/vector-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the embedding and Vectorize request"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RETRIEVAL",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/retrieval_trial.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Trace each returned ID to the permitted data and score the rankings"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_INDEX_RESULTS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/listen-before-routing.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the five search methods, response times and index costs"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SESSION",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/inference/session.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Trace model assignments and shared deadlines"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_RELAY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/hosting/relay.js",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "See how the server signs requests and reports elapsed time"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_QUOTA",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/quota.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the daily limit and single-use receipt checks"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_BUDGET",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/index.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Find the transaction that reserves capacity on Cloudflare"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_OBSERVABILITY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/wrangler.jsonc",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the Worker logging configuration"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRAJECTORY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/trajectory.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Follow LangGraph through the Python tool calls and stop conditions"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_CASES",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/judge_cases.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the judge demonstrations, calibration cases and held-out tests"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VERDICTS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/judge.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the scoring code and the correction for judge error"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STREAM_SOURCE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/stream.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the scheduling example and compare streaming with batching"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVAL_GUIDE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/EVALS.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the evaluation commands and their limits"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AUDIO_CHECK",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/listen-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the audio comparison sent to the model"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_UI_TRIAL",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/listen-phrases.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the requests captured from the interface"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_COVERAGE",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/chunk_trial.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Reproduce the chunk size and overlap comparison"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TURN_TEST",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/turn-study.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the requests and the extra call on disagreement"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MCP_TURN",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/runbooks/coordinate.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Follow the tool limits through a local session"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MIX_TOOLS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/mcp_mix.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the read-only mix tools exposed to a local client"
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_JUDGE",

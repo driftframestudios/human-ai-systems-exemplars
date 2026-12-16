@@ -19,7 +19,7 @@ Each film lasts 32 seconds. The cloud arrangement begins at 8 seconds and the lo
 | Night dye | The same rising keyboard line shifts from half-time to a kick on every beat. | −14.0 | −3.6 |
 | Cirrus | Four guitar plucks become ten over two bars. | −14.1 | −3.4 |
 | Slipstream | Eight falling plucks stay in place while the backbeat slows down. | −14.0 | −3.6 |
-| Violet hour | The second keyboard part leaves six more spaces for a singer. | −14.0 | −3.6 |
+| Violet hour | The first response contains eight notes and the second contains two. | −14.0 | −3.6 |
 
 The five MP4s use 1,280 × 720 frames at 24 fps and 48 kHz stereo. FFmpeg measured the decoded audio with its EBU R128 meter. Each WebP poster comes from the movie at 1 second, before the title slides aside. FFmpeg 9.0.2 decoded the frame. cwebp 1.6.0 encoded it at quality 92 with method 6, sharp YUV and metadata stripped.
 
