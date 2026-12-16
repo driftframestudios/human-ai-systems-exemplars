@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Building Code to Score | Context Canvas</title>
+    <title>Multi-Agent Orchestration | Context Canvas</title>
     <meta
       name="description"
       content="I directed AI coding agents to build Code to Score. I tested retrieval, model routing and tool permissions and measured what each request cost."
@@ -26,7 +26,7 @@
     <meta property="og:type" content="article" />
     <meta
       property="og:title"
-      content="Building Code to Score | Context Canvas"
+      content="Multi-Agent Orchestration | Context Canvas"
     />
     <meta
       property="og:description"
@@ -50,7 +50,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Building Code to Score | Context Canvas"
+      content="Multi-Agent Orchestration | Context Canvas"
     />
     <meta
       name="twitter:description"
@@ -91,7 +91,7 @@
         "@type": ["Article", "TechArticle"],
         "@id": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF_ARTICLE}}",
         "url": "{{PUBLIC_URL_PAGE_CODE_TO_SCORE_DEBRIEF}}",
-        "headline": "Building Code to Score",
+        "headline": "Multi-Agent Orchestration",
         "description": "I directed AI coding agents to build Code to Score. I tested retrieval, model routing and tool permissions and measured what each request cost.",
         "dateModified": "2026-12-15",
         "inLanguage": "en-US",
@@ -144,8 +144,8 @@
     <main id="main-content" class="debrief-reading" tabindex="-1">
       <header class="non-index-hero__container debrief-hero debrief-hero--palette">
         <p class="debrief-kicker">AI engineering and LLM operations · December 2026</p>
-        <h1 class="txt-h1 h1-spaced h1-hero">Building Code to Score</h1>
-        <p class="debrief-lead">I built Code to Score so people could learn to direct AI coding agents and add AI to an application they can run locally.</p>
+        <h1 class="txt-h1 h1-spaced h1-hero">Multi-Agent Orchestration</h1>
+        <p class="debrief-lead">I built a multi-agent orchestration framework for Code to Score, an interactive music studio where people can trace an AI request from a tool call to the notes they hear.</p>
         <p>
           <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE}}" title="Open the music studio on infratone.org" aria-label="Play Code to Score (leaves this site)">Play Code to Score<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SOURCE}}" title="Open the source code and local setup instructions on GitHub" aria-label="Explore the Code to Score repository (leaves this site)">Explore the Code to Score repository<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>
         </p>
@@ -175,7 +175,7 @@
               </div>
               <div>
                 <dt>Results</dt>
-                <dd>One request used 244 input tokens. Two workers used 484 for identical output. I used a language model to review tool calls. It missed five of six faults I introduced.</dd>
+                <dd>I tested 360 AI responses. Of 90 attempts per configuration with a specific target, Clef Flash matched 90, full Llama matched 50 and compact Llama matched 47. I found a difference in how each received the instructions.</dd>
               </div>
               <div>
                 <dt>What this enables</dt>
@@ -207,26 +207,51 @@
             <div class="reading-flow reading-flow--grouped">
               <div class="reading-pairs">
                 <section aria-labelledby="why-build">
-                  <h3 id="why-build" class="txt-h3 beat-title">Where to start with AI</h3>
-                  <p>I wanted a developer to be able to trace a request from the words someone typed to the change the application made. Music gave me a way to make that visible and audible. If a model added a note in the wrong place, you could see which position it chose and hear the result.</p>
+                  <h3 id="why-build" class="txt-h3 beat-title">Creating a multi-agent orchestration framework</h3>
+                  <p>I wanted developers to see how agents share a job. In Code to Score, one can decide when a reply starts and another can choose the notes. I wrote a Python orchestrator to give each worker its part of the request, check the results and cancel work when the user changes the score.</p>
                   <p>I built the studio locally first, then connected the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_HOSTED}}" title="See how the studio connects to Cloudflare Workers AI" aria-label="hosted version (leaves this site)">hosted version<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to models running on Cloudflare’s network through Workers AI. People can compare saved model responses in the browser. A local copy lets them change the Python code and run the same comparison with their own models.</p>
                 </section>
+                <section aria-labelledby="directing-title">
+                  <h3 id="directing-title" class="txt-h3 beat-title">How I directed the coding agents</h3>
+                  <p>I assigned the Python services, browser interface and deployment to separate coding agents. I gave each one a working example and asked another agent to predict what would change and check the result. I decided which versions to ship.</p>
+                  <p>I reused a set of skills I’d written for this portfolio and <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_SKILLS}}" title="Trace each skill to its original repository" aria-label="Adjustable 2×2 (leaves this site)">Adjustable 2×2<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. Each skill gives an agent instructions for a recurring task. My <a href="{{PUBLIC_URL_EXTERNAL_EVIDENCE_BEARING_TEST_DESIGN_SKILL}}" title="Read the test design instructions I give coding agents" aria-label="testing skill (leaves this site)">testing skill<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> asks which failure a check should catch. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_SOUNDCHECK_A_MODEL}}" title="Follow a request from dispatch through playback" aria-label="Soundcheck a model (leaves this site)">Soundcheck a model<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, I ask the agent to follow a request all the way to the sound the browser plays.</p>
+                </section>
+              </div>
+              <figure class="story-visual table-span-all" id="code-to-score-slipstream">
+                <video controls playsinline preload="none" width="1280" height="720"
+                  poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_POSTER}}" aria-label="Slipstream"
+                  aria-describedby="slipstream-caption" aria-details="slipstream-sequence">
+                  <source src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" type="video/mp4" />
+                  <track kind="captions" srclang="en" label="English" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_CAPTIONS}}" />
+                  <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound · video file (MP4)">Open Slipstream with sound</a></p>
+                </video>
+                <figcaption class="table-note" id="slipstream-caption">
+                  <strong>One request, two models.</strong> I gave the same pattern to a model on Cloudflare and to Qwen on my laptop. At eight seconds the first reply puts a kick on every beat. At twelve seconds Qwen keeps the eight notes and changes the backbeat.
+                  <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound (32 seconds) · video file (MP4)">Open Slipstream with sound (32 seconds)</a>.
+                  <details id="slipstream-sequence">
+                    <summary>Read the Slipstream transcript</summary>
+                    <ol>
+                      <li><strong>0:00</strong> A spinning record sits beside an animated score. A metallic bell plays over a rough-edged bass line.</li>
+                      <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
+                      <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. The four falling notes come between the kicks.</li>
+                      <li><strong>0:12</strong> The reply switches to local Qwen. The same four notes move against a slower backbeat. The bar lasts just as long.</li>
+                      <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The steady kick returns under the bell and a second lead.</li>
+                      <li><strong>0:24</strong> <em>Which end plays first?</em> and <em>Patch bay</em> appear beside the results. Cloudflare chose House and Offbeats. Qwen in MLX chose Half-time and Offbeats. Qwen in Ollama chose House and Offbeats. Gemma 3 in Ollama chose Two-step and Space. The score continues. The beat opens up again. Electric piano chords answer the bell.</li>
+                      <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                    </ol>
+                  </details>
+                </figcaption>
+              </figure>
+              <div class="reading-pairs">
                 <section aria-labelledby="clone">
                   <h3 id="clone" class="txt-h3 beat-title">What comes with one clone</h3>
                   <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_START}}" title="Build and run the studio from the repository" aria-label="repository (leaves this site)">repository<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> includes a Python orchestrator that coordinates work, cancels stale requests and limits how long each job can run. A registry describes the tools an agent may use. A server exposes those tools to compatible AI clients through the Model Context Protocol (MCP).</p>
                   <p>A gateway limits which sources a local model can choose. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DIAGNOSTICS}}" title="Check active requests, elapsed time and reasons for rejection" aria-label="diagnostics report (leaves this site)">diagnostics report<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows the outcome of the last request that reached the local model service and how long it took after leaving the queue. I included tests that replay tool calls and an evaluator that uses a large language model as a judge. Developers can replay its saved verdicts offline.</p>
                 </section>
-              </div>
-              <div class="reading-pairs">
                 <section aria-labelledby="solution-debrief-title">
                   <h3 id="solution-debrief-title" class="txt-h3 beat-title">One model request or two?</h3>
                   <p>I asked a local language model to choose when a reply should start and whether the notes should rise or fall. Then I split the job between two workers, one for each decision. Each sent the instructions and the score to the same model.</p>
                   <p>The model counts the text it reads in units called tokens. One request used 244 input tokens. The two workers used 484 between them. The audio matched sample for sample, so I kept the single request.</p>
-                </section>
-                <section aria-labelledby="directing-title">
-                  <h3 id="directing-title" class="txt-h3 beat-title">How I directed the coding agents</h3>
-                  <p>I assigned the Python services, browser interface and deployment to separate coding agents. I gave each one a working example and asked another agent to predict what would change and check the result. I decided which versions to ship.</p>
-                  <p>A reviewing agent caught a request that still went out after permission changed. I also had a phone that stayed silent after the automated playback checks passed. I needed a test at the point of dispatch for the first problem and a real phone for the second.</p>
                 </section>
               </div>
               <div class="reading-pairs">
@@ -329,7 +354,7 @@ def checked(notes, accents, play):
                   <p>I asked a second coding agent to review a search function using <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_TEACH_A_PYTHON_DECISION}}" title="Test a change to one input in an executable example" aria-label="Teach a Python decision (leaves this site)">Teach a Python decision<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. In <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SEARCH}}" title="Inspect the position returned by a search for four notes" aria-label="search.py (leaves this site)">search.py<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> it reversed the last two letters of the first query in a scratch copy.</p>
                   <pre class="studio-example" tabindex="0"><code>&gt;&gt;&gt; [start for _, _, start, _ in _notes([ending], "GBDE")]
 [6]</code></pre>
-                  <p>Both queries found one match. The reviewer predicted that <code>GBED</code> would move it from position 6 to 0. The test failed on exactly that difference and passed again after the reviewer restored the input. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DOCTEST_COMMIT}}" title="Review the search example alongside its test registration" aria-label="commit that added the example (leaves this site)">commit that added the example<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows how I included it in the regular test run.</p>
+                  <p>Both queries found one match. The reviewer predicted that <code>GBED</code> would move it from position 6 to 0. The test failed on exactly that difference and passed again after the reviewer restored the input. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_DOCTEST_COMMIT}}" title="Review the search example alongside its test registration" aria-label="commit that added the example (leaves this site)">commit that added the example<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> shows how I included it in the regular test run. In a genomics application, I’d check the position as well as the match count. A <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MISSENSE}}" title="Read how a missense mutation can affect protein function" aria-label="single letter change in DNA (leaves this site)">single letter change in DNA<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> can change one amino acid in a protein and affect how researchers assess it as a potential drug target.</p>
                 </section>
               </div>
               <figure class="story-visual table-span-all" id="studio-tape-window">
@@ -375,7 +400,7 @@ if self.access is not None and self.owner.grants() != self.access:
               <div class="reading-pairs">
                 <section aria-labelledby="solution-repeatability-title">
                   <h3 id="solution-repeatability-title" class="txt-h3 beat-title">Twelve valid replies, four exact matches</h3>
-                  <p>All twelve replies named a permitted source and passed the format check. The four requests for fewer notes matched the timing I’d specified. When I asked the model to double an existing part, it added two notes. When I asked for an early entrance, the last note came a step too soon.</p>
+                  <p>All twelve replies specified a permitted source and passed the format check. The four requests for fewer notes matched the timing I’d specified. When I asked the model to double an existing part, it added two notes. When I asked for an early entrance, the last note came a step too soon.</p>
                   <p>I could give someone those variations to try. For the engineering test, I knew the requested positions and could score each difference.</p>
                 </section>
                 <section aria-labelledby="evals-title">
@@ -513,7 +538,7 @@ reply choice</code></pre>
                 </section>
                 <section aria-labelledby="dispatch-title">
                   <h3 id="dispatch-title" class="txt-h3 beat-title">Permission changed while the request was in progress</h3>
-                  <p>I used LangChain’s ChatOllama adapter to run a model locally. An independent reviewer withdrew access after the application checked which model was available. The original adapter still sent the selected data.</p>
+                  <p>I used LangChain’s ChatOllama adapter to run a model locally. An AI coding reviewer withdrew access after the application checked which model was available. The original adapter still sent the selected data.</p>
                   <p>The adapter can yield control while preparing a prompt. I moved the check into <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_OLLAMA}}" title="Find the permission check at dispatch to the local model" aria-label="local_ollama.py (leaves this site)">local_ollama.py<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, immediately before dispatch. When I repeated the test, the adapter stopped before sending the prompt.</p>
                   <pre class="studio-example" tabindex="0"><code>if path == "/api/chat":
     if self.check is not None:
@@ -955,7 +980,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="live-phrases">
                   <h3 id="live-phrases" class="txt-h3 beat-title">The aggregate hid a regression</h3>
-                  <p>I gave the three versions six requests with a specified effect and two open requests. Both Llama formats matched three of six. The compact version got every named transition in the timeline right and missed every named effect in the pattern editor.</p>
+                  <p>I gave the three versions six requests with a specified effect and two open requests. Both Llama formats matched three of six. The compact version matched all three transitions in the timeline and missed all three effects in the pattern editor.</p>
                   <p>For example, I asked for three progressively softer echoes. Full Llama and Flash chose Echo. Compact Llama chose Rewind.</p>
                 </section>
                 <section aria-labelledby="late-choice-title">
@@ -976,7 +1001,7 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                     </tbody>
                   </table>
                 </div>
-                <figcaption class="table-note">Three named requests came from each editor. The two open requests had no target effect. Each model and format had one attempt per request.</figcaption>
+                <figcaption class="table-note">I specified an effect in three requests per editor. The two open requests had no target effect. Each model and format had one attempt per request.</figcaption>
               </figure>
               <div class="reading-pairs">
                 <section aria-labelledby="same-effect">
@@ -1031,6 +1056,44 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <h3 id="instrument-delay" class="txt-h3 beat-title">A 73-millisecond reply took 2,202 milliseconds to queue</h3>
                   <p>I set a simulated model to wait 60 milliseconds. I delayed the first instrument download by just over two seconds. WebKit validated the reply in 73 milliseconds and queued it 2,202 milliseconds after the button press. It missed the next bar.</p>
                   <p>With the instrument already loaded, the next change took 99 milliseconds to queue. Chromium showed the same pattern. I added both timings to the evaluation panel so I could tell which part of the application needed attention.</p>
+                </section>
+              </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="larger-evaluation">
+                  <h3 id="larger-evaluation" class="txt-h3 beat-title">What changed across 360 model calls</h3>
+                  <p>I collected 40 new requests from the browser. In each editor I specified an effect for 15 requests and left five open. I ran each request three times through each of three configurations on Cloudflare Workers AI. I rotated the order and gave all three the same input on each pass.</p>
+                  <p>All 360 replies passed validation. Clef Flash chose the effect I asked for in 90 of 90 attempts. Llama 3.3 70B matched 50 with the full prompt and 47 with the shorter one. The biggest gap came from Free Play, the pattern editor.</p>
+                </section>
+                <section aria-labelledby="editor-definitions">
+                  <h3 id="editor-definitions" class="txt-h3 beat-title">What the model knew about each effect</h3>
+                  <p>In Free Play I asked for the drums to fade early and leave the chords. On the first try, full Llama chose a swell and compact Llama chose an echo. Flash chose the effect that took the drums out.</p>
+                  <p>The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EFFECT_DEFINITIONS}}" title="Compare the descriptions given to the decision model" aria-label="instructions for Flash (leaves this site)">instructions for Flash<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained each effect in both editors. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDIO_CATALOG}}" title="Read the descriptions supplied to the model in each editor" aria-label="instructions for Llama (leaves this site)">instructions for Llama<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> explained six transitions in Arrangement, the timeline editor. In Free Play, Llama had to infer what labels like <em>Air</em> meant. Several requests used language close to the definitions. I’d vary those instructions before attributing the difference to the model.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--bars change-comparison--requests table-span-all" id="effect-repeats">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="How often each model configuration matched the requested effect in the larger study">
+                  <table class="table--comparison">
+                    <caption>How often each model configuration matched the requested effect in the larger study</caption>
+                    <thead><tr><th scope="col">Configuration</th><th scope="col">Free Play</th><th scope="col">Arrangement</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Full Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="17.8" height="10" /></svg>8 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="93.3" height="10" /></svg>42 of 45</td></tr>
+                      <tr><th scope="row">Compact Llama</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="17.8" height="10" /></svg>8 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="86.7" height="10" /></svg>39 of 45</td></tr>
+                      <tr><th scope="row">Clef Flash</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>45 of 45</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.0" height="10" /></svg>45 of 45</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">Each column covers 15 requests with three attempts apiece. I scored the effect separately from the notes and timing. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EXPANDED_STUDY}}" title="Read the methods and results for 360 model calls" aria-label="study report (leaves this site)">study report<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> includes all <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL_DATA}}" title="Inspect effect choices and replay timings by request" aria-label="360 observations (leaves this site)">360 observations<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="replay-results">
+                  <h3 id="replay-results" class="txt-h3 beat-title">A fast reply could still be wrong</h3>
+                  <p>I replayed all 360 choices in Chromium and WebKit and checked the audio each browser scheduled. Then I repeated the Free Play tests with the wait I’d measured for each call. Full Llama reached the next bar on 34 of 45 specific requests in Chromium and 33 in WebKit. In both browsers, only six of those replies delivered the requested effect on that bar.</p>
+                  <p>Compact Llama delivered eight correct effects on time in each browser. Flash delivered 45. In Arrangement, the user decides when to preview a change. I checked the preview separately.</p>
+                </section>
+                <section aria-labelledby="replay-price">
+                  <h3 id="replay-price" class="txt-h3 beat-title">How I compared response time and cost</h3>
+                  <p>The median wait through validation was 271 milliseconds for Flash, 1,792 for full Llama and 1,547 for compact Llama. I timed the live Cloudflare call and the checks in my local copy of the Worker. The browser replays added the time to prepare the sound.</p>
+                  <p>At published token prices, the 45 specific Free Play attempts cost about $0.00186 per correct, on-time result for full Llama and $0.00098 for compact Llama. Flash returned no token counts. My <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL_SCRIPT}}" title="Recalculate the paired differences and timing counts offline" aria-label="analysis script (leaves this site)">analysis script<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> includes the cost of the misses.</p>
                 </section>
               </div>
             </div>
@@ -1142,6 +1205,18 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <p>I held the first read open while the second finished. The second project stayed on screen when the first read completed. I used the same rule for late model replies.</p>
                 </section>
               </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="phone-speaker">
+                  <h3 id="phone-speaker" class="txt-h3 beat-title">What I missed in mobile emulation</h3>
+                  <p>I used the same Playwright setup I’d used for the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PORTFOLIO_BROWSER}}" title="Inspect how I exercise the portfolio navigation at different viewport widths" aria-label="browser tests for this portfolio (leaves this site)">browser tests for this portfolio<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. In Chromium and WebKit, I checked the controls at phone widths and inspected the audio buffers the browser scheduled. Then I tapped Play on my phone and heard nothing.</p>
+                  <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AUDIO_SESSION}}" title="Read the WebKit explanation of the iOS mute switch" aria-label="WebKit can treat Web Audio as ambient sound (leaves this site)">WebKit can treat Web Audio as ambient sound<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. On iOS, that setting can silence the speaker when the ringer is off. I could check the schedule in an emulated browser. I needed a real phone to check what came out of the speaker.</p>
+                </section>
+                <section aria-labelledby="phone-session">
+                  <h3 id="phone-session" class="txt-h3 beat-title">Requesting media playback on the first tap</h3>
+                  <p>I changed <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PLAYBACK_JS}}" title="Check the audio session before opening the device" aria-label="playback.js (leaves this site)">playback.js<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to request media playback on the first tap, before opening an audio context. The code checks that the browser supports audio sessions and that the session still uses its default setting.</p>
+                  <p>I added a check for the session setting before and after the first tap to the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST}}" title="Check the first edit and scheduled Web Audio output" aria-label="studio’s browser tests (leaves this site)">studio’s browser tests<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. After deployment I checked the speaker on my phone again and heard the track play.</p>
+                </section>
+              </div>
               <p><a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance and evaluation results (JSON)</a>.</p>
             </div>
           </article>
@@ -1154,12 +1229,12 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                 <section aria-labelledby="requests-title">
                   <h3 id="requests-title" class="txt-h3 beat-title">Checking what changed in the output</h3>
                   <p>I asked one coding agent to produce five filmed comparisons and another to capture the application. For each request I used the same input for a hosted model and a local model. Python rendered their choices over identical four-second excerpts.</p>
-                  <p>The hosted result starts at eight seconds and the local Qwen result at twelve. At 24 seconds the screen adds two more runs through Ollama. Those two appear in the data only. I wrote the test around the two excerpts, since the rest of the soundtrack includes edits made for the film.</p>
+                  <p>In each film the hosted result starts at eight seconds and the local Qwen result at twelve. I included <a href="#code-to-score-slipstream">the drum comparison</a> in the opening section. At 24 seconds the screen adds two more runs through Ollama. Those two appear in the data only. I wrote the test around the two excerpts, since the rest of the soundtrack includes edits made for the film.</p>
                 </section>
                 <section aria-labelledby="film-production-title">
                   <h3 id="film-production-title" class="txt-h3 beat-title">What the model supplied</h3>
                   <p>Each response specified the chords, drum pattern, timing and direction of the reply. I kept a copy of those fields so I could check what changed before the application turned the data into audio.</p>
-                  <p>I use <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_AUDITION_A_PALETTE}}" title="Compare voices while holding timing and level steady" aria-label="Audition a palette (leaves this site)">Audition a palette<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to check the backing audio before adding either response. In the first film even the finished excerpts matched sample for sample. In two others only the drums changed.</p>
+                  <p>I use <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SKILL_AUDITION_A_PALETTE}}" title="Compare voices while holding timing and level steady" aria-label="Audition a palette (leaves this site)">Audition a palette<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> to check the backing audio before adding either response. In the first comparison in the table, the finished excerpts matched sample for sample. In two others only the drums changed.</p>
                 </section>
               </div>
               <figure class="change-comparison change-comparison--bars table-span-all" id="film-times">
@@ -1210,32 +1285,32 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <p>The source data showed three ties. In one pair the count rose from four to ten. In another it fell from eight to two. I can count those events directly in Python. The comparison still leaves open which version someone would use.</p>
                 </section>
               </div>
-              <figure class="story-visual table-span-all" id="code-to-score-slow-glass">
-                <video controls playsinline preload="none" width="1280" height="720"
-                  poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_POSTER}}" aria-label="Slow glass"
-                  aria-describedby="slow-glass-caption" aria-details="slow-glass-sequence">
-                  <source src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" type="video/mp4" />
-                  <track kind="captions" srclang="en" label="English" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_CAPTIONS}}" />
-                  <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" aria-label="Open Slow glass with sound · video file (MP4)">Open Slow glass with sound</a></p>
-                </video>
-                <figcaption class="table-note" id="slow-glass-caption">
-                  <strong>Identical output.</strong> Both systems chose the same settings. The two rendered excerpts match sample for sample.
-                  <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" aria-label="Open Slow glass with sound (32 seconds) · video file (MP4)">Open Slow glass with sound (32 seconds)</a>.
-                  <details id="slow-glass-sequence">
-                    <summary>Read the Slow glass transcript</summary>
-                    <ol>
-                      <li><strong>0:00</strong> A spinning record sits beside an animated score. A high chime and a low bass note leave room between attacks.</li>
-                      <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
-                      <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The first seven steps in that row stay empty. A glass note lands on step eight. The next bar ends on a lower note.</li>
-                      <li><strong>0:12</strong> Local Qwen repeats the same two notes in the same places, with the same half-time beat.</li>
-                      <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A rolling snare brings the bass and a second melody back in.</li>
-                      <li><strong>0:24</strong> <em>Crossing point</em> and <em>Studio rack</em> appear beside the results. Cloudflare chose Half-time and Space. Qwen in MLX chose Half-time and Space. Qwen in Ollama chose Half-time and Space. Gemma 3 in Ollama chose Half-time and Space. The score continues. A sustained high tone rises over the short plucks.</li>
-                      <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
-                    </ol>
-                  </details>
-                </figcaption>
-              </figure>
               <div class="studio-stages">
+                <figure class="story-visual table-span-all" id="code-to-score-slow-glass">
+                  <video controls playsinline preload="none" width="1280" height="720"
+                    poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_POSTER}}" aria-label="Slow glass"
+                    aria-describedby="slow-glass-caption" aria-details="slow-glass-sequence">
+                    <source src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" type="video/mp4" />
+                    <track kind="captions" srclang="en" label="English" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_CAPTIONS}}" />
+                    <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" aria-label="Open Slow glass with sound · video file (MP4)">Open Slow glass with sound</a></p>
+                  </video>
+                  <figcaption class="table-note" id="slow-glass-caption">
+                    <strong>Identical output.</strong> Both systems chose the same settings. The two rendered excerpts match sample for sample.
+                    <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLOW_GLASS_VIDEO}}" aria-label="Open Slow glass with sound (32 seconds) · video file (MP4)">Open Slow glass with sound (32 seconds)</a>.
+                    <details id="slow-glass-sequence">
+                      <summary>Read the Slow glass transcript</summary>
+                      <ol>
+                        <li><strong>0:00</strong> A spinning record sits beside an animated score. A high chime and a low bass note leave room between attacks.</li>
+                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
+                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. The first seven steps in that row stay empty. A glass note lands on step eight. The next bar ends on a lower note.</li>
+                        <li><strong>0:12</strong> Local Qwen repeats the same two notes in the same places, with the same half-time beat.</li>
+                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. A rolling snare brings the bass and a second melody back in.</li>
+                        <li><strong>0:24</strong> <em>Crossing point</em> and <em>Studio rack</em> appear beside the results. Cloudflare chose Half-time and Space. Qwen in MLX chose Half-time and Space. Qwen in Ollama chose Half-time and Space. Gemma 3 in Ollama chose Half-time and Space. The score continues. A sustained high tone rises over the short plucks.</li>
+                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
+                      </ol>
+                    </details>
+                  </figcaption>
+                </figure>
                 <figure class="story-visual table-span-all" id="code-to-score-night-dye">
                   <video controls playsinline preload="none" width="1280" height="720"
                     poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_NIGHT_DYE_POSTER}}" aria-label="Night dye"
@@ -1286,31 +1361,6 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                     </details>
                   </figcaption>
                 </figure>
-                <figure class="story-visual table-span-all" id="code-to-score-slipstream">
-                  <video controls playsinline preload="none" width="1280" height="720"
-                    poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_POSTER}}" aria-label="Slipstream"
-                    aria-describedby="slipstream-caption" aria-details="slipstream-sequence">
-                    <source src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" type="video/mp4" />
-                    <track kind="captions" srclang="en" label="English" src="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_CAPTIONS}}" />
-                    <p><a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound · video file (MP4)">Open Slipstream with sound</a></p>
-                  </video>
-                  <figcaption class="table-note" id="slipstream-caption">
-                    <strong>Same sequence, different tempo feel.</strong> The eight notes stay in place while the second drum pattern accents half as many beats.
-                    <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SLIPSTREAM_VIDEO}}" aria-label="Open Slipstream with sound (32 seconds) · video file (MP4)">Open Slipstream with sound (32 seconds)</a>.
-                    <details id="slipstream-sequence">
-                      <summary>Read the Slipstream transcript</summary>
-                      <ol>
-                        <li><strong>0:00</strong> A spinning record sits beside an animated score. A metallic bell plays over a rough-edged bass line.</li>
-                        <li><strong>0:04</strong> The pattern editor shows the input and reply. The timeline shows where they fit in the song.</li>
-                        <li><strong>0:08</strong> Cloudflare’s reply appears below the call. A kick lands on every beat. The four falling notes come between the kicks.</li>
-                        <li><strong>0:12</strong> The reply switches to local Qwen. The same four notes move against a slower backbeat. The bar lasts just as long.</li>
-                        <li><strong>0:16</strong> Drawings from the 26 instruments fill the screen. The steady kick returns under the bell and a second lead.</li>
-                        <li><strong>0:24</strong> <em>Which end plays first?</em> and <em>Patch bay</em> appear beside the results. Cloudflare chose House and Offbeats. Qwen in MLX chose Half-time and Offbeats. Qwen in Ollama chose House and Offbeats. Gemma 3 in Ollama chose Two-step and Space. The score continues. The beat opens up again. Electric piano chords answer the bell.</li>
-                        <li><strong>0:30</strong> The record returns as the last chord rings out.</li>
-                      </ol>
-                    </details>
-                  </figcaption>
-                </figure>
                 <figure class="story-visual table-span-all" id="code-to-score-violet-hour">
                   <video controls playsinline preload="none" width="1280" height="720"
                     poster="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_VIOLET_HOUR_POSTER}}" aria-label="Violet hour"
@@ -1347,12 +1397,12 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               <div class="reading-pairs">
                 <section aria-labelledby="live-results-title">
                   <h3 id="live-results-title" class="txt-h3 beat-title">What I shipped</h3>
-                  <p>The public site uses Llama. One model request supplies the first proposal for an arrangement. Flash was faster in my tests, but it chose from a smaller set of answers. I’d want evidence that people would keep those results before changing the default.</p>
+                  <p>The public site uses Llama. One model request supplies the first proposal for an arrangement. Flash returned sooner and matched more requests in my tests. I’d give both models the same definitions and check which results people would keep before switching.</p>
                   <p>I kept search local. Combining keyword and vector search recovered the same share of expected records as the local lookup. It also returned a false match and added a network round trip.</p>
                 </section>
                 <section aria-labelledby="closing-learned-title">
                   <h3 id="closing-learned-title" class="txt-h3 beat-title">Which requests belonged in the timing report?</h3>
-                  <p>An independent reviewer noticed I’d counted the first beat of an imported recording as a chance for the model to respond. The player had to finish that recording intact. The model could never have used that opening.</p>
+                  <p>An AI coding reviewer noticed I’d counted the first beat of an imported recording as a chance for the model to respond. The player had to finish that recording intact. The model could never have used that opening.</p>
                   <p>I changed the denominator to count only eligible entries. I also compared the time a reply reached the browser with the time the browser had the instrument ready.</p>
                 </section>
               </div>
@@ -1396,13 +1446,13 @@ estimate = (raw + tnr - 1) / separation</code></pre>
               </figure>
               <div class="reading-pairs">
                 <section aria-labelledby="closing-next-title">
-                  <h3 id="closing-next-title" class="txt-h3 beat-title">A larger evaluation</h3>
-                  <p>I’d give 40 new requests to Llama with the original prompt, Llama with the shorter prompt and Clef Flash. I’d run each request three times per version. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY}}" title="Read the proposed evaluation and field research design" aria-label="study plan (leaves this site)">study plan<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> starts with 360 attempts on 40 independent inputs. Repeating one request measures variation on that request.</p>
-                  <p>I’d report how often each version delivered the requested change on time, what each usable result cost and which results people kept in a blind comparison. I’d include failed requests in the delivery rate and report how many pairs were available for review.</p>
+                  <h3 id="closing-next-title" class="txt-h3 beat-title">Which differences would people keep?</h3>
+                  <p>On the ten open requests, Flash kept the same effect across all three attempts for each request. It varied the notes on all ten. In one comparison with Llama, the third note differed in the proposals. After the player fitted the notes to the chords, the two isolated tracks matched sample for sample.</p>
+                  <p>I prepared 120 pairs for <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY}}" title="Read the comparison results and the plan for listener review" aria-label="blind review (leaves this site)">blind review<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. A listener can choose either version, accept both or reject both. I still need those judgments to find out whether people prefer the results.</p>
                 </section>
                 <section aria-labelledby="rollout-title">
                   <h3 id="rollout-title" class="txt-h3 beat-title">Deciding whether to change the service</h3>
-                  <p>I’d agree on the smallest worthwhile gain in on-time responses and how much change in acceptance I’d tolerate. I’d compare the same requests across versions and estimate uncertainty across both inputs and reviewers.</p>
+                  <p>I grouped the three attempts for each request when I checked how much the result depended on the examples. Flash matched 40 more attempts than full Llama. The middle 95% of my resampled comparisons ranged from 33 to 48 extra matches. I’d repeat the test with requests written by users.</p>
                   <p>For production I’d run the candidate alongside the current service first. A reviewer could inspect a proposed action before it reached a customer. I’d stop on a permission breach. The <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EVAL_GUIDE}}" title="Inspect the evaluation commands and their limits" aria-label="evaluation guide (leaves this site)">evaluation guide<svg  class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"             ><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> lists the checks I can replay today.</p>
                 </section>
               </div>

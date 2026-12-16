@@ -1917,7 +1917,7 @@
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE",
       "url": "https://infratone.org/",
       "allowed_carriers": ["anchor"],
-      "selection_basis": "Open the playable studio from Building Code to Score."
+      "selection_basis": "Open the playable Code to Score studio."
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_ARRANGEMENT",
@@ -2043,7 +2043,7 @@
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIELD_STUDY",
       "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/planning/audible-patterns/code-to-score-study.md",
       "allowed_carriers": ["anchor"],
-      "selection_basis": "Read the proposed evaluation and field research design"
+      "selection_basis": "Read the comparison results and the plan for listener review"
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PAIRING",
@@ -2134,6 +2134,72 @@
       "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/diagnostics.md",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Check active requests, elapsed time and reasons for rejection"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_SKILLS",
+      "url": "https://github.com/driftframestudios/fractal-two-by-two/blob/main/.agents/skills/README.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Trace each skill to its original repository"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_MISSENSE",
+      "url": "https://www.genome.gov/genetics-glossary/Missense-Mutation",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read how a missense mutation can affect protein function"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PORTFOLIO_BROWSER",
+      "url": "https://github.com/driftframestudios/human-ai-systems-exemplars/blob/main/tests/context-canvas/site-navigation.browser.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect how I exercise the portfolio navigation at different viewport widths"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/first-edit.cjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the first edit and scheduled Web Audio output"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_AUDIO_SESSION",
+      "url": "https://bugs.webkit.org/show_bug.cgi?id=252746#c2",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the WebKit explanation of the iOS mute switch"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PLAYBACK_JS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/score/web/playback.js",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Check the audio session before opening the device"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EXPANDED_STUDY",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the methods and results for 360 model calls"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL_SCRIPT",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/response_study.py",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Recalculate the paired differences and timing counts offline"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_EFFECT_DEFINITIONS",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/figure.mjs",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the descriptions given to the decision model"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_STUDIO_CATALOG",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/cloudflare/catalog.json",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the descriptions supplied to the model in each editor"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_TRIAL_DATA",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.csv",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect effect choices and replay timings by request"
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SCOPE",

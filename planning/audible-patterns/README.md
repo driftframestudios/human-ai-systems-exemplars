@@ -2,7 +2,7 @@
 
 Start with a prediction. Which note will play next? Which voice will wait? What will someone hear twice if a retry goes wrong? Make the difference audible against a steady reference and visible with the sound off.
 
-[Plan a larger Code to Score study](code-to-score-study.md) to compare what played on time, which takes people kept and what they learned from the code.
+[Review the 360 Code to Score calls](code-to-score-study.md), compare what reached the next bar and plan a blind listening session.
 
 ## Replay the films
 

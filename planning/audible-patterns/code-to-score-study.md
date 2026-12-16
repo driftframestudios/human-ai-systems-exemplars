@@ -1,31 +1,40 @@
 # Which model should handle an edit?
 
-**Proposed study.** I’d change the service if it delivered more requested edits on time and people were just as willing to use them. The [timing trials](https://github.com/driftframestudios/code-to-score/blob/main/planning/listen-before-routing.md) measured the wait for a valid response. The [16 recorded pairs](https://github.com/driftframestudios/code-to-score/blob/main/planning/listen-phrases.md) let reviewers compare what played. I’d use those examples to refine the instructions and reserve new requests for the study.
+I asked the models for a specific change, timed the response and inspected what the browser scheduled. On one request, full Llama picked the wrong effect quickly enough to reach the next bar in Chromium. WebKit scheduled that same choice one bar later. Either way, the user asked for the sound to run backwards and got a false start instead.
 
-## Compare three ways of handling the same request
+[Read the study](https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.md) · [Inspect 360 observations](https://github.com/driftframestudios/code-to-score/blob/main/planning/response-study.csv) · [Recount the results offline](https://github.com/driftframestudios/code-to-score/blob/main/tools/response_study.py)
 
-I’d start with 40 independent projects, one request per project. Half would come from the pattern editor and half from the arrangement timeline. Within each half I’d ask for 15 specific effects and leave five requests open. I’d vary the tempo, meter and space available for a reply.
+## How the instructions affected the comparison
 
-Each project would go through three routes three times. That gives 360 attempts, with 90 specific requests and 30 open requests per route. I’d randomize the order within each repeat and hold the input, entry point, device and cache conditions steady. I’d change the seed between repeats and give both menu-based routes the same options.
+I ran 40 new synthetic requests from two editors. Fifteen requests in each editor specified an effect. Five were open. Each of the three configurations received the same three inputs per request, with the seed changing between repeats. I rotated the order to give each version the first call once. The 40 rhythms shared three starting mixes and eleven arrangements. Repeats measure variation on a request.
 
-| Comparison | What changes |
-| --- | --- |
-| Full Llama and Clef Flash | The whole service. Llama specifies individual notes. Flash picks one of eight proposals. This is the primary comparison for the release. |
-| Compact Llama and Flash | The model choosing from the same eight proposals. |
-| Full and compact Llama | Both the prompt and the freedom to compose. A separate test could hold the options fixed and vary the wording alone. |
+| Configuration | Free Play matches | Arrangement matches | Median through validation | 95th percentile |
+| --- | ---: | ---: | ---: | ---: |
+| Full Llama | 8/45 | 42/45 | 1,792 ms | 3,706 ms |
+| Compact Llama | 8/45 | 39/45 | 1,547 ms | 3,400 ms |
+| Clef Flash | 45/45 | 45/45 | 271 ms | 514 ms |
 
-I’d distribute the matched runs across phones and desktops, Chromium and WebKit, with fresh and warm caches. I’d record the edge cache state separately. If a provider changed versions, I’d label the earlier results and repeat the affected block with the new version.
+All 360 live requests passed validation. Each timing covers the local Worker handler and the round trip to Cloudflare Workers AI. The two Llama configurations used the same 70B model. Full Llama could specify each note. Compact Llama and Flash chose from the same eight phrases. Flash received definitions of the effects. Llama received definitions for six Arrangement figures and labels in Free Play. I’d repeat this comparison with equivalent instructions, user-written requests and separate checks on the style hint supplied by Free Play.
 
-## Decide what counts before collecting data
+Flash matched 40 more of the 90 specific requests than full Llama. A paired bootstrap, resampling requests within editor with all three repeats together, puts the middle 95% of differences at 33 to 48 additional matches. These synthetic examples cover a limited range of wording. They give me a test of the configurations I used.
 
-| Question | Measure |
-| --- | --- |
-| Did the requested effect reach the player in time? | Count matches at the intended entry across all 90 specific attempts per route. Verify the rendered events against the score and the audio clock. Count timeouts, rejections, late results and fallback playback as misses. |
-| Which part took time? | Record the button press, validated reply, instrument readiness, queue time and first changed sample. Report medians and 95th percentiles with completion counts and the timeout limit. Report open requests separately for timing and variety. |
-| What did one usable result cost? | Divide the cost of all specific attempts, including retries, by the number of on-time matches. Show billed units and token counts where available. Flag missing prices and report zero successes explicitly. |
-| Would a person keep the result? | For playable pairs from the primary comparison, hide the source, randomize order and offer A, B, either or neither. Report missing pairs by cause and unanswered questions separately. |
+## Which replies reached the next bar?
 
-I’d start with up to 60 reviewers and 12 comparisons per person. At most 120 matched pairs would reach review. I’d balance assignments across inputs and let each person judge a given project once. I’d count “either” for both versions. Where only one version produced a usable result, I’d record the difference in coverage.
+I replayed every decision in Chromium and WebKit at one of two viewport widths and inspected the scheduled audio, 720 checks. I then replayed the 180 Free Play attempts in both browsers with their original service waits, 360 more checks. The next bar was eligible when I made each request. I measured the response a person can use by checking the scheduled bar, the effect and the change in the stereo samples together.
+
+| Free Play, 45 specific attempts each | On time in Chromium | On time in WebKit | Correct and on time in each browser |
+| --- | ---: | ---: | ---: |
+| Full Llama | 34 | 33 | 6 |
+| Compact Llama | 38 | 38 | 8 |
+| Clef Flash | 45 | 45 | 45 |
+
+Arrangement waits for someone to start the preview. I checked the requested effect and signal on that track. The browser runs used synthetic inputs and local playback. The public relay, cache behavior across visits and physical speaker output need their own field checks.
+
+## Which results would a listener keep?
+
+I prepared 120 pairs from the same inputs for full Llama and Flash, in ten sets of twelve. Each set has six requests from each editor and includes three open requests. The comparison hides the source, balances playback order and matches levels. Free Play includes the lead-in and return. Arrangement isolates the response track. I padded six shorter clips with silence to equalize the lengths. One pair had identical samples on that track.
+
+No one has rated the pairs yet. I’d ask each person which version they would keep, with choices for A, B, either or neither. I’d count “either” for both, track skipped questions separately and assign each person a given request only once. I’d analyze preference for completed takes separately from availability on time.
 
 Before fixing sample size, I’d agree with users on a minimum gain in on-time matches and an acceptable margin for any loss in preference. I’d estimate variation on separate pilot material and simulate the sample size needed for both decisions. [Westfall, Kenny and Judd](https://pubmed.ncbi.nlm.nih.gov/25111580/) explain why adding reviewers can still leave too few independent inputs.
 

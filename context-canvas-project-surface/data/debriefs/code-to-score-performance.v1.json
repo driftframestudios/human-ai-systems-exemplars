@@ -443,7 +443,7 @@
       "compact": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "clef-flash": "@cf/cloudflare/clef-flash"
     },
-    "criteria": "Match the named effect on six briefs. The two open briefs count toward durations and accepted plans only. A timeout counts as a missed target. The elapsed median covers accepted plans. Token totals compare the seven briefs where both Llama requests returned. Flash supplied no token counts.",
+    "criteria": "Match the requested effect on six briefs. The two open briefs count toward durations and accepted plans only. A timeout counts as a missed target. The elapsed median covers accepted plans. Token totals compare the seven briefs where both Llama requests returned. Flash supplied no token counts.",
     "summary": {
       "llama": {
         "accepted": 7,
@@ -903,6 +903,87 @@
       "rawPassFraction": 0.9166666666666666,
       "roganGladenIllustration": 0.5,
       "referenceFraction": 0.5
+    }
+  },
+  "expandedResponseStudy": {
+    "observedOn": "2026-12-15",
+    "revision": "2eccb3ed19ddc8420926f2396e014aeb31eee267f27f6e6838c92fa8c2f3bc7d",
+    "reportRevision": "f816aa679beac602fd76414d9ee3f138bb372743cc759565eedf004d5b716870",
+    "observations": "planning/response-study.csv",
+    "analysis": "tools/response_study.py",
+    "design": "40 synthetic requests, 20 per editor. Within each editor, 15 requests specified an effect and 5 were open. Each request ran three times per route with matching seeds. Four groups ran concurrently and route order rotated within each request.",
+    "timing": "Nearest ranks across 120 live calls per route through validation in the local Worker. Browser times come from local playback of saved decisions, once immediately in each engine and once more with the recorded service wait for Free Play. Each input had one width in each engine, 390 or 1280 pixels. Arrangement previews begin at the user’s request.",
+    "interpretation": "Flash received definitions of each effect. Llama received definitions for six Arrangement figures. Each brief contributes three correlated observations. The interval resamples whole briefs separately per editor.",
+    "immediateBrowserReplays": 720,
+    "delayedFreePlayReplays": 360,
+    "specificAttemptsPerEditorPerRoute": 45,
+    "openAttemptsPerRoute": 30,
+    "extraMatchesFlashVsFull": 40,
+    "pairedBootstrap95ExtraMatches": [
+      33,
+      48
+    ],
+    "blindPairsPrepared": 120,
+    "humanRatings": 0,
+    "priceBasis": "USD 0.293 per million input tokens and 2.253 per million output tokens for both Llama routes. Flash usage unavailable.",
+    "routes": {
+      "llama": {
+        "valid": 120,
+        "freePlayMatches": 8,
+        "arrangementMatches": 42,
+        "medianMs": 1792,
+        "p95Ms": 3706,
+        "specificFreePlayInputTokens": 21864,
+        "specificFreePlayOutputTokens": 2104,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 34,
+            "requestedOnNextBar": 6
+          },
+          "webkit": {
+            "nextBar": 33,
+            "requestedOnNextBar": 6
+          }
+        }
+      },
+      "compact": {
+        "valid": 120,
+        "freePlayMatches": 8,
+        "arrangementMatches": 39,
+        "medianMs": 1547,
+        "p95Ms": 3400,
+        "specificFreePlayInputTokens": 13089,
+        "specificFreePlayOutputTokens": 1778,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 38,
+            "requestedOnNextBar": 8
+          },
+          "webkit": {
+            "nextBar": 38,
+            "requestedOnNextBar": 8
+          }
+        }
+      },
+      "clef-flash": {
+        "valid": 120,
+        "freePlayMatches": 45,
+        "arrangementMatches": 45,
+        "medianMs": 271,
+        "p95Ms": 514,
+        "specificFreePlayInputTokens": null,
+        "specificFreePlayOutputTokens": null,
+        "specificFreePlayReplay": {
+          "chromium": {
+            "nextBar": 45,
+            "requestedOnNextBar": 45
+          },
+          "webkit": {
+            "nextBar": 45,
+            "requestedOnNextBar": 45
+          }
+        }
+      }
     }
   }
 }
