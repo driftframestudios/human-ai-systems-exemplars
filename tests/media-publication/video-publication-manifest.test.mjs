@@ -1,5 +1,6 @@
 import '../../tools/node-runtime-admission.mjs';
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import test from "node:test";
@@ -127,7 +128,20 @@ test("the bounded video manifest binds each carrier to one semantic family and v
       }
     }
 
-    const { movie, poster } = family.carriers;
+    const companions = family.local_companions ?? {};
+    for (const [role, companion] of Object.entries(companions)) {
+      assert.ok(["poster", "captions_en"].includes(role), `${identity} supported local companion`);
+      assert.equal(family.carriers[role], undefined, `${identity} one owner for ${role}`);
+      const path = assertRepositoryRelativePath(companion.source_path, identity);
+      const bytes = await readFile(resolve(repositoryRoot, path));
+      assert.equal(bytes.length, companion.bytes);
+      assert.equal(createHash("sha256").update(bytes).digest("hex"), companion.sha256);
+      if (role === "captions_en") {
+        assert.equal(companion.language, "en");
+        assert.match(bytes.toString("utf8"), /^WEBVTT\n/u);
+      }
+    }
+    const { movie, poster } = { ...family.carriers, ...companions };
     assert.ok(movie && poster, `${identity} carries a movie and poster`);
     assert.equal(normalizedMediaType(movie.media_type), "video/mp4", `${identity} movie type`);
     assert.ok(
@@ -209,7 +223,7 @@ test("the bounded video manifest binds each carrier to one semantic family and v
       );
       accessibilityIds.push(family.accessibility.visual_sequence_id);
       assert.equal(
-        Object.entries(family.carriers).some(([role]) => role.startsWith("captions")),
+        Object.entries({ ...family.carriers, ...companions }).some(([role]) => role.startsWith("captions")),
         false,
         `${identity} silent branch omits an empty captions carrier`,
       );
@@ -219,7 +233,7 @@ test("the bounded video manifest binds each carrier to one semantic family and v
       assertNonemptyString(family.accessibility.transcript_id, `${identity} transcript ID`);
       accessibilityIds.push(family.accessibility.transcript_id);
       assert.ok(
-        Object.entries(family.carriers).some(
+        Object.entries({ ...family.carriers, ...companions }).some(
           ([role, carrier]) => role.startsWith("captions")
             && normalizedMediaType(carrier.media_type) === "text/vtt",
         ),
@@ -246,6 +260,13 @@ test("the bounded video manifest binds each carrier to one semantic family and v
         publicPage.includes(new URL(carrier.public_path, manifest.public_origin).href),
         `${identity} page references ${carrier.public_path}`,
       );
+    }
+    for (const [role, item] of Object.entries(companions)) {
+      const reference = role === "poster"
+        ? publicPage.match(/<video\b[^>]*?\sposter="([^"]+)"/u)?.[1]
+        : publicPage.match(/<track\b[^>]*?\ssrc="([^"]+)"/u)?.[1];
+      assert.ok(reference, `${identity} binds ${role}`);
+      assert.equal(new URL(reference, "https://example.org/" + visitorPage).pathname, "/" + item.source_path);
     }
     assert.ok(page.includes(`aria-label="${family.accessibility.accessible_name}"`));
     for (const id of accessibilityIds) {
@@ -292,34 +313,24 @@ test("the bounded video manifest binds each carrier to one semantic family and v
   assert.equal(current.release.physical_safari_ios, "pending");
   assert.equal(current.release.human_page_release, "pending");
 
-  const aboutSequence = manifest.families.find(
-    (family) => (
-      family.semantic_id === "about-problem-to-system-sequence"
-      && family.asset_version === "v0.1.0"
-    ),
-  );
-  assert.ok(aboutSequence, "the plate-first About sequence has one versioned R2 family");
-  assert.equal(
-    aboutSequence.source.repository_coordinate,
-    "collaboration/impact-map-visual-variants/movie/about-style-cycle-sequence.json",
-  );
-  assert.equal(aboutSequence.carriers.movie.width, 1280);
-  assert.equal(aboutSequence.carriers.movie.height, 720);
-  assert.equal(aboutSequence.carriers.movie.frame_rate, "25/1");
-  assert.equal(aboutSequence.carriers.movie.duration_seconds, 16.4);
-  assert.equal(aboutSequence.carriers.movie.audio_standing, "verified_silent");
-  assert.equal(aboutSequence.carriers.poster.timestamp_seconds, 0);
-  assert.equal(aboutSequence.accessibility.branch, "verified_silent_visual_sequence");
-  assert.equal(aboutSequence.release.transport.standing, "accepted");
-  assert.equal(aboutSequence.release.transport.observed_on, "2026-10-12");
-  assert.equal(aboutSequence.release.local_browser.standing, "observed");
-  assert.equal(
-    aboutSequence.release.local_browser.rerunnable_repository_check,
-    "npm run test:about-media-browser",
-  );
-  assert.equal(aboutSequence.release.deployed_page, "pending");
-  assert.equal(aboutSequence.release.physical_safari_ios, "pending");
-  assert.equal(aboutSequence.release.human_page_release, "pending");
+  const about = manifest.families.find(family => family.semantic_id === "super-reel-encore-desktop");
+  const cuts = JSON.parse(await readFile(resolve(repositoryRoot, "collaboration/super-reel/exports/review.json"), "utf8"));
+  const cut = cuts.find(entry => entry.file === "super-reel-encore-desktop.mp4");
+  const { movie } = about.carriers;
+  assert.equal(about.source.repository_coordinate, "collaboration/super-reel/exports/review.json");
+  assert.equal(manifest.public_origin + movie.public_path, cut.url);
+  assert.deepEqual([movie.width, movie.height, movie.duration_seconds, movie.frame_rate, movie.bytes, movie.sha256],
+    [cut.width, cut.height, cut.seconds, `${cut.fps}/1`, cut.bytes, cut.sha256]);
+  assert.equal(about.local_companions.poster.timestamp_seconds, 0);
+  assert.equal(about.accessibility.branch, "audio_captions_transcript");
+  assert.equal(about.release.transport.standing, "accepted");
+  assert.equal(about.release.local_browser.standing, "observed");
+  assert.equal(about.release.local_browser.rerunnable_repository_check, "npm run test:about-media-browser");
+  const routes = JSON.parse(await readFile(resolve(repositoryRoot, "deployment/cpanel/primary-route-manifest.json"), "utf8"));
+  for (const { source_path, projected_path, media_type } of Object.values(about.local_companions)) {
+    assert.deepEqual(routes.files.filter(route => route.projected_path === projected_path),
+      [{ source_path, projected_path, media_type }], "cPanel serves each local companion exactly once");
+  }
 
   const octoberReceivers = [
     "clinical-trial-boolean-builder",

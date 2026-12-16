@@ -1376,8 +1376,8 @@ test("the repository source materializes from discovered keys without frozen rou
   assert.equal(marker.route_reference.bindingCount, routeKeys.length);
   assert.equal(marker.external_reference.bindingCount, externalKeys.length);
   const generatedAbout = await readFile(join(outputRoot, 'context-canvas/index.html'), 'utf8');
-  assert.match(generatedAbout, /data-video-poster="https:\/\/vik\.guru\/v1-cdn\/video\//);
-  assert.match(generatedAbout, /<source src="https:\/\/vik\.guru\/v1-cdn\/video\//);
+  assert.ok(generatedAbout.includes('poster="../img/media/super-reel-encore-plate.webp"'));
+  assert.ok(generatedAbout.includes('<source src="https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4"'));
 
   const generatedShell = await readFile(
     join(outputRoot, "context-canvas/canvas-shell.js"),
@@ -1411,7 +1411,7 @@ test('external selections retain their declared carriers and reject build overri
   const external = await loadExternalReferenceBinding();
   const html = `<link rel="license" href="{{PUBLIC_URL_EXTERNAL_APACHE_LICENSE}}">
     <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_PROFILE}}">Source code</a>
-    <video poster="fallback.jpg" data-video-poster="{{PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_POSTER}}">
+    <video poster="fallback.jpg" data-video-poster="{{PUBLIC_URL_EXTERNAL_PLATE_HISTORY_POSTER}}">
       <source type="video/mp4" src="{{PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_VIDEO}}">
     </video>`;
   const inspection = inspectPublicReferenceHtml(html, 'about', null, null, external.destinations);

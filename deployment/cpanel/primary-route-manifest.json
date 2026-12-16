@@ -238,6 +238,11 @@
       "media_type": "text/javascript"
     },
     {
+      "source_path": "context-canvas-project-surface/context-canvas/about-super-reel-encore.en.vtt",
+      "projected_path": "about-super-reel-encore.en.vtt",
+      "media_type": "text/vtt"
+    },
+    {
       "source_path": "context-canvas-project-surface/context-canvas/ai-systems.html",
       "projected_path": "ai-systems.html",
       "media_type": "text/html"
@@ -2538,9 +2543,9 @@
       "media_type": "image/gif"
     },
     {
-      "source_path": "context-canvas-project-surface/img/media/impact-map-style-cycle-poster.jpg",
-      "projected_path": "img/media/impact-map-style-cycle-poster.jpg",
-      "media_type": "image/jpeg"
+      "source_path": "context-canvas-project-surface/img/media/super-reel-encore-plate.webp",
+      "projected_path": "img/media/super-reel-encore-plate.webp",
+      "media_type": "image/webp"
     },
     {
       "source_path": "context-canvas-project-surface/img/plot/about_prompt_conditions_cartography.svg",

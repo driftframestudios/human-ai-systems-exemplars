@@ -81,6 +81,7 @@ const MIME_TYPES = new Map([
   [".json", "application/json; charset=utf-8"],
   [".png", "image/png"],
   [".svg", "image/svg+xml; charset=utf-8"],
+  [".vtt", "text/vtt; charset=utf-8"],
   [".webp", "image/webp"],
   [".xml", "application/xml; charset=utf-8"],
 ]);
@@ -663,6 +664,8 @@ async function interactionReceipt(page) {
     const fallback = document.querySelector(".about-media__fallback a");
     return {
       controls: Boolean(video?.controls),
+      muted: video?.muted,
+      defaultMuted: video?.defaultMuted,
       playsInline: Boolean(video?.playsInline),
       preload: video?.getAttribute("preload") ?? "",
       paused: Boolean(video?.paused),
@@ -800,11 +803,13 @@ async function runScenario(browser, server, projection, viewport, mode) {
         sourceInteractions.media,
         {
           controls: true,
+          muted: true,
+          defaultMuted: true,
           playsInline: true,
           preload: "none",
           paused: true,
-          source: "https://vik.guru/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
-          poster: "impact-map-style-cycle-poster.jpg",
+          source: "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
+          poster: "super-reel-encore-plate.webp",
           fallback: "impact-map-style-cycle-calm.gif",
           visualDescriptionItems: 5,
         },

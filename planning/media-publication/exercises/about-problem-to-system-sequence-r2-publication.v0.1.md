@@ -1,8 +1,10 @@
 # About problem-to-system sequence — R2 publication exercise v0.1
 
-## Accepted result
+> [Desktop Encore](../../../collaboration/super-reel/exports/README.md) supersedes the movie and poster described here for the About page. The local GIF remains the recovery option.
 
-The About page now opens on a finished genomics plate interface, then moves
+## Original accepted result
+
+The original About sequence opens on a finished genomics plate interface, then moves
 backward and forward among problem framing, solution shaping, and working
 implementation. Native video controls leave playback, pause, seeking, and
 replay with the visitor. A local poster, a one-shot GIF, and a visible visual

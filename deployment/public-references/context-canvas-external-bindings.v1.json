@@ -41,21 +41,15 @@
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_VIDEO",
-      "url": "https://vik.guru/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/movie.mp4",
+      "url": "https://vik.guru/v1-cdn/video/super-reel-encore-desktop/v0.1.1/movie.mp4",
       "allowed_carriers": ["anchor", "video_source"],
-      "selection_basis": "Accepted movie route in planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md."
+      "selection_basis": "The 16:9 Encore export in collaboration/super-reel/exports/review.json supplies the About movie."
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_AAAI_PROCEEDINGS",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40645",
       "allowed_carriers": ["anchor"],
       "selection_basis": "Author-selected reference in prompt-side-conditions-practice.html."
-    },
-    {
-      "token": "PUBLIC_URL_EXTERNAL_ABOUT_SEQUENCE_POSTER",
-      "url": "https://vik.guru/v1-cdn/video/about-problem-to-system-sequence/v0.1.0/poster.webp",
-      "allowed_carriers": ["video_poster"],
-      "selection_basis": "Accepted remote-poster route in planning/media-publication/exercises/about-problem-to-system-sequence-r2-publication.v0.1.md; the authored local poster remains the fallback."
     },
     {
       "token": "PUBLIC_URL_EXTERNAL_ACLANTHOLOGY_2023_FINDINGS_EACL_75",
