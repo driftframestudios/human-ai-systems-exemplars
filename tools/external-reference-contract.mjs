@@ -8,12 +8,15 @@ export const DEFAULT_EXTERNAL_REFERENCE_BINDING_PATH = fileURLToPath(
 );
 const CONTRACT_ID = 'context-canvas.external-public-reference-bindings.v1';
 const TOKEN = /^PUBLIC_URL_EXTERNAL_[A-Z0-9]+(?:_[A-Z0-9]+)*$/;
-const CARRIERS = new Set(['anchor', 'license', 'video_source', 'video_poster']);
+const CARRIERS = new Set(['anchor', 'license', 'video_source', 'video_poster', 'video_caption']);
 // Bound reviewed selectors to the public document or demonstration that owns them.
 const publicSelectors = new Map([
+  ['bugs.webkit.org/show_bug.cgi', ['?id=252746#c2']],
   ['kindlight.ai/', ['?scene=plate', '?scene=plate&plate=history', '?scene=corridor',
     '?section=sources', '?section=requirements', '?section=biomarkers', '?section=cohort', '?section=profile', '?section=qc', '?section=specimens']],
   ['fhir.epic.com/Specifications', ['?api=10304']],
+  ['infratone.org/freeplay', ['#arrangement', '#evals']],
+  ['github.com/driftframestudios/code-to-score/blob/main/planning/listen-before-routing.md', ['#compare-a-complete-phrase']],
   ['support.google.com/googleplay/android-developer/answer/12053285', ['?hl=en']],
   ['www.ncei.noaa.gov/access/metadata/landing-page/bin/iso', ['?id=gov.noaa.ncdc%3AC00861']],
   ['fetch.spec.whatwg.org/', ['#http-new-header-syntax']],

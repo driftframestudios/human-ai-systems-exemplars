@@ -31,7 +31,10 @@ test("ordinary parent links preserve the visitor's browsing-context choice", asy
       // reading in its tab; their icon, cue and destinations have a focused contract.
       const methodCompanion = route === "fmi-lims-eln-replatforming.html"
         && /\bclass="fmi-method-link"/u.test(match[0]);
-      if (!methodCompanion) forcedNewTabs.push(`${route}:${href}`);
+      // Opening a separate lab preserves the workshop state in the reading.
+      const studioLab = route === "making-the-work-visible.html" && href === "studio-rack/lab.html";
+      if (studioLab) assert.match(match[0], /aria-label="Open full view \(opens in a new tab\)"/u);
+      if (!methodCompanion && !studioLab) forcedNewTabs.push(`${route}:${href}`);
     }
   }
 

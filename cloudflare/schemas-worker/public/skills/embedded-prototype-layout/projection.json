@@ -5,7 +5,7 @@
   "name": "embedded-prototype-layout",
   "description": "Resolves prototype layout pressure at the actual parent and iframe boundary. Applies when a self-contained instrument works standalone but its embedded controls, tables, focus, shadows or onward route become difficult to use.",
   "semanticAuthorityRef": "../source/.agents/skills/embedded-prototype-layout/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/14",
+  "sourceRef": "../catalog.json#/skills/15",
   "contract": {
     "what": "A measured parent/child layout contract that keeps the embedded instrument useful for its receiving page, preserving meaningful interactions and comparisons alongside an additional full-view route.",
     "when": [

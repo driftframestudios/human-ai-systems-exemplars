@@ -739,9 +739,12 @@ test("the private selection ledger classifies the complete repository skill fami
     .map((entry) => entry.name);
   assert.ok(readyNames.includes("ascii-zine-composition"), "the portable ASCII composition method is selected for public release");
   for (const skillName of [
+    "audition-a-palette",
     "pdf-delivery-preflight",
     "pdf-upload-optimization",
     "proportionate-writing",
+    "python-decision-and-data-design",
+    "python-media-timing",
     "selected-work-slide-art-direction",
     "semantic-attractor-design",
   ]) {
@@ -1027,8 +1030,17 @@ test("the Context Canvas skill catalog matches the same public-ready allowlist",
     /<section\s+aria-labelledby="catalog-title">([\s\S]*?)<\/section>/u,
   )?.[1];
   assert.ok(table);
-  for (const [, row] of table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gu)) {
-    assert.equal([...row.matchAll(/<(?:th|td)\b/gu)].length, 3, "each skill catalog row supplies method, use, and result cells");
+  const rows = [...table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gu)];
+  assert.equal(rows.length, readyNames.length + 1, "one header and one row per published skill");
+  for (const [index, [, row]] of rows.entries()) {
+    const cells = [...row.matchAll(/<(th|td)\b([^>]*)>/gu)];
+    assert.deepEqual(cells.map(([, tag]) => tag), index === 0 ? ["th", "th", "th"] : ["th", "td", "td"]);
+    assert.deepEqual(cells.map(([, , attrs]) => attrs.match(/\bdata-label="([^"]+)"/u)?.[1]),
+      ["Working method", "Use when", "Material result"], `catalog row ${index}`);
+    if (index > 0) {
+      assert.match(cells[0][2], /\bscope="row"/u);
+      assert.equal([...row.matchAll(/href="\{\{PUBLIC_URL_SKILL_[A-Z0-9_]+\}\}"/gu)].length, 1);
+    }
   }
   const routeContract = await loadPublicRouteReferenceBinding();
   const skillBindings = new Map(routeContract.routes
@@ -1037,15 +1049,17 @@ test("the Context Canvas skill catalog matches the same public-ready allowlist",
       typeof owner.skill_name === "string")
     .map(({ owner, token }) => [owner.skill_name, token]));
   const pagesHost = (await readFile(resolve(repositoryRoot, "schemas/CNAME"), "utf8")).trim();
-  for (const route of routeContract.routes.filter(({ role }) => role === "skill_pages_html")) {
+  const nameByToken = new Map(
+    [...skillBindings].map(([name, token]) => [token, name]),
+  );
+  // A correct token can still point at a machine-only Worker path.
+  for (const route of routeContract.routes.filter(({ token }) => nameByToken.has(token))) {
+    assert.equal(route.role, "skill_pages_html", route.token);
     const url = new URL(route.url);
     assert.equal(url.origin, `https://${pagesHost}`);
     assert.equal(url.pathname, `/skills/${route.owner.skill_name}/`);
     assert.ok((await stat(resolve(outputRoot, "." + url.pathname, "index.html"))).isFile());
   }
-  const nameByToken = new Map(
-    [...skillBindings].map(([name, token]) => [token, name]),
-  );
   const catalogNames = [...table.matchAll(
     /href="\{\{(PUBLIC_URL_SKILL_[A-Z0-9_]+)\}\}"/gu,
   )]

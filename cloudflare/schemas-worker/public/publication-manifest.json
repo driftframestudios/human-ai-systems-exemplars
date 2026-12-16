@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2",
-  "sourceRevision": "a5ed640bb0982044d46e6e874867eb8f0e760169",
+  "sourceRevision": "4e2afea7cdb1f1c3043c97e06f4e283568f9be23",
   "peerRelease": {
-    "releaseTag": "pages-v0.4.0",
-    "tagObject": "2c253529e85f3b853e139a4c5fd6d83cd328037e",
-    "projectionRevision": "4a4a37633e81a80f1ef45386ce22d3de4657384d",
-    "closureSha256": "80cb2f1100adaedcda8179abbd4e1c84bcc8fbc5af60ce6eab4ec37cf587d2cb"
+    "releaseTag": "pages-v0.6.0",
+    "tagObject": "1d5011cfcc9d7449f60453f881152b157bcbcf8c",
+    "projectionRevision": "fcdb2a82ace815803579e989671291a909a2d71c",
+    "closureSha256": "41417998603e1217e2ee87a40e758dc7eeb36ec1cc82c87b78e9411cc975de41"
   },
   "frozen": [
     "/a3-stacked-cube-atlas-expanded/0.2/coverage-ledger.schema.json",
@@ -439,6 +439,11 @@
       "contentType": "application/json; charset=utf-8",
       "cache": "revalidate"
     },
+    "/skills/audition-a-palette/projection.json": {
+      "asset": "/skills/audition-a-palette/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
     "/skills/bounded-support-routing/projection.json": {
       "asset": "/skills/bounded-support-routing/projection.json",
       "contentType": "application/json; charset=utf-8",
@@ -529,8 +534,33 @@
       "contentType": "application/json; charset=utf-8",
       "cache": "revalidate"
     },
+    "/skills/pdf-delivery-preflight/projection.json": {
+      "asset": "/skills/pdf-delivery-preflight/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/pdf-upload-optimization/projection.json": {
+      "asset": "/skills/pdf-upload-optimization/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
     "/skills/practitioner-probe/projection.json": {
       "asset": "/skills/practitioner-probe/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/proportionate-writing/projection.json": {
+      "asset": "/skills/proportionate-writing/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/python-decision-and-data-design/projection.json": {
+      "asset": "/skills/python-decision-and-data-design/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/python-media-timing/projection.json": {
+      "asset": "/skills/python-media-timing/projection.json",
       "contentType": "application/json; charset=utf-8",
       "cache": "revalidate"
     },
@@ -551,6 +581,16 @@
     },
     "/skills/secret-boundary-inspection/projection.json": {
       "asset": "/skills/secret-boundary-inspection/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/selected-work-slide-art-direction/projection.json": {
+      "asset": "/skills/selected-work-slide-art-direction/projection.json",
+      "contentType": "application/json; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/semantic-attractor-design/projection.json": {
+      "asset": "/skills/semantic-attractor-design/projection.json",
       "contentType": "application/json; charset=utf-8",
       "cache": "revalidate"
     },
@@ -591,6 +631,11 @@
     },
     "/skills/source/.agents/skills/audit-anthropomorphic-cues/SKILL.md": {
       "asset": "/skills/source/.agents/skills/audit-anthropomorphic-cues/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/audition-a-palette/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/audition-a-palette/SKILL.md",
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
@@ -684,8 +729,33 @@
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
+    "/skills/source/.agents/skills/pdf-delivery-preflight/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/pdf-delivery-preflight/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/pdf-upload-optimization/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/pdf-upload-optimization/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
     "/skills/source/.agents/skills/practitioner-probe/SKILL.md": {
       "asset": "/skills/source/.agents/skills/practitioner-probe/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/proportionate-writing/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/proportionate-writing/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/python-decision-and-data-design/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/python-decision-and-data-design/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/python-media-timing/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/python-media-timing/SKILL.md",
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
@@ -706,6 +776,16 @@
     },
     "/skills/source/.agents/skills/secret-boundary-inspection/SKILL.md": {
       "asset": "/skills/source/.agents/skills/secret-boundary-inspection/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/selected-work-slide-art-direction/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/selected-work-slide-art-direction/SKILL.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/semantic-attractor-design/SKILL.md": {
+      "asset": "/skills/source/.agents/skills/semantic-attractor-design/SKILL.md",
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
@@ -864,6 +944,46 @@
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
+    "/skills/source/.agents/skills/pdf-delivery-preflight/references/static-link-check.md": {
+      "asset": "/skills/source/.agents/skills/pdf-delivery-preflight/references/static-link-check.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/pdf-upload-optimization/references/selected-work-exercise.md": {
+      "asset": "/skills/source/.agents/skills/pdf-upload-optimization/references/selected-work-exercise.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/proportionate-writing/references/structure-and-collaboration.md": {
+      "asset": "/skills/source/.agents/skills/proportionate-writing/references/structure-and-collaboration.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/proportionate-writing-exemplars-bundle-v0.1/README.md": {
+      "asset": "/skills/source/proportionate-writing-exemplars-bundle-v0.1/README.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/proportionate-writing-exemplars-bundle-v0.1/evidence.md": {
+      "asset": "/skills/source/proportionate-writing-exemplars-bundle-v0.1/evidence.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/python-decision-and-data-design/references/motif.md": {
+      "asset": "/skills/source/.agents/skills/python-decision-and-data-design/references/motif.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/python-decision-and-data-design/references/replay.md": {
+      "asset": "/skills/source/.agents/skills/python-decision-and-data-design/references/replay.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/python-media-timing/references/cues.md": {
+      "asset": "/skills/source/.agents/skills/python-media-timing/references/cues.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
     "/skills/source/.agents/skills/secret-boundary-inspection/references/embedded-metadata-publication-boundary.md": {
       "asset": "/skills/source/.agents/skills/secret-boundary-inspection/references/embedded-metadata-publication-boundary.md",
       "contentType": "text/markdown; charset=utf-8",
@@ -881,6 +1001,11 @@
     },
     "/skills/source/threadkeeping/collaboration-accounts/2026-08-26-secret-boundary-inspection.md": {
       "asset": "/skills/source/threadkeeping/collaboration-accounts/2026-08-26-secret-boundary-inspection.md",
+      "contentType": "text/markdown; charset=utf-8",
+      "cache": "revalidate"
+    },
+    "/skills/source/.agents/skills/selected-work-slide-art-direction/references/editorial-proof.md": {
+      "asset": "/skills/source/.agents/skills/selected-work-slide-art-direction/references/editorial-proof.md",
       "contentType": "text/markdown; charset=utf-8",
       "cache": "revalidate"
     },
@@ -1284,6 +1409,7 @@
     "schemas/visualization/visualization-fidelity-atlas.schema.v0.1.json",
     "skills/ascii-zine-composition/projection.json",
     "skills/audit-anthropomorphic-cues/projection.json",
+    "skills/audition-a-palette/projection.json",
     "skills/bounded-support-routing/projection.json",
     "skills/build-output-equivalence/projection.json",
     "skills/catalog.json",
@@ -1303,15 +1429,23 @@
     "skills/issue-chain-stewardship/projection.json",
     "skills/locator-boundary-stewardship/projection.json",
     "skills/pdf-data-visualization/projection.json",
+    "skills/pdf-delivery-preflight/projection.json",
+    "skills/pdf-upload-optimization/projection.json",
     "skills/practitioner-probe/projection.json",
+    "skills/proportionate-writing/projection.json",
+    "skills/python-decision-and-data-design/projection.json",
+    "skills/python-media-timing/projection.json",
     "skills/repository-attribution-stewardship/projection.json",
     "skills/repository-reentry/projection.json",
     "skills/schema-contract-authoring/projection.json",
     "skills/secret-boundary-inspection/projection.json",
+    "skills/selected-work-slide-art-direction/projection.json",
+    "skills/semantic-attractor-design/projection.json",
     "skills/semantic-table-design/projection.json",
     "skills/source-authority-mapping/projection.json",
     "skills/source/.agents/skills/ascii-zine-composition/SKILL.md",
     "skills/source/.agents/skills/audit-anthropomorphic-cues/SKILL.md",
+    "skills/source/.agents/skills/audition-a-palette/SKILL.md",
     "skills/source/.agents/skills/bounded-support-routing/references/github-issue-label-routing.md",
     "skills/source/.agents/skills/bounded-support-routing/references/openai-codex-spark.md",
     "skills/source/.agents/skills/bounded-support-routing/SKILL.md",
@@ -1350,12 +1484,26 @@
     "skills/source/.agents/skills/locator-boundary-stewardship/SKILL.md",
     "skills/source/.agents/skills/pdf-data-visualization/references/production-and-handoff.md",
     "skills/source/.agents/skills/pdf-data-visualization/SKILL.md",
+    "skills/source/.agents/skills/pdf-delivery-preflight/references/static-link-check.md",
+    "skills/source/.agents/skills/pdf-delivery-preflight/SKILL.md",
+    "skills/source/.agents/skills/pdf-upload-optimization/references/selected-work-exercise.md",
+    "skills/source/.agents/skills/pdf-upload-optimization/SKILL.md",
     "skills/source/.agents/skills/practitioner-probe/SKILL.md",
+    "skills/source/.agents/skills/proportionate-writing/references/structure-and-collaboration.md",
+    "skills/source/.agents/skills/proportionate-writing/SKILL.md",
+    "skills/source/.agents/skills/python-decision-and-data-design/references/motif.md",
+    "skills/source/.agents/skills/python-decision-and-data-design/references/replay.md",
+    "skills/source/.agents/skills/python-decision-and-data-design/SKILL.md",
+    "skills/source/.agents/skills/python-media-timing/references/cues.md",
+    "skills/source/.agents/skills/python-media-timing/SKILL.md",
     "skills/source/.agents/skills/repository-attribution-stewardship/SKILL.md",
     "skills/source/.agents/skills/repository-reentry/SKILL.md",
     "skills/source/.agents/skills/schema-contract-authoring/SKILL.md",
     "skills/source/.agents/skills/secret-boundary-inspection/references/embedded-metadata-publication-boundary.md",
     "skills/source/.agents/skills/secret-boundary-inspection/SKILL.md",
+    "skills/source/.agents/skills/selected-work-slide-art-direction/references/editorial-proof.md",
+    "skills/source/.agents/skills/selected-work-slide-art-direction/SKILL.md",
+    "skills/source/.agents/skills/semantic-attractor-design/SKILL.md",
     "skills/source/.agents/skills/semantic-table-design/references/supplemental-table-labels.md",
     "skills/source/.agents/skills/semantic-table-design/references/table-design-contract.v0.1.md",
     "skills/source/.agents/skills/semantic-table-design/SKILL.md",
@@ -1372,6 +1520,8 @@
     "skills/source/context-canvas-project-surface/context-canvas/atlas-gallery.js",
     "skills/source/github/workflows/prototype-unit-tests.yml",
     "skills/source/NODE-RUNTIME.md",
+    "skills/source/proportionate-writing-exemplars-bundle-v0.1/evidence.md",
+    "skills/source/proportionate-writing-exemplars-bundle-v0.1/README.md",
     "skills/source/tests/visualization-fidelity-atlas/atlas-gallery-page.test.mjs",
     "skills/source/tests/visualization-fidelity-atlas/atlas-gallery.browser.mjs",
     "skills/source/threadkeeping/collaboration-accounts/2026-08-24-source-authority-mapping.md",

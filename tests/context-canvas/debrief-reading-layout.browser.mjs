@@ -71,6 +71,7 @@ const extensionShape = {
   "three-way-comparative-return.html": [2, 1],
   "initiative-costing.html": [2, 9],
 };
+const grouped = ["code-to-score.html", "making-the-work-visible.html", "adjustable-2x2.html"];
 const controls = [
   "one-figure-several-readings.html",
   "readable-tables-reusable-evidence.html",
@@ -441,6 +442,33 @@ async function captureOpenings(page, prefix) {
 }
 
 for (const [engine, browserType] of Object.entries({ chromium, firefox, webkit })) {
+  test(`${engine}: grouped Showcase sections stack on phones and sit side by side on wide screens`, async t => {
+    const browser = await browserType.launch({ headless: true });
+    t.after(() => browser.close());
+    for (const route of grouped) {
+      const session = await openPage(browser, route, { viewport: { width: 320, height: 844 } });
+      try {
+        const groups = session.page.locator(".reading-pairs:has(> section:nth-child(2))");
+        for (const width of [320, 1920]) {
+          if (width === 1920) await session.page.setViewportSize({ width, height: 1080 });
+          const pairs = await groups.evaluateAll(items => items.map(group =>
+            [...group.children].slice(0, 2).map(section => section.getBoundingClientRect().toJSON())));
+          assert.ok(pairs.length, `${route} groups its sections`);
+          for (const [left, right] of pairs) {
+            assert.ok([left, right].every(box => box.left >= 0 && box.right <= width), `${route} fits at ${width}px`);
+            if (width === 320) assert.ok(right.top > left.bottom, `${route} stacks complete sections`);
+            else assert.ok(right.left > left.right && Math.abs(right.top - left.top) < 2, `${route} aligns both sections`);
+          }
+          if (route === "code-to-score.html") {
+            const comparisons = session.page.locator(".change-comparison .table-scroll");
+            assert.ok(await comparisons.evaluateAll(items => items.every(box => box.scrollWidth <= box.clientWidth + 1)),
+              "Readers can compare both sets of results without sideways scrolling");
+          }
+        }
+      } finally { await session.close(); }
+    }
+  });
+
   test(`${engine}: movement orientation precedes continuous reading`, async t => {
     const browser = await browserType.launch({ headless: true });
     t.after(() => browser.close());
@@ -459,7 +487,7 @@ for (const [engine, browserType] of Object.entries({ chromium, firefox, webkit }
           }));
         const authority = await loadSourceRouteAuthority();
         const routes = routeValues.map(value => new URL(resolveSourceRouteValue(value, authority)).pathname.split("/").at(-1));
-        assert.deepEqual(routes.sort(), [...family, ...controls].sort(), "all 23 catalog routes have a consumer or control observation");
+        assert.deepEqual(routes.sort(), [...family, ...grouped, ...controls].sort(), "Each catalog route has a reading check");
       } finally { await session.close(); }
     });
 

@@ -5,7 +5,7 @@
   "name": "evidence-bearing-test-design",
   "description": "Designs a focused executable observation that distinguishes intended behavior from a consequential plausible fault. Applies when a test oracle, fixture, observation layer, failure meaning, or evidence boundary needs definition or repair.",
   "semanticAuthorityRef": "../source/.agents/skills/evidence-bearing-test-design/SKILL.md",
-  "sourceRef": "../catalog.json#/skills/15",
+  "sourceRef": "../catalog.json#/skills/16",
   "contract": {
     "what": "A method for joining one owned behavior, one plausible fault, one independent expectation, one observable signal, and one receiving consequence in the smallest fitting test.",
     "when": [

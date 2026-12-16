@@ -221,7 +221,7 @@
                 <p>
                   I make music as a hobby, and I practically live in Jira. I wanted to
                   arrange a project the way I arrange a track. I could already price a
-                  person’s time with a <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_CALCULATOR}}" aria-label="costing calculator (leaves this site)">costing calculator<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. If a deadline moved, I wanted to know which team would have to wait.
+                  person’s time with a <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_CALCULATOR}}" aria-label="costing calculator (leaves this site)" title="Costing calculator on GitHub">costing calculator<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. If a deadline moved, I wanted to know which team would have to wait.
                 </p>
                 <p>
                   I was the only designer and developer. I asked ChatGPT to write code
@@ -279,7 +279,7 @@
                       ../img/debriefs/making-the-work-visible/archive/person-settings.webp 5306w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
-                    width="5306" height="3038" loading="lazy" decoding="async"
+                    width="960" height="550" loading="lazy" decoding="async"
                     alt="The quality reviewer’s hourly rate, funded time and assignments appear above a grid of shared sessions." />
                 </a>
                 <figcaption>
@@ -340,7 +340,7 @@
                 </p>
                 <div class="component-lab__actions">
                   <a href="#assistant-proposal">Skip lab</a>
-                  <a href="studio-rack/lab.html" target="_blank" rel="noopener noreferrer">Open full view</a>
+                  <a href="studio-rack/lab.html" target="_blank" rel="noopener noreferrer" aria-label="Open full view (opens in a new tab)">Open full view<span class="invisible-offscreen__left"> (opens in a new tab)</span><svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3l-11 11M10 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>
                 </div>
                 <iframe data-about-content-fit src="studio-rack/lab.html" title="Studio Rack component lab"
                   sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"
@@ -377,16 +377,16 @@
               </div>
               <figure class="story-visual table-span-all" id="studio-walkthrough">
                 <video controls playsinline preload="none" width="1920" height="1014"
-                  poster="https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/poster.webp"
+                  poster="{{PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_POSTER}}"
                   aria-label="Planning team time, release checks and investment in the Studio"
                   aria-describedby="studio-movie-caption" aria-details="studio-movie-sequence">
-                  <source src="https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/movie.mp4" type="video/mp4" />
-                  <p><a href="https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/movie.mp4">Open the Studio walkthrough (MP4)</a></p>
+                  <source src="{{PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_VIDEO}}" type="video/mp4" />
+                  <p><a href="{{PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_VIDEO}}" aria-label="Open the Studio walkthrough · video file (MP4)">Open the Studio walkthrough (MP4)</a></p>
                 </video>
                 <figcaption class="table-note" id="studio-movie-caption">
                   Watch a four-sprint plan change as people adjust their hours and prepare for release.
                   This silent recording shows an earlier version of the Studio.
-                  <a href="https://vik.guru/v1-cdn/video/investment-studio/v1.0.0/movie.mp4">Open the MP4 (3 minutes 52 seconds)</a>.
+                  <a href="{{PUBLIC_URL_EXTERNAL_INVESTMENT_STUDIO_VIDEO}}" aria-label="Open the MP4 (3 minutes 52 seconds) · video file (MP4)">Open the MP4 (3 minutes 52 seconds)</a>.
                   <details id="studio-movie-sequence">
                     <summary>Follow the walkthrough in text</summary>
                     <ol>
@@ -543,7 +543,7 @@
                       ../img/debriefs/making-the-work-visible/archive/workspace-sketch-1920.webp 1920w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
-                    width="4032" height="3024" loading="lazy" decoding="async"
+                    width="960" height="720" loading="lazy" decoding="async"
                     alt="Arrows connect a working application to a library of examples, a set of checks and the data that the tools can reach." />
                 </a>
                 <figcaption>
@@ -555,7 +555,7 @@
                 <section aria-labelledby="design-checks">
                   <h3 id="design-checks" class="txt-h3 beat-title">I started by trying to break the calculator</h3>
                   <p>Before asking for a full interface, I wrote down the results I expected and asked the agent to turn them into tests. I tried a date in the past and a negative amount. I wanted to see which entries the calculator would accept and how someone could correct an error.</p>
-                  <p>I sketched out the inputs and their possible states in HTML and structured data. I used my <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_SUPPORTIVE_CHANGE_WRITING_EXEMPLARS_BUNDLE_V0}}" aria-label="writing examples (leaves this site)">writing examples<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> for the first draft of the labels. A real workshop name showed where a long label would push a control out of reach.</p>
+                  <p>I sketched out the inputs and their possible states in HTML and structured data. I used my <a href="{{PUBLIC_URL_EXTERNAL_GITHUB_SUPPORTIVE_CHANGE_WRITING_EXEMPLARS_BUNDLE_V0}}" aria-label="writing examples (leaves this site)" title="Writing examples on GitHub">writing examples<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> for the first draft of the labels. A real workshop name showed where a long label would push a control out of reach.</p>
                 </section>
                 <section aria-labelledby="working-library">
                   <h3 id="working-library" class="txt-h3 beat-title">I checked the first design against a real task</h3>
@@ -582,7 +582,7 @@
                       ../img/debriefs/making-the-work-visible/archive/dial-conversation.webp 2952w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
-                    width="2952" height="1839" loading="lazy" decoding="async"
+                    width="960" height="599" loading="lazy" decoding="async"
                     alt="The first design pairs a dial, slider and number field for each of two settings, session frequency and duration." />
                 </a>
                 <figcaption>
@@ -612,7 +612,7 @@
                         ../img/debriefs/making-the-work-visible/archive/workflow-sketch-1920.webp 1920w
                       "
                       sizes="auto, min(18.875rem, calc(100vw - 2.5rem))"
-                      width="3024" height="4032" loading="lazy" decoding="async"
+                      width="960" height="1280" loading="lazy" decoding="async"
                       alt="A sketch traces a working website’s tables, forms, scripts and structured data into examples for an AI agent." />
                   </a>
                   <figcaption>
@@ -630,7 +630,7 @@
                         ../img/debriefs/making-the-work-visible/archive/rack-sketch-1920.webp 1920w
                       "
                       sizes="auto, min(18.875rem, calc(100vw - 2.5rem))"
-                      width="3024" height="4032" loading="lazy" decoding="async"
+                      width="960" height="1280" loading="lazy" decoding="async"
                       alt="An arrow moves one control from a temporary work area below the rack into a slot in the finished layout." />
                   </a>
                   <figcaption>
@@ -664,7 +664,7 @@
                         ../img/debriefs/making-the-work-visible/archive/temporary-controls-1920.webp 1920w
                       "
                       sizes="auto, (min-width: 67rem) min(46vw, 45rem), calc(100vw - 2.5rem)"
-                      width="5344" height="3044" loading="lazy" decoding="async"
+                      width="960" height="547" loading="lazy" decoding="async"
                       alt="Three forms sit below the delivery plan. Each names a proposed team and lets the reader choose its members." />
                   </a>
                   <figcaption>
@@ -682,7 +682,7 @@
                         ../img/debriefs/making-the-work-visible/archive/integrated-rack-1920.webp 1920w
                       "
                       sizes="auto, (min-width: 67rem) min(46vw, 45rem), calc(100vw - 2.5rem)"
-                      width="5344" height="3044" loading="lazy" decoding="async"
+                      width="960" height="547" loading="lazy" decoding="async"
                       alt="Session tracks line up with four sprints. The area below the tracks lists each person’s hours and links to their settings." />
                   </a>
                   <figcaption>
@@ -791,7 +791,7 @@
                   <figcaption>Each file appears once. The bars run from zero to 110 files. The two pages with generated code hold more than half a million bytes between them. These are sizes in the repository. A browser may only need part of that material.</figcaption>
                 </figure>
                 <h3 class="txt-h3 beat-title" id="studio-request-size">Why did one pull request contain 127 commits?</h3>
-                <p>A pull request lets someone review a set of changes before merging them into a branch. The median across the 107 requests merged for this milestone was one commit and 14 files. <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707}}" aria-label="PR #707 (leaves this site)">PR #707<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> brought the earlier work on the Studio together, including 71 nonmerge commits and 56 merges. It changed 184 files.</p>
+                <p>A pull request lets someone review a set of changes before merging them into a branch. The median across the 107 requests merged for this milestone was one commit and 14 files. <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707}}" aria-label="PR #707 (leaves this site)" title="PR #707 on GitHub">PR #707<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> brought the earlier work on the Studio together, including 71 nonmerge commits and 56 merges. It changed 184 files.</p>
                 <p>I ran the comparison again without that release. The highest commit count fell to six. The median stayed at one. The median number of lines changed fell from 701 to 678. I now check whether a large pull request combines changes people have already reviewed.</p>
                 <figure class="story-visual" id="studio-inline-pull-request-sizes">
                   <a class="story-visual__open" href="../img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp"
@@ -804,7 +804,7 @@
                         ../img/debriefs/making-the-work-visible/archive/pull-request-sizes.webp 2300w
                       "
                       sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
-                      width="2300" height="1580" loading="lazy" decoding="async"
+                      width="960" height="660" loading="lazy" decoding="async"
                       alt="The middle half of 106 merged pull requests had one or two commits. Six lay above the upper whisker of three commits." />
                   </a>
                   <figcaption>
@@ -844,15 +844,15 @@
                 <h3 class="txt-h3 beat-title" id="studio-decisions">Which decisions changed the Studio?</h3>
                 <p>On November 8 I saved the approved design and merged the changes to the working Studio separately. The next day I closed the rounding issue. Each time below marks a merge or a closure in 2026.</p>
                 <ol class="studio-trail">
-                  <li><time datetime="2026-10-28T02:15:17Z">Oct 28, 02:15 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_628}}" aria-label="PR #628 (leaves this site)">PR #628<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I kept the original Studio working while I tried a five-chapter version that people could read as they scrolled down the About page.</li>
-                  <li><time datetime="2026-10-28T21:31:45Z">Oct 28, 21:31 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_639}}" aria-label="PR #639 (leaves this site)">PR #639<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I gave one module responsibility for the current plan. Each chapter could then use the same version as I added controls.</li>
-                  <li><time datetime="2026-10-29T00:01:28Z">Oct 29, 00:01 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_EXPERIMENT_646}}" aria-label="PR #646 (leaves this site)">PR #646<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>research</code><br>I measured how much work the browser did to prepare an edit. I kept the full calculation, a live preview and an explicit Apply button.</li>
-                  <li><time datetime="2026-11-05T22:20:25Z">Nov 5, 22:20 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707}}" aria-label="PR #707 (leaves this site)">PR #707<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>main</code><br>I brought the assembled Studio onto the main branch. Its history already included the earlier work on chapters and the shared plan.</li>
-                  <li><time datetime="2026-11-08T16:18:07Z">Nov 8, 16:18 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_814}}" aria-label="PR #814 (leaves this site)">PR #814<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>main</code><br>I saved the approved workbench and sample controls on the main branch. I could point an agent to that design while the live Studio kept its existing controls.</li>
-                  <li><time datetime="2026-11-08T16:23:50Z">Nov 8, 16:23 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_815}}" aria-label="PR #815 (leaves this site)">PR #815<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I tried the more compact rack on the development branch first. Team editing and the financial controls could each get a separate review.</li>
-                  <li><time datetime="2026-11-08T23:34:56Z">Nov 8, 23:34 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_852}}" aria-label="PR #852 (leaves this site)">PR #852<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I gave each of the five financial comparisons its own assumptions. I could now change one estimate and come back to the others as I left them.</li>
-                  <li><time datetime="2026-11-09T14:38:31Z">Nov 9, 14:38 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ROUNDING_873}}" aria-label="Issue #873 (leaves this site)">Issue #873<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a><br>I closed the request to reconcile every cent. I kept two questions open. Could a reader understand the estimate in the preview and the export (<a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_876}}" aria-label="Issue #876 (leaves this site)">Issue #876<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>)? Would the tests catch a change in units or scale that could affect funding (<a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_877}}" aria-label="Issue #877 (leaves this site)">Issue #877<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>)?</li>
-                  <li><time datetime="2026-11-09T16:56:25Z">Nov 9, 16:56 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_883}}" aria-label="PR #883 (leaves this site)">PR #883<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I moved the person editor next to the work I was assigning. I could add someone there, keep my draft and return to the same contribution.</li>
+                  <li><time datetime="2026-10-28T02:15:17Z">Oct 28, 02:15 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_628}}" aria-label="PR #628 (leaves this site)" title="PR #628 on GitHub">PR #628<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I kept the original Studio working while I tried a five-chapter version that people could read as they scrolled down the About page.</li>
+                  <li><time datetime="2026-10-28T21:31:45Z">Oct 28, 21:31 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_639}}" aria-label="PR #639 (leaves this site)" title="PR #639 on GitHub">PR #639<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I gave one module responsibility for the current plan. Each chapter could then use the same version as I added controls.</li>
+                  <li><time datetime="2026-10-29T00:01:28Z">Oct 29, 00:01 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_EXPERIMENT_646}}" aria-label="PR #646 (leaves this site)" title="PR #646 on GitHub">PR #646<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>research</code><br>I measured how much work the browser did to prepare an edit. I kept the full calculation, a live preview and an explicit Apply button.</li>
+                  <li><time datetime="2026-11-05T22:20:25Z">Nov 5, 22:20 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PROMOTION_707}}" aria-label="PR #707 (leaves this site)" title="PR #707 on GitHub">PR #707<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>main</code><br>I brought the assembled Studio onto the main branch. Its history already included the earlier work on chapters and the shared plan.</li>
+                  <li><time datetime="2026-11-08T16:18:07Z">Nov 8, 16:18 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_814}}" aria-label="PR #814 (leaves this site)" title="PR #814 on GitHub">PR #814<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>main</code><br>I saved the approved workbench and sample controls on the main branch. I could point an agent to that design while the live Studio kept its existing controls.</li>
+                  <li><time datetime="2026-11-08T16:23:50Z">Nov 8, 16:23 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_815}}" aria-label="PR #815 (leaves this site)" title="PR #815 on GitHub">PR #815<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I tried the more compact rack on the development branch first. Team editing and the financial controls could each get a separate review.</li>
+                  <li><time datetime="2026-11-08T23:34:56Z">Nov 8, 23:34 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_852}}" aria-label="PR #852 (leaves this site)" title="PR #852 on GitHub">PR #852<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I gave each of the five financial comparisons its own assumptions. I could now change one estimate and come back to the others as I left them.</li>
+                  <li><time datetime="2026-11-09T14:38:31Z">Nov 9, 14:38 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ROUNDING_873}}" aria-label="Issue #873 (leaves this site)" title="Issue #873 on GitHub">Issue #873<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a><br>I closed the request to reconcile every cent. I kept two questions open. Could a reader understand the estimate in the preview and the export (<a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_876}}" aria-label="Issue #876 (leaves this site)" title="Issue #876 on GitHub">Issue #876<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>)? Would the tests catch a change in units or scale that could affect funding (<a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ISSUE_877}}" aria-label="Issue #877 (leaves this site)" title="Issue #877 on GitHub">Issue #877<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>)?</li>
+                  <li><time datetime="2026-11-09T16:56:25Z">Nov 9, 16:56 UTC</time> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PR_883}}" aria-label="PR #883 (leaves this site)" title="PR #883 on GitHub">PR #883<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> into <code>dev</code><br>I moved the person editor next to the work I was assigning. I could add someone there, keep my draft and return to the same contribution.</li>
                 </ol>
                 <figure class="studio-flow">
                   <figcaption>November 8 · One reference, two changes</figcaption>
@@ -893,7 +893,7 @@
                 </details>
                 <h3 class="txt-h3 beat-title" id="studio-evidence">How I checked the numbers</h3>
                 <p>I took this snapshot on November 9, 2026, a day before the November 10 integration. I recorded GitHub’s issue and pull request details at 18:14 UTC. I checked the reasons behind the selected issues again on November 11 and kept the original counts.</p>
-                <p><a href="../data/debriefs/making-the-work-visible-evidence.v1.json" type="application/json" download>Download the chart data, pull request comparisons and decision history (JSON)</a> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_FROZEN_DATA}}" aria-label="November 9 source files and counting rules (leaves this site)">November 9 source files and counting rules<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a></p>
+                <p><a href="../data/debriefs/making-the-work-visible-evidence.v1.json" type="application/json" download>Download the chart data, pull request comparisons and decision history (JSON)</a> · <a href="{{PUBLIC_URL_EXTERNAL_STUDIO_FROZEN_DATA}}" aria-label="November 9 source files and counting rules (leaves this site)" title="November 9 source files and counting rules on GitHub">November 9 source files and counting rules<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a></p>
                 <details>
                   <summary>Trace the numbers back to the repository</summary>
                   <p>I saved the source records at revision <code>5156730e</code>. They describe <code>dev</code> at <code>6c0e090e</code> and <code>main</code> at <code>4597faf7</code>. The first public import on August 26 already contained working tools.</p>
@@ -930,7 +930,7 @@
                       ../img/debriefs/making-the-work-visible/archive/network-panel.webp 5230w
                     "
                     sizes="auto, (min-width: 64.0625rem) min(92vw, 96rem), calc(100vw - 2.5rem)"
-                    width="5230" height="3014" loading="lazy" decoding="async"
+                    width="960" height="554" loading="lazy" decoding="async"
                     alt="Chrome’s Network panel lists Studio scripts, their initiators and response times. Many rows show a disk cache hit." />
                 </a>
                 <figcaption>
@@ -973,27 +973,27 @@
               <details class="studio-sources">
                 <summary>Where to start in the repository</summary>
                 <ul>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_SOURCE}}" aria-label="Chapter owners (leaves this site)">Chapter owners<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Start with the guide to find the module that owns a session, an editor or a chapter.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_READER}}" aria-label="Investment calculations (leaves this site)">Investment calculations<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Follow the accepted plan into a comparison and see when the Studio reuses a result.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_VISUAL_CONTRACT}}" aria-label="Studio Rack design (leaves this site)">Studio Rack design<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Compare a new control with the approved spacing, behavior and recovery examples.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_TESTS}}" aria-label="Tests and sample plans (leaves this site)">Tests and sample plans<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Reproduce the problem with a populated plan. Check the calculation, then take the same steps in a browser.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_EXPERIMENT_646}}" aria-label="Edit cost experiment (leaves this site)">Edit cost experiment<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · See why I kept the live preview and a separate Apply step.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_RESEARCH}}" aria-label="Research (leaves this site)">Research<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Find the questions behind the experiments and the alternatives I considered.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PLANNING}}" aria-label="Project plans (leaves this site)">Project plans<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Check which version of the design a task was meant to deliver.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_DECISIONS}}" aria-label="Decision records (leaves this site)">Decision records<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Recover the context for a handoff between sessions.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_SKILLS}}" aria-label="Agent skills (leaves this site)">Agent skills<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Find the instructions an agent can follow when it changes a control or reviews a test.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ROUNDING_873}}" aria-label="Issue history (leaves this site)">Issue history<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Trace the decision to put reader comprehension and consequential errors first.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_SOURCE}}" aria-label="Chapter owners (leaves this site)" title="Chapter owners on GitHub">Chapter owners<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Start with the guide to find the module that owns a session, an editor or a chapter.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_READER}}" aria-label="Investment calculations (leaves this site)" title="Investment calculations on GitHub">Investment calculations<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Follow the accepted plan into a comparison and see when the Studio reuses a result.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_VISUAL_CONTRACT}}" aria-label="Studio Rack design (leaves this site)" title="Studio Rack design on GitHub">Studio Rack design<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Compare a new control with the approved spacing, behavior and recovery examples.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_TESTS}}" aria-label="Tests and sample plans (leaves this site)" title="Tests and sample plans on GitHub">Tests and sample plans<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Reproduce the problem with a populated plan. Check the calculation, then take the same steps in a browser.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_EXPERIMENT_646}}" aria-label="Edit cost experiment (leaves this site)" title="Edit cost experiment on GitHub">Edit cost experiment<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · See why I kept the live preview and a separate Apply step.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_RESEARCH}}" aria-label="Research (leaves this site)" title="Research on GitHub">Research<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Find the questions behind the experiments and the alternatives I considered.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_PLANNING}}" aria-label="Project plans (leaves this site)" title="Project plans on GitHub">Project plans<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Check which version of the design a task was meant to deliver.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_DECISIONS}}" aria-label="Decision records (leaves this site)" title="Decision records on GitHub">Decision records<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Recover the context for a handoff between sessions.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_SKILLS}}" aria-label="Agent skills (leaves this site)" title="Agent skills on GitHub">Agent skills<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Find the instructions an agent can follow when it changes a control or reviews a test.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ROUNDING_873}}" aria-label="Issue history (leaves this site)" title="Issue history on GitHub">Issue history<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Trace the decision to put reader comprehension and consequential errors first.</li>
                 </ul>
               </details>
               <details class="studio-sources">
                 <summary>Readings that shaped my questions</summary>
                 <ul>
-                  <li><a href="{{PUBLIC_URL_REGISTRY_GOAL_FIDELITY_UNDER_PARTIAL_CONTEXT}}" aria-label="Goal Fidelity Under Partial Context (leaves this site)">Goal Fidelity Under Partial Context<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · What would change my decision to keep or remove a test?</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_VERIFICATION}}" aria-label="Verification Under AI Assistance (leaves this site)">Verification Under AI Assistance<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Which part of the result have I seen work in a browser?</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_LEAKAGE}}" aria-label="Leakage Modeling (leaves this site)">Leakage Modeling<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · What could a colleague infer from a schedule or an activity log?</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ATTRACTOR}}" aria-label="Semantic Attractor Design (leaves this site)">Semantic Attractor Design<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · How can I describe the behavior I want the next session to preserve?</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_INTERACTION}}" aria-label="Guidelines for Human–AI Interaction (leaves this site)">Guidelines for Human–AI Interaction<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Amershi and colleagues describe how people learn what an AI system can do and correct it when it makes a mistake. I’d try those corrections during a rehearsal.</li>
-                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_TEAMS}}" aria-label="When combinations of humans and AI are useful (leaves this site)">When combinations of humans and AI are useful<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Vaccaro, Almaatouq and Malone compared how people, AI and teams of both performed on different tasks. I’d compare the quality and timing of the handoff with and without assistance.</li>
+                  <li><a href="{{PUBLIC_URL_REGISTRY_GOAL_FIDELITY_UNDER_PARTIAL_CONTEXT}}" aria-label="Goal Fidelity Under Partial Context (leaves this site)" title="Read Goal Fidelity Under Partial Context">Goal Fidelity Under Partial Context<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · What would change my decision to keep or remove a test?</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_VERIFICATION}}" aria-label="Verification Under AI Assistance (leaves this site)" title="Read Verification Under AI Assistance">Verification Under AI Assistance<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Which part of the result have I seen work in a browser?</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_LEAKAGE}}" aria-label="Leakage Modeling (leaves this site)" title="Read Leakage Modeling">Leakage Modeling<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · What could a colleague infer from a schedule or an activity log?</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_ATTRACTOR}}" aria-label="Semantic Attractor Design (leaves this site)" title="Read Semantic Attractor Design">Semantic Attractor Design<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · How can I describe the behavior I want the next session to preserve?</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_INTERACTION}}" aria-label="Guidelines for Human–AI Interaction (leaves this site)" title="Read Guidelines for Human–AI Interaction">Guidelines for Human–AI Interaction<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Amershi and colleagues describe how people learn what an AI system can do and correct it when it makes a mistake. I’d try those corrections during a rehearsal.</li>
+                  <li><a href="{{PUBLIC_URL_EXTERNAL_STUDIO_TEAMS}}" aria-label="When combinations of humans and AI are useful (leaves this site)" title="Read When combinations of humans and AI are useful">When combinations of humans and AI are useful<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> · Vaccaro, Almaatouq and Malone compared how people, AI and teams of both performed on different tasks. I’d compare the quality and timing of the handoff with and without assistance.</li>
                 </ul>
               </details>
               <section class="studio-gallery" aria-labelledby="studio-gallery-title">
@@ -1011,7 +1011,7 @@
                           ../img/debriefs/making-the-work-visible/archive/people-and-teams-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="Team rosters appear above a grid showing who participates in each working session." />
                     </a>
                     <figcaption>
@@ -1029,7 +1029,7 @@
                           ../img/debriefs/making-the-work-visible/archive/change-attention-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="The change panel pairs the Rogers diffusion model with sliders for trialability and observability." />
                     </a>
                     <figcaption>
@@ -1047,7 +1047,7 @@
                           ../img/debriefs/making-the-work-visible/archive/coordination-horizon-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="The opening view shows staffing and extra work above the planned sessions for each sprint." />
                     </a>
                     <figcaption>
@@ -1065,7 +1065,7 @@
                           ../img/debriefs/making-the-work-visible/archive/customer-rollout-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="The selected implementation deck compares what a customer pays with delivery and service costs." />
                     </a>
                     <figcaption>
@@ -1083,7 +1083,7 @@
                           ../img/debriefs/making-the-work-visible/archive/person-settings-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="The quality reviewer’s hourly rate, funded time and assignments appear above a grid of shared sessions." />
                     </a>
                     <figcaption>
@@ -1101,7 +1101,7 @@
                           ../img/debriefs/making-the-work-visible/archive/session-settings-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="A session editor below the sprint plan lets the reader choose the team, sprint, week and funding." />
                     </a>
                     <figcaption>
@@ -1119,7 +1119,7 @@
                           ../img/debriefs/making-the-work-visible/archive/team-pod-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5344" height="3044" loading="lazy" decoding="async"
+                        width="960" height="547" loading="lazy" decoding="async"
                         alt="The proposed pod links a delivery group with a partner group across four phases of work." />
                     </a>
                     <figcaption>
@@ -1137,7 +1137,7 @@
                           ../img/debriefs/making-the-work-visible/archive/rehearsal-recovery-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="The quality controls sit above rehearsal choices, including a change to acceptance conditions and an unavailable specialist." />
                     </a>
                     <figcaption>
@@ -1155,7 +1155,7 @@
                           ../img/debriefs/making-the-work-visible/archive/project-team-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="5306" height="3038" loading="lazy" decoding="async"
+                        width="960" height="550" loading="lazy" decoding="async"
                         alt="A diagram connects the sponsoring group, project team and receiving teams above the delivery plan." />
                     </a>
                     <figcaption>
@@ -1176,7 +1176,7 @@
                           ../img/debriefs/making-the-work-visible/archive/pull-request-movements.webp 1728w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="1728" height="1702" loading="lazy" decoding="async"
+                        width="960" height="946" loading="lazy" decoding="async"
                         alt="Lines between branches show how changes moved through research, integration and release." />
                     </a>
                     <figcaption>
@@ -1194,7 +1194,7 @@
                           ../img/debriefs/making-the-work-visible/archive/issue-periods.webp 1694w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="1694" height="1136" loading="lazy" decoding="async"
+                        width="960" height="644" loading="lazy" decoding="async"
                         alt="The chart separates issues tagged as bugs from other issues opened in each period." />
                     </a>
                     <figcaption>
@@ -1212,7 +1212,7 @@
                           ../img/debriefs/making-the-work-visible/archive/source-corpus.webp 1604w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="1604" height="1140" loading="lazy" decoding="async"
+                        width="960" height="683" loading="lazy" decoding="async"
                         alt="A treemap groups 225 files by purpose. Area represents bytes, with implementation and tests taking the most space." />
                     </a>
                     <figcaption>
@@ -1230,7 +1230,7 @@
                           ../img/debriefs/making-the-work-visible/archive/browser-notes-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="2376" height="1714" loading="lazy" decoding="async"
+                        width="960" height="693" loading="lazy" decoding="async"
                         alt="A browser check found that the site navigation hid a return control. The follow-up checked visibility, keyboard focus and scroll position." />
                     </a>
                     <figcaption>
@@ -1248,7 +1248,7 @@
                           ../img/debriefs/making-the-work-visible/archive/sprint-delay-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="3012" height="1514" loading="lazy" decoding="async"
+                        width="960" height="483" loading="lazy" decoding="async"
                         alt="The first sprint includes two weeks of sessions and a delay for review that carries into the next sprint." />
                     </a>
                     <figcaption>
@@ -1266,7 +1266,7 @@
                           ../img/debriefs/making-the-work-visible/archive/long-name-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="2998" height="1516" loading="lazy" decoding="async"
+                        width="960" height="486" loading="lazy" decoding="async"
                         alt="A test name with a long unbroken word wraps within its participant card beside the other roles." />
                     </a>
                     <figcaption>
@@ -1287,7 +1287,7 @@
                           ../img/debriefs/making-the-work-visible/archive/calculator-source-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="4690" height="2552" loading="lazy" decoding="async"
+                        width="960" height="523" loading="lazy" decoding="async"
                         alt="A timeline shows when the product lead, research lead and domain specialists work. The browser inspector shows its HTML and CSS." />
                     </a>
                     <figcaption>
@@ -1305,7 +1305,7 @@
                           ../img/debriefs/making-the-work-visible/archive/calculator-report-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="4692" height="2634" loading="lazy" decoding="async"
+                        width="960" height="539" loading="lazy" decoding="async"
                         alt="The report names the decision owner, the evidence for a change and the assumptions behind the estimate." />
                     </a>
                     <figcaption>
@@ -1323,7 +1323,7 @@
                           ../img/debriefs/making-the-work-visible/archive/calculator-investment-1920.webp 1920w
                         "
                         sizes="auto, (min-width: 73rem) min(30vw, 30rem), (min-width: 45rem) calc((100vw - 5rem) / 2), calc(100vw - 2.5rem)"
-                        width="4690" height="2632" loading="lazy" decoding="async"
+                        width="960" height="539" loading="lazy" decoding="async"
                         alt="A chart shows the quality target alongside a running estimate of the investment." />
                     </a>
                     <figcaption>

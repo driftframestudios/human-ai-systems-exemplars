@@ -130,6 +130,12 @@ test("Wrangler binds one private R2 bucket to the exact cached production route"
   const config = JSON.parse(source);
   assert.equal(config.main, "src/entrypoints.js");
   assert.equal(config.workers_dev, false);
+  assert.equal(config.observability.enabled, true);
+  assert.equal(config.observability.head_sampling_rate, 1);
+  assert.deepEqual(config.observability.logs, {
+    enabled: true, head_sampling_rate: 1, invocation_logs: true, persist: true,
+  });
+  assert.equal(config.observability.traces.enabled, false);
   assert.equal(config.preview_urls, false);
   assert.deepEqual(config.cache, { enabled: true, cross_version_cache: false });
   assert.deepEqual(config.exports, {

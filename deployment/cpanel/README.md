@@ -77,21 +77,16 @@ Issue #118 preserves the completed `production-v0.2.0` transport and recovery
 handoff as historical release evidence; #251 owns that release's remaining live
 assessment. Publishing newer source requires a new accepted source/carrier pair,
 tag, and authorized handoff rather than reopening the immutable release.
-Issue
-[#540](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/540)
-owns the current `stable-core-v0.4.0` and `production-v0.4.0` formation,
-activation, acceptance, and recovery sequence. Issue #464 preserves the
-immutable v0.3.0 release receipt and passes its accepted host and recovery
-decisions into the current release.
+[Issue #1161](https://github.com/driftframestudios/human-ai-systems-exemplars/issues/1161)
+tracks the proposed v0.7.0 release. Retain `stable-core-v0.6.1` and
+`production-v0.6.1` for recovery until the operator verifies the new deployment.
+Issues #464 and #540 preserve earlier host decisions.
 
-The tagged GitHub Pages projection followed the cPanel release as a separate
-receiver. The visitor carrier operates independently of that Pages artifact.
-`pages-v0.4.0` supplies the active schema and skill Pages coordinate. Issues
-#1001 and #1008 coordinate that closure's independently gated Worker review and
-promotion. Completed Issue #531 records the active v0.3.1 Worker publication,
-activation, and signed-out receipt. Completed Issue #406
-preserves the v0.3.0 activation lineage, whose accepted Worker now supplies the
-immediate platform recovery coordinate.
+The [Pages v0.6.0 release](https://github.com/driftframestudios/human-ai-systems-exemplars/releases/tag/pages-v0.6.0)
+publishes the schema and skill guides independently. The
+[Worker record](../../cloudflare/schemas-worker/PUBLICATION-RECORD.md) identifies
+the API version and its separate activation procedure. The cPanel ZIP carries
+the visitor site and hosted frames.
 
 ## Current entry condition
 
@@ -267,9 +262,9 @@ route observations remain with their separately authorized receiver.
 
 ## Current exercised response posture
 
-The `production-v0.4.0` signed-out receipt supersedes the earlier v0.3.0
-primary-host assumptions while preserving that release as the immediate
-historical recovery identity. The active receiver establishes:
+The `production-v0.4.0` signed-out receipt established the following checks.
+Repeat them against the selected carrier after each activation and record
+the observed responses in the release issue.
 
 - release-bound carrier bytes at the origin, with live HTML differences
   classified against the active managed edge transformations;
