@@ -1139,5 +1139,71 @@
       "identicalStereoPairs": 0,
       "humanRatings": 0
     }
+  },
+  "studioDeliveryV1": {
+    "observedOn": "2026-12-19",
+    "builds": [
+      "v0.6.9",
+      "compact pages a71f9e0",
+      "v1.0.1"
+    ],
+    "hostingZipBytes": [
+      84320783,
+      84114549,
+      62405682
+    ],
+    "offlineZipBytes": [
+      81037791,
+      80831737,
+      59475872
+    ],
+    "localAfterglowReadyMs": {
+      "method": "Median of three alternating visits to each local build, compact pages then staged audio",
+      "chromium": [
+        711,
+        260
+      ],
+      "firefox": [
+        838,
+        429
+      ],
+      "webkit": [
+        849,
+        325
+      ]
+    },
+    "matchedStereoSections": 94,
+    "liveGzipBytes": {
+      "method": "Median body bytes from three HTTPS requests per page with gzip. Sound files load separately.",
+      "versions": [
+        "v0.6.9",
+        "v1.0.1"
+      ],
+      "home": [
+        41392,
+        35524
+      ],
+      "freeplay": [
+        155089,
+        123116
+      ],
+      "glyphs": [
+        47578,
+        35372
+      ]
+    },
+    "liveChecks": {
+      "browsers": [
+        "Firefox",
+        "Chromium",
+        "WebKit"
+      ],
+      "widths": [
+        390,
+        1440
+      ],
+      "matchedFirstBarAfterReload": 6,
+      "identicalGlyphExports": 6
+    }
   }
 }

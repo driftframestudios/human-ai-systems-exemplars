@@ -2148,6 +2148,30 @@
       "selection_basis": "Inspect how I exercise the portfolio navigation at different viewport widths"
     },
     {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_COMPACT_PAGES",
+      "url": "https://github.com/driftframestudios/code-to-score/commit/e07aa44",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the page and worker build"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_AUDIO",
+      "url": "https://github.com/driftframestudios/code-to-score/pull/319",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Compare the audio encoder, browser decoder and release checks"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PACKAGE_TRIAL",
+      "url": "https://github.com/driftframestudios/code-to-score/blob/v1.0.1/planning/compact-delivery.md",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Read the measurements and comparison procedure"
+    },
+    {
+      "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_CARDS",
+      "url": "https://github.com/driftframestudios/code-to-score/pull/320",
+      "allowed_carriers": ["anchor"],
+      "selection_basis": "Inspect the crawler checks and instrument guides"
+    },
+    {
       "token": "PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST",
       "url": "https://github.com/driftframestudios/code-to-score/blob/main/tools/first-edit.cjs",
       "allowed_carriers": ["anchor"],

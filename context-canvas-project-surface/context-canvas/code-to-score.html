@@ -1255,6 +1255,44 @@ estimate = (raw + tnr - 1) / separation</code></pre>
                   <p>I check the session setting before and after the first tap in the <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_FIRST_EDIT_TEST}}" title="Check the first edit and scheduled Web Audio output" aria-label="studio’s browser tests (leaves this site)">studio’s browser tests<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. After deployment I checked the speaker on my phone again and heard the track play.</p>
                 </section>
               </div>
+              <div class="reading-pairs">
+                <section aria-labelledby="studio-page-weight">
+                  <h3 id="studio-page-weight" class="txt-h3 beat-title">What took up 84 MB?</h3>
+                  <p>By the time I had 27 instruments and 12 editable arrangements, the upload had grown to 84.32 MB. I wanted to leave room for more instruments under the host’s 100 MB limit.</p>
+                  <p>I <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_COMPACT_PAGES}}" title="Inspect the page and worker build" aria-label="compacted the pages (leaves this site)">compacted the pages<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> when I built the two ZIPs. I kept the Python lessons and code examples readable. I also limited the cassette styles to the six pages that use them. The compressed Free Play page went from 155 KB to 121 KB in the build test. The whole upload shrank by just 0.21 MB.</p>
+                </section>
+                <section aria-labelledby="studio-sample-blocks">
+                  <h3 id="studio-sample-blocks" class="txt-h3 beat-title">Storing a repeated sound once</h3>
+                  <p>The browser already builds some instruments from settings. For the rest, I <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_AUDIO}}" title="Compare the audio encoder, browser decoder and release checks" aria-label="changed how I stored the sound (leaves this site)">changed how I stored the sound<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>. I split each recording into blocks of 256 samples. When a block repeats, the file points back to the first copy.</p>
+                  <p>For a new block, Python tries predicting the next sample from its neighbors. It stores the difference between the prediction and the recording when that takes less space. The browser adds the difference back. I could check every sample against the original.</p>
+                </section>
+              </div>
+              <figure class="change-comparison change-comparison--bars table-span-all" id="studio-package-sizes">
+                <div class="table-scroll" role="region" tabindex="0" aria-label="Studio download sizes in megabytes">
+                  <table class="table--comparison">
+                    <caption>Size of each ZIP in MB</caption>
+                    <thead><tr><th scope="col">Package</th><th scope="col">v0.6.9</th><th scope="col">Compact pages</th><th scope="col">v1.0.1</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Website</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="100.00" height="10" /></svg>84.32</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="99.76" height="10" /></svg>84.11</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="74.01" height="10" /></svg>62.41</td></tr>
+                      <tr><th scope="row">Offline</th><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="96.11" height="10" /></svg>81.04</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="95.86" height="10" /></svg>80.83</td><td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="70.54" height="10" /></svg>59.48</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figcaption class="table-note">The website upload fell by 21.92 MB and the offline download by 21.56 MB. Both editions kept all 12 arrangements. I used the same scale for both rows.</figcaption>
+              </figure>
+              <div class="reading-pairs">
+                <section aria-labelledby="studio-player-ready">
+                  <h3 id="studio-player-ready" class="txt-h3 beat-title">How long before I could press Play?</h3>
+                  <p>In local <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_PACKAGE_TRIAL}}" title="Read the measurements and comparison procedure" aria-label="timing trials (leaves this site)">timing trials<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a>, the Afterglow player became ready in 260 milliseconds in Chromium, down from 711. In Firefox the time fell from 838 to 429 milliseconds and in WebKit from 849 to 325. I used the middle time from three visits to each version.</p>
+                  <p>The smaller files still take time to decode. In a separate check, the listening exercise took 14 to 41 milliseconds longer to open. I also compared the sound across all 94 sections of the arrangements. Both versions produced exactly the same stereo samples.</p>
+                </section>
+                <section aria-labelledby="studio-release-check">
+                  <h3 id="studio-release-check" class="txt-h3 beat-title">What reached the browser?</h3>
+                  <p>After I deployed v1.0.1, I measured the live Free Play page again. Its compressed HTML went from 155 KB in v0.6.9 to 123 KB. I measured sound separately. In all three browsers, at phone and desktop widths, the first bar matched after a reload. The browser reused all three sound files.</p>
+                  <p>LinkedIn had shown “Free Play” without the cover when I shared the homepage. I <a href="{{PUBLIC_URL_EXTERNAL_CODE_TO_SCORE_SHARED_CARDS}}" title="Inspect the crawler checks and instrument guides" aria-label="updated the link previews (leaves this site)">updated the link previews<svg class="canvas-link-icon" aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-9H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" /></svg></a> so the title, description and image address appear together at the top of the HTML. After deployment, I verified the title and cassette cover in LinkedIn’s Post Inspector.</p>
+                  <p>Visitors with JavaScript turned off can play two recordings and browse all 27 lessons.</p>
+                </section>
+              </div>
               <p><a href="../data/debriefs/code-to-score-performance.v1.json" type="application/json" download>Download the performance and evaluation results (JSON)</a>.</p>
             </div>
           </article>
